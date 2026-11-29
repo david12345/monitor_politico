@@ -1,0 +1,321 @@
+{
+  "partido": "ps",
+  "data": "2026-11-29",
+  "gerado_em": "2026-11-29T06:55:00+00:00",
+  "janela": {
+    "de": "2026-11-28",
+    "ate": "2026-11-29"
+  },
+  "resumo": "Em Coimbra, José Luís Carneiro acusou Montenegro de \"afrontar os portugueses\" ao recusar aplicar o IVA zero e outras normas do Orçamento, disse que o PS vai aguardar a decisão do Presidente da República e não esclareceu como votará o projeto do Chega com a lista de alimentos. À noite, na Guarda, Montenegro acusou o PS e o Chega de se terem \"conluiado\" no Orçamento. Das três afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não é verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro acusa Montenegro de \"afrontar os portugueses\" e diz que o PS aguarda a decisão do Presidente",
+      "resumo": "A 28 de novembro, em Coimbra, o secretário-geral do PS, José Luís Carneiro, acusou o primeiro-ministro de afrontar os portugueses ao recusar aplicar normas do OE2027 como o IVA zero num cabaz de alimentos e o fim do benefício de IRS para as rendas moderadas. Como desenvolvimento face aos dias anteriores, disse que o PS vai agora \"aguardar pela decisão do Presidente da República\", sem anunciar iniciativas próprias, e que, se o Governo não cumprir a lei, o Presidente pode suscitar a apreciação da constitucionalidade. Defendeu que o Orçamento deve entrar em vigor a 1 de janeiro.",
+      "data": "2026-11-28",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Carneiro acusa Montenegro de afrontar os portugueses",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/ps/jose-luis-carneiro/carneiro-acusa-montenegro-de-afrontar-os-portugueses/20261128/6b0ada990cf29f111c0f50b6",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "Carneiro diz que Montenegro tem de cumprir a lei e pede intervenção de Seguro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "Líder do PS acusa primeiro-ministro de afrontar os portugueses",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/lider-do-ps-acusa-primeiro-ministro-de-afrontar-os-portugueses",
+          "data_publicacao": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro não esclarece o voto do PS no projeto do Chega sobre o cabaz do IVA zero e diz que omitir a lista não foi um erro",
+      "resumo": "Questionado a 28 de novembro sobre o projeto de lei do Chega que fixa os 46 alimentos com IVA zero, Carneiro não disse se o PS o viabiliza e insistiu que cabe ao Governo aplicar a medida aprovada. Rejeitou que tenha sido um erro não incluir a lista de bens na proposta de alteração ao Orçamento, dizendo que foi \"uma atitude consciente\" para o Governo não alegar que o Parlamento tomava decisões de caráter executivo. Disse que o PS calculou o custo da medida com base no cabaz de 2023.",
+      "data": "2026-11-28",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro não esclarece como vota cabaz do Chega e fica a aguardar decisão de Belém",
+          "meio": "Público",
+          "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "Carneiro diz que Montenegro tem de cumprir a lei e pede intervenção de Seguro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/",
+          "data_publicacao": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Montenegro acusa PS e Chega de se terem \"conluiado\" no Orçamento",
+      "resumo": "Na noite de 28 de novembro, na Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, o primeiro-ministro e presidente do PSD, Luís Montenegro, disse que o Governo vai verificar todas as normas orçamentais aprovadas por PS e Chega para distinguir as legítimas das que violam a separação de poderes. Afirmou que o PS, \"que tinha anunciado que não aprovaria nenhuma proposta do Chega\", aprovou 55 propostas desse partido, 30 delas contra a vontade do Governo, e acusou os dois partidos de terem invadido a competência do Governo. Até ao fecho da recolha não foi encontrada reação do PS.",
+      "data": "2026-11-28",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo vai verificar normas orçamentais aprovadas por Chega e PS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3091907/governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps",
+          "data_publicacao": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS organiza em Coimbra a iniciativa \"Futuro em Conselho de Ministros\" com jovens",
+      "resumo": "A 28 de novembro, o PS promoveu na Biblioteca Carlos Fiolhais, em Coimbra, a iniciativa \"Futuro em Conselho de Ministros\", que simulou uma reunião do Conselho de Ministros com jovens da sociedade civil para apresentar, debater e votar propostas de políticas públicas. Segundo Carneiro, os temas incluíram trabalho e produtividade, qualificação, transição digital e inteligência artificial, coesão territorial, saúde, educação, cultura e desporto.",
+      "data": "2026-11-28",
+      "categoria": "interno",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Carneiro acusa Montenegro de afrontar os portugueses",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/ps/jose-luis-carneiro/carneiro-acusa-montenegro-de-afrontar-os-portugueses/20261128/6b0ada990cf29f111c0f50b6",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "Carneiro não esclarece como vota cabaz do Chega e fica a aguardar decisão de Belém",
+          "meio": "Público",
+          "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661",
+          "data_publicacao": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Essas medidas já foram adotadas noutro período e tiveram efeitos na vida das pessoas: reduziram a inflação e melhoraram a condição dos mais frágeis economicamente.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-28",
+      "contexto": "Declarações aos jornalistas em Coimbra, a propósito do IVA zero no cabaz alimentar, aplicado em 2023 pelo Governo de António Costa, que o Governo diz que não vai aplicar em 2027.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Um estudo publicado pelo Banco de Portugal em abril de 2024 concluiu que a descida do IVA de 6% para 0% em 46 alimentos (abril de 2023 a janeiro de 2024) foi transmitida quase na totalidade aos preços (99%) e reduziu a inflação mensal entre 0,5 e 0,7 pontos percentuais em abril e maio de 2023; o efeito desapareceu com o fim da medida (o INE estimou um impacto de 0,7 pontos no IPC) e os preços subiram 1,27% entre o anúncio e a entrada em vigor. Sobre os \"mais frágeis\": todas as famílias beneficiaram, mas uma simulação do Banco de Portugal indicou que o quinto mais rico recebia 23% da receita perdida e o mais pobre 19%, pelo que a medida não era dirigida aos vulneráveis. Os números do Banco de Portugal foram lidos na imprensa, não no documento original.",
+      "evidencias": [
+        {
+          "titulo": "'IVA zero' regressa ao cabaz alimentar. O que esperar da medida?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/20/iva-zero-regressa-ao-cabaz-alimentar-o-que-esperar-da-medida/",
+          "data": "2026-11-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Oposição pressiona Governo para avançar com IVA Zero. Quais são as lições do passado?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/03/23/oposicao-pressiona-governo-para-avancar-com-iva-zero-quais-sao-as-licoes-do-passado/",
+          "data": "2026-03-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "IVA Zero chegou (mesmo) às famílias, aponta estudo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/apesar-dos-receios-de-medina-supermercados-fizeram-mesmo-o-iva-zero-chegar-as-familias/",
+          "data": "2024-04-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Benefício do IVA 0 é 20% maior para os mais ricos",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2023/06/16/beneficio-do-iva-zero-e-20-maior-para-os-mais-ricos-do-que-para-os-mais-pobres/",
+          "data": "2023-06-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Com base no cabaz de 46 bens de 2023, o PS calculou o impacto orçamental do IVA zero em cerca de 100 milhões de euros.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-28",
+      "contexto": "Declarações em Coimbra, ao justificar que a lista de alimentos ficou por definir na proposta de alteração ao Orçamento.",
+      "origem": {
+        "meio": "Público",
+        "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "É uma estimativa de receita futura em que PS e Governo divergem: para os três meses previstos, o Governo estima uma perda de 200 milhões de euros e o PS cerca de 100 milhões, com base no custo de 2023-2024 registado na Conta Geral do Estado (38 milhões por mês durante cerca de 8,5 meses, segundo o Público). A 21 de novembro Carneiro tinha falado em cerca de 90 milhões. Não foi encontrada nenhuma estimativa independente, e o valor real depende da lista que vier a ser fixada e dos preços em 2027.",
+      "evidencias": [
+        {
+          "titulo": "PS e Governo com diferença superior a 1300 milhões nas contas do OE",
+          "entidade": "Público",
+          "url": "https://www.publico.pt/2026/11/20/economia/noticia/ps-governo-diferenca-superior-1300-milhoes-contas-oe-2195797",
+          "data": "2026-11-20",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "PS. José Luís Carneiro acusa Montenegro de \"ingratidão e desespero\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/21/ps-jose-luis-carneiro-acusa-montenegro-de-ingratidao-e-desespero/",
+          "data": "2026-11-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Foi o Governo de António Costa que, em 2023, apresentou à Assembleia da República uma proposta semelhante de IVA zero em bens alimentares.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-28",
+      "contexto": "Declarações em Coimbra, ao defender que a definição da lista de alimentos cabe ao Governo.",
+      "origem": {
+        "meio": "Público",
+        "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "verdadeiro",
+      "explicacao": "A 27 de março de 2023, António Costa anunciou que o Conselho de Ministros aprovaria nesse dia a proposta de lei do IVA zero, a entregar no Parlamento no dia seguinte; a proposta foi aprovada com os votos de PS, Chega e IL e a medida vigorou de 18 de abril de 2023 a 4 de janeiro de 2024, em 46 produtos. Uma diferença a notar: em 2023 o cabaz foi desenhado pelo próprio Governo (com base numa proposta do Ministério da Saúde e numa lista da APED) e seguiu na proposta de lei votada pelo Parlamento.",
+      "evidencias": [
+        {
+          "titulo": "IVA zero a cabaz de bens? \"Aprovaremos hoje mesmo a proposta de lei\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/2276399/iva-zero-a-cabaz-de-bens-aprovaremos-hoje-mesmo-a-proposta-de-lei",
+          "data": "2023-03-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "'IVA zero' regressa ao cabaz alimentar. O que esperar da medida?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/20/iva-zero-regressa-ao-cabaz-alimentar-o-que-esperar-da-medida/",
+          "data": "2026-11-20",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Não foi um erro, foi uma atitude também consciente.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-28",
+      "contexto": "Resposta, em Coimbra, à pergunta sobre se foi um erro não incluir a lista de alimentos com IVA zero na proposta de alteração ao Orçamento.",
+      "origem": {
+        "meio": "Público",
+        "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Há um governo e um primeiro-ministro que é insensível e entende utilizar a sua arrogância, a sua afronta, para não responder às necessidades das pessoas.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-28",
+      "contexto": "Declarações em Coimbra, à margem da iniciativa \"Futuro em Conselho de Ministros\", sobre a recusa do Governo em aplicar normas do OE2027.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/ps/jose-luis-carneiro/carneiro-acusa-montenegro-de-afrontar-os-portugueses/20261128/6b0ada990cf29f111c0f50b6",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Continuaremos a lutar por elas. Agora vamos aguardar pela decisão do Presidente da República.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-28",
+      "contexto": "Declarações em Coimbra sobre o IVA zero e o fim do benefício de IRS para as rendas moderadas.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "CNN Portugal",
+      "Observador",
+      "Público",
+      "Correio da Manhã",
+      "Notícias ao Minuto",
+      "ECO",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, TikTok) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou de outros partidos socialistas (PSOE); a recolha fez-se a partir das páginas de secção de CNN Portugal, Observador, Público, CM, Notícias ao Minuto e ECO.",
+      "Páginas de secção vazias ou geradas só por JavaScript: RTP, DN, JN, TSF, Expresso, SIC Notícias; o artigo do ECO de 28 de novembro sobre Carneiro não devolveu texto. 24noticias.sapo.pt e pressnet.pt não responderam (DNS); rr.pt e poligrafo.iol.pt não usados por bloqueio conhecido. Público: alguns artigos com paywall, lido só o lead.",
+      "Os números do Banco de Portugal sobre o IVA zero de 2023 foram lidos na imprensa (ECO, Observador); o PDF do Banco de Portugal não descarregou e o Diário da República não devolveu texto.",
+      "A entrevista de Eurico Brilhante Dias à SIC Notícias (noite de 27 de novembro, citada no noticiário do Observador da 01:00 de 28) ficou de fora por ser anterior à janela.",
+      "Não verificada: a frase de Carneiro de que \"as rendas moderadas puxam o valor das rendas para cima\" (não foram encontrados dados públicos sobre o efeito do regime).",
+      "ps.pt não tinha publicações da janela; parlamento.pt e psparlamento.pt não consultados (este último não respondeu).",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado. Na manhã de 29 de novembro (até cerca das 06:50) não foram encontradas notícias novas sobre o partido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

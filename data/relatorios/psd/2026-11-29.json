@@ -1,0 +1,312 @@
+{
+  "partido": "psd",
+  "data": "2026-11-29",
+  "gerado_em": "2026-11-29T06:58:00+00:00",
+  "janela": {
+    "de": "2026-11-28",
+    "ate": "2026-11-29"
+  },
+  "resumo": "Na Academia do Poder Local dos autarcas do PSD, na Guarda, Luís Montenegro anunciou que o Governo vai verificar todas as normas do Orçamento para 2027 aprovadas por PS e Chega, para separar as legítimas das que, no seu entender, violam a separação de poderes, e acusou as oposições de \"deslealdade\" e \"imaturidade\". Garantiu também que haverá excedente orçamental em 2027, apesar do défice de 0,2% que as Finanças preveem com as alterações da oposição. Das afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não é verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro anuncia que o Governo vai verificar todas as normas do Orçamento aprovadas por PS e Chega",
+      "resumo": "Na noite de 28 de novembro, na Guarda, na VIII Academia do Poder Local dos Autarcas Social-Democratas, o primeiro-ministro e presidente do PSD disse que o Governo vai verificar todas as normas orçamentais aprovadas por PS e Chega, para distinguir as que considera legítimas das que violam a separação de poderes e a autonomia do Governo. É um desenvolvimento face à decisão de 25 de novembro de não aplicar o IVA zero e a revogação da taxa de IRS para rendas moderadas: Montenegro estendeu a análise a todas as normas e deu como exemplos a valorização das carreiras da PSP e da GNR e a contratação de trabalhadores do PRR. Disse que não há crise política, mas uma \"crise política das oposições\", e acusou PS e Chega de aprovarem propostas um do outro contra a vontade do Governo.",
+      "data": "2026-11-28",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Governo vai avaliar todas as normas aprovadas por Chega e PS (Lusa)",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "Governo vai verificar normas orçamentais aprovadas por Chega e PS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3091907/governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "1h. Governo vai verificar normas aprovadas pelo Chega e PS",
+          "meio": "Rádio Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2460/",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro garante excedente orçamental em 2027 e afasta cenário de moções",
+      "resumo": "No mesmo sábado à noite, Montenegro garantiu que, \"apesar de todas as dificuldades e adversidades\", haverá excedente orçamental em 2027, e falou num \"pentacampeonato dos superavit\". A 24 de novembro, o Ministério das Finanças tinha passado a prever um défice de 0,2% do PIB em 2027 por causa das alterações aprovadas pela oposição. Segundo o noticiário da Rádio Observador, disse também que o país não está para moções.",
+      "data": "2026-11-28",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro promete superavit em 2027 e afasta cenário de moções",
+          "meio": "Público",
+          "url": "https://www.publico.pt/2026/11/28/politica/noticia/montenegro-promete-superavit-2027-afasta-cenario-mocoes-2196690",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "1h. Governo vai verificar normas aprovadas pelo Chega e PS",
+          "meio": "Rádio Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2460/",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Chega, que se diz antissocialista, aprovou no Parlamento 121 propostas do PS, 103 das quais contra a vontade do Governo; e o PS, que tinha anunciado que não aprovaria nenhuma proposta do Chega, aprovou 55 propostas do Chega, 30 das quais contra a vontade do Governo.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma contagem pública, voto a voto, das propostas de cada partido aprovadas com o voto do outro. O balanço da Lusa publicado no CM indica 108 medidas do PS e 57 do Chega aprovadas na especialidade, no total; o número de 121 propostas do PS aprovadas pelo Chega não coincide com esse total, o que pode resultar de critérios de contagem diferentes (propostas, normas ou votações por partes), que não são públicos. O número de 30 propostas do Chega aprovadas pelo PS contra o Governo é o mesmo que Paulo Rangel referiu a 26 de novembro, também sem confirmação. Não foi verificado o anúncio do PS de que não aprovaria propostas do Chega.",
+      "evidencias": [
+        {
+          "titulo": "Oposição consegue 273 alterações ao OE2027 e Governo acena com défice (Lusa)",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/oposicao-consegue-273-alteracoes-ao-oe2027-e-governo-acena-com-defice",
+          "data": "2026-11-24",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": "2026-11-27#f3"
+    },
+    {
+      "id": "f2",
+      "texto": "Nós respondemos pelos resultados que nos colocam hoje como um país onde o salário e o rendimento estão a aumentar mais do que o custo de vida, apesar do período que estamos a passar, onde as pessoas e as empresas pagam menos impostos.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "A parte principal confirma-se: segundo o INE, no 3.º trimestre de 2026 a remuneração bruta total mensal média por trabalhador subiu 4,9% (para 1.696 euros), acima da inflação de 3,3%, o que dá um aumento real de 1,5% (1,8% na componente regular e na base). Não foram verificadas separadamente as referências ao rendimento das famílias e à descida de impostos.",
+      "evidencias": [
+        {
+          "titulo": "Gross monthly earnings per employee – 3rd quarter 2026",
+          "entidade": "INE",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771915817&DESTAQUESmodo=2",
+          "data": "2026-11-13",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Remuneração bruta mensal aumentou: Quanto se está a ganhar em Portugal?",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3083617/remuneracao-bruta-aumentou-quanto-se-esta-a-ganhar-em-portugal",
+          "data": "2026-11-13",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O mau jeito é tanto que aprovaram normas que ficaram aquém daquilo que o Governo já tinha subscrito com os sindicatos das duas corporações.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega. Referia-se às normas de PS e Chega sobre os suplementos da PSP e da GNR.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O Governo chegou a acordo com a maioria dos sindicatos da PSP e associações da GNR a 20 de novembro, e a proposta do PS foi aprovada com o Chega a 23 de novembro. Segundo o Público, os valores aprovados no Parlamento ficam entre 7 e 11 euros mensais abaixo do acordo nos suplementos da PSP, e o subsídio de residência também é mais baixo (235,3 a 411,78 euros, contra 240 a 415 euros). Falta contexto: a proposta do PS já tinha sido apresentada antes do acordo, nem todos os sindicatos o assinaram e a comparação assenta num só jornal, porque o texto do acordo não foi consultado.",
+      "evidencias": [
+        {
+          "titulo": "Oposição aprova aumento de suplementos para GNR e PSP menor que acordo com sindicatos",
+          "entidade": "Público",
+          "url": "https://www.publico.pt/2026/11/23/politica/noticia/suplementos-gnr-psp-escalas-turnos-piquetes-residencia-aumentam-2027-2196064",
+          "data": "2026-11-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Luís Neves garante que PSP e GNR vão ter aumentos salariais e de suplementos em 2027 e 2028 (Lusa)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/21/luis-neves-garante-que-psp-e-gnr-vao-ter-aumentos-salariais-e-de-suplementos-em-2027-e-2028/",
+          "data": "2026-11-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Suplementos da GNR e PSP para escalas (e não só) aumenta no próximo ano (Lusa)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3089031/oe2027-suplementos-da-gnr-e-psp-para-escalas-turnos-piquetes-e-residencia-aumentam-no-proximo-ano",
+          "data": "2026-11-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Nós vamos verificar estas normas que foram aprovadas. Vamos, naturalmente, distinguir aquilo que é legítimo do ponto de vista jurídico ou constitucional, daquilo que viola a separação de poderes, a interdependência dos poderes e a autonomia de decisão do Governo. Não tenham dúvidas disso.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Promessa: regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Apesar de todas as dificuldades e adversidades, haverá excedente orçamental em 2027, o \"pentacampeonato dos superavit\".",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Intervenção no sábado à noite, depois de o Ministério das Finanças ter passado a prever um défice de 0,2% em 2027 com as alterações da oposição ao Orçamento.",
+      "origem": {
+        "meio": "Público",
+        "url": "https://www.publico.pt/2026/11/28/politica/noticia/montenegro-promete-superavit-2027-afasta-cenario-mocoes-2196690",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Promessa: regista-se sem veredicto. Paráfrase a partir do lead do Público (o resto do artigo está atrás de paywall).",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O país não está para complicações, para os caprichos dos trapalhões de qualquer das oposições. O país está para caminhar com respeito por aquilo que são as escolhas, os objetivos e também pelos resultados que temos de alcançar.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião: regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Não chamem a isso arrogância, chamem-lhe aquilo que é: normalidade democrática, normalidade constitucional.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião: regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O governo governa, a Assembleia da República fiscaliza e legisla. Num sistema onde todos querem governar ninguém se pode responsabilizar.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-11-28",
+      "contexto": "Discurso de cerca de meia hora na VIII Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, na noite de 28 de novembro, sobre as normas do Orçamento para 2027 aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião sobre a divisão de poderes: regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Rádio Observador",
+      "Notícias ao Minuto",
+      "Público",
+      "Correio da Manhã",
+      "ECO",
+      "CNN Portugal",
+      "INE"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, TikTok) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos ou resumos; a recolha fez-se a partir das páginas de secção de Observador, Notícias ao Minuto, Público, CM, ECO e CNN Portugal.",
+      "Público: artigos com paywall, lido só o lead (incluindo a notícia sobre o excedente em 2027). Renascença (rr.pt) devolveu 403 à notícia sobre o \"pentacampeonato\"; forbespt.com, zap.aeiou.pt, sapo.pt, ointerior.pt, radiocomercial.pt, kiosknews.app e beloud.com foram recusados pela rede do ambiente. Páginas de secção de RTP, DN, Expresso e JN vazias ou só com JavaScript.",
+      "psd.pt, portugal.gov.pt e parlamento.pt não consultados; as declarações vêm da Lusa (Observador, Notícias ao Minuto) e da Rádio Observador (transcrição automática, usada só como fonte do acontecimento).",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "O encerramento da Academia do Poder Local por Montenegro, no domingo 29 de novembro, acontece depois da recolha e não está coberto.",
+      "Não entrou a notícia do CM sobre a faturação da Sanofi com o SNS enquanto o ex-secretário de Estado Francisco Rocha Gonçalves esteve no Governo: não foi confirmada a sua filiação partidária nem houve declaração dentro da janela além da sua resposta ao jornal.",
+      "Não entrou a análise do Público sobre declarações anteriores de Aguiar-Branco a favor dos consensos (artigo com paywall, só o lead lido)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-11-28T06:55:41+00:00",
+  "atualizado_em": "2026-11-29T06:55:18+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-11-29",
+        "ficheiro": "data/relatorios/chega/2026-11-29.json",
+        "resumo": "Num sábado sem atividade parlamentar, André Ventura reagiu à apresentação do partido Fazemos, de Isaltino Morais, dizendo que é \"um sinal do sistema montado\" para travar o Chega. Luís Montenegro disse que o Governo vai verificar todas as normas do Orçamento aprovadas por Chega e PS, e PS e IL não disseram como vão votar o projeto do Chega sobre o IVA zero. A única afirmação factual, sobre o objetivo anunciado do Fazemos, foi considerada maioritariamente verdadeira.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-11-28",
         "ficheiro": "data/relatorios/chega/2026-11-28.json",
@@ -117,6 +133,22 @@
     ],
     "ps": [
       {
+        "data": "2026-11-29",
+        "ficheiro": "data/relatorios/ps/2026-11-29.json",
+        "resumo": "Em Coimbra, José Luís Carneiro acusou Montenegro de \"afrontar os portugueses\" ao recusar aplicar o IVA zero e outras normas do Orçamento, disse que o PS vai aguardar a decisão do Presidente da República e não esclareceu como votará o projeto do Chega com a lista de alimentos. À noite, na Guarda, Montenegro acusou o PS e o Chega de se terem \"conluiado\" no Orçamento. Das três afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não é verificável.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-11-28",
         "ficheiro": "data/relatorios/ps/2026-11-28.json",
         "resumo": "No Funchal, José Luís Carneiro garantiu que o PS não viabilizará \"quaisquer instrumentos\" que criem uma crise política, o que inclui moções de censura ou de confiança, e disse que o país \"não está mergulhado no caos\" porque aprovou um Orçamento. Perante os projetos do Chega e do JPP com a lista de alimentos com IVA zero, o PS mantém que cabe ao Governo definir essa lista. A única afirmação factual verificada é verdadeira.",
@@ -214,6 +246,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-11-29",
+        "ficheiro": "data/relatorios/psd/2026-11-29.json",
+        "resumo": "Na Academia do Poder Local dos autarcas do PSD, na Guarda, Luís Montenegro anunciou que o Governo vai verificar todas as normas do Orçamento para 2027 aprovadas por PS e Chega, para separar as legítimas das que, no seu entender, violam a separação de poderes, e acusou as oposições de \"deslealdade\" e \"imaturidade\". Garantiu também que haverá excedente orçamental em 2027, apesar do défice de 0,2% que as Finanças preveem com as alterações da oposição. Das afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não é verificável.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-11-28",
         "ficheiro": "data/relatorios/psd/2026-11-28.json",

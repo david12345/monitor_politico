@@ -1,0 +1,240 @@
+{
+  "partido": "chega",
+  "data": "2026-11-29",
+  "gerado_em": "2026-11-29T07:05:00+00:00",
+  "janela": {
+    "de": "2026-11-28",
+    "ate": "2026-11-29"
+  },
+  "resumo": "Num sábado sem atividade parlamentar, André Ventura reagiu à apresentação do partido Fazemos, de Isaltino Morais, dizendo que é \"um sinal do sistema montado\" para travar o Chega. Luís Montenegro disse que o Governo vai verificar todas as normas do Orçamento aprovadas por Chega e PS, e PS e IL não disseram como vão votar o projeto do Chega sobre o IVA zero. A única afirmação factual, sobre o objetivo anunciado do Fazemos, foi considerada maioritariamente verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura diz que o novo partido Fazemos, de Isaltino Morais, serve para \"travar o Chega\"",
+      "resumo": "A 28 de novembro, depois de Isaltino Morais apresentar o partido Fazemos na Faculdade de Direito da Universidade de Lisboa, André Ventura reagiu num vídeo de cerca de dois minutos enviado às redações. Disse que o novo partido é \"um sinal do sistema montado\" para travar o Chega e classificou-o como \"um projeto perigoso, desajustado e desatualizado\". O Chega enviou também um comunicado, assinado por Ventura, em que afirma que o Fazemos \"é apenas mais um produto do sistema instalado\". Na apresentação, Isaltino disse que o partido nasce para responder a um país \"bloqueado\" e para combater os populismos de esquerda e de direita.",
+      "data": "2026-11-28",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Em direto: Isaltino apresenta novo partido Fazemos em Lisboa (entrada \"André Ventura diz que novo partido de Isaltino Morais é 'um sinal do sistema montado para travar o Chega'\")",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "5h. Notícias (noticiário com a reação de André Ventura ao Fazemos)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1586",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro diz que o Governo vai verificar todas as normas orçamentais aprovadas por Chega e PS",
+      "resumo": "Na noite de 28 de novembro, na Academia do Poder Local dos Autarcas Social-Democratas, na Guarda, o primeiro-ministro e presidente do PSD, Luís Montenegro, disse que o Governo vai verificar as normas do Orçamento do Estado para 2027 aprovadas por Chega e PS para distinguir as legítimas das que, no seu entender, violam a separação de poderes. Acusou os dois partidos de \"invadirem de forma flagrante\" a esfera do Governo, dando como exemplos as carreiras da PSP e da GNR e a contratação de trabalhadores do PRR, e disse que o Chega aprovou 121 propostas do PS, 103 delas contra a vontade do Governo. Afastou também moções, dizendo que \"o país não está para moções\".",
+      "data": "2026-11-28",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Governo vai verificar normas orçamentais aprovadas por Chega e PS (Lusa)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3091907/governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "3h. Notícias (noticiário com o discurso de Montenegro na Guarda)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2510/",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PS e IL não dizem como vão votar o projeto de lei do Chega sobre a lista do IVA zero",
+      "resumo": "Desenvolvimento do projeto de lei entregue pelo Chega a 27 de novembro com a lista de alimentos com IVA zero. A 28 de novembro, em Coimbra, o secretário-geral do PS, José Luís Carneiro, não esclareceu se o PS viabiliza o projeto e disse que vai aguardar a decisão do Presidente da República. No mesmo dia, em Fátima, a presidente da IL, Mariana Leitão, disse que precisa de ver a proposta em detalhe e atribuiu a \"trapalhada\" do Orçamento ao Governo, ao PS e ao Chega.",
+      "data": "2026-11-28",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro não esclarece como vota cabaz do Chega e fica a aguardar decisão de Belém",
+          "meio": "Público",
+          "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661",
+          "data_publicacao": "2026-11-28"
+        },
+        {
+          "titulo": "IL critica Governo, PS e Chega por \"trapalhada\" criada no OE2027 (Lusa)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3091717/oe2027-mariana-leitao-critica-governo-por-falta-de-lideranca-do-pais",
+          "data_publicacao": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ex-deputado do Chega António Pinto Pereira assiste à apresentação do Fazemos",
+      "resumo": "Segundo o Observador, António Pinto Pereira, eleito deputado pelo Chega em 2024 como cabeça de lista por Coimbra, esteve a 28 de novembro na apresentação do partido Fazemos, em Lisboa. Num vídeo gravado à entrada, disse ter ido demonstrar \"respeito e consideração\" por Isaltino Morais. Desfiliou-se do Chega um ano depois de ser eleito e, segundo o mesmo jornal, voltou este ano a aproximar-se do partido ao tentar candidatar-se, sem sucesso, à liderança da Distrital de Lisboa.",
+      "data": "2026-11-28",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Em direto: Isaltino apresenta novo partido Fazemos em Lisboa (entrada \"Ex-deputado do Chega António Pinto Pereira esteve presente na apresentação do Fazemos\")",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
+          "data_publicacao": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É por isso que é um projeto perigoso, desajustado e desatualizado. Nós, da nossa parte, continuaremos a fazer o mesmo. Portugal tem de mudar. Não é nem com Isaltinos, nem com protótipos de Isaltinos, que o país vai ter algum dia alguma mudança. Isso só nos vai atirar ainda mais para o fundo do poço.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-28",
+      "contexto": "Vídeo enviado às redações a 28 de novembro, em reação à apresentação do partido Fazemos, de Isaltino Morais.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "[O Fazemos é] um sinal do sistema montado, com as pessoas montadas do sistema, para travar o Chega.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-28",
+      "contexto": "Mesmo vídeo; Ventura disse que o novo partido \"não é apenas uma trica política\".",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "[O presidente do Chega] manifesta o seu espanto perante a apresentação do partido Fazemos, de Isaltino Morais, cujo principal objetivo anunciado é travar o crescimento do Chega.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-28",
+      "contexto": "Comunicado do Chega enviado às redações e assinado por André Ventura, depois da apresentação do Fazemos.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Ao anunciar o projeto, a 13 de novembro, Isaltino Morais disse ao Expresso que tencionava também travar o Chega com entendimentos ao centro, e a imprensa apresentou o partido com esse objetivo. Mas, segundo a mesma notícia, o propósito descrito em primeiro lugar era servir de articulação entre PS e PSD, e na apresentação de 28 de novembro Isaltino falou em responder a um país \"bloqueado\" e combater os populismos de esquerda e de direita, sem o reduzir ao Chega. Chamar-lhe o \"principal objetivo anunciado\" é uma imprecisão; hesitou-se entre este veredicto e enganador e escolheu-se o mais moderado.",
+      "evidencias": [
+        {
+          "titulo": "Isaltino Morais cria novo partido para travar o Chega: \"Há um espaço por preencher\"",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/isaltino-morais-cria-novo-partido-para-travar-o-chega-ha-um-espaco-por-preencher",
+          "data": "2026-11-13",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Futuro partido de Isaltino atacado por todos",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/futuro-partido-de-isaltino-atacado-por-todos",
+          "data": "2026-11-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "5h. Notícias (Isaltino diz que o Fazemos nasce para combater os populismos de esquerda e de direita)",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1586",
+          "data": "2026-11-29",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Fazemos: Isaltino promete partido \"radicalmente moderado\" com propostas em seis meses",
+          "entidade": "Público",
+          "url": "https://www.publico.pt/2026/11/28/politica/noticia/fazemos-isaltino-promete-partido-radicalmente-moderado-propostas-seis-meses-2196684",
+          "data": "2026-11-28",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Fazemos não é radicalmente de centro, como afirmou hoje Isaltino Morais. É apenas mais um produto do sistema instalado. Ouvir Isaltino Morais falar em 'carreiristas políticos' só pode ser uma piada de mau gosto.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-28",
+      "contexto": "Comunicado do Chega assinado por André Ventura, a 28 de novembro.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
+        "data_publicacao": "2026-11-28"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "Público",
+      "Correio da Manhã",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, TikTok) não consultadas diretamente: exigem sessão iniciada; o vídeo de Ventura foi lido só na transcrição e citação do Observador.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir das páginas de secção de Observador, Notícias ao Minuto, Público, CM, CNN Portugal e RTP.",
+      "Páginas vazias, geradas por JavaScript ou sem resposta: SIC Notícias, JN, TSF, Expresso, Sábado, DN (sem notícias do partido na secção), DNoticias, Açoriano Oriental; chega.pt não respondeu; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; parlamento.pt não consultado (fim de semana, sem sessões). Público: artigos com paywall, lido só o lead quando aplicável.",
+      "Um artigo da RTP indexado sobre a proposta do Chega para a idade da reforma devolveu erro 404 e não foi usado.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas do liveblog escrito do Observador.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "O aditamento ao projeto de revisão constitucional sobre a idade da reforma, anunciado para domingo, 29 de novembro, ainda não tinha sido divulgado à hora da recolha (cerca das 07:00)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}
