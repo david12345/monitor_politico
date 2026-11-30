@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-11-29T06:55:18+00:00",
+  "atualizado_em": "2026-11-30T06:55:11+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-11-30",
+        "ficheiro": "data/relatorios/chega/2026-11-30.json",
+        "resumo": "Num domingo sem atividade parlamentar, o Chega entregou um aditamento ao projeto de revisão constitucional para garantir a reforma sem penalizações aos 65 anos ou com 40 anos de descontos. Numa entrevista, André Ventura comprometeu-se a não mexer na lei do aborto nem nos direitos LGBT se for primeiro-ministro, e à noite celebrou o resultado do Vox em Espanha. Das duas afirmações factuais, uma foi considerada verdadeira e outra maioritariamente verdadeira.",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-11-29",
         "ficheiro": "data/relatorios/chega/2026-11-29.json",
@@ -133,6 +149,22 @@
     ],
     "ps": [
       {
+        "data": "2026-11-30",
+        "ficheiro": "data/relatorios/ps/2026-11-30.json",
+        "resumo": "O PS não teve agenda pública conhecida no domingo. Em entrevista ao JN e à TSF, o antigo secretário-geral Ferro Rodrigues admitiu que um Bloco Central pode vir a ser \"inevitável\" e acusou Montenegro de só querer aplicar do Orçamento o que quiser; à noite, o partido enviou solidariedade ao PSOE depois da derrota em Espanha. Das três afirmações factuais, uma foi considerada verdadeira, uma maioritariamente verdadeira e uma não verificável.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
+      {
         "data": "2026-11-29",
         "ficheiro": "data/relatorios/ps/2026-11-29.json",
         "resumo": "Em Coimbra, José Luís Carneiro acusou Montenegro de \"afrontar os portugueses\" ao recusar aplicar o IVA zero e outras normas do Orçamento, disse que o PS vai aguardar a decisão do Presidente da República e não esclareceu como votará o projeto do Chega com a lista de alimentos. À noite, na Guarda, Montenegro acusou o PS e o Chega de se terem \"conluiado\" no Orçamento. Das três afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não é verificável.",
@@ -246,6 +278,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-11-30",
+        "ficheiro": "data/relatorios/psd/2026-11-30.json",
+        "resumo": "Num domingo sem agenda pública conhecida do partido, a única intervenção registada foi a de Luís Montenegro, que felicitou Alberto Núñez Feijóo pela vitória do PP nas legislativas espanholas e disse esperar trabalhar em conjunto. Não houve afirmações factuais a verificar; as críticas de Ferro Rodrigues e de Ventura ao Governo e ao PSD constam dos relatórios do PS e do Chega.",
+        "n_acontecimentos": 1,
+        "n_afirmacoes": 2,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 2
+        }
+      },
       {
         "data": "2026-11-29",
         "ficheiro": "data/relatorios/psd/2026-11-29.json",

@@ -1,0 +1,112 @@
+{
+  "partido": "psd",
+  "data": "2026-11-30",
+  "gerado_em": "2026-11-30T06:53:00+00:00",
+  "janela": {
+    "de": "2026-11-29",
+    "ate": "2026-11-30"
+  },
+  "resumo": "Num domingo sem agenda pública conhecida do partido, a única intervenção registada foi a de Luís Montenegro, que felicitou Alberto Núñez Feijóo pela vitória do PP nas legislativas espanholas e disse esperar trabalhar em conjunto. Não houve afirmações factuais a verificar; as críticas de Ferro Rodrigues e de Ventura ao Governo e ao PSD constam dos relatórios do PS e do Chega.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro felicita Feijóo pela vitória nas eleições legislativas espanholas",
+      "resumo": "Na noite de 29 de novembro, o primeiro-ministro e presidente do PSD, Luís Montenegro, escreveu no X que falou com Alberto Núñez Feijóo para o felicitar pela vitória do PP nas legislativas espanholas, destacando o seu \"conhecimento profundo de Portugal\", e disse esperar \"trabalhar juntos\". PP e Vox conquistaram a maioria absoluta, pondo fim a oito anos de governos de Pedro Sánchez. Segundo o Observador, Feijóo tinha apontado o Governo de Montenegro como um dos parceiros prioritários.",
+      "data": "2026-11-29",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto (Lusa)",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "\"Vamos trabalhar juntos para tornarmos os nossos países mais fortes\": Montenegro reage a vitória do PP em Espanha",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/vamos-trabalhar-juntos-para-tornarmos-os-nossos-paises-mais-fortes-montenegro-reage-a-vitoria-do-pp-em-espanha",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Vamos trabalhar juntos para tornarmos os nossos países mais fortes, sempre empenhados em melhorar a vida dos nossos povos.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-11-29",
+      "contexto": "Publicação no X a felicitar Alberto Núñez Feijóo pela vitória nas eleições espanholas.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "promessa",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Com um notável currículo na Galiza e um conhecimento profundo de Portugal, vai agora conduzir Espanha com a sua \"mudança necessária\".",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-11-29",
+      "contexto": "Mesma publicação no X, sobre Alberto Núñez Feijóo.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/vamos-trabalhar-juntos-para-tornarmos-os-nossos-paises-mais-fortes-montenegro-reage-a-vitoria-do-pp-em-espanha",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "RTP",
+      "Correio da Manhã",
+      "Observador",
+      "Notícias ao Minuto",
+      "Público",
+      "CNN Portugal",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; as publicações no X foram lidas só nas citações do Observador, da RTP e do CM.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir das páginas de secção e dos noticiários de Observador, Notícias ao Minuto, Público, CM, CNN Portugal, RTP e ECO.",
+      "Páginas vazias, geradas por JavaScript ou sem resposta: SIC Notícias, JN, TSF, Expresso; DN sem notícias do partido na secção; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; parlamento.pt não consultado (domingo, sem sessões).",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos (liveblog e artigos).",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:00 de 30 de novembro; acontecimentos da manhã de segunda-feira ficam para o relatório seguinte.",
+      "psd.pt e portugal.gov.pt não consultados; nas páginas de secção não apareceram outras declarações de dirigentes ou ministros do PSD na janela.",
+      "As pesquisas por Hugo Soares e por outros dirigentes do PSD no WebSearch só devolveram resultados antigos."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 1,
+    "n_afirmacoes": 2,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 2
+    }
+  }
+}

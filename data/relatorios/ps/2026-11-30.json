@@ -1,0 +1,305 @@
+{
+  "partido": "ps",
+  "data": "2026-11-30",
+  "gerado_em": "2026-11-30T06:53:00+00:00",
+  "janela": {
+    "de": "2026-11-29",
+    "ate": "2026-11-30"
+  },
+  "resumo": "O PS não teve agenda pública conhecida no domingo. Em entrevista ao JN e à TSF, o antigo secretário-geral Ferro Rodrigues admitiu que um Bloco Central pode vir a ser \"inevitável\" e acusou Montenegro de só querer aplicar do Orçamento o que quiser; à noite, o partido enviou solidariedade ao PSOE depois da derrota em Espanha. Das três afirmações factuais, uma foi considerada verdadeira, uma maioritariamente verdadeira e uma não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ferro Rodrigues diz que um Bloco Central pode ser \"inevitável\" e acusa Montenegro de se \"fazer ao penálti\"",
+      "resumo": "Em entrevista ao JN e à TSF publicada a 29 de novembro, o antigo secretário-geral do PS e ex-presidente da Assembleia da República Eduardo Ferro Rodrigues disse que, se o PS ganhar eleições, Carneiro deve ter como prioridade um acordo com o PSD e que um Bloco Central pode vir a ser \"inevitável\". Acusou Montenegro de \"lata\" por só aplicar do Orçamento \"aquilo que quiser\" e de \"se fazer ao penálti\" para provocar uma crise, e criticou Aguiar-Branco por não ter defendido a lei aprovada no Parlamento. Elogiou Mário Centeno e disse ter dúvidas de que tenha havido um assalto ao gabinete do Chega no Parlamento.",
+      "data": "2026-11-29",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ferro Rodrigues admite Bloco Central e ataca Montenegro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/29/inevitavel-ferro-rodrigues-admite-bloco-central-e-acusa-montenegro-de-se-fazer-ao-penalti/",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "Montenegro? \"Lata de considerar que só aplica do OE aquilo que quiser\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3091996/montenegro-lata-de-considerar-que-so-aplica-do-oe-aquilo-que-quiser",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "PS envia \"solidariedade e reconhecimento\" ao PSOE depois da derrota nas eleições espanholas",
+      "resumo": "Na noite de 29 de novembro, o PS reagiu no X aos resultados das legislativas espanholas: saudou a participação, cumprimentou o PP como força mais votada e endereçou \"uma palavra de solidariedade e reconhecimento\" ao PSOE e a Pedro Sánchez. Disse que os resultados sublinham a importância da mobilização das \"forças progressistas e democráticas para travar o avanço das direitas radicais\" e reafirmou o compromisso com a cooperação ibérica.",
+      "data": "2026-11-29",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Eleições em Espanha (liveblog; entrada \"PS envia 'uma palavra de solidariedade e reconhecimento' a Sánchez\")",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "1h. Espanha. Montenegro felicita Feijoó, PS apoia Sanchez (noticiário)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2461/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Orçamento é uma lei, não se trata de recomendações. É a primeira vez que há esta lata por parte de um primeiro-ministro de considerar que só aplica do OE aquilo que quiser.",
+      "literal": true,
+      "autor": "Eduardo Ferro Rodrigues",
+      "cargo": "Antigo secretário-geral do PS e ex-presidente da Assembleia da República",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao JN e à TSF, sobre a decisão do Governo de não aplicar o IVA zero e outras normas do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3091996/montenegro-lata-de-considerar-que-so-aplica-do-oe-aquilo-que-quiser",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O constitucionalista Vital Moreira considera que a recusa de um Governo em executar normas acabadas de votar no Parlamento \"não tem precedente\", o que apoia o essencial. Mas já houve divergências entre Governo e Parlamento sobre normas orçamentais: o acórdão 461/87 do Tribunal Constitucional, sobre o Orçamento de 1987 do Governo minoritário de Cavaco Silva, decidiu que o Parlamento não pode obrigar o Governo a legislar, e em 2021 o Governo de António Costa levou ao Tribunal Constitucional apoios sociais aprovados pela oposição; nesses casos, porém, a divergência passou pelo Tribunal. \"Lata\" é juízo de valor.",
+      "evidencias": [
+        {
+          "titulo": "OE2027. Constitucionalistas divergem sobre legitimidade do Governo para não executar medidas (Lusa; posição de Vital Moreira)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/oe2027-constitucionalistas-divergem-sobre-legitimidade-do-governo-para-nao-executar-medidas/",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "OE2027. Constitucionalistas divergem... (acórdão 461/87 do TC, Orçamento de 1987)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/oe2027-constitucionalistas-divergem-sobre-legitimidade-do-governo-para-nao-executar-medidas/",
+          "data": "2026-11-27",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "\"Lei é lei\". Costa contraria Marcelo e envia apoios sociais para o Tribunal Constitucional",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2021/03/31/lei-e-lei-costa-contraria-marcelo-e-envia-apoios-sociais-para-o-tribunal-constitucional/",
+          "data": "2021-03-31",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O PS apresenta propostas. Se o Chega se quer juntar a essas propostas, é um problema do Chega. Que eu saiba, não houve reuniões, nem qualquer compromisso entre estes dois partidos.",
+      "literal": true,
+      "autor": "Eduardo Ferro Rodrigues",
+      "cargo": "Antigo secretário-geral do PS e ex-presidente da Assembleia da República",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao JN e à TSF, sobre as acusações de \"maiorias negativas\" entre PS e Chega no Orçamento.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/inevitavel-ferro-rodrigues-admite-bloco-central-e-acusa-montenegro-de-se-fazer-ao-penalti/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há informação pública que confirme ou desminta reuniões ou compromissos entre PS e Chega na especialidade do Orçamento. O ministro Paulo Rangel disse a 26 de novembro que houve \"conversas políticas\" entre os dois partidos, sem apresentar provas, e o secretário-geral do PS, José Luís Carneiro, negou-as. A própria frase vem com a ressalva \"que eu saiba\".",
+      "evidencias": [
+        {
+          "titulo": "Paulo Rangel diz que houve \"conversas políticas\" entre Chega e PS",
+          "entidade": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/orcamento-do-estado/irs-senhorios/paulo-rangel-diz-que-houve-conversas-politicas-entre-chega-e-ps-e-reitera-que-o-governo-nao-vai-ao-constitucional/20261126/6b08c69c0cf2c0fc744b7c42",
+          "data": "2026-11-26",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Bloco Central poderá vir a ser inevitável se houver um conjunto de circunstâncias que levem a que não haja capacidade de os dois partidos se entenderem apenas com acordos parlamentares. Mas isso vai depender muito de quem mandar no PSD.",
+      "literal": true,
+      "autor": "Eduardo Ferro Rodrigues",
+      "cargo": "Antigo secretário-geral do PS e ex-presidente da Assembleia da República",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao JN e à TSF.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/inevitavel-ferro-rodrigues-admite-bloco-central-e-acusa-montenegro-de-se-fazer-ao-penalti/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Montenegro, possivelmente, gostaria que houvesse uma crise política, mas por responsabilidade de outros. Portanto, está-se a fazer sistematicamente ao penálti.",
+      "literal": true,
+      "autor": "Eduardo Ferro Rodrigues",
+      "cargo": "Antigo secretário-geral do PS e ex-presidente da Assembleia da República",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao JN e à TSF.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3091996/montenegro-lata-de-considerar-que-so-aplica-do-oe-aquilo-que-quiser",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A palavra do Chega para mim não tem grande importância. Já mentiram tantas vezes e caluniaram tantas vezes, até a mim.",
+      "literal": true,
+      "autor": "Eduardo Ferro Rodrigues",
+      "cargo": "Antigo secretário-geral do PS e ex-presidente da Assembleia da República",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao JN e à TSF, a propósito das dúvidas sobre o alegado assalto ao gabinete do Chega no Parlamento.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/inevitavel-ferro-rodrigues-admite-bloco-central-e-acusa-montenegro-de-se-fazer-ao-penalti/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O PS endereça uma palavra de solidariedade e reconhecimento ao Partido Socialista Operário Espanhol (PSOE) e ao primeiro-ministro Pedro Sánchez, destacando o trabalho desenvolvido ao longo dos últimos anos.",
+      "literal": true,
+      "autor": "Partido Socialista",
+      "cargo": null,
+      "data": "2026-11-29",
+      "contexto": "Publicação do PS no X sobre as eleições legislativas espanholas.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Os resultados em Espanha sublinham a importância da mobilização das forças progressistas e democráticas para travar o avanço das direitas radicais.",
+      "literal": false,
+      "autor": "Partido Socialista",
+      "cargo": null,
+      "data": "2026-11-29",
+      "contexto": "Mesma publicação no X, citada parcialmente pelo Observador.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O PS saúda o povo espanhol pela expressiva participação cívica e democrática nas eleições legislativas antecipadas deste domingo.",
+      "literal": false,
+      "autor": "Partido Socialista",
+      "cargo": null,
+      "data": "2026-11-29",
+      "contexto": "Mesma publicação no X; paráfrase do Observador.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "europa",
+      "veredicto": "verdadeiro",
+      "explicacao": "A participação foi de cerca de 78% a 79,5%, segundo os números provisórios citados pela Lusa e pela Rádio Observador, a mais alta em legislativas espanholas desde 1982. A descrição de \"expressiva\" corresponde aos dados.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto (Lusa; participação perto dos 79,5%, a mais elevada desde 1982)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428",
+          "data": "2026-11-29",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "1h. Espanha. Montenegro felicita Feijoó, PS apoia Sanchez (participação recorde desde 1982)",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2461/",
+          "data": "2026-11-30",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "RTP",
+      "Público",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; as publicações no X foram lidas só nas citações do Observador, da RTP e do CM.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir das páginas de secção e dos noticiários de Observador, Notícias ao Minuto, Público, CM, CNN Portugal, RTP e ECO.",
+      "Páginas vazias, geradas por JavaScript ou sem resposta: SIC Notícias, JN, TSF, Expresso; DN sem notícias do partido na secção; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; parlamento.pt não consultado (domingo, sem sessões).",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos (liveblog e artigos).",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:00 de 30 de novembro; acontecimentos da manhã de segunda-feira ficam para o relatório seguinte.",
+      "A entrevista original de Ferro Rodrigues no JN e na TSF não foi lida (páginas sem resposta); usaram-se as reproduções do Observador e do Notícias ao Minuto.",
+      "ps.pt não consultado; a publicação do PS no X foi lida só na citação do Observador."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

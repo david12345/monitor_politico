@@ -1,0 +1,286 @@
+{
+  "partido": "chega",
+  "data": "2026-11-30",
+  "gerado_em": "2026-11-30T06:53:00+00:00",
+  "janela": {
+    "de": "2026-11-29",
+    "ate": "2026-11-30"
+  },
+  "resumo": "Num domingo sem atividade parlamentar, o Chega entregou um aditamento ao projeto de revisão constitucional para garantir a reforma sem penalizações aos 65 anos ou com 40 anos de descontos. Numa entrevista, André Ventura comprometeu-se a não mexer na lei do aborto nem nos direitos LGBT se for primeiro-ministro, e à noite celebrou o resultado do Vox em Espanha. Das duas afirmações factuais, uma foi considerada verdadeira e outra maioritariamente verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega entrega aditamento ao projeto de revisão constitucional sobre o acesso à reforma",
+      "resumo": "Desenvolvimento do anúncio de 27 de novembro: a 29 de novembro, o Chega anunciou em comunicado que fez um aditamento ao seu projeto de revisão constitucional para consagrar o acesso à reforma integral, sem penalizações, aos 65 anos de idade ou ao fim de 40 anos de descontos. A proposta dá nova redação aos pontos 1 e 4 do artigo 63.º da Constituição e distingue cidadãos nacionais e estrangeiros legalmente residentes. O partido diz que o início do processo de revisão constitucional ficou acordado com o PSD para janeiro de 2027; o projeto, entregue em maio, foi remetido pelo presidente da Assembleia para análise do auditor jurídico por dúvidas sobre os limites materiais da revisão.",
+      "data": "2026-11-29",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega faz aditamento a projeto de revisão constitucional (Lusa)",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/29/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "Chega quer garantir na Constituição reforma sem penalizações aos 65 anos ou após 40 anos de descontos (Lusa)",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/chega/andre-ventura/chega-quer-garantir-na-constituicao-reforma-sem-penalizacoes-aos-65-anos-ou-apos-40-anos-de-descontos/20261129/6b0c64120cf29f111c0f51bc",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "Chega acrescenta reforma aos 65 anos ao projecto de revisão constitucional",
+          "meio": "Público",
+          "url": "https://www.publico.pt/2026/11/29/politica/noticia/chega-acrescenta-reforma-65-anos-projecto-revisao-constitucional-2196725",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura diz que não mexerá na lei do aborto nem nos direitos LGBT se chegar a primeiro-ministro",
+      "resumo": "Numa entrevista ao videocast The Leite Show, de Flávio Furtado, divulgada a 29 de novembro, André Ventura disse que, se for primeiro-ministro, não vai alterar a lei do aborto nem a lei que permite o casamento entre pessoas do mesmo sexo, embora tenha uma \"visão cristã\" do casamento. Falou também sobre a sua saída do PSD, acusou Rui Rio de querer \"transformar o PSD numa espécie de PS\" e descreveu Sebastião Bugalho, que disse ter ambição de liderar o PSD, como \"um globalista politicamente correto\".",
+      "data": "2026-11-29",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Ventura promete não mexer no aborto nem em direitos LGBT",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/29/ventura-promete-nao-mexer-na-lei-do-aborto-nem-nos-direitos-lgbt-se-chegar-a-primeiro-ministro/",
+          "data_publicacao": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura felicita o Vox pelo resultado nas eleições legislativas espanholas",
+      "resumo": "Na noite de 29 de novembro, depois de PP e Vox conquistarem a maioria absoluta nas eleições legislativas espanholas, André Ventura escreveu nas redes sociais que \"finalmente acabou o socialismo corrupto em Espanha\", que \"vai acabar em toda a Europa\" e saudou o \"grande resultado dos patriotas do VOX\". O Vox, de Santiago Abascal, passou de 33 para cerca de 51 deputados, segundo os resultados provisórios.",
+      "data": "2026-11-29",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Eleições em Espanha (liveblog; entrada \"Ventura celebra o fim do 'socialismo corrupto' em Espanha\")",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+          "data_publicacao": "2026-11-29"
+        },
+        {
+          "titulo": "1h. Espanha. Montenegro felicita Feijoó, PS apoia Sanchez (noticiário)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2461/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Com esta norma pretende-se consagrar na lei fundamental o mecanismo de salvaguarda para todos os trabalhadores e futuros pensionistas, impedindo os governos, independentemente da sua cor partidária, de continuar a aumentar indiscriminadamente, por decisão política ou de forma automática, a idade da reforma em Portugal.",
+      "literal": true,
+      "autor": "Chega",
+      "cargo": null,
+      "data": "2026-11-29",
+      "contexto": "Comunicado do Chega de 29 de novembro sobre o aditamento ao projeto de revisão constitucional.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A parte verificável — que a idade da reforma tem vindo a subir de forma automática — está certa: a idade normal de acesso à pensão está ligada à esperança de vida aos 65 anos calculada pelo INE e foi fixada por portaria em 66 anos e 9 meses em 2026 e 66 anos e 11 meses em 2027, e os dados provisórios do INE apontam para 67 anos em 2028. Mas \"indiscriminadamente\" omite que o mecanismo também faz descer ou congelar a idade: em 2023 recuou três meses e em 2024 manteve-se, por causa da mortalidade da covid-19. Certo no essencial, com uma imprecisão.",
+      "evidencias": [
+        {
+          "titulo": "Idade de acesso à reforma passa mesmo para os 66 anos e 11 meses em 2027 (Lusa; portaria publicada em Diário da República)",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/idade-de-acesso-reforma-passa-mesmo-para-os-66-anos-e-11-meses-em-2027",
+          "data": "2025-12-29",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "INE. Idade da reforma sobe para os 66 anos e 11 meses em 2027 (Lusa; recuo em 2023 e congelamento em 2024)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ine-idade-da-reforma-sobe-para-os-66-anos-e-11-meses-em-2027_n1701115",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Idade da reforma sobe para 67 anos, mais um mês do que em 2027",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/sociedade/detalhe/idade-da-reforma-sobe-para-67-anos-mais-um-mes-do-que-em-2027",
+          "data": "2026-11-27",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Finalmente acabou o socialismo corrupto em Espanha. Vai acabar em toda a Europa.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-29",
+      "contexto": "Publicação nas redes sociais na noite das eleições legislativas espanholas.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Grande resultado dos patriotas do VOX, o partido que mais subiu nestas eleições.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-29",
+      "contexto": "Mesma publicação nas redes sociais, sobre as eleições legislativas espanholas.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "factual",
+      "tema": "europa",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo os resultados provisórios citados pela Lusa e pelo Observador, o Vox passou de 33 deputados e 12,3% em 2023 para cerca de 50 a 51 deputados e 15,6%, a maior subida da noite; com cerca de 60% dos votos contados, a Lusa escrevia que era a única força a subir face a 2023, enquanto o PP e o PSOE desciam. Não foram consultados os resultados oficiais finais do Ministério do Interior espanhol, por isso a confiança é média.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto (Lusa; resultados com 60% dos votos)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428",
+          "data": "2026-11-29",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "1h. Espanha. Montenegro felicita Feijoó, PS apoia Sanchez (resultados com 99% dos votos contados)",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2461/",
+          "data": "2026-11-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Eleições em Espanha (liveblog: \"quem cresceu mais neste espaço foi o Vox\")",
+          "entidade": "Observador",
+          "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/",
+          "data": "2026-11-29",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Não vamos tocar nesse assunto. Compromisso meu.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao videocast The Leite Show, sobre a lei do aborto, caso chegue a primeiro-ministro.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/ventura-promete-nao-mexer-na-lei-do-aborto-nem-nos-direitos-lgbt-se-chegar-a-primeiro-ministro/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Pôr as mulheres na prisão vai resolver alguma coisa em relação ao aborto?",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao videocast The Leite Show.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/ventura-promete-nao-mexer-na-lei-do-aborto-nem-nos-direitos-lgbt-se-chegar-a-primeiro-ministro/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Acho que ele é um globalista politicamente correto. É um tipo simpático. É alguém com quem se pode falar. Essa é uma escolha que o PSD fará. Não me quero meter nisso.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-29",
+      "contexto": "Entrevista ao videocast The Leite Show, questionado sobre se Sebastião Bugalho pode ser uma solução para o PSD.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/29/ventura-promete-nao-mexer-na-lei-do-aborto-nem-nos-direitos-lgbt-se-chegar-a-primeiro-ministro/",
+        "data_publicacao": "2026-11-29"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "CNN Portugal",
+      "Público",
+      "Notícias ao Minuto",
+      "ECO",
+      "RTP",
+      "Diário de Notícias",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; as publicações no X foram lidas só nas citações do Observador, da RTP e do CM.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir das páginas de secção e dos noticiários de Observador, Notícias ao Minuto, Público, CM, CNN Portugal, RTP e ECO.",
+      "Páginas vazias, geradas por JavaScript ou sem resposta: SIC Notícias, JN, TSF, Expresso; DN sem notícias do partido na secção; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; parlamento.pt não consultado (domingo, sem sessões).",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos (liveblog e artigos).",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:00 de 30 de novembro; acontecimentos da manhã de segunda-feira ficam para o relatório seguinte.",
+      "chega.pt não consultado (resposta irregular conhecida); o comunicado do partido foi lido só na reprodução da Lusa.",
+      "A entrevista ao The Leite Show (videocast) foi lida só no resumo e nas citações do Observador; não foi possível ver o vídeo.",
+      "Não foi aberta a portaria nem a publicação do INE diretamente; os valores da idade da reforma foram lidos nas notícias da Lusa que as citam."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 4
+    }
+  }
+}
