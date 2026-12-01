@@ -1,0 +1,345 @@
+{
+  "partido": "ps",
+  "data": "2026-12-01",
+  "gerado_em": "2026-12-01T07:05:00+00:00",
+  "janela": {
+    "de": "2026-11-30",
+    "ate": "2026-12-01"
+  },
+  "resumo": "José Luís Carneiro disse na Póvoa de Lanhoso que mantém tudo o que defendeu sobre o Orçamento e que o PS continuará a bater-se por medidas contra o custo de vida, sem esclarecer como votará o projeto do Chega sobre o IVA zero. O Observador relatou críticas internas à estratégia orçamental e o PCP acusou o PS de esconder que inviabilizou aumentos das pensões. A única afirmação factual, sobre a subida das prestações da casa, é verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro diz que mantém \"tudo o que tem defendido\" sobre o Orçamento e continua sem dizer como votará o projeto do Chega sobre o IVA zero",
+      "resumo": "Na Póvoa de Lanhoso (Braga), a 30 de novembro, José Luís Carneiro reagiu ao anúncio de Montenegro de que vai verificar as normas orçamentais aprovadas por PS e Chega dizendo que mantém tudo o que tem defendido e que o PS se baterá no Parlamento por medidas contra o custo de vida. Segundo o Correio da Manhã, não esclareceu como o PS votará o projeto do Chega com a lista de alimentos com IVA zero e disse aguardar a análise do Presidente da República ao Orçamento.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Carneiro assume que mantém e manterá tudo o que tem dito e defendido",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3092397/oe2027-lider-do-ps-assume-que-mantem-e-mantera-tudo-o-que-tem-dito-e-defendido",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "EO2027: Carneiro garante que \"mantém e manterá\" tudo o que tem defendido",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/carneiro/eo2027-carneiro-garante-que-mantem-e-mantera-tudo-o-que-tem-defendido/20261130/6b0d966dd34e08e17ee2cd9d",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "PS não desiste de medidas para aliviar custo de vida",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ps-nao-desiste-de-medidas-para-aliviar-custo-de-vida",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Observador relata críticas internas à estratégia orçamental do PS e reunião da bancada com Carneiro na quinta-feira",
+      "resumo": "Num trabalho publicado a 30 de novembro, o Observador reúne críticas de socialistas à forma como o PS votou ao lado do Chega na especialidade do Orçamento, incluindo declarações anteriores de Fernando Medina, Duarte Cordeiro e João Galamba. Segundo o jornal, a direção do PS mantém que cabe ao Governo fazer a lista do IVA zero e Carneiro estará na reunião da bancada parlamentar de quinta-feira.",
+      "data": "2026-11-30",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro entre críticas internas e impasse no OE",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/carneiro-tenta-conter-danos-do-impasse-orcamental-enquanto-vozes-do-ps-criticam-estrategia-de-votar-ao-lado-do-chega/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PCP acusa o PS de esconder que inviabilizou aumentos das pensões",
+      "resumo": "A 30 de novembro, o PCP acusou o PS de tentar esconder, com a proposta de converter bónus pontuais em atualização extraordinária das pensões, que se absteve na proposta comunista de aumento de 5% (mínimo de 80 euros), chumbada por PSD, CDS-PP e IL. Para o PCP, a norma do PS não garante qualquer aumento por depender de uma decisão do Governo.",
+      "data": "2026-11-30",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PCP acusa PS de esconder que inviabilizou aumento de pensões",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/pcp-acusa-ps-de-esconder-que-inviabilizou-aumentos-das-pensoes-e-pede-ao-chega-que-nao-brinque-com-o-assunto/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "OE2027: PCP acusa PS de tentar esconder que inviabilizou aumento das pensões",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/oe2027/pcp/oe2027-pcp-acusa-ps-de-tentar-esconder-que-inviabilizou-aumento-das-pensoes/20261130/6b0db0e90cf2c0fc744b829b",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Carneiro deseja felicidades ao novo governo espanhol e diz respeitar a saída de Sánchez da liderança do PSOE",
+      "resumo": "Na Póvoa de Lanhoso, a 30 de novembro, Carneiro desejou \"as maiores felicidades\" ao futuro presidente do Governo espanhol, disse ter felicitado Alberto Núñez Feijóo e esperar a continuação da cooperação ibérica. Sobre a saída de Pedro Sánchez da liderança do PSOE, disse tratar-se de um assunto interno de um partido irmão.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Carneiro espera cooperação ibérica após vitória do PP em Espanha",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092386/carneiro-espera-cooperacao-iberica-apos-vitoria-do-pp-em-espanha",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Tracking poll: PS desce 0,6 pontos mas mantém a liderança",
+      "resumo": "Segundo a tracking poll da Pitagórica para a CNN Portugal, feita na semana de 23 de novembro (804 entrevistas, margem de erro máxima de 3,53%), o PS tem 29,7% das intenções de voto (−0,6 pontos), o Chega 27,2% (−0,3) e a AD 24,1% (+0,6), quinta subida semanal seguida da coligação. Na pergunta sobre o melhor primeiro-ministro, José Luís Carneiro tem 34,2%, Luís Montenegro 29% e André Ventura 15,7%. O PS mantém o primeiro lugar, depois de na semana anterior ter passado os 30% pela primeira vez nesta sondagem.",
+      "data": "2026-11-30",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Sondagem. PS segue à frente do Chega e AD sobe como terceiro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/tracking-poll-ps-segura-lideranca-mas-socialistas-e-chega-caem-ad-sobe-no-terceiro-lugar/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "Sondagem: AD sobe nas intenções de voto, PS cai (mas segue na frente)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092723/sondagem-ad-sobe-nas-intencoes-de-voto-ps-cai-mas-segue-na-frente",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Deputados do PS pedem explicações sobre a extinção do Centro de Formação para a Transição Energética",
+      "resumo": "Numa pergunta ao Governo datada de 27 de novembro e noticiada a 30, 27 deputados do PS, com Eurídice Pereira como primeira subscritora, pediram os fundamentos da fusão do Centro de Formação para a Transição Energética, em Santiago do Cacém, no CINEL, determinada por portaria de 23 de outubro. Os deputados falam num recuo na descentralização numa região afetada pelo fecho da central de Sines.",
+      "data": "2026-11-30",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS exige explicações sobre extinção do Centro para a Transição Energética",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3092510/ps-exige-explicacoes-sobre-extincao-do-centro-de-formacao-para-a-transicao-energetica",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Vereação do PS em Lisboa critica os orçamentos das empresas municipais aprovados pela maioria de Moedas",
+      "resumo": "A 30 de novembro, os vereadores do PS na Câmara de Lisboa criticaram em comunicado a \"opacidade\" dos orçamentos para 2027, a quebra de 13% no orçamento da SRU e a rejeição da sua proposta de agravar o IMI dos fogos devolutos. Os planos das empresas municipais foram aprovados pela maioria PSD/CDS-PP/IL.",
+      "data": "2026-11-30",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Lisboa aprova orçamentos das empresas municipais para 2027",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/lisboa-aprova-orcamentos-das-empresas-municipais-para-2027-mas-documento-ainda-enfrenta-teste-na-assembleia-municipal/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Mantive, mantenho e manterei tudo aquilo que tenho dito e tudo aquilo que tenho defendido.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-30",
+      "contexto": "Questionado na Póvoa de Lanhoso sobre a verificação, pelo Governo, das normas orçamentais aprovadas por PS e Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3092397/oe2027-lider-do-ps-assume-que-mantem-e-mantera-tudo-o-que-tem-dito-e-defendido",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Soubemos hoje que vão aumentar as taxas de juro à habitação. Muitas famílias estão já asfixiadas, prevê-se que nos próximos meses o custo de vida possa ainda agravar-se.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-30",
+      "contexto": "Declarações na Póvoa de Lanhoso sobre o custo de vida. Verifica-se a primeira frase.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3092397/oe2027-lider-do-ps-assume-que-mantem-e-mantera-tudo-o-que-tem-dito-e-defendido",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "verdadeiro",
+      "explicacao": "A 30 de novembro, a Lusa divulgou simulações da Deco Proteste segundo as quais a prestação dos créditos à habitação com taxa variável sobe em dezembro nos contratos indexados à Euribor a 3, 6 e 12 meses revistos nesse mês, refletindo a subida das Euribor em novembro. Num empréstimo de 150 mil euros a 30 anos, a subida vai de cerca de 23 euros (3 meses) a 93 euros (12 meses). O aumento aplica-se a contratos de taxa variável no momento da revisão, não a todos os créditos.",
+      "evidencias": [
+        {
+          "titulo": "Prestação sobe em dezembro nos contratos com Euribor a 3, 6 e 12 meses (Lusa, simulações da Deco Proteste)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3092552/prestacao-da-casa-sobe-em-dezembro-nos-contratos-com-euribor-a-3-6-e-12-meses-deco-proteste",
+          "data": "2026-11-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Prestação do crédito da casa sobe 93 euros",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/economia/detalhe/prestacao-do-credito-da-casa-sobe-93-euros",
+          "data": "2026-12-01",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O custo de vida é hoje um problema grave que as famílias estão a enfrentar e podem contar com o Partido Socialista para se bater na Assembleia da República para defender medidas que diminuam os impactos da inflação.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-30",
+      "contexto": "Póvoa de Lanhoso, a propósito das medidas do Orçamento que o Governo diz não aplicar.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3092397/oe2027-lider-do-ps-assume-que-mantem-e-mantera-tudo-o-que-tem-dito-e-defendido",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Aquilo que desejamos é que se continue a trabalhar nas relações de cooperação entre países ibéricos que podem contribuir para uma Europa mais desenvolvida, mais justa.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-30",
+      "contexto": "Questionado sobre os resultados das eleições espanholas.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/mundo/3092386/carneiro-espera-cooperacao-iberica-apos-vitoria-do-pp-em-espanha",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Isso são assuntos da vida interna do Partido Socialista espanhol. Devo respeitar as decisões de partidos irmãos.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-11-30",
+      "contexto": "Sobre a saída de Pedro Sánchez da liderança do PSOE.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/mundo/3092386/carneiro-espera-cooperacao-iberica-apos-vitoria-do-pp-em-espanha",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Uma decisão com impacto estratégico na formação profissional numa área emergente e estratégica [...] exigiria um processo transparente, participado e devidamente fundamentado, que de facto não aconteceu.",
+      "literal": true,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": "Deputados do PS (primeira subscritora: Eurídice Pereira)",
+      "data": "2026-11-30",
+      "contexto": "Pergunta ao Governo sobre a extinção do Centro de Formação para a Transição Energética.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3092510/ps-exige-explicacoes-sobre-extincao-do-centro-de-formacao-para-a-transicao-energetica",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O orçamento está marcado pela opacidade e falta de transparência, por omissões e inconsistências.",
+      "literal": true,
+      "autor": "Vereação do PS na Câmara de Lisboa",
+      "cargo": "Vereadores do PS em Lisboa",
+      "data": "2026-11-30",
+      "contexto": "Comunicado sobre os orçamentos municipais de 2027.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/lisboa-aprova-orcamentos-das-empresas-municipais-para-2027-mas-documento-ainda-enfrenta-teste-na-assembleia-municipal/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "Observador",
+      "RTP",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou resumos; a recolha fez-se a partir das páginas de secção e dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP e ECO.",
+      "Páginas vazias, geradas por JavaScript ou bloqueadas: Público (403), ECO (texto de alguns artigos não extraído), Expresso, JN, SIC Notícias e DN (feeds sem conteúdo útil); rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:00 de 1 de dezembro (feriado); acontecimentos do dia 1 ficam para o relatório seguinte.",
+      "ps.pt não consultado.",
+      "A pergunta parlamentar do PS sobre o Centro de Formação para a Transição Energética foi lida só na reprodução da Lusa; parlamento.pt não consultado (sessões suspensas no feriado).",
+      "As críticas internas de Medina, Cordeiro e Galamba citadas pelo Observador são anteriores à janela e não entram como afirmações."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 6
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "partido": "psd",
+  "data": "2026-12-01",
+  "gerado_em": "2026-12-01T07:05:00+00:00",
+  "janela": {
+    "de": "2026-11-30",
+    "ate": "2026-12-01"
+  },
+  "resumo": "Num dia sem declarações de Luís Montenegro sobre o Orçamento, o antigo líder Rui Rio defendeu na SIC Notícias a recusa do primeiro-ministro em fazer a lista do IVA zero. No Governo, Paulo Rangel antecipou relações mais fáceis com Espanha depois da vitória do PP, Miguel Pinto Luz garantiu que o novo aeroporto não terá dinheiro do Orçamento e a ministra do Ambiente criou um grupo para a crise das lamas de ETAR. Das três afirmações factuais, duas são verdadeiras e uma maioritariamente verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Rui Rio diz que Montenegro age como deve no IVA zero porque o Governo não tem poderes para fazer a lista",
+      "resumo": "Em entrevista à SIC Notícias a 30 de novembro, o antigo presidente do PSD Rui Rio defendeu a recusa do primeiro-ministro em fazer a lista de alimentos com IVA zero, afirmando que essa competência é do Parlamento. Admitiu que, nesta situação, teria votado contra o próprio Orçamento, mas entende que nem o Governo nem o partido devem recorrer ao Tribunal Constitucional. Disse ainda que o PSD pode \"temer um bocadinho\" o novo partido de Isaltino Morais.",
+      "data": "2026-11-30",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Partido de Isaltino? \"Ouvi discurso e corrigia dois pontos\", diz Rui Rio",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092665/partido-de-isaltino-ouvi-discurso-e-corrigia-dois-pontos-diz-rui-rio",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "21h. Rui Rio defende posição de Montenegro sobre IVA Zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1832/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Paulo Rangel antevê \"alinhamentos mais fáceis\" com Espanha após a vitória do PP",
+      "resumo": "A 30 de novembro, o ministro dos Negócios Estrangeiros e vice-presidente do PPE, Paulo Rangel, saudou a vitória de Alberto Núñez Feijóo e a participação eleitoral em Espanha e disse que haverá alinhamentos \"mais fáceis\" nos planos europeu e internacional, sem dar exemplos. Recusou comentar uma eventual entrada do Vox no governo espanhol, invocando a não ingerência.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo antevê \"alinhamentos mais fáceis\" após vitória do PP",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/governo-anteve-alinhamentos-mais-faceis-no-plano-internacional-apos-vitoria-do-pp-em-espanha/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "Eleições em Espanha. Rangel antevê \"alinhamentos mais fáceis\" no plano internacional",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/eleicoes-em-espanha-rangel-anteve-alinhamentos-mais-faceis-no-plano-internacional_n1782575",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Pinto Luz diz que a decisão sobre o novo aeroporto \"está tomada\" e que não usará verbas do Orçamento",
+      "resumo": "Na apresentação do projeto logístico Benavente Prime Hub, a 30 de novembro, o ministro das Infraestruturas e Habitação, Miguel Pinto Luz, afirmou que \"já não há ziguezagues\" sobre o aeroporto no Campo de Tiro de Alcochete e que a ANA apresenta o relatório financeiro a 16 de janeiro. Garantiu que a obra não terá \"um euro de Orçamento\", ressalvando que o Estado terá de investir em acessos rodoviários e ferroviários.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ministro diz que decisão sobre o novo aeroporto está tomada e já não há ziguezagues",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/ministro-diz-que-decisao-sobre-o-novo-aeroporto-esta-tomada-e-ja-nao-ha-ziguezagues/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ministra do Ambiente cria grupo de coordenação para as lamas de ETAR",
+      "resumo": "Por despacho da ministra do Ambiente e Energia, Maria da Graça Carvalho, anunciado a 30 de novembro, o Governo criou um grupo de coordenação operacional para acompanhar diariamente as ETAR, depois de a suspensão de alguns operadores, na sequência de um processo penal, ter reduzido a capacidade de transporte e tratamento de lamas. O grupo junta APA, CCDR, IGAMAOT e ERSAR e tem duração inicial de seis meses.",
+      "data": "2026-11-30",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo cria grupo de trabalho para gestão de lamas de ETAR",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/governo-cria-grupo-de-trabalho-para-coordenar-gestao-de-lamas-de-etar/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Tracking poll: AD sobe pela quinta semana seguida e fica a 3,1 pontos do Chega",
+      "resumo": "Segundo a tracking poll da Pitagórica para a CNN Portugal, feita na semana de 23 de novembro (804 entrevistas, margem de erro máxima de 3,53%), o PS tem 29,7% das intenções de voto (−0,6 pontos), o Chega 27,2% (−0,3) e a AD 24,1% (+0,6), quinta subida semanal seguida da coligação. Na pergunta sobre o melhor primeiro-ministro, José Luís Carneiro tem 34,2%, Luís Montenegro 29% e André Ventura 15,7%. A taxa de aprovação do Governo mantém-se nos 35% e a de Montenegro desce um ponto, para 32%.",
+      "data": "2026-11-30",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Sondagem. PS segue à frente do Chega e AD sobe como terceiro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/tracking-poll-ps-segura-lideranca-mas-socialistas-e-chega-caem-ad-sobe-no-terceiro-lugar/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "Sondagem: AD sobe nas intenções de voto, PS cai (mas segue na frente)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092723/sondagem-ad-sobe-nas-intencoes-de-voto-ps-cai-mas-segue-na-frente",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Câmara de Lisboa, de maioria PSD/CDS-PP/IL, aprova orçamentos das empresas municipais para 2027",
+      "resumo": "A 30 de novembro, a Câmara Municipal de Lisboa, presidida por Carlos Moedas (PSD), aprovou os planos de atividades e orçamentos para 2027 da Gebalis, SRU, EMEL e EGEAC, com os votos favoráveis da maioria e contra da oposição na maioria dos pontos. Os documentos ainda vão à Assembleia Municipal.",
+      "data": "2026-11-30",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Lisboa aprova orçamentos das empresas municipais para 2027",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/lisboa-aprova-orcamentos-das-empresas-municipais-para-2027-mas-documento-ainda-enfrenta-teste-na-assembleia-municipal/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Montenegro felicita Ulf Kristersson pelo novo mandato na Suécia",
+      "resumo": "Na noite de 30 de novembro, Luís Montenegro felicitou na rede social X o primeiro-ministro sueco, Ulf Kristersson, reconduzido pelo parlamento sueco, e manifestou vontade de reforçar os laços bilaterais.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Montenegro felicita Kristersson pelo novo mandato",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/montenegro-felicita-kristersson-pela-renovacao-do-mandato-e-quer-reforcar-lacos-bilaterais-com-a-suecia/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Governo não tem poderes para fazer a lista do IVA zero; isso tem de ser o Parlamento.",
+      "literal": false,
+      "autor": "Rui Rio",
+      "cargo": "Antigo presidente do PSD",
+      "data": "2026-11-30",
+      "contexto": "Entrevista à SIC Notícias, a defender a recusa de Montenegro em definir a lista de alimentos com IVA zero; paráfrase a partir da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1832/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A Constituição determina que os impostos são criados por lei \"que determina a incidência, a taxa, os benefícios fiscais\" (art. 103.º) e reserva à Assembleia da República, salvo autorização ao Governo, a criação de impostos e o sistema fiscal (art. 165.º). Os constitucionalistas Tiago Duarte e Vital Moreira admitem que a definição dos produtos com IVA zero seja matéria de lei parlamentar. Mas \"tem de ser o Parlamento\" simplifica: o Governo pode legislar com autorização legislativa ou propor a lista ao Parlamento, como fez em 2023; e se a norma do Orçamento equivale a uma autorização é precisamente o ponto em disputa.",
+      "evidencias": [
+        {
+          "titulo": "Constituição da República Portuguesa, artigos 103.º, n.º 2, e 165.º, n.º 1, alínea i)",
+          "entidade": "Assembleia da República",
+          "url": "https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo vs. Parlamento: constitucionalistas divididos (Tiago Duarte e Vital Moreira)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/oe2027-constitucionalistas-divergem-sobre-legitimidade-do-governo-para-nao-executar-medidas/",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo vs. Parlamento... (Tiago Duarte: o Governo teria de apresentar uma proposta de lei)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/oe2027-constitucionalistas-divergem-sobre-legitimidade-do-governo-para-nao-executar-medidas/",
+          "data": "2026-11-27",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Se o PS continua a fazer asneiras como fez no orçamento, aí sobe o PSD e o Chega.",
+      "literal": true,
+      "autor": "Rui Rio",
+      "cargo": "Antigo presidente do PSD",
+      "data": "2026-11-30",
+      "contexto": "Entrevista à SIC Notícias, sobre o espaço político do partido Fazemos.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3092665/partido-de-isaltino-ouvi-discurso-e-corrigia-dois-pontos-diz-rui-rio",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Saudar o povo espanhol pela participação de cerca de 80% nas eleições, que é um exemplo para todos os europeus e também para Portugal.",
+      "literal": false,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-11-30",
+      "contexto": "Declarações aos jornalistas sobre as eleições legislativas espanholas de 29 de novembro (citação abreviada).",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/governo-anteve-alinhamentos-mais-faceis-no-plano-internacional-apos-vitoria-do-pp-em-espanha/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "europa",
+      "veredicto": "verdadeiro",
+      "explicacao": "Os números provisórios citados pela Lusa davam uma participação perto dos 79,5%, a mais alta em legislativas espanholas desde 1982; \"cerca de 80%\" corresponde a esse valor. Não foram consultados os resultados oficiais finais do Ministério do Interior espanhol.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto (Lusa; participação perto dos 79,5%)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428",
+          "data": "2026-11-29",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "1h. Espanha. Montenegro felicita Feijoó, PS apoia Sanchez (participação recorde desde 1982)",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2461/",
+          "data": "2026-11-30",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "É claro que há alinhamentos que obviamente serão mais fáceis, assim como no plano internacional.",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-11-30",
+      "contexto": "Questionado sobre as posições de Portugal e Espanha na UE após a vitória do PP.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/governo-anteve-alinhamentos-mais-faceis-no-plano-internacional-apos-vitoria-do-pp-em-espanha/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A ambição é que o novo aeroporto tenha, desde o primeiro dia, capacidade para 56 milhões de passageiros, face aos cerca de 36 a 37 milhões movimentados atualmente no aeroporto Humberto Delgado.",
+      "literal": false,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-11-30",
+      "contexto": "Apresentação do Benavente Prime Hub; paráfrase da Lusa. Verifica-se a parte sobre o tráfego atual.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/ministro-diz-que-decisao-sobre-o-novo-aeroporto-esta-tomada-e-ja-nao-ha-ziguezagues/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo dados preliminares do INE, o aeroporto de Lisboa movimentou 36,1 milhões de passageiros em 2025, mais 2,9% do que em 2024. Em 2026, até setembro, o tráfego cresceu 0,7%, segundo a Vinci citada pelo ECO, o que mantém o valor anual na ordem dos 36 milhões. A capacidade de 56 milhões na abertura é um objetivo, não verificável.",
+      "evidencias": [
+        {
+          "titulo": "Passageiros nos aeroportos nacionais sobem 4,7% em 2025 para mais de 73 milhões, segundo o INE",
+          "entidade": "Observador (Lusa, dados do INE)",
+          "url": "https://observador.pt/2026/02/12/passageiros-nos-aeroportos-nacionais-sobem-47-em-2025-para-mais-de-73-milhoes-segundo-o-ine/",
+          "data": "2026-02-12",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Passageiros nos aeroportos nacionais sobem 4,7% em 2025 para mais de 73 milhões",
+          "entidade": "RTP (Lusa, dados do INE)",
+          "url": "https://www.rtp.pt/noticias/economia/passageiros-nos-aeroportos-nacionais-sobem-47-em-2025-para-mais-de-73-milhoes_n1718533",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Tráfego no aeroporto de Lisboa estagnou no verão",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/10/19/trafego-no-aeroporto-de-lisboa-estagnou-no-verao/",
+          "data": "2026-10-19",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Não há um euro de Orçamento. Eu repito: um euro de Orçamento.",
+      "literal": true,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-11-30",
+      "contexto": "Sobre o financiamento do novo aeroporto, a apresentar pela ANA a 16 de janeiro.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/ministro-diz-que-decisao-sobre-o-novo-aeroporto-esta-tomada-e-ja-nao-ha-ziguezagues/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A prioridade é garantir o normal funcionamento das estações de tratamento de águas residuais e assegurar que todas as lamas têm um destino ambientalmente adequado.",
+      "literal": true,
+      "autor": "Maria da Graça Carvalho",
+      "cargo": "Ministra do Ambiente e Energia",
+      "data": "2026-11-30",
+      "contexto": "Comunicado do Ministério sobre a criação do grupo de coordenação das lamas de ETAR.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/governo-cria-grupo-de-trabalho-para-coordenar-gestao-de-lamas-de-etar/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Estou certo de que vamos continuar a trabalhar em conjunto para reforçar os laços bilaterais entre os nossos dois países e para construir uma União Europeia mais próspera e mais coesa.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-11-30",
+      "contexto": "Publicação no X a felicitar Ulf Kristersson.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/montenegro-felicita-kristersson-pela-renovacao-do-mandato-e-quer-reforcar-lacos-bilaterais-com-a-suecia/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "RTP",
+      "CNN Portugal",
+      "ECO",
+      "Correio da Manhã",
+      "Assembleia da República (Constituição)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou resumos; a recolha fez-se a partir das páginas de secção e dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP e ECO.",
+      "Páginas vazias, geradas por JavaScript ou bloqueadas: Público (403), ECO (texto de alguns artigos não extraído), Expresso, JN, SIC Notícias e DN (feeds sem conteúdo útil); rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:00 de 1 de dezembro (feriado); acontecimentos do dia 1 ficam para o relatório seguinte.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos.",
+      "psd.pt e portugal.gov.pt não consultados; o comunicado do Ministério do Ambiente foi lido só na reprodução da Lusa.",
+      "A entrevista de Rui Rio à SIC Notícias foi lida só nas citações da Lusa e na transcrição da Rádio Observador.",
+      "Não foram abertos os dados do INE nem da Vinci diretamente; os números do aeroporto de Lisboa foram lidos nas notícias que os citam. Sítios aviation24.be e portugalresident.com fora da rede permitida."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 5
+    }
+  }
+}

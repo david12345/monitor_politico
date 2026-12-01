@@ -1,0 +1,366 @@
+{
+  "partido": "chega",
+  "data": "2026-12-01",
+  "gerado_em": "2026-12-01T07:05:00+00:00",
+  "janela": {
+    "de": "2026-11-30",
+    "ate": "2026-12-01"
+  },
+  "resumo": "O Chega passou a segunda-feira em conferência de imprensa: André Ventura acusou Luís Montenegro de \"lidar mal com a democracia\" por querer verificar as normas orçamentais aprovadas pela oposição e apresentou uma proposta para descer a idade da reforma até 65 anos e sete meses usando metade do excedente da Segurança Social. Ventura saudou ainda o Vox e disse que em Portugal se discutirá uma coligação liderada pelo Chega. Das três afirmações factuais, uma é verdadeira (as horas de trabalho acima da média da UE) e duas não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura acusa Montenegro de \"lidar mal com a democracia\" por querer verificar as normas orçamentais aprovadas pela oposição",
+      "resumo": "Em conferência de imprensa na sede do Chega, em Lisboa, a 30 de novembro, André Ventura reagiu ao anúncio de Luís Montenegro de que o Governo vai verificar todas as normas do Orçamento do Estado para 2027 aprovadas por Chega e PS. Ventura disse não ver questões que precisem de análise e afirmou que, se o Governo violar a lei, há instrumentos ao dispor da oposição, do Presidente da República e dos tribunais.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Ventura acusa Montenegro de \"lidar mal com a democracia\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/oe2027-ventura-acusa-primeiro-ministro-de-lidar-mal-com-a-democracia/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "OE2027. Ventura acusa primeiro-ministro de \"lidar mal com a democracia\" e \"com os portugueses\"",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/andre-ventura/luis-montenegro/oe2027-ventura-acusa-primeiro-ministro-de-lidar-mal-com-a-democracia-e-com-os-portugueses/20261130/6b0dc2220cf294b9345ec4cb",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Chega propõe usar parte do saldo da Segurança Social para descer a idade da reforma até 2032-2033",
+      "resumo": "Desenvolvimento das propostas de 27 e 29 de novembro sobre a reforma: a 30 de novembro, André Ventura e Rui Teixeira Santos, apresentado como ministro \"sombra\" das Finanças do Chega, propuseram rever o fator de sustentabilidade e usar até metade do excedente anual da Segurança Social para descer gradualmente a idade da reforma para 65 anos e sete meses (em 2032, segundo Ventura; em 2033, segundo Teixeira Santos). Ventura estimou o custo em dois a três mil milhões de euros por ano, sem recurso ao Orçamento do Estado, e disse que a UTAO estimou entre 87 e 97 milhões de euros o custo de não aumentar a idade da reforma no próximo ano.",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura diz que parar idade da reforma custa até 100 milhões",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "Chega quer usar saldo da SS para reduzir idade da reforma",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092651/chega-quer-usar-saldo-da-ss-para-reduzir-idade-da-reforma",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura saúda o resultado do Vox e diz que em Portugal se discutirá uma coligação \"Chega-PSD\"",
+      "resumo": "Desenvolvimento da reação de domingo às eleições espanholas: na conferência de imprensa de 30 de novembro, Ventura falou num \"fenómeno de crescimento do patriotismo\" na Península Ibérica. Questionado sobre um eventual acordo PP-Vox em Espanha, disse que em Portugal se discutirá provavelmente, nos próximos meses, \"uma coligação Chega-PSD, com o Chega evidentemente a liderar\".",
+      "data": "2026-11-30",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega saúda Vox e fala em \"fenómeno de patriotismo\" na Península Ibérica",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092604/espanhaeleicoes-chega-sauda-vox-e-fala-em-fenomeno-de-patriotismo-na-peninsula-iberica",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PCP pede ao Chega que \"não brinque\" com a reforma aos 65 anos",
+      "resumo": "Em conferência de imprensa a 30 de novembro, Fernanda Mateus, do Comité Central do PCP, disse que a proposta do Chega de consagrar na Constituição a reforma sem penalizações aos 65 anos ou com 40 anos de descontos trata \"um assunto demasiado sério para que haja partidos que brincam e especulam\". O PCP defende também a reforma aos 65 anos e a revogação do fator de sustentabilidade.",
+      "data": "2026-11-30",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PCP acusa PS de esconder que inviabilizou aumento de pensões",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/pcp-acusa-ps-de-esconder-que-inviabilizou-aumentos-das-pensoes-e-pede-ao-chega-que-nao-brinque-com-o-assunto/",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Tracking poll: Chega desce 0,3 pontos e mantém o segundo lugar",
+      "resumo": "Segundo a tracking poll da Pitagórica para a CNN Portugal, feita na semana de 23 de novembro (804 entrevistas, margem de erro máxima de 3,53%), o PS tem 29,7% das intenções de voto (−0,6 pontos), o Chega 27,2% (−0,3) e a AD 24,1% (+0,6), quinta subida semanal seguida da coligação. Na pergunta sobre o melhor primeiro-ministro, José Luís Carneiro tem 34,2%, Luís Montenegro 29% e André Ventura 15,7%. O Chega mantém-se em segundo lugar, a 2,5 pontos do PS.",
+      "data": "2026-11-30",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Sondagem. PS segue à frente do Chega e AD sobe como terceiro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/11/30/tracking-poll-ps-segura-lideranca-mas-socialistas-e-chega-caem-ad-sobe-no-terceiro-lugar/",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "titulo": "Sondagem: AD sobe nas intenções de voto, PS cai (mas segue na frente)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092723/sondagem-ad-sobe-nas-intencoes-de-voto-ps-cai-mas-segue-na-frente",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Rui Rio, antigo líder do PSD, chama ao Chega \"partido do extremo populismo\"",
+      "resumo": "Em entrevista à SIC Notícias a 30 de novembro, o antigo presidente do PSD Rui Rio disse não ver o Chega \"propriamente como um partido de extrema-direita\", mas como \"um partido do extremo populismo\", e admitiu que as pessoas percebam que é \"só uma federação de descontentes\".",
+      "data": "2026-11-30",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Partido de Isaltino? \"Ouvi discurso e corrigia dois pontos\", diz Rui Rio",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092665/partido-de-isaltino-ouvi-discurso-e-corrigia-dois-pontos-diz-rui-rio",
+          "data_publicacao": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O primeiro-ministro só está a mostrar que lida mal com a democracia, mas isso também não é novidade.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Conferência de imprensa na sede do Chega, a reagir ao anúncio de Montenegro de que vai verificar as normas orçamentais aprovadas pela oposição.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/oe2027-ventura-acusa-primeiro-ministro-de-lidar-mal-com-a-democracia/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O primeiro-ministro, neste momento, parece não ter muita noção de que tem que cumprir a lei como todos os outros.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Mesma conferência de imprensa, sobre a recusa do Governo em aplicar normas do Orçamento do Estado para 2027.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/andre-ventura/luis-montenegro/oe2027-ventura-acusa-primeiro-ministro-de-lidar-mal-com-a-democracia-e-com-os-portugueses/20261130/6b0dc2220cf294b9345ec4cb",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Chega pediu à UTAO que fizesse a análise transparente e clara de quanto custaria para os contribuintes começarmos a parar a subida da idade da reforma. Segundo as estimativas, teríamos um valor entre 87 e 97 milhões de euros em não aumentar a idade da reforma no próximo ano.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Conferência de imprensa sobre a proposta do Chega para a idade da reforma.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada nenhuma publicação da UTAO com esta estimativa; as notícias do dia citam o número só a partir da declaração de Ventura. Sem o documento da UTAO não é possível confirmar nem desmentir o intervalo de 87 a 97 milhões de euros. Ventura estimou noutra parte da conferência em dois a três mil milhões de euros por ano o custo da descida da idade até 65 anos e sete meses, uma medida diferente.",
+      "evidencias": [
+        {
+          "titulo": "Ventura diz que parar idade da reforma custa até 100 milhões",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/",
+          "data": "2026-11-30",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Em Portugal já se trabalham mais horas do que a média da União Europeia.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Conferência de imprensa sobre a idade da reforma; o Observador cita a expressão entre aspas dentro de uma frase da jornalista.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o Eurostat, em 2025 as pessoas empregadas dos 20 aos 64 anos trabalharam em média 37,4 horas por semana no emprego principal em Portugal, contra 35,9 na média da UE. A Pordata, com outro recorte (15–64 anos), aponta 39,7 horas em Portugal e 37 na UE, o quinto valor mais alto entre os 27. Os valores incluem trabalho a tempo parcial, que é menos comum em Portugal do que noutros países, o que explica parte da diferença.",
+      "evidencias": [
+        {
+          "titulo": "Eurostat, lfsa_ewhan2: horas efetivas semanais no emprego principal, 2025 (PT 37,4; UE27 35,9)",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ewhan2?format=JSON&lang=EN&geo=PT&geo=EU27_2020&time=2025&age=Y20-64&sex=T&wstatus=EMP&worktime=TOTAL&nace_r2=TOTAL",
+          "data": "2026-10-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Average work week nearly 36 hours in the EU in 2025",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260527-1",
+          "data": "2026-05-27",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Dados da Pordata. Portugal é o 5.º país da UE com carga horária semanal mais elevada",
+          "entidade": "RTP (Pordata)",
+          "url": "https://www.rtp.pt/noticias/economia/dados-da-pordata-portugal-e-o-5o-pais-da-ue-com-carga-horaria-semanal-mais-elevada_n1738272",
+          "data": null,
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Era o último socialista à frente de um governo na Europa. E isso foi uma marca particularmente importante. Ontem, o resto da Europa livrou-se do socialismo.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Conferência de imprensa, sobre Pedro Sánchez e as eleições legislativas espanholas de 29 de novembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/mundo/3092604/espanhaeleicoes-chega-sauda-vox-e-fala-em-fenomeno-de-patriotismo-na-peninsula-iberica",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "factual",
+      "tema": "europa",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A afirmação depende da composição atual de todos os governos europeus, que não foi possível confirmar com fontes abertas neste dia. Pesquisas indexadas referem, em 2026, outros chefes de governo de partidos socialistas ou social-democratas (por exemplo, na Dinamarca e em Malta), mas não foi possível confirmar se ainda estão em funções. Nota: Pedro Sánchez continua primeiro-ministro em funções até à posse do novo governo; o que anunciou foi a saída da liderança do PSOE.",
+      "evidencias": [
+        {
+          "titulo": "Carneiro espera cooperação ibérica após vitória do PP em Espanha (Sánchez abandona a liderança do PSOE)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092386/carneiro-espera-cooperacao-iberica-apos-vitoria-do-pp-em-espanha",
+          "data": "2026-11-30",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Em Portugal, provavelmente, nos próximos meses, discutiremos se faz sentido não uma coligação PSD-Chega, mas uma coligação Chega-PSD, com o Chega evidentemente a liderar essa coligação.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Conferência de imprensa, questionado sobre um possível acordo PP-Vox em Espanha.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/mundo/3092604/espanhaeleicoes-chega-sauda-vox-e-fala-em-fenomeno-de-patriotismo-na-peninsula-iberica",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Até 2032 conseguiríamos baixar paulatinamente e fixar nos 65 anos, ou 40 anos de descontos.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Apresentação da proposta do Chega para a idade da reforma.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Esta medida custaria entre dois a três mil milhões de euros por ano, sem intervenção do Orçamento do Estado, financiada por metade do excedente da Segurança Social.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-11-30",
+      "contexto": "Apresentação da proposta; paráfrase da Lusa, com \"sem intervenção do Orçamento do Estado\" entre aspas.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3092651/chega-quer-usar-saldo-da-ss-para-reduzir-idade-da-reforma",
+        "data_publicacao": "2026-11-30"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "RTP",
+      "Eurostat"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou resumos; a recolha fez-se a partir das páginas de secção e dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP e ECO.",
+      "Páginas vazias, geradas por JavaScript ou bloqueadas: Público (403), ECO (texto de alguns artigos não extraído), Expresso, JN, SIC Notícias e DN (feeds sem conteúdo útil); rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:00 de 1 de dezembro (feriado); acontecimentos do dia 1 ficam para o relatório seguinte.",
+      "chega.pt não consultado (resposta irregular conhecida).",
+      "A estimativa da UTAO citada por Ventura não foi encontrada no sítio da UTAO nem em notícias; o documento cidob.org e outras fontes sobre governos europeus não responderam."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 5
+    }
+  }
+}
