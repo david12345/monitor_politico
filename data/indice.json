@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-01T06:55:24+00:00",
+  "atualizado_em": "2026-12-02T06:55:46+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-02",
+        "ficheiro": "data/relatorios/chega/2026-12-02.json",
+        "resumo": "André Ventura usou uma entrevista à CMTV para criticar Luís Montenegro por recusar aplicar a norma do IVA zero, dizendo que o Orçamento \"não são recomendações\", e leu no discurso do Presidente da República no 1.º de Dezembro sobretudo um aviso ao primeiro-ministro; rejeitou, ainda assim, eleições antecipadas. Nos Açores, o Chega pediu os custos das administrações da SATA. A única afirmação factual, sobre o custo de não subir a idade da reforma, não pôde ser verificada.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 6
+        }
+      },
       {
         "data": "2026-12-01",
         "ficheiro": "data/relatorios/chega/2026-12-01.json",
@@ -165,6 +181,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-02",
+        "ficheiro": "data/relatorios/ps/2026-12-02.json",
+        "resumo": "Num artigo de opinião no Público, José Luís Carneiro defendeu que deixar ao Governo a lista do IVA zero foi \"uma opção consciente\" e que a medida custa 98 milhões de euros, menos do que o Governo anunciou. O discurso do Presidente da República no 1.º de Dezembro contra os \"jogos partidários\" foi lido por parte da imprensa como crítica também às aprovações conjuntas de PS e Chega. Das duas afirmações factuais, a que cita o estudo sobre o IVA zero de 2023 é maioritariamente verdadeira e a do custo de 98 milhões não pôde ser verificada.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 2
+        }
+      },
+      {
         "data": "2026-12-01",
         "ficheiro": "data/relatorios/ps/2026-12-01.json",
         "resumo": "José Luís Carneiro disse na Póvoa de Lanhoso que mantém tudo o que defendeu sobre o Orçamento e que o PS continuará a bater-se por medidas contra o custo de vida, sem esclarecer como votará o projeto do Chega sobre o IVA zero. O Observador relatou críticas internas à estratégia orçamental e o PCP acusou o PS de esconder que inviabilizou aumentos das pensões. A única afirmação factual, sobre a subida das prestações da casa, é verdadeira.",
@@ -310,6 +342,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-02",
+        "ficheiro": "data/relatorios/psd/2026-12-02.json",
+        "resumo": "Sem declarações públicas de Luís Montenegro na janela, foi o ministro Carlos Abreu Amorim quem, no 1.º de Dezembro, pediu respeito pela separação de poderes no conflito com o Parlamento sobre o Orçamento, no mesmo dia em que o discurso do Presidente da República foi lido como crítica sobretudo ao Governo; Montenegro e Seguro reúnem-se esta quarta-feira no Montijo. Paulo Rangel anunciou em Nova Iorque que Montenegro presidirá a um debate do Conselho de Segurança da ONU a 19 de janeiro. Das duas afirmações factuais, uma é verdadeira e outra não pôde ser verificada.",
+        "n_acontecimentos": 5,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-01",
         "ficheiro": "data/relatorios/psd/2026-12-01.json",

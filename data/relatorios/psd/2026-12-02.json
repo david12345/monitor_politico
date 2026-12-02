@@ -1,0 +1,320 @@
+{
+  "partido": "psd",
+  "data": "2026-12-02",
+  "gerado_em": "2026-12-02T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-01",
+    "ate": "2026-12-02"
+  },
+  "resumo": "Sem declarações públicas de Luís Montenegro na janela, foi o ministro Carlos Abreu Amorim quem, no 1.º de Dezembro, pediu respeito pela separação de poderes no conflito com o Parlamento sobre o Orçamento, no mesmo dia em que o discurso do Presidente da República foi lido como crítica sobretudo ao Governo; Montenegro e Seguro reúnem-se esta quarta-feira no Montijo. Paulo Rangel anunciou em Nova Iorque que Montenegro presidirá a um debate do Conselho de Segurança da ONU a 19 de janeiro. Das duas afirmações factuais, uma é verdadeira e outra não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Abreu Amorim pede respeito pela separação de poderes no discurso do Governo no 1.º de Dezembro",
+      "resumo": "Na cerimónia da Restauração da Independência, em Lisboa, o ministro dos Assuntos Parlamentares, Carlos Abreu Amorim, falou em representação do Governo e referiu-se de forma indireta ao conflito com o Parlamento sobre as normas do Orçamento para 2027 aprovadas contra a vontade do Executivo. Pediu que o escrutínio parlamentar e a ação governativa se elevem \"sem destruírem a lógica da separação de poderes\" e criticou \"um certo cinismo dissolvente\" e o \"teatro de desgaste inconsequente\".",
+      "data": "2026-12-01",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ministro Abreu Amorim pede respeito pela separação de poderes contra o cinismo",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ministro-abreu-amorim-pede-respeito-pela-separacao-de-poderes-contra-o-cinismo",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "17h. Governo quer ser exemplo de simplificação na UE",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2350/",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Discurso de Seguro no 1.º de Dezembro lido como crítica ao Governo; Montenegro e Seguro reúnem-se esta quarta-feira no Montijo",
+      "resumo": "Na cerimónia do 1.º de Dezembro, em Lisboa, o Presidente da República pediu aos responsáveis políticos que \"pensem no país\" antes de iniciarem disputas, disse que as prioridades devem ser as soluções \"e não os índices de popularidade\" e que \"cumprir é resolver e não amplificar o ruído\", e afirmou estar \"acima de qualquer jogo partidário\". O Observador e o DN leem as passagens sobre popularidade e \"ruído\" como crítica sobretudo ao Governo, pela forma como anunciou que não aplicará normas orçamentais aprovadas pela oposição; o Presidente não nomeou o Governo. A reunião semanal com o primeiro-ministro está marcada para as 10h00 de 2 de dezembro, na Câmara do Montijo.",
+      "data": "2026-12-01",
+      "categoria": "outro",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "As entrelinhas do ataque de Seguro ao Governo e aos partidos",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/seguro-inspirado-em-kennedy-fez-ataque-a-montenegro-sem-poupar-oposicao-o-discurso-do-1o-de-dezembro-nas-entrelinhas/",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "Seguro garante que não cede aos partidos e deixa recados ao Governo",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/seguro-garante-que-no-cede-aos-partidos-e-deixa-recados-ao-governo",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "Seguro reúne-se hoje com primeiro-ministro no 2.º dia de Presidência Aberta",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/seguro-reune-se-hoje-com-primeiro-ministro-no-2-dia-de-presidencia-aberta",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Rangel anuncia que Montenegro presidirá a 19 de janeiro a um debate do Conselho de Segurança da ONU sobre segurança alimentar",
+      "resumo": "Em Nova Iorque, a 1 de dezembro, o ministro dos Negócios Estrangeiros, Paulo Rangel, disse à Lusa que o primeiro-ministro presidirá a 19 de janeiro a um evento de alto nível sobre segurança alimentar e liberdade de navegação, durante a presidência portuguesa do Conselho de Segurança. Portugal é membro não permanente do Conselho no biénio 2027-2028 e assume a presidência mensal em janeiro.",
+      "data": "2026-12-01",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Montenegro presidirá a debate na ONU focado na segurança alimentar",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-presidira-a-debate-na-onu-focado-na-seguranca-alimentar",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Rangel condena ataque russo que danificou a residência do embaixador britânico em Kiev",
+      "resumo": "Paulo Rangel classificou como \"provocação\" e \"reforço enorme da agressividade\" os ataques russos de 1 de dezembro contra Kiev e outras cidades ucranianas, que mataram seis pessoas e danificaram a residência do embaixador do Reino Unido. Em declarações à Lusa, em Nova Iorque, disse que os ataques a missões diplomáticas mostram \"um padrão\".",
+      "data": "2026-12-01",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Paulo Rangel vê ataques russos contra Kiev como \"provocação\" e \"enorme agressividade\"",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/paulo-rangel-ve-ataques-russos-contra-kiev-como-provocacao-e-enorme-agressividade",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "22h. Ventura: Seguro deixou aviso ao PM sobre o Orçamento",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1908/",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Miguel Albuquerque eleva para 1.200 a meta de casas de renda acessível na Madeira até 2029",
+      "resumo": "O presidente do Governo Regional da Madeira e líder do PSD-Madeira disse a 1 de dezembro, no Funchal, que quer ultrapassar 1.200 casas de renda acessível até ao fim do mandato, em 2029, acima das 1.000 que tinha anunciado a 24 de novembro. Afirmou que a crise atual é \"mais partidária\" do que real na vida das pessoas.",
+      "data": "2026-12-01",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Albuquerque quer ultrapassar construção de 1.200 casas de renda acessível até 2029",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/albuquerque-quer-ultrapassar-construcao-de-1-200-casas-de-renda-acessivel-ate-2029",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Temos um Parlamento que acabou de aprovar um Orçamento de Estado, um Governo com liderança política e estratégica que está apostado em continuar a cumprir o seu programa e um Presidente da República recentemente eleito por uma maioria muito alargada.",
+      "literal": true,
+      "autor": "Carlos Abreu Amorim",
+      "cargo": "Ministro dos Assuntos Parlamentares",
+      "data": "2026-12-01",
+      "contexto": "Discurso em representação do Governo na cerimónia do 1.º de Dezembro, em Lisboa.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/ministro-abreu-amorim-pede-respeito-pela-separacao-de-poderes-contra-o-cinismo",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "As partes verificáveis estão certas. António José Seguro venceu a segunda volta das presidenciais de fevereiro de 2026 com 66,83% dos votos expressos (resultados finais provisórios), contra 33,17% de André Ventura, e foi o candidato com mais votos de sempre em presidenciais. O Orçamento do Estado para 2027 foi aprovado na votação final global em novembro, com votos a favor de PSD e CDS e abstenção do PS e do JPP. A referência à \"liderança política e estratégica\" do Governo é juízo de valor e não foi avaliada.",
+      "evidencias": [
+        {
+          "titulo": "\"Não serei oposição, serei exigência\". Seguro é o presidente eleito e o mais votado de sempre",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/nao-serei-oposicao-serei-exigencia-seguro-e-o-presidente-eleito-e-o-mais-votado-de-sempre_n1717436",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Ventura agradece a eleitores (resultados finais provisórios da SGMAI: Seguro 66,83%)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/02/16/ventura-agradece-a-eleitores-que-acreditaram-num-pais-diferente/",
+          "data": "2026-02-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Segunda volta menos renhida do que a de 1986",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/mais-cm/especiais/eleicoes-presidenciais-2026/amp/segunda-volta-menos-renhida-do-que-a-de-1986-com-psd-sem-posicao-oficial",
+          "data": "2026-02-09",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "É também combater um certo cinismo dissolvente que procura convencer os cidadãos de que, afinal, tudo equivale a tudo, inclusivamente ao seu contrário, e de que a política não passa de uma feira de vaidades.",
+      "literal": true,
+      "autor": "Carlos Abreu Amorim",
+      "cargo": "Ministro dos Assuntos Parlamentares",
+      "data": "2026-12-01",
+      "contexto": "Discurso na cerimónia do 1.º de Dezembro, sobre o que significa hoje defender a soberania.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/ministro-abreu-amorim-pede-respeito-pela-separacao-de-poderes-contra-o-cinismo",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Este ataque a instalações diplomáticas é uma violação gravíssima do direito internacional e mostra um padrão que nós temos vindo a assistir de provocação e de, digamos, reforço enorme da agressividade dos ataques da Federação Russa.",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-01",
+      "contexto": "Declarações à Lusa em Nova Iorque sobre o ataque russo que danificou a residência do embaixador britânico em Kiev.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/paulo-rangel-ve-ataques-russos-contra-kiev-como-provocacao-e-enorme-agressividade",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Portugal vai ter mesmo um evento presidido pelo primeiro-ministro, só dedicado a este tema.",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-01",
+      "contexto": "Declarações à Lusa em Nova Iorque sobre a presidência portuguesa do Conselho de Segurança da ONU em janeiro e o tema da segurança alimentar.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-presidira-a-debate-na-onu-focado-na-seguranca-alimentar",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Eu vou ultrapassar, neste mandato, 1.200 casas. O objetivo será esse.",
+      "literal": true,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e líder do PSD-Madeira",
+      "data": "2026-12-01",
+      "contexto": "Declarações aos jornalistas no Mercadinho de Natal do Funchal, sobre habitação de renda acessível.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/albuquerque-quer-ultrapassar-construcao-de-1-200-casas-de-renda-acessivel-ate-2029",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "promessa",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Governo Regional já entregou 800 casas de renda acessível.",
+      "literal": false,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e líder do PSD-Madeira",
+      "data": "2026-12-01",
+      "contexto": "Declarações no Funchal; paráfrase do Correio da Manhã (\"referindo que o Governo regional já entregou 800 desses fogos\").",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/albuquerque-quer-ultrapassar-construcao-de-1-200-casas-de-renda-acessivel-ate-2029",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrado um balanço público e atual das casas de renda acessível entregues pelo Governo Regional da Madeira que permita confirmar o número de 800. A notícia também não esclarece se se trata de casas concluídas e atribuídas ou de fogos em diferentes fases.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A crise, neste momento, é mais partidária, entre os partidos e a Assembleia, do que a crise efetiva na vida das pessoas.",
+      "literal": true,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e líder do PSD-Madeira",
+      "data": "2026-12-01",
+      "contexto": "Declarações no Funchal, sobre o conflito em torno do Orçamento do Estado.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/albuquerque-quer-ultrapassar-construcao-de-1-200-casas-de-renda-acessivel-ate-2029",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Correio da Manhã",
+      "Observador",
+      "Diário de Notícias",
+      "RTP",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou resumos; a recolha fez-se a partir das páginas de secção e dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP, ECO e da secção de política do DN.",
+      "Páginas vazias, geradas por JavaScript ou bloqueadas: Público (feed sem itens; o artigo de opinião de Carneiro foi lido só através do Observador), ECO (texto dos artigos não extraído), Expresso, JN e SIC Notícias (feeds vazios); rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "1 de dezembro foi feriado, com menos atividade parlamentar e partidária; a recolha terminou por volta das 07:00 de 2 de dezembro e acontecimentos de dia 2 (como a reunião de Seguro com Montenegro no Montijo) ficam para o relatório seguinte.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos.",
+      "psd.pt e portugal.gov.pt não consultados.",
+      "Os resultados das presidenciais foram lidos na imprensa (que cita a SGMAI); o mapa oficial do Tribunal Constitucional não foi aberto.",
+      "Declarações da ministra do Trabalho (independente) sobre o Subsídio de Educação Especial não incluídas, por o âmbito do PSD contar só membros do Governo filiados no partido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

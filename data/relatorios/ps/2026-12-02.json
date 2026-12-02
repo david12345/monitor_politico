@@ -1,0 +1,193 @@
+{
+  "partido": "ps",
+  "data": "2026-12-02",
+  "gerado_em": "2026-12-02T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-01",
+    "ate": "2026-12-02"
+  },
+  "resumo": "Num artigo de opinião no Público, José Luís Carneiro defendeu que deixar ao Governo a lista do IVA zero foi \"uma opção consciente\" e que a medida custa 98 milhões de euros, menos do que o Governo anunciou. O discurso do Presidente da República no 1.º de Dezembro contra os \"jogos partidários\" foi lido por parte da imprensa como crítica também às aprovações conjuntas de PS e Chega. Das duas afirmações factuais, a que cita o estudo sobre o IVA zero de 2023 é maioritariamente verdadeira e a do custo de 98 milhões não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro escreve no Público que deixar ao Governo a lista do IVA zero foi \"uma opção consciente\"",
+      "resumo": "Num artigo de opinião publicado no Público a 1 de dezembro, o secretário-geral do PS, José Luís Carneiro, defendeu que a proposta de alteração ao Orçamento que repõe o IVA zero delegou no Governo a lista de produtos de forma consciente, para permitir ajustar a medida como em 2023. Segundo o Observador, defendeu a eficácia da medida com um estudo publicado pelo Banco de Portugal, estimou o custo em 98 milhões de euros e disse que as alterações do PS valem 133 milhões, preservando um excedente de 142 milhões. Acusou o Governo de um \"discurso de desresponsabilização\".",
+      "data": "2026-12-01",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Carneiro diz que omitir lista do IVA zero foi \"consciente\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Seguro condena \"jogos partidários\" no 1.º de Dezembro; DN lê crítica também às aprovações conjuntas de PS e Chega",
+      "resumo": "Na cerimónia do 1.º de Dezembro, em Lisboa, o Presidente da República pediu aos responsáveis políticos que \"pensem no país\" antes de iniciarem disputas, disse que as prioridades devem ser as soluções \"e não os índices de popularidade\" e que \"cumprir é resolver e não amplificar o ruído\", e afirmou estar \"acima de qualquer jogo partidário\". Para o DN, a condenação dos jogos partidários pode ser lida como crítica às \"coligações negativas\" entre PS e Chega na especialidade do Orçamento; o Observador escreve que o Presidente acusou os três maiores partidos de fazer cálculos com base em sondagens. São interpretações dos jornais: Seguro não nomeou partidos.",
+      "data": "2026-12-01",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Seguro garante que não cede aos partidos e deixa recados ao Governo",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/seguro-garante-que-no-cede-aos-partidos-e-deixa-recados-ao-governo",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "As entrelinhas do ataque de Seguro ao Governo e aos partidos",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/seguro-inspirado-em-kennedy-fez-ataque-a-montenegro-sem-poupar-oposicao-o-discurso-do-1o-de-dezembro-nas-entrelinhas/",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Banco de Portugal demonstrou que o benefício fiscal foi quase integralmente transmitido aos consumidores, reduzindo imediatamente em 5,66% o preço dos alimentos abrangidos e em 0,7 pontos percentuais a inflação.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-01",
+      "contexto": "Artigo de opinião no Público, citado pelo Observador, a defender a eficácia do IVA zero de 2023.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Um estudo de Tiago Bernardino, Ricardo Duque Gabriel, João Quelhas e Márcia Silva-Pereira, publicado como working paper no sítio do Banco de Portugal em 2024, estimou uma transmissão de cerca de 99% da descida do IVA aos preços e um efeito de 0,7 pontos percentuais na inflação; 5,66% é a descida de preço que corresponde a passar o IVA de 6% para 0% com transmissão total. Mas o estudo vincula só os autores, não o Banco de Portugal, e concluiu também que os preços dos produtos abrangidos subiram 1,27% entre o anúncio e a entrada em vigor, o que reduz a descida líquida. A parte do artigo sobre o efeito de 0,9 pontos nas famílias de menores rendimentos não foi confirmada.",
+      "evidencias": [
+        {
+          "titulo": "IVA Zero chegou (mesmo) às famílias, aponta estudo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/apesar-dos-receios-de-medina-supermercados-fizeram-mesmo-o-iva-zero-chegar-as-familias/",
+          "data": "2024-04-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Anúncio do IVA zero levou a aumento de preços de 1,27%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2024/04/03/anuncio-do-iva-zero-levou-a-aumento-de-precos-de-127",
+          "data": "2024-04-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Dos restantes 300 milhões, 200 foram imputados ao IVA zero, cujo custo, segundo os cálculos sustentados na avaliação do Tribunal de Contas, é de 98 milhões.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-01",
+      "contexto": "Artigo de opinião no Público, citado pelo Observador, sobre o impacto orçamental das alterações do PS ao Orçamento para 2027.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada a avaliação do Tribunal de Contas em que o PS diz basear o valor de 98 milhões, nem um cálculo oficial do custo do IVA zero para 2027 com o cabaz de 2023. Antes do Orçamento, o ministro das Finanças estimara cerca de 800 milhões de euros anuais para o IVA zero no cabaz alimentar, com um âmbito de medida que não é necessariamente o mesmo. A estimativa equivalente do PS (cerca de 100 milhões) já tinha ficado como não verificável a 29 de novembro.",
+      "evidencias": [
+        {
+          "titulo": "Miranda Sarmento: baixar IVA em combustíveis e cabaz implica que \"haja défice\" (800 milhões para o cabaz)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/miranda-sarmento-ecoa-aviso-baixar-iva-em-combustiveis-e-cabaz-implica-que-haja-defice_n1766586",
+          "data": null,
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": "2026-11-29#f2"
+    },
+    {
+      "id": "f3",
+      "texto": "Deixar ao Governo a lista de produtos com IVA zero não foi uma omissão, mas uma opção consciente.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-01",
+      "contexto": "Artigo de opinião no Público, \"A responsabilidade de (ainda) estar na oposição\"; paráfrase a partir do Observador.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Viabilizar um Orçamento não significa abdicar de o melhorar.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-01",
+      "contexto": "Artigo de opinião no Público, citado pelo Observador, a justificar a intervenção do PS na especialidade do Orçamento.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "RTP",
+      "ECO",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou resumos; a recolha fez-se a partir das páginas de secção e dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP, ECO e da secção de política do DN.",
+      "Páginas vazias, geradas por JavaScript ou bloqueadas: Público (feed sem itens; o artigo de opinião de Carneiro foi lido só através do Observador), ECO (texto dos artigos não extraído), Expresso, JN e SIC Notícias (feeds vazios); rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "1 de dezembro foi feriado, com menos atividade parlamentar e partidária; a recolha terminou por volta das 07:00 de 2 de dezembro e acontecimentos de dia 2 (como a reunião de Seguro com Montenegro no Montijo) ficam para o relatório seguinte.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos.",
+      "ps.pt não consultado.",
+      "O working paper sobre o IVA zero e o boletim do Banco de Portugal não descarregaram (ligação recusada); o estudo foi lido nas notícias que o descrevem.",
+      "Não foi localizado o dado do INE sobre a subida de 5,5% dos alimentos não transformados citada por Carneiro, pelo que essa parte não foi publicada como afirmação."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 2
+    }
+  }
+}

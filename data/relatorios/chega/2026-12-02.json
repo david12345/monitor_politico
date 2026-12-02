@@ -1,0 +1,277 @@
+{
+  "partido": "chega",
+  "data": "2026-12-02",
+  "gerado_em": "2026-12-02T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-01",
+    "ate": "2026-12-02"
+  },
+  "resumo": "André Ventura usou uma entrevista à CMTV para criticar Luís Montenegro por recusar aplicar a norma do IVA zero, dizendo que o Orçamento \"não são recomendações\", e leu no discurso do Presidente da República no 1.º de Dezembro sobretudo um aviso ao primeiro-ministro; rejeitou, ainda assim, eleições antecipadas. Nos Açores, o Chega pediu os custos das administrações da SATA. A única afirmação factual, sobre o custo de não subir a idade da reforma, não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura critica na CMTV a recusa de Montenegro em aplicar a norma do IVA zero e rejeita eleições antecipadas",
+      "resumo": "Em entrevista à CMTV na noite de 1 de dezembro, André Ventura disse que o Orçamento \"não são recomendações\" e que, se passa pelo Parlamento, \"tem de ser aprovado e viabilizado lá\", acusando Luís Montenegro de usar o Orçamento para inverter as sondagens. Defendeu o IVA zero nos bens alimentares e a proposta do Chega para travar a subida da idade da reforma. Questionado sobre se prefere viabilizar o Governo ou provocar eleições antecipadas, rejeitou eleições e disse procurar estabilidade política.",
+      "data": "2026-12-01",
+      "categoria": "media",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "\"Qualquer dia as pessoas vão buscar as reformas já cadáveres\": Ventura volta a criticar Governo, mas rejeita eleições",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/andre-ventura-em-entrevista-ao-grande-jornal-da-noite",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "22h. Ventura: Seguro deixou aviso ao PM sobre o Orçamento",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1908/",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura diz que o discurso de Seguro no 1.º de Dezembro foi sobretudo um aviso ao primeiro-ministro",
+      "resumo": "Na mesma entrevista à CMTV, Ventura considerou que as críticas do Presidente da República se dirigiram a todos os partidos, admitindo que o Chega \"é criticável\", mas que o principal destinatário foi Montenegro: o Orçamento não deve ser usado para inverter sondagens. Segundo a Rádio Observador, disse também que a norma do IVA zero proposta pelo PS foi feita para provocar a situação e que o Chega só a aprovou por não ter outra forma de baixar o IVA dos alimentos.",
+      "data": "2026-12-01",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "22h. Ventura: Seguro deixou aviso ao PM sobre o Orçamento",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1908/",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Seguro pede aos partidos que deixem os \"jogos partidários\"; Observador lê no discurso críticas também ao Chega",
+      "resumo": "Na cerimónia do 1.º de Dezembro, em Lisboa, o Presidente da República pediu aos responsáveis políticos que \"pensem no país\" antes de iniciarem disputas, disse que as prioridades devem ser as soluções \"e não os índices de popularidade\" e que \"cumprir é resolver e não amplificar o ruído\", e afirmou estar \"acima de qualquer jogo partidário\". Na leitura do Observador, a passagem segundo a qual o patriotismo não se mede apenas pelo respeito pelos símbolos nacionais é uma crítica ao Chega; o DN lê a condenação dos jogos partidários como crítica às aprovações conjuntas de PS e Chega no Orçamento. São interpretações dos jornais: o Presidente não nomeou partidos.",
+      "data": "2026-12-01",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "As entrelinhas do ataque de Seguro ao Governo e aos partidos",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/seguro-inspirado-em-kennedy-fez-ataque-a-montenegro-sem-poupar-oposicao-o-discurso-do-1o-de-dezembro-nas-entrelinhas/",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "titulo": "Seguro garante que não cede aos partidos e deixa recados ao Governo",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/seguro-garante-que-no-cede-aos-partidos-e-deixa-recados-ao-governo",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega/Açores pede ao Governo Regional os custos das administrações da SATA e esclarecimentos sobre atrasos no transporte escolar",
+      "resumo": "Os deputados do Chega na Assembleia Legislativa dos Açores entregaram dois requerimentos, divulgados a 1 de dezembro: um pede as remunerações, prémios e benefícios dos administradores das empresas do grupo SATA desde 2020; o outro pergunta quanto está em dívida às empresas de transporte escolar e quando será pago. O líder parlamentar regional, José Pacheco, disse que \"o dinheiro público não é um cheque em branco\".",
+      "data": "2026-12-01",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Chega/Açores questiona Governo sobre custo das administrações da SATA",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3092866/chegaacores-questiona-governo-sobre-custo-das-administracoes-da-sata-e-transporte-escolar",
+          "data_publicacao": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Eu estou-me nas tintas para o Parlamento, vou governar como quero e como sei.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-01",
+      "contexto": "Entrevista à CMTV; Ventura descreveu assim o que, na sua leitura, significa Montenegro não aceitar a norma orçamental do IVA zero aprovada no Parlamento (não é uma citação de Montenegro).",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/andre-ventura-em-entrevista-ao-grande-jornal-da-noite",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O Presidente da República deixou sobretudo uma mensagem ao primeiro-ministro: o Orçamento não é uma arma de arremesso para inverter sondagens.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-01",
+      "contexto": "Entrevista à CMTV, em reação ao discurso de António José Seguro no 1.º de Dezembro; paráfrase a partir da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1908/",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Não subir a idade da reforma representaria 0,07% da despesa pública.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-01",
+      "contexto": "Entrevista à CMTV, a defender a proposta do Chega sobre a idade da reforma; paráfrase do Correio da Manhã, que atribui o número a contas feitas pelo partido.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/andre-ventura-em-entrevista-ao-grande-jornal-da-noite",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O número vem de contas do próprio Chega que não foram publicadas, e a notícia não diz a que período nem a que medida exata se refere (congelar a idade atual ou descê-la). Não foi encontrada estimativa pública independente do custo de travar a subida da idade da reforma. No dia anterior, o partido estimou em 2 a 3 mil milhões de euros por ano o custo de descer gradualmente a idade da reforma até aos 65 anos e sete meses, uma medida diferente.",
+      "evidencias": [
+        {
+          "titulo": "Chega quer usar saldo da SS para reduzir idade da reforma",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092651/chega-quer-usar-saldo-da-ss-para-reduzir-idade-da-reforma",
+          "data": "2026-11-30",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "As pessoas não estão a conseguir com os seus salários pagar os alimentos. Não aceito que os cidadãos do meu País não consigam meter alimentos na mesa.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-01",
+      "contexto": "Entrevista à CMTV, a defender o IVA zero nos bens alimentares.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/andre-ventura-em-entrevista-ao-grande-jornal-da-noite",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Qualquer dia as pessoas vão buscar as reformas já cadáveres.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-01",
+      "contexto": "Entrevista à CMTV, a criticar a subida da idade da reforma.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/andre-ventura-em-entrevista-ao-grande-jornal-da-noite",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Chega não quer eleições antecipadas; procura estabilidade política.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-01",
+      "contexto": "Entrevista à CMTV, questionado sobre se o Chega prefere viabilizar um Governo do PSD ou provocar eleições; paráfrase do Correio da Manhã.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/andre-ventura-em-entrevista-ao-grande-jornal-da-noite",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O dinheiro público não é um cheque em branco. É dinheiro dos açorianos e deve ser gerido com total transparência e responsabilidade.",
+      "literal": true,
+      "autor": "José Pacheco",
+      "cargo": "Líder parlamentar do Chega nos Açores",
+      "data": "2026-12-01",
+      "contexto": "Nota de imprensa sobre os requerimentos acerca das administrações da SATA.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3092866/chegaacores-questiona-governo-sobre-custo-das-administracoes-da-sata-e-transporte-escolar",
+        "data_publicacao": "2026-12-01"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Correio da Manhã",
+      "Observador",
+      "Diário de Notícias",
+      "Notícias ao Minuto",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores ou resumos; a recolha fez-se a partir das páginas de secção e dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP, ECO e da secção de política do DN.",
+      "Páginas vazias, geradas por JavaScript ou bloqueadas: Público (feed sem itens; o artigo de opinião de Carneiro foi lido só através do Observador), ECO (texto dos artigos não extraído), Expresso, JN e SIC Notícias (feeds vazios); rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "1 de dezembro foi feriado, com menos atividade parlamentar e partidária; a recolha terminou por volta das 07:00 de 2 de dezembro e acontecimentos de dia 2 (como a reunião de Seguro com Montenegro no Montijo) ficam para o relatório seguinte.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações literais foram tiradas de textos escritos.",
+      "A entrevista de Ventura à CMTV foi lida só no resumo escrito do Correio da Manhã e na transcrição automática da Rádio Observador; o vídeo não foi visto.",
+      "chega.pt e parlamento.pt não consultados."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 6
+    }
+  }
+}
