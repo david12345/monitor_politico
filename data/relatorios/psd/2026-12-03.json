@@ -1,0 +1,381 @@
+{
+  "partido": "psd",
+  "data": "2026-12-03",
+  "gerado_em": "2026-12-03T07:35:00+00:00",
+  "janela": {
+    "de": "2026-12-02",
+    "ate": "2026-12-03"
+  },
+  "resumo": "Luís Montenegro disse estar \"completamente de acordo\" com o discurso de Seguro no 1.º de Dezembro antes da reunião semanal no Montijo, sem comentar o Orçamento. Hugo Soares acusou PS e Chega de terem negociado no Orçamento, no dia em que o PSD travou o agendamento do projeto do Chega sobre o IVA zero e adiou requerimentos do PS; na saúde, o PSD foi o único a votar contra o projeto da IL para as administrações hospitalares. Das quatro afirmações factuais, uma é verdadeira (ataque à embaixada alemã em Kiev) e três não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro diz-se \"completamente de acordo\" com o discurso de Seguro antes da reunião semanal no Montijo",
+      "resumo": "À entrada da Câmara Municipal do Montijo, a 2 de dezembro, antes da reunião semanal com o Presidente da República, Luís Montenegro disse que Seguro \"disse coisas muito importantes\" no discurso do 1.º de Dezembro, com as quais está \"completamente de acordo\", e não comentou o Orçamento. Ao fim do dia, Seguro remeteu para quando receber o decreto a decisão sobre uma eventual fiscalização do Orçamento pelo Tribunal Constitucional e manteve reserva sobre a reunião. Desenvolvimento do encontro anunciado no relatório anterior.",
+      "data": "2026-12-02",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Montenegro nota \"coisas importantes\" no discurso de Seguro e presidente volta a pedir entendimentos",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/montenegro-nota-coisas-importantes-no-discurso-de-seguro-e-presidente-volta-a-pedir-entendimentos_n1782876",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "Presidente da República remete decisão sobre Orçamento para quando receber o decreto",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/antonio-jose-seguro/orcamento-do-estado/presidente-da-republica-remete-decisao-sobre-orcamento-para-quando-receber-o-decreto/20261202/6b1081e80cf29f111c0f5777",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Hugo Soares afirma que PS e Chega negociaram no Orçamento; PSD trava agendamento do projeto do Chega e adia requerimentos do PS sobre o IVA zero",
+      "resumo": "Em entrevista à RTP Notícias a 2 de dezembro, o líder parlamentar do PSD, Hugo Soares, disse que PS e Chega \"conversaram\" durante o Orçamento e acusou os dois partidos de hipocrisia, contrariando André Ventura. No mesmo dia, segundo a Rádio Observador, o PSD impediu, invocando o regimento, que o projeto do Chega com a lista de alimentos do IVA zero fosse discutido no debate de urgência de 3 de dezembro e adiou por uma semana, por direito potestativo, a votação de dois requerimentos do PS na Comissão de Orçamento e Finanças.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "00h. IVA Zero. Hugo Soares diz que PS e Chega conversaram",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2489/",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "1h. PS não desiste de levar o Governo a executar IVA Zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/1h-ps-nao-desiste-de-levar-o-governo-a-executar-iva-zero/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PSD vota sozinho contra o projeto da IL sobre a escolha das administrações hospitalares",
+      "resumo": "No debate agendado pela IL a 2 de dezembro, o PSD opôs-se à escolha dos presidentes das administrações das ULS por concurso público conduzido pela CReSAP; o deputado Francisco Sousa Vieira falou de um \"monstruoso concurso público\" e Miguel Guimarães defendeu a escolha pelo mérito. O projeto da IL foi aprovado na generalidade, com o voto contra só do PSD e a abstenção do PCP. A oposição acusou o Governo de ter substituído a maioria das administrações das 39 ULS por pessoas com ligações partidárias.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PSD contra escolha de gestores hospitalares por concurso. PS deixa alerta",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093468/psd-contra-escolha-de-gestores-hospitalares-por-concurso-e-ps-alerta-para-riscos-de-burocratizacao",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "Parlamento aprova novas regras para escolha de administrações hospitalares",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093561/parlamento-aprova-novas-regras-para-escolha-de-administracoes-hospitalares",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Rangel vê com \"grande preocupação\" o ritmo dos ataques russos depois da ofensiva que atingiu a embaixada alemã em Kiev",
+      "resumo": "Em declarações em Nova Iorque, o ministro dos Negócios Estrangeiros, Paulo Rangel, disse que a condenação de ataques russos se está a tornar \"quase uma necessidade diária\" e prestou solidariedade à Alemanha, cuja embaixada em Kiev foi danificada na ofensiva de 2 de dezembro, que fez pelo menos 24 mortos em várias cidades ucranianas.",
+      "data": "2026-12-02",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Ministro dos Negócios Estrangeiros vê com \"grande preocupação\" agressividade dos ataques russos",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/ministro-dos-negocios-estrangeiros-ve-com-grande-preocupacao-agressividade-dos-ataques-russos",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PSD/Madeira classifica o Orçamento do Estado para 2027 como \"o melhor na última década\"",
+      "resumo": "No plenário da Assembleia Legislativa da Madeira, a 2 de dezembro, o deputado Bruno Macedo disse que o Orçamento \"garante mais 120 milhões de euros\" à região e comparou as transferências médias dos governos PS e PSD/CDS-PP; o líder parlamentar Jaime Filipe Ramos chamou-lhe \"o melhor na última década\". Chega e PS responderam com críticas.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PSD/Madeira considera OE2027 como \"o melhor na última década\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093273/psdmadeira-considera-oe2027-como-o-melhor-na-ultima-decada",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PSD/Açores diz que a audição da Ryanair confirmou a posição do Governo Regional sobre a saída da companhia",
+      "resumo": "Depois da audição do diretor comercial da Ryanair na Comissão de Economia do parlamento açoriano, a 2 de dezembro, o deputado do PSD/Açores Rúben Cabral afirmou que a saída se deveu às taxas e custos da operação, que não são definidos pelo Governo Regional, e não a uma rutura contratual.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PSD/Açores. Ryanair \"confirmou a posição\" do Governo Regional sobre saída",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093570/ryanair-confirmou-a-posicao-do-governo-regional-sobre-a-sua-saida-psdacores",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Acho que o senhor presidente disse coisas muito importantes, com as quais eu estou completamente de acordo.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-02",
+      "contexto": "Declarações aos jornalistas à entrada da Câmara do Montijo, antes da reunião semanal com o Presidente da República, sobre o discurso do 1.º de Dezembro.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/montenegro-nota-coisas-importantes-no-discurso-de-seguro-e-presidente-volta-a-pedir-entendimentos_n1782876",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Um deputado do Chega disse em plenário, durante o debate do Orçamento, que discutiu uma proposta com o PS, que o PS apresentou três alterações a essa proposta e que o Chega a viabilizou porque o PS aceitou as suas imposições.",
+      "literal": false,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-02",
+      "contexto": "Entrevista à RTP Notícias, em resposta a André Ventura, que negou conversas com outros partidos; paráfrase da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2489/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A intervenção do deputado do Chega e as três alterações do PS não foram localizadas no Diário da Assembleia da República nem no registo das propostas de alteração durante a recolha, e a notícia não identifica o deputado nem a proposta. André Ventura afirmou na mesma noite que não houve conversas sobre propostas com nenhum partido.",
+      "evidencias": [
+        {
+          "titulo": "23h. André Ventura diz que PR mandou recado ao Governo",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2220/",
+          "data": "2026-12-02",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Conversaram mesmo; na política, como na vida, não vale tudo, e a hipocrisia em política deve pagar-se.",
+      "literal": false,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-02",
+      "contexto": "Entrevista à RTP Notícias, sobre PS e Chega no Orçamento; paráfrase da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2489/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Se a Iniciativa Liberal quer entalar ainda mais o Estado com tarefas inúteis, certamente encontrará parceiros na esquerda, mas não vai ter da parte do PSD esse parceiro.",
+      "literal": true,
+      "autor": "Francisco Sousa Vieira",
+      "cargo": "Deputado do PSD",
+      "data": "2026-12-02",
+      "contexto": "Debate parlamentar agendado pela IL sobre a escolha das administrações hospitalares.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093468/psd-contra-escolha-de-gestores-hospitalares-por-concurso-e-ps-alerta-para-riscos-de-burocratizacao",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Os ataques da Rússia mais uma vez também atingiram uma instalação diplomática, desta vez a da Alemanha, e tiveram um número de mortos em várias cidades ucranianas muito grande.",
+      "literal": false,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-02",
+      "contexto": "Declarações à imprensa em Nova Iorque sobre a ofensiva russa de 2 de dezembro; paráfrase condensada de uma citação do Correio da Manhã.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/ministro-dos-negocios-estrangeiros-ve-com-grande-preocupacao-agressividade-dos-ataques-russos",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "O balanço citado pelo Correio da Manhã dá pelo menos 24 mortos, incluindo dez em Kiev e seis em Kharkiv, e danos na embaixada da Alemanha em Kiev. A revista de imprensa da Rádio Observador, com base no Kyiv Independent, diz que o Presidente Zelensky confirmou os estragos no edifício da embaixada alemã e dá também dez mortos em Kiev.",
+      "evidencias": [
+        {
+          "titulo": "Drones a jato em Kiev fazem dez mortos e atingem embaixada",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/a-guerra-traduzida/drones-a-jato-em-kiev-fazem-dez-mortos-e-atingem-embaixada/",
+          "data": "2026-12-02",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Ministro dos Negócios Estrangeiros vê com \"grande preocupação\" agressividade dos ataques russos (balanço da Lusa)",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/ministro-dos-negocios-estrangeiros-ve-com-grande-preocupacao-agressividade-dos-ataques-russos",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O ritmo da agressividade dos ataques russos está a aumentar de forma muito forte e isso é um motivo de grande preocupação para a comunidade internacional.",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-02",
+      "contexto": "Declarações à imprensa em Nova Iorque.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/ministro-dos-negocios-estrangeiros-ve-com-grande-preocupacao-agressividade-dos-ataques-russos",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O valor médio das transferências da República para a Madeira foi de 243 milhões de euros nos governos do PS e de 363 milhões nos executivos PSD/CDS-PP.",
+      "literal": false,
+      "autor": "Bruno Macedo",
+      "cargo": "Deputado do PSD na Assembleia Legislativa da Madeira",
+      "data": "2026-12-02",
+      "contexto": "Plenário do parlamento madeirense, sobre o Orçamento do Estado para 2027; paráfrase do Notícias ao Minuto.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093273/psdmadeira-considera-oe2027-como-o-melhor-na-ultima-decada",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A notícia não indica os anos considerados nem que transferências entram na conta (Lei das Finanças Regionais, fundo de coesão, outras). Não foi encontrada durante a recolha uma série pública consolidada que permita refazer as médias por governo.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Este é o melhor [Orçamento de Estado] na última década e esperamos que os próximos sejam ainda melhores.",
+      "literal": true,
+      "autor": "Jaime Filipe Ramos",
+      "cargo": "Líder parlamentar do PSD na Assembleia Legislativa da Madeira",
+      "data": "2026-12-02",
+      "contexto": "Plenário do parlamento madeirense.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093273/psdmadeira-considera-oe2027-como-o-melhor-na-ultima-decada",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O contrato nunca surtiu efeito, pois não chegou a obter o visto do Tribunal de Contas e portanto nunca poderia ter sido executado.",
+      "literal": true,
+      "autor": "Rúben Cabral",
+      "cargo": "Deputado do PSD na Assembleia Legislativa dos Açores",
+      "data": "2026-12-02",
+      "contexto": "Nota de imprensa após a audição da Ryanair no parlamento açoriano; o deputado diz que o representante da Ryanair o confirmou na audição.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3093570/ryanair-confirmou-a-posicao-do-governo-regional-sobre-a-sua-saida-psdacores",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A falta de visto não foi confirmada numa fonte do Tribunal de Contas nem num relato independente da audição. A nota do Chega/Açores sobre a mesma audição diz que o contrato \"nunca terá avançado\" e que a Ryanair afirmou ter assinado em julho de 2025 uma adenda com as alterações pedidas pelo Tribunal, e pergunta se houve rescisão ou caducidade, o que deixa a questão em aberto.",
+      "evidencias": [
+        {
+          "titulo": "Chega/Açores quer esclarecimentos após \"acusações graves\" da Ryanair",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093636/chegaacores-quer-esclarecimentos-apos-acusacoes-particularmente-graves-da-ryanair",
+          "data": "2026-12-02",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "RTP",
+      "CNN Portugal",
+      "Observador",
+      "Notícias ao Minuto",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP, ECO, DN e Público.",
+      "Público recusa leitura automática (403): os artigos 'PS quer ver lista de bens que ministro usou para calcular em 200 milhões o impacto do IVA zero' e 'Chega indica Cristina Rodrigues para relatora' foram vistos só pelo título no feed; Expresso e JN com feeds vazios; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; suerf.org, su.se e bportugal.pt inacessíveis a partir deste ambiente.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações tiradas delas são marcadas como paráfrase (literal: false).",
+      "As entrevistas televisivas (CNN Portugal, RTP Notícias, Now) não foram vistas em vídeo; usaram-se os resumos e transcrições escritos.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:30 de 3 de dezembro; o debate de urgência pedido pelo Chega sobre o Orçamento, marcado para 3 de dezembro, fica para o relatório seguinte.",
+      "psd.pt, portugal.gov.pt e parlamento.pt não consultados; a intervenção em plenário referida por Hugo Soares não foi localizada.",
+      "Declarações de membros do Governo não filiados no PSD (como a ministra do Trabalho e o ministro da Administração Interna) ficaram de fora, conforme o âmbito."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 3,
+      "sem_veredicto": 5
+    }
+  }
+}

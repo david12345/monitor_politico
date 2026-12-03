@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-02T06:55:46+00:00",
+  "atualizado_em": "2026-12-03T06:56:07+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-03",
+        "ficheiro": "data/relatorios/chega/2026-12-03.json",
+        "resumo": "André Ventura passou o dia em entrevistas sobre o IVA zero: na CNN Portugal acusou o Governo de querer uma \"trapalhada\" depois de o PSD travar o agendamento do projeto do Chega com a lista de alimentos, e no canal Now culpou o PS por uma norma \"mal feita\". O Chega indicou Cristina Rodrigues como relatora do inquérito a Luís Neves e votou a favor do projeto da IL sobre as administrações hospitalares. Das três afirmações factuais, uma é verdadeira (inflação alimentar), uma enganadora (descidas de 10 a 15% com o IVA zero) e uma não verificável.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 6
+        }
+      },
       {
         "data": "2026-12-02",
         "ficheiro": "data/relatorios/chega/2026-12-02.json",
@@ -181,6 +197,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-03",
+        "ficheiro": "data/relatorios/ps/2026-12-03.json",
+        "resumo": "O PS prometeu não desistir do IVA zero, depois de o PSD adiar por uma semana os seus requerimentos na Comissão de Orçamento; Eurico Brilhante Dias disse que o Governo, se discorda da norma, deve recorrer ao Tribunal Constitucional. Isabel Moreira queixou-se de \"bullying organizado\" contra mulheres deputadas, e o PS questionou o Governo sobre o despedimento no Porto Canal. As duas afirmações factuais são maioritariamente verdadeiras.",
+        "n_acontecimentos": 6,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 5
+        }
+      },
+      {
         "data": "2026-12-02",
         "ficheiro": "data/relatorios/ps/2026-12-02.json",
         "resumo": "Num artigo de opinião no Público, José Luís Carneiro defendeu que deixar ao Governo a lista do IVA zero foi \"uma opção consciente\" e que a medida custa 98 milhões de euros, menos do que o Governo anunciou. O discurso do Presidente da República no 1.º de Dezembro contra os \"jogos partidários\" foi lido por parte da imprensa como crítica também às aprovações conjuntas de PS e Chega. Das duas afirmações factuais, a que cita o estudo sobre o IVA zero de 2023 é maioritariamente verdadeira e a do custo de 98 milhões não pôde ser verificada.",
@@ -342,6 +374,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-03",
+        "ficheiro": "data/relatorios/psd/2026-12-03.json",
+        "resumo": "Luís Montenegro disse estar \"completamente de acordo\" com o discurso de Seguro no 1.º de Dezembro antes da reunião semanal no Montijo, sem comentar o Orçamento. Hugo Soares acusou PS e Chega de terem negociado no Orçamento, no dia em que o PSD travou o agendamento do projeto do Chega sobre o IVA zero e adiou requerimentos do PS; na saúde, o PSD foi o único a votar contra o projeto da IL para as administrações hospitalares. Das quatro afirmações factuais, uma é verdadeira (ataque à embaixada alemã em Kiev) e três não puderam ser verificadas.",
+        "n_acontecimentos": 6,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 3,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-02",
         "ficheiro": "data/relatorios/psd/2026-12-02.json",

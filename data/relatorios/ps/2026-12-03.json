@@ -1,0 +1,337 @@
+{
+  "partido": "ps",
+  "data": "2026-12-03",
+  "gerado_em": "2026-12-03T07:35:00+00:00",
+  "janela": {
+    "de": "2026-12-02",
+    "ate": "2026-12-03"
+  },
+  "resumo": "O PS prometeu não desistir do IVA zero, depois de o PSD adiar por uma semana os seus requerimentos na Comissão de Orçamento; Eurico Brilhante Dias disse que o Governo, se discorda da norma, deve recorrer ao Tribunal Constitucional. Isabel Moreira queixou-se de \"bullying organizado\" contra mulheres deputadas, e o PS questionou o Governo sobre o despedimento no Porto Canal. As duas afirmações factuais são maioritariamente verdadeiras.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "PS diz que não desiste do IVA zero; PSD adia por uma semana os requerimentos socialistas na Comissão de Orçamento",
+      "resumo": "O PS levou à Comissão de Orçamento e Finanças, na manhã de 2 de dezembro, dois requerimentos para pressionar o Governo a aplicar o IVA zero, mas a votação foi adiada por uma semana por decisão potestativa do PSD. À noite, na RTP Notícias, o líder parlamentar Eurico Brilhante Dias disse que o PS não vai desistir da medida e que, se discorda da constitucionalidade da norma, o Governo deve suscitar a questão junto do Tribunal Constitucional. No mesmo dia, Hugo Soares (PSD) afirmou que PS e Chega negociaram no Orçamento.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "1h. PS não desiste de levar o Governo a executar IVA Zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/1h-ps-nao-desiste-de-levar-o-governo-a-executar-iva-zero/",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "1h. PS garante que não vai desistir do IVA Zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/1h-ps-garante-que-nao-vai-desistir-do-iva-zero/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "PS alerta para burocratização no modelo da IL para as administrações hospitalares; projeto de resolução socialista é rejeitado",
+      "resumo": "No debate agendado pela IL a 2 de dezembro, a deputada Susana Correia defendeu mais transparência e mérito na escolha dos dirigentes do SNS, mas viu riscos de burocracia no concurso proposto pela IL, e Mariana Vieira da Silva pediu que as iniciativas descessem à comissão sem votação. O projeto da IL foi aprovado na generalidade (só o PSD votou contra e o PCP absteve-se) e o projeto de resolução do PS para profissionalizar as administrações das ULS foi rejeitado.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PSD contra escolha de gestores hospitalares por concurso. PS deixa alerta",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093468/psd-contra-escolha-de-gestores-hospitalares-por-concurso-e-ps-alerta-para-riscos-de-burocratizacao",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "Parlamento aprova novas regras para escolha de administrações hospitalares",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093561/parlamento-aprova-novas-regras-para-escolha-de-administracoes-hospitalares",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Isabel Moreira queixa-se de \"bullying organizado\" contra mulheres deputadas",
+      "resumo": "Na Comissão de Assuntos Constitucionais, a 2 de dezembro, a deputada socialista Isabel Moreira queixou-se de ser interrompida por apartes do deputado do CDS João Almeida por ser mulher e disse haver \"bullying organizado\" contra si e deputadas do Livre e do PAN. João Almeida, com o apoio de três deputadas do Chega, considerou as queixas em função do sexo \"desnecessárias e incompreensíveis\". Na mesma reunião, o PS viabilizou as audições do ministro da Administração Interna e do diretor nacional da PSP sobre as cargas policiais.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Isabel Moreira queixa-se de bullying organizado contra mulheres deputadas",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093311/isabel-moreira-acusa-bullying-organizado-contra-mulheres-deputadas",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS questiona o Governo sobre o despedimento coletivo no Porto Canal",
+      "resumo": "Deputados do PS enviaram a 2 de dezembro um requerimento ao ministro da Presidência, António Leitão Amaro, sobre o despedimento coletivo e o fim da programação de informação do Porto Canal, perguntando que medidas o Governo prevê para a informação regional no Norte, se pondera rever a Lei da Televisão e que papel atribui à RTP.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS questiona Governo sobre despedimento coletivo no Porto Canal",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093650/ps-questiona-governo-sobre-despedimento-coletivo-no-porto-canal",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "PS questiona Governo sobre despedimento no Porto Canal",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/02/ps-questiona-governo-sobre-despedimento-no-porto-canal-e-pede-medidas-concretas-para-apoiar-a-informacao-regional-no-norte/",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Líder do PS/Açores insiste que o Governo Regional deve procurar a Ryanair e outras low cost",
+      "resumo": "Reagindo à audição do diretor comercial da Ryanair no parlamento açoriano, a 2 de dezembro, Francisco César escreveu no Facebook que a região perdeu 260 mil lugares desde a saída da companhia, segundo as contas apresentadas pela Ryanair, e que o Governo Regional deve explicar o que fez para baixar custos e por que não assegurou a campanha de promoção contratada pela Visit Azores.",
+      "data": "2026-12-02",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Líder do PS/Açores reitera negociações com Ryanair e com outras operadoras",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093552/lider-do-psacores-reitera-negociacoes-com-ryanair-e-com-outras-operadoras",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PCP critica, sem o nomear, a disponibilidade de Carneiro para viabilizar próximos orçamentos",
+      "resumo": "O secretário-geral do PCP, Paulo Raimundo, criticou a 2 de dezembro, sem nomear José Luís Carneiro, o facto de o líder socialista se ter mostrado disponível para viabilizar próximas propostas orçamentais do Governo, depois da abstenção do PS no Orçamento para 2027.",
+      "data": "2026-12-02",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PCP aguarda exigência social \"ainda mais forte\" para moção de censura",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093345/pcp-aguarda-exigencia-social-ainda-mais-forte-para-apresentar-mocao-de-censura",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É a primeira vez que vejo um primeiro-ministro dizer que não aplica uma norma aprovada pelo Parlamento.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-02",
+      "contexto": "Entrevista à RTP Notícias sobre a recusa do Governo em aplicar o IVA zero; paráfrase da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/1h-ps-nao-desiste-de-levar-o-governo-a-executar-iva-zero/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Afirmação equivalente à verificada a 30 de novembro. Constitucionalistas como Vital Moreira consideram sem precedente a recusa de um Governo em executar normas acabadas de votar, mas já houve divergências entre Governo e Parlamento sobre normas orçamentais (acórdão 461/87 do Tribunal Constitucional; apoios sociais de 2021 enviados para o Tribunal pelo Governo de António Costa), resolvidas pela via do Tribunal.",
+      "evidencias": [
+        {
+          "titulo": "OE2027. Constitucionalistas divergem sobre legitimidade do Governo para não executar medidas (Lusa; posição de Vital Moreira)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/oe2027-constitucionalistas-divergem-sobre-legitimidade-do-governo-para-nao-executar-medidas/",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "\"Lei é lei\". Costa contraria Marcelo e envia apoios sociais para o Tribunal Constitucional",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2021/03/31/lei-e-lei-costa-contraria-marcelo-e-envia-apoios-sociais-para-o-tribunal-constitucional/",
+          "data": "2021-03-31",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-11-30#f1"
+    },
+    {
+      "id": "f2",
+      "texto": "Não vamos desistir da medida e não vamos desistir da questão do cabaz alimentar.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-02",
+      "contexto": "Entrevista à RTP Notícias; paráfrase da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/1h-ps-nao-desiste-de-levar-o-governo-a-executar-iva-zero/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "promessa",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Ser mulher no Parlamento, hoje, é um exercício de extrema brutalidade. Como aconteceu em todas as reuniões do Orçamento, cada vez que se começa a falar, há um bullying organizado.",
+      "literal": true,
+      "autor": "Isabel Moreira",
+      "cargo": "Deputada do PS",
+      "data": "2026-12-02",
+      "contexto": "Reunião da Comissão de Assuntos Constitucionais, numa troca de palavras com o deputado do CDS João Almeida.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093311/isabel-moreira-acusa-bullying-organizado-contra-mulheres-deputadas",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Não nos parece que acrescentar mais camadas num processo de decisão seja o melhor caminho quando o que está em causa é a complexidade da gestão das ULS.",
+      "literal": true,
+      "autor": "Susana Correia",
+      "cargo": "Deputada do PS",
+      "data": "2026-12-02",
+      "contexto": "Debate parlamentar agendado pela IL sobre a escolha das administrações hospitalares.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093468/psd-contra-escolha-de-gestores-hospitalares-por-concurso-e-ps-alerta-para-riscos-de-burocratizacao",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A administração do Porto Canal comunicou a 27 de novembro aos trabalhadores um despedimento coletivo de 15 pessoas, entre as quais oito jornalistas, e o fim da programação de informação e entretenimento.",
+      "literal": false,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": "Deputados do PS (requerimento)",
+      "data": "2026-12-02",
+      "contexto": "Requerimento ao ministro da Presidência; paráfrase do Notícias ao Minuto.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3093650/ps-questiona-governo-sobre-despedimento-coletivo-no-porto-canal",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O DN, com a Lusa, confirma que o Porto Canal comunicou a 27 de novembro o despedimento coletivo de 15 pessoas, incluindo vários jornalistas, mais três colaboradores a recibos verdes, e que o canal passa de generalista a temático de desporto depois da alteração de licença aprovada pela ERC. O número de oito jornalistas não foi confirmado nas fontes lidas, por isso se escolheu o veredicto mais moderado.",
+      "evidencias": [
+        {
+          "titulo": "Porto Canal avança com despedimento coletivo de 15 trabalhadores (despedimento e data)",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/media-geral/porto-canal-avana-com-despedimento-coletivo-de-15-trabalhadores",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Porto Canal avança com despedimento coletivo de 15 trabalhadores (comunicado do canal sobre a passagem a canal temático)",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/media-geral/porto-canal-avana-com-despedimento-coletivo-de-15-trabalhadores",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Oito meses depois, a Ryanair diz que não prevê regressar. Perdemos os voos e continuamos sem saber como vamos recuperá-los.",
+      "literal": true,
+      "autor": "Francisco César",
+      "cargo": "Presidente do PS/Açores",
+      "data": "2026-12-02",
+      "contexto": "Nota no Facebook, citada pela Lusa, sobre a audição da Ryanair no parlamento açoriano.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3093552/lider-do-psacores-reitera-negociacoes-com-ryanair-e-com-outras-operadoras",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Quem concede estabilidade ao país é o PS, que permitiu que o Orçamento de Estado tivesse passado.",
+      "literal": true,
+      "autor": "Gonçalo Leite Velho",
+      "cargo": "Deputado do PS na Assembleia Legislativa da Madeira",
+      "data": "2026-12-02",
+      "contexto": "Plenário do parlamento madeirense, em resposta ao PSD/Madeira sobre o Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093273/psdmadeira-considera-oe2027-como-o-melhor-na-ultima-decada",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "Diário de Notícias",
+      "RTP",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP, ECO, DN e Público.",
+      "Público recusa leitura automática (403): os artigos 'PS quer ver lista de bens que ministro usou para calcular em 200 milhões o impacto do IVA zero' e 'Chega indica Cristina Rodrigues para relatora' foram vistos só pelo título no feed; Expresso e JN com feeds vazios; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; suerf.org, su.se e bportugal.pt inacessíveis a partir deste ambiente.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações tiradas delas são marcadas como paráfrase (literal: false).",
+      "As entrevistas televisivas (CNN Portugal, RTP Notícias, Now) não foram vistas em vídeo; usaram-se os resumos e transcrições escritos.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:30 de 3 de dezembro; o debate de urgência pedido pelo Chega sobre o Orçamento, marcado para 3 de dezembro, fica para o relatório seguinte.",
+      "ps.pt e parlamento.pt não consultados; o artigo do Público sobre o pedido do PS da lista de bens usada pelo ministro para calcular em 200 milhões o impacto do IVA zero não pôde ser lido e não entrou no relatório."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 5
+    }
+  }
+}

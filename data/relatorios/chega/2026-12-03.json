@@ -1,0 +1,416 @@
+{
+  "partido": "chega",
+  "data": "2026-12-03",
+  "gerado_em": "2026-12-03T07:35:00+00:00",
+  "janela": {
+    "de": "2026-12-02",
+    "ate": "2026-12-03"
+  },
+  "resumo": "André Ventura passou o dia em entrevistas sobre o IVA zero: na CNN Portugal acusou o Governo de querer uma \"trapalhada\" depois de o PSD travar o agendamento do projeto do Chega com a lista de alimentos, e no canal Now culpou o PS por uma norma \"mal feita\". O Chega indicou Cristina Rodrigues como relatora do inquérito a Luís Neves e votou a favor do projeto da IL sobre as administrações hospitalares. Das três afirmações factuais, uma é verdadeira (inflação alimentar), uma enganadora (descidas de 10 a 15% com o IVA zero) e uma não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura acusa o Governo de querer uma \"trapalhada\" com o IVA zero depois de o PSD travar o agendamento do projeto do Chega",
+      "resumo": "Em entrevista à CNN Portugal na noite de 2 de dezembro, André Ventura disse que o PSD impediu que o projeto de lei do Chega com a lista de alimentos do IVA zero (a mesma de 2023) fosse discutido no debate de urgência de 3 de dezembro e acusou o Governo de procurar ganhos eleitorais. Segundo a Rádio Observador, o PSD invocou o incumprimento do regimento. Ventura rejeitou ainda a acusação de Paulo Rangel de uma aliança entre PS e Chega e disse que não houve conversas sobre propostas com nenhum partido; o líder parlamentar do PSD, Hugo Soares, contrariou-o na RTP Notícias.",
+      "data": "2026-12-02",
+      "categoria": "media",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "\"O Governo está interessado em promover uma trapalhada\". A entrevista a André Ventura na íntegra",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/videos/o-governo-esta-interessado-em-promover-uma-trapalhada-a-entrevista-a-andre-ventura-na-integra/6b109ff00cf2c0fc744b85ce",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "23h. André Ventura diz que PR mandou recado ao Governo",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2220/",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "00h. IVA Zero. Hugo Soares diz que PS e Chega conversaram",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2489/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura diz ao canal Now que a norma do IVA zero \"está mal feita por culpa do Partido Socialista\"",
+      "resumo": "Em entrevista ao canal Now, divulgada na manhã de 2 de dezembro, Ventura criticou a intenção de Luís Montenegro de não aplicar o IVA zero aprovado no Orçamento para 2027, mas atribuiu ao PS a responsabilidade por uma norma que, disse, está mal feita. Defendeu que o IVA zero de 2023 baixou o preço de alguns alimentos e que Portugal está entre os países com inflação alimentar mais alta em 2026.",
+      "data": "2026-12-02",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "IVA Zero? Ventura culpa PS por \"norma mal feita\": \"Quis provocar...\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093102/iva-zero-ventura-culpa-ps-por-norma-mal-feita-quis-provocar",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Chega indica Cristina Rodrigues como relatora da comissão de inquérito a Luís Neves",
+      "resumo": "A deputada do Chega Cristina Rodrigues, coordenadora do partido na comissão parlamentar de inquérito ao mandato de Luís Neves à frente da Polícia Judiciária, vai ser também a relatora, responsável por apresentar as conclusões. A comissão foi criada de forma potestativa e retomou os trabalhos a 2 de dezembro.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "1h. PS não desiste de levar o Governo a executar IVA Zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/1h-ps-nao-desiste-de-levar-o-governo-a-executar-iva-zero/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega vota a favor do projeto da IL sobre a escolha das administrações hospitalares, aprovado na generalidade",
+      "resumo": "No debate agendado pela IL a 2 de dezembro, o projeto liberal que prevê concurso público conduzido pela CReSAP para escolher o presidente do conselho de administração das ULS foi aprovado na generalidade, só com o voto contra do PSD e a abstenção do PCP. Pelo Chega, a deputada Patrícia Nascimento criticou a possibilidade, prevista na proposta, de ser escolhido um candidato que não obteve a melhor classificação no concurso.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD contra escolha de gestores hospitalares por concurso. PS deixa alerta",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093468/psd-contra-escolha-de-gestores-hospitalares-por-concurso-e-ps-alerta-para-riscos-de-burocratizacao",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "Parlamento aprova novas regras para escolha de administrações hospitalares",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093561/parlamento-aprova-novas-regras-para-escolha-de-administracoes-hospitalares",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Chega é a única bancada a não acompanhar as audições de Luís Neves e do diretor da PSP sobre as cargas policiais",
+      "resumo": "Na Comissão de Assuntos Constitucionais, a 2 de dezembro, todas as bancadas menos o Chega convergiram em viabilizar os requerimentos do Livre e do BE para ouvir o ministro da Administração Interna e o diretor nacional da PSP sobre as cargas policiais nas acampadas. Na mesma reunião, três deputadas do Chega apoiaram o deputado do CDS João Almeida na troca de palavras com a socialista Isabel Moreira, que se queixou de \"bullying organizado\" contra mulheres deputadas.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Isabel Moreira queixa-se de bullying organizado contra mulheres deputadas",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093311/isabel-moreira-acusa-bullying-organizado-contra-mulheres-deputadas",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Ministra do Trabalho rejeita a proposta do Chega de reforma aos 65 anos",
+      "resumo": "No final da reunião da Concertação Social, a 2 de dezembro, a ministra do Trabalho, Maria do Rosário Palma Ramalho, disse que a proposta do Chega de inscrever na Constituição a reforma aos 65 anos ou com 40 anos de descontos vai ao arrepio da tendência europeia de subir a idade da reforma, e lembrou o fator de sustentabilidade que a liga à esperança de vida.",
+      "data": "2026-12-02",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Portugal vai manter tendência europeia e subir idade da reforma",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/portugal-vai-manter-tendencia-europeia-e-subir-idade-da-reforma_v1783001",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "1h. PS não desiste de levar o Governo a executar IVA Zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/1h-ps-nao-desiste-de-levar-o-governo-a-executar-iva-zero/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Chega/Açores pede esclarecimentos sobre a saída da Ryanair e defende novo financiamento dos bombeiros",
+      "resumo": "Depois da audição do diretor comercial da Ryanair na Comissão de Economia do parlamento açoriano, a 2 de dezembro, o Chega/Açores entregou um requerimento sobre a atuação da Visit Azores e do Governo Regional no contrato que nunca avançou. No mesmo dia, os deputados José Pacheco e Olivéria Santos defenderam, numa reunião com o Sindicato Nacional da Proteção Civil, alterar o financiamento das associações de bombeiros e profissionalizar a carreira.",
+      "data": "2026-12-02",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Chega/Açores quer esclarecimentos após \"acusações graves\" da Ryanair",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093636/chegaacores-quer-esclarecimentos-apos-acusacoes-particularmente-graves-da-ryanair",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "titulo": "Chega/Açores quer novo modelo de \"financiamento\" dos bombeiros",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093609/chegaacores-quer-novo-modelo-de-financiamento-e-profissionalizacao-dos-bombeiros",
+          "data_publicacao": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Acho que o IVA Zero não vai resolver todos os problemas do mundo, mas provou que baixou [o preço de] alguns alimentos essenciais entre 10 a 15%",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista ao canal Now, a defender o IVA zero nos bens alimentares.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093102/iva-zero-ventura-culpa-ps-por-norma-mal-feita-quis-provocar",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "enganador",
+      "explicacao": "O IVA zero de 2023 baixou de facto os preços: o estudo de Bernardino, Duque Gabriel, Quelhas e Silva-Pereira, publicado como working paper no sítio do Banco de Portugal, estimou uma transmissão de cerca de 99% da descida do IVA, mas passar de 6% para 0% com transmissão total corresponde a uma descida de cerca de 5,7%, e os preços dos produtos abrangidos tinham subido 1,27% entre o anúncio e a entrada em vigor. Não foi encontrada fonte que atribua à medida descidas de 10 a 15%; um produto pode ter descido mais nesse período por outras razões, mas não por efeito do IVA. Hesitou-se entre 'enganador' e 'maioritariamente falso' e escolheu-se o mais moderado.",
+      "evidencias": [
+        {
+          "titulo": "IVA Zero chegou (mesmo) às famílias, aponta estudo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/apesar-dos-receios-de-medina-supermercados-fizeram-mesmo-o-iva-zero-chegar-as-familias/",
+          "data": "2024-04-03",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Anúncio do IVA zero levou a aumento de preços de 1,27%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2024/04/03/anuncio-do-iva-zero-levou-a-aumento-de-precos-de-127/",
+          "data": "2024-04-03",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Portugal é um dos países em que a inflação alimentar está mais alta em 2026.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista ao canal Now; paráfrase do Notícias ao Minuto, que cita entre aspas \"países em que a inflação alimentar está mais alta em 2026\".",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093102/iva-zero-ventura-culpa-ps-por-norma-mal-feita-quis-provocar",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o Eurostat (IHPC, taxa de variação homóloga da alimentação), Portugal esteve entre os cinco Estados-membros da UE com inflação alimentar mais alta em todos os meses de março a outubro de 2026: 3.º lugar de maio a setembro e 4.º em outubro, com 2,5% contra 0,8% na UE. No agregado 'alimentação e bebidas não alcoólicas', Portugal estava em 5.º lugar em setembro e outubro de 2026 (2,4% contra 0,6% e 0,8% na UE).",
+      "evidencias": [
+        {
+          "titulo": "IHPC — taxa de variação homóloga, alimentação (CP011), UE27, jan.–out. 2026",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?coicop18=CP011&unit=RCH_A&sinceTimePeriod=2026-01&format=JSON",
+          "data": "2026-12-01",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "IHPC — taxa de variação homóloga, alimentação e bebidas não alcoólicas (CP01), set.–out. 2026",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?coicop18=CP01&unit=RCH_A&sinceTimePeriod=2026-09&format=JSON",
+          "data": "2026-12-01",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "A norma está mal feita por culpa do Partido Socialista, que quis provocar esta situação para não dar razão ao Chega.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista ao canal Now, sobre a norma do IVA zero aprovada no Orçamento; o Notícias ao Minuto cita entre aspas \"a norma está mal feita por culpa do Partido Socialista\" e \"quis provocar esta situação para não dar razão ao Chega\".",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093102/iva-zero-ventura-culpa-ps-por-norma-mal-feita-quis-provocar",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo não quer resolver isto: está interessado em promover uma trapalhada para ter ganhos eleitorais e inverter a tendência negativa das sondagens.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista à CNN Portugal, depois de o PSD impedir o agendamento do projeto do Chega sobre a lista do IVA zero; paráfrase da transcrição automática da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2220/",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "É grave que um primeiro-ministro diga que não vai cumprir a lei.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista ao Prime Time da CNN Portugal, sobre a recusa do Governo em aplicar normas do Orçamento aprovadas pelo Parlamento.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/videos/o-governo-esta-interessado-em-promover-uma-trapalhada-a-entrevista-a-andre-ventura-na-integra/6b109ff00cf2c0fc744b85ce",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "A maior crise da habitação é a imigração.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista ao Prime Time da CNN Portugal; frase destacada pela CNN no resumo da entrevista.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/videos/o-governo-esta-interessado-em-promover-uma-trapalhada-a-entrevista-a-andre-ventura-na-integra/6b109ff00cf2c0fc744b85ce",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Nunca houve conversas sobre propostas com nenhum partido na votação do Orçamento do Estado.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-02",
+      "contexto": "Entrevista à CNN Portugal, em resposta à acusação de Paulo Rangel de uma aliança entre PS e Chega; paráfrase da Rádio Observador.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2220/",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há registo público das conversas entre grupos parlamentares. O líder parlamentar do PSD, Hugo Soares, afirmou o contrário, dizendo que um deputado do Chega reconheceu em plenário ter discutido uma proposta com o PS, mas essa intervenção não foi localizada no Diário da Assembleia da República durante a recolha.",
+      "evidencias": [
+        {
+          "titulo": "00h. IVA Zero. Hugo Soares diz que PS e Chega conversaram",
+          "entidade": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2489/",
+          "data": "2026-12-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "A audição de hoje deixou a nu a incompetência deste Governo Regional e da Visit Azores.",
+      "literal": true,
+      "autor": "José Paulo Sousa",
+      "cargo": "Deputado do Chega na Assembleia Legislativa dos Açores",
+      "data": "2026-12-02",
+      "contexto": "Nota de imprensa do Chega/Açores depois da audição da Ryanair no parlamento açoriano.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093636/chegaacores-quer-esclarecimentos-apos-acusacoes-particularmente-graves-da-ryanair",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Este orçamento não é bom e é uma traição à Madeira.",
+      "literal": true,
+      "autor": "Hugo Nunes",
+      "cargo": "Líder parlamentar do Chega na Assembleia Legislativa da Madeira",
+      "data": "2026-12-02",
+      "contexto": "Plenário do parlamento madeirense, em resposta ao PSD/Madeira sobre o Orçamento do Estado para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093273/psdmadeira-considera-oe2027-como-o-melhor-na-ultima-decada",
+        "data_publicacao": "2026-12-02"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "CNN Portugal",
+      "Observador",
+      "Notícias ao Minuto",
+      "RTP",
+      "ECO",
+      "Eurostat"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados de anos anteriores; a recolha fez-se a partir dos feeds RSS de Observador, Notícias ao Minuto, CNN Portugal, Correio da Manhã, RTP, ECO, DN e Público.",
+      "Público recusa leitura automática (403): os artigos 'PS quer ver lista de bens que ministro usou para calcular em 200 milhões o impacto do IVA zero' e 'Chega indica Cristina Rodrigues para relatora' foram vistos só pelo título no feed; Expresso e JN com feeds vazios; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido; suerf.org, su.se e bportugal.pt inacessíveis a partir deste ambiente.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; as citações tiradas delas são marcadas como paráfrase (literal: false).",
+      "As entrevistas televisivas (CNN Portugal, RTP Notícias, Now) não foram vistas em vídeo; usaram-se os resumos e transcrições escritos.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado.",
+      "A recolha terminou por volta das 07:30 de 3 de dezembro; o debate de urgência pedido pelo Chega sobre o Orçamento, marcado para 3 de dezembro, fica para o relatório seguinte.",
+      "chega.pt e parlamento.pt não consultados; a intervenção em plenário referida por Hugo Soares não foi localizada."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 6
+    }
+  }
+}
