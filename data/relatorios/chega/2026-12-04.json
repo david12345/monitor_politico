@@ -1,0 +1,460 @@
+{
+  "partido": "chega",
+  "data": "2026-12-04",
+  "gerado_em": "2026-12-04T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-03",
+    "ate": "2026-12-04"
+  },
+  "resumo": "O Chega abriu no Parlamento o debate de urgência que pediu sobre a recusa do Governo em aplicar o IVA zero no cabaz alimentar e o aumento permanente das pensões aprovados no Orçamento para 2027: André Ventura chamou à recusa uma \"traição ao país\", o Governo manteve que as normas são \"recomendações políticas\" e PSD, CDS e IL acusaram o Chega de se aliar ao PS. Das seis afirmações factuais verificadas, duas são verdadeiras, duas maioritariamente verdadeiras, uma enganadora (o aumento do cabaz de Natal) e uma não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Debate de urgência pedido pelo Chega sobre a recusa do Governo em aplicar o IVA zero e o aumento das pensões",
+      "resumo": "A 3 de dezembro, a Assembleia da República realizou o debate de urgência requerido pelo Chega sobre a decisão do Governo de não aplicar duas normas aprovadas pela oposição no Orçamento do Estado para 2027: o IVA zero num cabaz de alimentos (com a lista remetida para o Governo e associado ao fim de benefícios fiscais para rendas até 2.300 euros) e a conversão de bónus aos pensionistas em aumento permanente. André Ventura abriu e encerrou o debate, acusando o primeiro-ministro de não cumprir a lei; o ministro dos Assuntos Parlamentares, Carlos Abreu Amorim, respondeu que as normas são recomendações políticas segundo a jurisprudência do Tribunal Constitucional. O PS disse que não vai entrar num \"campeonato de listas\" e, segundo o Correio da Manhã, não vai viabilizar os projetos de Chega, BE e JPP que definem a lista de alimentos.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Chega diz que rejeitar IVA Zero é \"traição\", PS recusa \"campeonato\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094082/oe2027-chega-defende-que-rejeitar-iva-zero-e-traicao-ao-pais-ps-recusa-campeonato-de-listas",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Ventura diz que recusa do IVA Zero é uma \"traição ao país\". Governo insiste que lei fundamental está do seu lado",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Impasse no IVA Zero sem fim à vista",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/impasse-no-iva-zero-sem-fim-a-vista",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura e Hugo Soares trocam acusações no debate; PSD fala em \"namoro\" entre PS e Chega",
+      "resumo": "No mesmo debate, o líder parlamentar do PSD, Hugo Soares, acusou André Ventura de \"aldrabar os portugueses\" e de ter votado a favor da \"trapalhada estúpida do PS\", e descreveu a relação entre PS e Chega como um \"namoro\" escondido, citando uma canção de Rubel. Ventura respondeu que o PSD apoiou o IVA zero do Governo socialista em 2023 e disse a Hugo Soares que \"desapareça e esconda-se\"; Hugo Soares contrapôs que, nessa altura, a inflação era muito mais alta do que hoje. O presidente da Assembleia, José Pedro Aguiar-Branco, pediu calma às bancadas.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Hugo Soares aponta namoro PS/Chega; Ventura diz que PSD apoiou IVA zero",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094098/oe2027-hugo-soares-aponta-namoro-escondido-pschega-ventura-diz-que-psd-apoiou-iva-zero",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "AO MINUTO: \"Pôr Xanax no cabaz?\" Debate crispado (mas... sem soluções)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "CDS e IL acusam o Chega de ser \"muleta do socialismo\" e de uma \"coligação\" com o PS; Ventura responde",
+      "resumo": "O líder parlamentar do CDS, Paulo Núncio, comparou o Chega com o Vox espanhol e disse que o Chega aprovou 110 medidas do PS no Orçamento, chamando-lhe \"muleta do socialismo\"; a presidente da IL, Mariana Leitão, acusou Chega e PS de uma \"coligação\" para aprovar uma norma que liga o IVA zero ao fim de benefícios fiscais nas rendas. Ventura respondeu que o Chega \"nunca será muleta de ninguém\" nem \"andarilho do PSD\", lembrou que o CDS defendeu o IVA zero quando estava na oposição e que a IL votou a favor do IVA zero em 2023.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "AO MINUTO: \"Pôr Xanax no cabaz?\" Debate crispado (mas... sem soluções)",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Ventura diz que recusa do IVA Zero é uma \"traição ao país\". Governo insiste que lei fundamental está do seu lado",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ministro dos Assuntos Parlamentares acusa Chega e PS de formarem um \"bloco\" que aprovou 133 alterações ao Orçamento",
+      "resumo": "No encerramento do debate, Carlos Abreu Amorim disse que PS e Chega aprovaram, contra PSD e CDS, 133 alterações ao Orçamento na especialidade, que o Chega votou a favor de 110 propostas do PS e o PS de 32 propostas do Chega, e acusou os dois partidos de tentarem \"parlamentarizar\" competências do Governo. Afirmou que o Governo executará o Orçamento lendo essas normas como recomendações políticas. Ventura respondeu que o debate não era sobre competências mas sobre a \"insensibilidade brutal do Governo\".",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"À Assembleia cabe legislar e fiscalizar; ao Governo cabe governar\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094118/oe2027-governo-acusa-chega-e-ps-de-pretenderem-parlamentarizar-competencias-do-executivo",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Ventura diz que recusa do IVA Zero é uma \"traição ao país\". Governo insiste que lei fundamental está do seu lado",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Deputado Luís Paulo Fernandes acusa o Governo de \"má-fé e má vontade\" na Antena 1",
+      "resumo": "No programa Entre Políticos da Antena 1, a 3 de dezembro, o deputado do Chega Luís Paulo Fernandes disse que o debate de urgência foi convocado para responsabilizar o primeiro-ministro e justificou o projeto de lei do Chega com a lista de alimentos por o Governo alegar que a norma do PS não tinha lista. Criticou também o PS por \"propostas armadilhadas\", ao fazer depender o IVA zero do fim dos benefícios fiscais para rendas moderadas.",
+      "data": "2026-12-03",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Entre Políticos. Governo está a agir com má-fé e má vontade, defendem Chega e PS",
+          "meio": "RTP (Antena 1)",
+          "url": "https://www.rtp.pt/noticias/politica/entre-politicos-governo-esta-a-agir-com-ma-fe-e-ma-vontade-defendem-chega-e-ps_a1783120",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Vereador do Chega em Odemira entrega cartas a Seguro e pede audiência sobre imigração",
+      "resumo": "Na visita do Presidente da República a uma escola de São Teotónio (Odemira), a 3 de dezembro, no âmbito da Presidência Aberta, o vereador do Chega Manuel Matias entregou a António José Seguro duas cartas e um pedido para ser recebido em Belém para apresentar as preocupações do partido sobre imigração. Seguro disse que as iria ler e respondeu que saía \"feliz\" com a integração de várias nacionalidades que viu na escola.",
+      "data": "2026-12-03",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Seguro puxa imigração e saúde numa Presidência sobre tudo",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/do-ex-camarada-matias-as-criticas-ao-lado-da-ministra-seguro-puxa-imigracao-e-saude-numa-presidencia-sobre-tudo/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Chega viabiliza nova audição da ministra da Saúde na comissão de inquérito ao INEM",
+      "resumo": "Segundo a Rádio Observador, o requerimento do PS para voltar a ouvir a ministra da Saúde, Ana Paula Martins, na comissão parlamentar de inquérito ao INEM foi aprovado com os votos do Chega e da IL e o voto contra do PSD. A ministra já tinha sido ouvida em abril.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "As notícias das 6h",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2572/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "[O cabaz de Natal] teve o aumento maior da nossa história, superior a 30 por cento",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Intervenção de abertura do debate de urgência sobre o IVA zero, na Assembleia da República; citação reproduzida pela RTP.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "enganador",
+      "explicacao": "Segundo os dados da DECO PROteste divulgados a 3 de dezembro, o cabaz de Natal de 16 produtos atingiu o valor mais alto desde o início da série, em 2022 (60,22 euros), mas subiu 10,8% face a há um ano e 11% desde o início de 2026. As subidas acima de 30% referem-se a produtos isolados, como o bacalhau graúdo (+34% num ano), ou ao acumulado desde janeiro de 2022 (+58%); a série só começa em 2022, pelo que não permite falar no maior aumento \"da nossa história\". O Público classificou a mesma frase como meia-verdade (artigo só visto pelo título).",
+      "evidencias": [
+        {
+          "titulo": "Cabaz alimentar desce 2,56 euros mas cabaz de Natal aumenta",
+          "entidade": "Observador (Lusa), com dados da DECO PROteste",
+          "url": "https://observador.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/",
+          "data": "2026-12-03",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Vai ser o Natal mais caro de sempre. Só o bacalhau aumentou 34%",
+          "entidade": "CNN Portugal, com dados da DECO PROteste",
+          "url": "https://cnnportugal.iol.pt/geral/20261203/vai-ser-o-natal-mais-caro-de-sempre-so-o-bacalhau-aumentou-34/20261203/6b1138cc0cf22114c9129c48",
+          "data": "2026-12-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Num país onde quase 400 mil pessoas precisam de ajuda alimentar para viver",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Intervenção de abertura do debate de urgência, a justificar o IVA zero nos alimentos.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A Federação Portuguesa de Bancos Alimentares indicou, depois da campanha de 28 e 29 de novembro, que os alimentos recolhidos chegarão a cerca de 345 mil pessoas com carências alimentares comprovadas, através de 2.400 instituições; antes, falava em mais de 300 mil. A ordem de grandeza está certa, mas o número citado por Ventura fica acima do dos Bancos Alimentares; existem outros programas de apoio alimentar, mas não foi encontrado um total nacional consolidado que confirme os quase 400 mil.",
+      "evidencias": [
+        {
+          "titulo": "Doadas mais de duas mil toneladas de alimentos ao Banco Alimentar em dois dias",
+          "entidade": "Observador (Lusa), citando a Federação Portuguesa de Bancos Alimentares",
+          "url": "https://observador.pt/2026/11/30/doadas-mais-de-duas-mil-toneladas-de-alimentos-ao-banco-alimentar-em-dois-dias/",
+          "data": "2026-11-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Seguro apoia campanha do Banco Alimentar com visita surpresa a Lisboa: 40 mil voluntários mobilizados este fim de semana",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/seguro-apoia-campanha-do-banco-alimentar-com-visita-surpresa-a-lisboa-40-mil-voluntarios-mobilizados-este-fim-de-semana/",
+          "data": "2026-11-27",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O PSD viabilizou o IVA zero no cabaz alimentar proposto pelo Governo do PS em 2023.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Resposta a Hugo Soares no debate de urgência; paráfrase da RTP (\"lembra que o PSD também viabilizou a proposta do IVA zero do PS em 2023\") e do Notícias ao Minuto (\"o PSD apoiou o IVA zero\").",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Na votação final global de 6 de abril de 2023, a proposta do Governo do PS que criou o IVA zero foi aprovada com os votos a favor do PS, Chega e IL e a abstenção do PSD, PCP, BE, PAN e Livre; o PSD não votou contra e teve aprovada uma proposta sua de alteração. A abstenção não equivale a voto favorável e, com a maioria absoluta do PS, não era decisiva; ainda assim, Hugo Soares reconheceu no debate que o PSD defendeu o IVA zero nessa altura, com inflação mais alta.",
+      "evidencias": [
+        {
+          "titulo": "IVA Zero avança no parlamento, PCP viu alterações rejeitadas",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/iva-zero-avanca-no-parlamento-pcp-viu-alteracoes-rejeitadas_a1477957",
+          "data": "2023-04-06",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Parlamento aprova IVA zero, mas preços ainda vão subir",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/dinheiro/parlamento-aprova-iva-zero-mas-precos-ainda-vao-subir-16135804.html",
+          "data": "2023-04-07",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "A IL votou a favor do IVA zero do PS em 2023.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Resposta a Mariana Leitão (IL) no debate de urgência; paráfrase da RTP.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "verdadeiro",
+      "explicacao": "Na votação final global de 6 de abril de 2023, o texto que criou o IVA zero num cabaz de bens alimentares essenciais foi aprovado com os votos a favor do PS, Chega e Iniciativa Liberal, e a abstenção das restantes bancadas. A medida vigorou de 18 de abril até ao final de 2023.",
+      "evidencias": [
+        {
+          "titulo": "IVA Zero avança no parlamento, PCP viu alterações rejeitadas",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/iva-zero-avanca-no-parlamento-pcp-viu-alteracoes-rejeitadas_a1477957",
+          "data": "2023-04-06",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Parlamento aprova IVA zero, mas preços ainda vão subir",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/dinheiro/parlamento-aprova-iva-zero-mas-precos-ainda-vao-subir-16135804.html",
+          "data": "2023-04-07",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O PSD votou ao lado do Chega em 1% das propostas do Chega e ao lado do PS em 6% das propostas do Orçamento.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Resposta a Paulo Núncio (CDS) no debate de urgência; paráfrase do Notícias ao Minuto.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma contagem pública das votações das propostas de alteração ao Orçamento para 2027 por partido proponente e sentido de voto do PSD. Os números apresentados no mesmo debate pelo Governo (o Chega votou a favor de 110 propostas do PS e o PS de 32 do Chega) medem outra coisa e não permitem confirmar as percentagens.",
+      "evidencias": [
+        {
+          "titulo": "\"À Assembleia cabe legislar e fiscalizar; ao Governo cabe governar\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094118/oe2027-governo-acusa-chega-e-ps-de-pretenderem-parlamentarizar-competencias-do-executivo",
+          "data": "2026-12-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Não é uma escolha política - é uma traição ao nosso país, é uma traição ao nosso povo",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Intervenção de abertura do debate de urgência, sobre a recusa do Governo em baixar o IVA dos alimentos.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Isto não é sobre direito constitucional nem sobre competências, é sobre insensibilidade brutal do Governo",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Intervenção de encerramento do debate de urgência, em resposta ao ministro dos Assuntos Parlamentares.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Chega nunca será muleta de ninguém, mas certamente nunca será andarilho do PSD",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-03",
+      "contexto": "Resposta a Paulo Núncio (CDS), que chamou ao Chega \"muleta do socialismo\".",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Ainda hoje temos notícias que em Odemira mais de 50% da população é estrangeira",
+      "literal": true,
+      "autor": "Manuel Matias",
+      "cargo": "Vereador do Chega na Câmara Municipal de Odemira",
+      "data": "2026-12-03",
+      "contexto": "Conversa com o Presidente da República durante a Presidência Aberta, em São Teotónio, ao entregar cartas sobre imigração.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/especiais/do-ex-camarada-matias-as-criticas-ao-lado-da-ministra-seguro-puxa-imigracao-e-saude-numa-presidencia-sobre-tudo/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "imigracao",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o Relatório de Migrações e Asilo 2025 da AIMA, com dados de 31 de dezembro de 2025, Odemira tinha 22.038 estrangeiros em 44.043 residentes, ou seja, 50,04% da população, o valor mais alto do país. A margem acima dos 50% é mínima e a contagem da AIMA inclui pessoas com processos de regularização em curso.",
+      "evidencias": [
+        {
+          "titulo": "Metade dos residentes de Odemira são estrangeiros, em Lisboa são 30% diz relatório",
+          "entidade": "RTP (Lusa), citando a AIMA",
+          "url": "https://www.rtp.pt/noticias/pais/metade-dos-residentes-de-odemira-sao-estrangeiros-em-lisboa-sao-30-diz-relatorio_n1767045",
+          "data": "2026-09-22",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "13,9% dos residentes em Portugal são estrangeiros. Número sobe para 30% em Lisboa e 50% em Odemira",
+          "entidade": "CNN Portugal, citando a AIMA",
+          "url": "https://cnnportugal.iol.pt/estrangeiros-em-portugal/estrangeiros/13-9-dos-residentes-em-portugal-sao-estrangeiros-numero-sobe-para-30-em-lisboa-e-50-em-odemira/20260922/6ab2a897d34e53c759c733e7",
+          "data": "2026-09-22",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "Diário de Notícias"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS de Observador (incluindo os noticiários da Rádio Observador), Notícias ao Minuto, RTP, ECO, CNN Portugal, Correio da Manhã e dos títulos do Público; o WebSearch devolveu poucos resultados da janela.",
+      "Público recusa leitura automática (403): o fact-check \"'Cabaz de Natal teve o maior aumento, superior a 30%', como diz Ventura? É meia-verdade\" foi visto só pelo título; poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido.",
+      "O artigo do ECO sobre o debate não teve texto extraível; os sítios da DECO PROteste, da AIMA, do Diário de Coimbra, da Rádio Comercial e do Alto Minho TV não foram acessíveis a partir deste ambiente, pelo que os dados da DECO, da AIMA e dos Bancos Alimentares foram lidos através da imprensa que os cita.",
+      "A votação de 2023 sobre o IVA zero foi confirmada pela RTP e pelo DN; o registo de votações em parlamento.pt não foi consultado. chega.pt não consultado.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; o debate parlamentar e o programa Entre Políticos não foram vistos em vídeo ou ouvidos, usaram-se os relatos escritos.",
+      "A recolha terminou por volta das 07:00 de 4 de dezembro (hora de Lisboa)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

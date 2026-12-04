@@ -1,0 +1,497 @@
+{
+  "partido": "ps",
+  "data": "2026-12-04",
+  "gerado_em": "2026-12-04T06:56:00+00:00",
+  "janela": {
+    "de": "2026-12-03",
+    "ate": "2026-12-04"
+  },
+  "resumo": "No debate de urgência sobre a recusa do Governo em aplicar o IVA zero, o PS recusou entrar num \"campeonato de listas\" de alimentos e disse-se disponível para conversar sobre medidas contra o custo de vida; António Mendonça Mendes admitiu que o IVA zero seja substituído por outra medida. Pedro Nuno Santos criticou na CNN o \"centrismo\" de José Luís Carneiro. Das seis afirmações factuais, três são verdadeiras, duas maioritariamente verdadeiras e uma não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No debate de urgência sobre o IVA zero, PS recusa \"campeonato de listas\" e diz-se disponível para conversar com o Governo",
+      "resumo": "No debate de urgência pedido pelo Chega a 3 de dezembro sobre a recusa do Governo em aplicar o IVA zero e o aumento permanente das pensões aprovados no Orçamento para 2027, o líder parlamentar do PS, Eurico Brilhante Dias, disse que o PS não vai \"entrar num campeonato de listas\" de alimentos, ao contrário de Chega, BE e JPP, que entregaram projetos com listas; segundo o Correio da Manhã, o PS não viabilizará nenhuma dessas iniciativas. Brilhante Dias repetiu que, se discorda, o Governo deve recorrer ao Tribunal Constitucional e disse que o PS está \"disponível para conversar\" sobre medidas contra o custo de vida. O ministro dos Assuntos Parlamentares, Carlos Abreu Amorim, respondeu que as normas são \"recomendações políticas\" e que o Chega votou 110 propostas do PS e o PS 32 do Chega; Hugo Soares (PSD) falou num \"namoro\" escondido entre PS e Chega.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Chega diz que rejeitar IVA Zero é \"traição\", PS recusa \"campeonato\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094082/oe2027-chega-defende-que-rejeitar-iva-zero-e-traicao-ao-pais-ps-recusa-campeonato-de-listas",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Ventura diz que recusa do IVA Zero é uma \"traição ao país\". Governo insiste que lei fundamental está do seu lado",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Impasse no IVA Zero sem fim à vista",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/impasse-no-iva-zero-sem-fim-a-vista",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Mendonça Mendes admite que o Governo substitua o IVA zero por outra medida de apoio às famílias",
+      "resumo": "Em entrevista ao programa Vichyssoise, da Rádio Observador, publicada a 3 de dezembro, o vice-presidente da bancada do PS António Mendonça Mendes disse que o PS está disponível para aprovar outras medidas do Governo contra o aumento do custo de vida, mesmo que não seja o IVA zero, e que o PS faria a norma \"exatamente\" como a fez, deixando a lista ao Governo. Defendeu também que os socialistas devem deixar \"a direita governar\" e que é tempo de \"desdramatizar\" a decisão do Presidente da República sobre o Orçamento.",
+      "data": "2026-12-03",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "\"Devemos ter a capacidade de deixar a direita governar\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/devemos-ter-a-capacidade-de-deixar-a-direita-governar/",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "4h. PM avisou Seguro sobre recusa de aplicação do IVA zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/4h-pm-avisou-seguro-sobre-recusa-de-aplicacao-do-iva-zero/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Pedro Nuno Santos critica o \"centrismo\" de Carneiro e diz que não quer voltar à liderança do PS",
+      "resumo": "Em entrevista à CNN Portugal a 3 de dezembro, o antigo secretário-geral do PS Pedro Nuno Santos, que o Observador descreve como deputado, disse que não quer voltar à liderança do partido, declarou-se \"adversário\" do centrismo e afirmou que José Luís Carneiro \"não se importa de ter esse adjetivo\". Criticou a abstenção do PS no Orçamento, mas ficou do lado de Carneiro no IVA zero; elogiou a entrada do Estado no capital da REN, criticando a falta de explicações do Governo, e falou de habitação e imigração.",
+      "data": "2026-12-03",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Pedro Nuno na televisão, mas só para \"influenciar\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/03/carneiro-nao-se-importa-de-ser-centrista-e-o-centrismo-e-parte-do-problema-pedro-nuno-na-tv-mas-so-para-influenciar/",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Pedro Nuno Santos elogia decisão do Governo de entrar na REN. \"Acho mal é que não consiga explicar porque é que entrou\"",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/videos/pedro-nuno-santos-elogia-decisao-do-governo-de-entrar-na-ren-acho-mal-e-que-nao-consiga-explicar-porque-e-que-entrou/6b11bdc60cf22114c9129e2a",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Socialistas comentam ao Observador a derrota do PSOE e o risco de um cenário semelhante em Portugal",
+      "resumo": "Segundo o noticiário das 23h da Rádio Observador de 3 de dezembro, vários socialistas (Duarte Cordeiro, Filipe Santos Costa, Alexandra Leitão e Miguel Costa Matos) apontaram ao Observador o desgaste do poder e a dispersão da esquerda como causas da derrota do PSOE nas eleições espanholas. Alexandra Leitão admitiu que um futuro líder do PSD possa encarar uma aliança com o Chega com normalidade, e Miguel Costa Matos disse que o PS deve responder aos problemas das pessoas em vez de fazer campanha contra o medo da extrema-direita.",
+      "data": "2026-12-03",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "23h. PS quer evitar cenário de Espanha em Portugal",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2221/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PS pede apreciação parlamentar do decreto-lei do Sistema Nacional de Ciência, Tecnologia e Inovação",
+      "resumo": "O grupo parlamentar do PS pediu a 3 de dezembro a apreciação parlamentar do decreto-lei que aprova o regime jurídico do Sistema Nacional de Ciência, Tecnologia e Inovação, alegando que o diploma retira estabilidade ao financiamento das instituições de investigação. A apreciação permite ao Parlamento alterar o decreto-lei ou fazer cessar a sua vigência.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS pede apreciação do decreto-lei do Sistema Nacional de Ciência",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3093887/ps-pede-apreciacao-do-decreto-lei-do-sistema-nacional-de-ciencia",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "PS pede apreciação de decreto-lei sobre Sistema de Ciência",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/03/ps-pede-apreciacao-parlamentar-de-decreto-lei-sobre-sistema-nacional-de-ciencia/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Deputado do PS questiona o Governo sobre a transferência da cerimónia da GNR de Portalegre para Santarém",
+      "resumo": "O deputado Luís Moreira Testa entregou a 3 de dezembro uma pergunta ao ministro da Administração Interna sobre os fundamentos da transferência, pela primeira vez, da cerimónia de Compromisso de Honra do 58.º Curso de Formação de Guardas da GNR de Portalegre para Santarém, e sobre o impacto económico em Portalegre.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Deputado do PS questiona Governo sobre cerimónia da GNR em Santarém",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093938/deputado-do-ps-questiona-governo-sobre-cerimonia-da-gnr-em-santarem",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "PS/Açores diz que o Festival Internacional de Folclore dos Açores está em risco por falta de apoio regional",
+      "resumo": "Depois de uma reunião em Angra do Heroísmo com a organização, a 3 de dezembro, o deputado regional do PS/Açores José Miguel Toste afirmou que a 41.ª edição do Folk Azores, em 2027, corre o risco de não se realizar por falta de apoio do Governo Regional e pelo aumento das tarifas da SATA.",
+      "data": "2026-12-03",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS/Açores diz que \"falta de apoio\" põe em causa festival de folclore",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3094145/psacores-diz-que-falta-de-apoio-do-governo-regional-poe-em-causa-festival-de-folclore",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Governo disse que a medida custava 200 milhões. A pergunta que é preciso responder é quanto é que custava a estimativa do Governo para a lista que definiu.",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-03",
+      "contexto": "Intervenção no debate de urgência sobre a recusa do Governo em aplicar o IVA zero, citada pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094082/oe2027-chega-defende-que-rejeitar-iva-zero-e-traicao-ao-pais-ps-recusa-campeonato-de-listas",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "A 21 de novembro, o ministro das Finanças, Joaquim Miranda Sarmento, disse à SIC Notícias que o IVA zero custa 200 milhões de euros num trimestre, e a norma aprovada aplica-o nos primeiros três meses de 2027, renováveis. O valor é coerente com a estimativa anual de cerca de 800 milhões que o ministro tinha dado antes. Não foi encontrada publicação da lista de bens que o Governo usou para o cálculo, que é a pergunta do deputado.",
+      "evidencias": [
+        {
+          "titulo": "\"Cenário mais provável é que o Governo, com muito esforço, consiga manter o equilíbrio das contas públicas\" em 2027, diz Miranda Sarmento",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/21/cenario-mais-provavel-e-que-o-governo-com-muito-esforco-consiga-manter-o-equilibrio-das-contas-publicas-em-2027-diz-miranda-sarmento/",
+          "data": "2026-11-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "IVA zero dos bens alimentares avança em 2027 (aprovado por três meses, renováveis)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/20/iva-zero-dos-bens-alimentares-avanca-em-2027-mas-imposto-sobre-as-rendas-volta-a-subir/",
+          "data": "2026-11-20",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Miranda Sarmento: baixar IVA em combustíveis e cabaz implica que \"haja défice\" (800 milhões anuais para o cabaz)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/miranda-sarmento-ecoa-aviso-baixar-iva-em-combustiveis-e-cabaz-implica-que-haja-defice_n1766586",
+          "data": null,
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Esta Assembleia já parou para pensar em quem vive com 1000 euros e com o salário mínimo? (…) Este é o Governo mais insensível que eu conheci neste Parlamento.",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-03",
+      "contexto": "Intervenção no debate de urgência sobre o IVA zero e as pensões.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "veredicto": null,
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Se quiser aliviar o custo de vida, tem aqui a proposta do PS: estamos disponíveis para conversar.",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-03",
+      "contexto": "Final da intervenção no debate de urgência, dirigida ao Governo.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094082/oe2027-chega-defende-que-rejeitar-iva-zero-e-traicao-ao-pais-ps-recusa-campeonato-de-listas",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "veredicto": null,
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "E essa maioria absoluta levou uma lista ao Parlamento, se não me engano, com 43 alimentos e saiu com uma lista de 46.",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-03",
+      "contexto": "Entrevista ao programa Vichyssoise, da Rádio Observador, sobre o IVA zero de 2023, que diz ter liderado como secretário de Estado adjunto do primeiro-ministro.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/especiais/devemos-ter-a-capacidade-de-deixar-a-direita-governar/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A proposta de lei aprovada em Conselho de Ministros em março de 2023 tinha 44 alimentos, e não 43, e a lei que entrou em vigor a 18 de abril de 2023 abrangia 46, depois de o Parlamento ter acrescentado, entre outros, bebidas e iogurtes de base vegetal. O essencial (a lista do Governo foi alargada no Parlamento até 46 bens) está certo; o número de partida tem um erro menor, que o próprio ressalvou com \"se não me engano\".",
+      "evidencias": [
+        {
+          "titulo": "IVA zero para 44 alimentos. Proposta de lei aprovada em Conselho de Ministros",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/iva-zero-para-44-alimentos-proposta-de-lei-aprovada-em-conselho-de-ministros_n1476063",
+          "data": null,
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "IVA zero no cabaz de alimentos entra em vigor (46 alimentos)",
+          "entidade": "XXIII Governo Constitucional",
+          "url": "https://portugal.gov.pt/pt/gc23/comunicacao/noticias/iva-zero-no-cabaz-de-alimentos-entra-em-vigor",
+          "data": "2023-04-18",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "IVA Zero no cabaz de alimentos vai continuar até final do ano (mantêm-se os 46 produtos)",
+          "entidade": "XXIII Governo Constitucional",
+          "url": "https://portugal.gov.pt/pt/gc23/comunicacao/noticias/iva-zero-no-cabaz-de-alimentos-vai-continuar-ate-final-do-ano",
+          "data": "2023-09-07",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O PS não é um partido que contribuirá para crises. Agora, não sabemos o que é que se vai passar nos próximos anos.",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-03",
+      "contexto": "Entrevista ao programa Vichyssoise, da Rádio Observador, sobre a estabilidade política depois do Orçamento para 2027.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/especiais/devemos-ter-a-capacidade-de-deixar-a-direita-governar/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "veredicto": null,
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Orçamento saiu da Assembleia da República com 99% do que tinha entrado sob proposta do Governo.",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-03",
+      "contexto": "Entrevista ao programa Vichyssoise, da Rádio Observador, a propósito da decisão do Presidente da República sobre o Orçamento.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/especiais/devemos-ter-a-capacidade-de-deixar-a-direita-governar/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há uma medida pública que diga que percentagem da proposta do Governo se manteve no texto final, e o resultado depende de se contar artigos, montantes ou impacto orçamental. Do lado do Governo, o ministro dos Assuntos Parlamentares disse no mesmo dia que PS e Chega aprovaram 133 alterações contra a AD, número que também não foi confirmado em fonte primária.",
+      "evidencias": [
+        {
+          "titulo": "Governo acusa Chega e PS de pretenderem parlamentarizar competências do Executivo (133 alterações aprovadas contra a AD, segundo o ministro)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094118/oe2027-governo-acusa-chega-e-ps-de-pretenderem-parlamentarizar-competencias-do-executivo",
+          "data": "2026-12-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Pela primeira vez na história, temos um Governo que acha que pode governar sem dar cavaco à Assembleia da República, sem dar cavaco ao povo português.",
+      "literal": true,
+      "autor": "Miguel Costa Matos",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-03",
+      "contexto": "Programa Entre Políticos, da Antena 1, sobre a recusa do Governo em aplicar normas do Orçamento para 2027.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/entre-politicos-governo-esta-a-agir-com-ma-fe-e-ma-vontade-defendem-chega-e-ps_a1783120",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Afirmação equivalente à verificada a 30 de novembro e a 3 de dezembro. Constitucionalistas como Vital Moreira consideram sem precedente a recusa de um Governo em executar normas acabadas de votar, mas já houve divergências entre Governo e Parlamento sobre normas orçamentais (acórdão 461/87 do Tribunal Constitucional; apoios sociais de 2021 enviados para o Tribunal pelo Governo de António Costa), resolvidas pela via do Tribunal.",
+      "evidencias": [
+        {
+          "titulo": "OE2027. Constitucionalistas divergem sobre legitimidade do Governo para não executar medidas (Lusa; posição de Vital Moreira)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/27/oe2027-constitucionalistas-divergem-sobre-legitimidade-do-governo-para-nao-executar-medidas/",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "\"Lei é lei\". Costa contraria Marcelo e envia apoios sociais para o Tribunal Constitucional",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2021/03/31/lei-e-lei-costa-contraria-marcelo-e-envia-apoios-sociais-para-o-tribunal-constitucional/",
+          "data": "2021-03-31",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-03#f1"
+    },
+    {
+      "id": "f8",
+      "texto": "Cerca de um milhão de imigrantes em seis anos tem um impacto brutal que não pode ser ignorado. Não dá para assobiar para o lado.",
+      "literal": true,
+      "autor": "Pedro Nuno Santos",
+      "cargo": "Antigo secretário-geral do PS",
+      "data": "2026-12-03",
+      "contexto": "Entrevista no programa Redação em Direto, da CNN Portugal, a propósito das políticas migratórias da Dinamarca; citação tirada do título do vídeo.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/videos/pedro-nuno-santos-cerca-de-um-milhao-de-imigrantes-em-seis-anos-tem-um-impacto-brutal-que-nao-pode-ser-ignorado-nao-da-para-assobiar-para-o-lado/6b11c37e0cf294b9345ecb1c",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "imigracao",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o SEF, havia 590.348 estrangeiros residentes no fim de 2019 (mais 22,9% do que em 2018, o que dá cerca de 480 mil em 2018); segundo o Relatório de Migrações e Asilo 2024 da AIMA, eram 1.543.697 no fim de 2024. É um aumento de cerca de 1,06 milhões entre 2018 e 2024 (seis anos) e de cerca de 950 mil entre 2019 e 2024. Os números medem a população estrangeira residente (saldo), e parte da subida de 2024 reflete a regularização de processos pendentes de pessoas que já estavam no país.",
+      "evidencias": [
+        {
+          "titulo": "População estrangeira residente em Portugal aumenta pelo quarto ano consecutivo (RIFA 2019: 590.348)",
+          "entidade": "XXII Governo Constitucional",
+          "url": "https://portugal.gov.pt/gc22/comunicacao/noticias/populacao-estrangeira-residente-em-portugal-aumenta-pelo-quarto-ano-consecutivo",
+          "data": "2020-06-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Estrangeiros a residir em Portugal quadruplicaram em sete anos, com 1,5 milhões em 2024 (Relatório de Migrações e Asilo 2024 da AIMA)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/estrangeiros-a-residir-em-portugal-quadruplicaram-em-sete-anos-com-15-milhoes-em-2024_n1691625",
+          "data": null,
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "José Luís Carneiro não se importa de ter esse adjetivo. O centrismo é parte do problema e não da solução.",
+      "literal": false,
+      "autor": "Pedro Nuno Santos",
+      "cargo": "Antigo secretário-geral do PS",
+      "data": "2026-12-03",
+      "contexto": "Entrevista à CNN Portugal; as duas frases aparecem citadas separadamente no Observador e são aqui juntas, por isso se marcam como paráfrase.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/03/carneiro-nao-se-importa-de-ser-centrista-e-o-centrismo-e-parte-do-problema-pedro-nuno-na-tv-mas-so-para-influenciar/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "veredicto": null,
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "A dotação no Orçamento do Estado de 2027 da Fundação para a Ciência e a Tecnologia que transita para a AI2 desce 23,3%, para 547,7 milhões de euros, e a parte financiada por receitas de impostos perde 20,4 milhões de euros.",
+      "literal": false,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": "Deputados do PS (pedido de apreciação parlamentar)",
+      "data": "2026-12-03",
+      "contexto": "Pedido de apreciação parlamentar do decreto-lei do Sistema Nacional de Ciência, Tecnologia e Inovação, citado pela Lusa; ligeiramente abreviado.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3093887/ps-pede-apreciacao-do-decreto-lei-do-sistema-nacional-de-ciencia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "A apresentação do Ministério da Educação, Ciência e Inovação ao Parlamento sobre a proposta de Orçamento para 2027 mostra a dotação da FCT a passar de 714,2 para 547,7 milhões de euros (menos 23,3%) e as receitas de impostos de 523,8 para 503,4 milhões (menos 20,4 milhões, cerca de 4%). O Governo atribui a maior parte da descida (122,8 milhões, segundo o ministério) ao fim dos fundos do PRR. Os números são os da proposta; não foi confirmado se as votações na especialidade os alteraram.",
+      "evidencias": [
+        {
+          "titulo": "Orçamento do Estado 2027 – Ministério da Educação, Ciência e Inovação (apresentação à Assembleia da República)",
+          "entidade": "Ministério da Educação, Ciência e Inovação",
+          "url": "https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/documentos/educacao-ciencia-e-inovacao/20261105-meci-apresentacao_AR_OE2027.pdf",
+          "data": "2026-11-05",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Dotações para ciência e tecnologia baixam 23,3% face a 2026 (nota explicativa do OE2027; fim do PRR)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3078502/oe2027-dotacoes-para-ciencia-e-tecnologia-baixam-23-3-para-547-7-milhoes-de-euros",
+          "data": "2026-11-04",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "Portal do Governo (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Observador (incl. noticiários da Rádio Observador), Notícias ao Minuto, RTP, ECO, CNN Portugal, Correio da Manhã e títulos do Público; o WebSearch devolve sobretudo resultados antigos e serviu só para verificar afirmações.",
+      "Público recusa leitura automática (403): 'Governo insiste que IVA zero é inconstitucional, PS aberto a negociar alternativas' e 'Com Governo e oposição em desacordo no OE, PS sinaliza disponibilidade para negociar' vistos só pelo título; os factos foram confirmados noutros meios.",
+      "O artigo do ECO sobre o debate não pôde ser extraído (página sem texto legível); TSF, JN, Diário de Aveiro, pressnet.pt e www2.gov.pt inacessíveis a partir deste ambiente; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "A entrevista de Pedro Nuno Santos à CNN Portugal não foi vista em vídeo: usaram-se os títulos e textos das páginas da CNN e o resumo escrito do Observador. A entrevista de António Mendonça Mendes foi lida na versão escrita do Observador.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; o acontecimento sobre as reações socialistas às eleições espanholas assenta só nessa transcrição (o artigo original do Observador não foi encontrado).",
+      "A afirmação de Mendonça Mendes de que \"dois milhões de pessoas\" ficam de fora por não terem rendimentos para pagar IRS não foi incluída por não ter sido possível confirmar o número nas estatísticas da AT dentro do tempo da recolha.",
+      "ps.pt e parlamento.pt não consultados; nenhum fact-check publicado na janela sobre o partido foi encontrado. A notícia sobre a vereadora do PS em Anadia ficou de fora pelo limite de acontecimentos.",
+      "A recolha terminou por volta das 06:56 (hora de Lisboa) de 4 de dezembro."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 3,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 4
+    }
+  }
+}

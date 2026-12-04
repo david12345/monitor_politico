@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-03T06:56:07+00:00",
+  "atualizado_em": "2026-12-04T06:56:17+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-04",
+        "ficheiro": "data/relatorios/chega/2026-12-04.json",
+        "resumo": "O Chega abriu no Parlamento o debate de urgência que pediu sobre a recusa do Governo em aplicar o IVA zero no cabaz alimentar e o aumento permanente das pensões aprovados no Orçamento para 2027: André Ventura chamou à recusa uma \"traição ao país\", o Governo manteve que as normas são \"recomendações políticas\" e PSD, CDS e IL acusaram o Chega de se aliar ao PS. Das seis afirmações factuais verificadas, duas são verdadeiras, duas maioritariamente verdadeiras, uma enganadora (o aumento do cabaz de Natal) e uma não verificável.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-03",
         "ficheiro": "data/relatorios/chega/2026-12-03.json",
@@ -197,6 +213,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-04",
+        "ficheiro": "data/relatorios/ps/2026-12-04.json",
+        "resumo": "No debate de urgência sobre a recusa do Governo em aplicar o IVA zero, o PS recusou entrar num \"campeonato de listas\" de alimentos e disse-se disponível para conversar sobre medidas contra o custo de vida; António Mendonça Mendes admitiu que o IVA zero seja substituído por outra medida. Pedro Nuno Santos criticou na CNN o \"centrismo\" de José Luís Carneiro. Das seis afirmações factuais, três são verdadeiras, duas maioritariamente verdadeiras e uma não verificável.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 3,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 4
+        }
+      },
+      {
         "data": "2026-12-03",
         "ficheiro": "data/relatorios/ps/2026-12-03.json",
         "resumo": "O PS prometeu não desistir do IVA zero, depois de o PSD adiar por uma semana os seus requerimentos na Comissão de Orçamento; Eurico Brilhante Dias disse que o Governo, se discorda da norma, deve recorrer ao Tribunal Constitucional. Isabel Moreira queixou-se de \"bullying organizado\" contra mulheres deputadas, e o PS questionou o Governo sobre o despedimento no Porto Canal. As duas afirmações factuais são maioritariamente verdadeiras.",
@@ -374,6 +406,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-04",
+        "ficheiro": "data/relatorios/psd/2026-12-04.json",
+        "resumo": "No debate de urgência sobre a recusa do Governo em aplicar o IVA zero e o aumento permanente das pensões, Hugo Soares e o ministro Abreu Amorim defenderam que as normas aprovadas por PS e Chega são \"recomendações políticas\" e acusaram os dois partidos de convergência; Leitão Amaro anunciou a proposta de novo Conceito Estratégico de Defesa Nacional e o Expresso noticiou que Montenegro avisou Seguro antes de anunciar a recusa. Das seis afirmações factuais, quatro são maioritariamente verdadeiras (inflação em 2023, lista do Chega, aumento de 150% da taxa de IRS sobre rendas moderadas e crescimento acima da UE) e duas não puderam ser verificadas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 4,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-03",
         "ficheiro": "data/relatorios/psd/2026-12-03.json",

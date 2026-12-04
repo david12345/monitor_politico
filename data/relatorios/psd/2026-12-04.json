@@ -1,0 +1,480 @@
+{
+  "partido": "psd",
+  "data": "2026-12-04",
+  "gerado_em": "2026-12-04T06:56:00+00:00",
+  "janela": {
+    "de": "2026-12-03",
+    "ate": "2026-12-04"
+  },
+  "resumo": "No debate de urgência sobre a recusa do Governo em aplicar o IVA zero e o aumento permanente das pensões, Hugo Soares e o ministro Abreu Amorim defenderam que as normas aprovadas por PS e Chega são \"recomendações políticas\" e acusaram os dois partidos de convergência; Leitão Amaro anunciou a proposta de novo Conceito Estratégico de Defesa Nacional e o Expresso noticiou que Montenegro avisou Seguro antes de anunciar a recusa. Das seis afirmações factuais, quatro são maioritariamente verdadeiras (inflação em 2023, lista do Chega, aumento de 150% da taxa de IRS sobre rendas moderadas e crescimento acima da UE) e duas não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No debate de urgência sobre o IVA zero e as pensões, Hugo Soares e Abreu Amorim defendem a recusa do Governo e acusam PS e Chega de convergência",
+      "resumo": "No debate de urgência pedido pelo Chega a 3 de dezembro sobre a recusa do Governo em aplicar o IVA zero num cabaz alimentar e a conversão do bónus das pensões em aumento permanente, o líder parlamentar do PSD, Hugo Soares, acusou o Chega de ter votado a favor da \"trapalhada estúpida do PS\", falou de uma \"gerinsonsa\" e disse que Portugal é um sistema semipresidencialista e não parlamentar. O ministro dos Assuntos Parlamentares, Carlos Abreu Amorim, disse que as normas aprovadas por PS e Chega são \"recomendações políticas\" à luz da jurisprudência do Tribunal Constitucional e que a Constituição oferece mecanismos para dirimir a divergência. André Ventura respondeu que o PSD viabilizou o IVA zero do Governo de António Costa em 2023; o PS disse-se disponível para conversar e PS e Livre desafiaram o Governo a recorrer ao Tribunal Constitucional. É o desenvolvimento do debate marcado a 26 de novembro.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Hugo Soares aponta namoro PS/Chega; Ventura diz que PSD apoiou IVA zero",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094098/oe2027-hugo-soares-aponta-namoro-escondido-pschega-ventura-diz-que-psd-apoiou-iva-zero",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "\"À Assembleia cabe legislar e fiscalizar; ao Governo cabe governar\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094118/oe2027-governo-acusa-chega-e-ps-de-pretenderem-parlamentarizar-competencias-do-executivo",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Ventura diz que recusa do IVA Zero é uma \"traição ao país\". Governo insiste que lei fundamental está do seu lado",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "Impasse no IVA Zero sem fim à vista",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/impasse-no-iva-zero-sem-fim-a-vista",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Leitão Amaro acusa PS e Chega de se juntarem para criar défice e aumentar impostos sobre as rendas e diz que o Governo está \"em plena sintonia\" com Seguro",
+      "resumo": "Na conferência de imprensa do Conselho de Ministros de 3 de dezembro, o ministro da Presidência, António Leitão Amaro, disse que PS e Chega \"se casaram\" no Orçamento para \"bloquear a governação, criar défice\" e aumentar os impostos sobre as rendas, e respondeu às acusações de insensibilidade com as descidas do IRS e o suplemento extraordinário para pensionistas. Questionado sobre uma eventual fiscalização preventiva do Orçamento, disse que o Governo está \"em plena sintonia\" com o Presidente da República sobre a importância da sua aprovação e entrada em vigor, citando o discurso de Seguro de 25 de novembro.",
+      "data": "2026-12-03",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Parlamento debate recusa de Montenegro em adotar IVA Zero no cabaz alimentar e aumento de pensões (artigo em direto, entradas da Lusa)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-no-cabaz-alimentar-e-aumento-de-pensoes/",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Conselho de Ministros aprova proposta de grandes opções do novo Conceito Estratégico de Defesa Nacional",
+      "resumo": "O ministro da Presidência, António Leitão Amaro, anunciou a 3 de dezembro a aprovação da proposta de grandes opções do Conceito Estratégico de Defesa Nacional, a enviar à Assembleia da República, que substitui a versão de 2013. Destacou o reforço do pilar europeu da defesa, o ciberespaço, o espaço e os cabos submarinos, e o papel das Forças Armadas em emergências no território nacional. Segundo a Rádio Observador, garantiu que o novo ciclo de investimento não compromete as contas públicas e disse que vai chamar os principais partidos para discutir o documento.",
+      "data": "2026-12-03",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo aprova proposta para Conceito Estratégico de Defesa Nacional",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/03/governo-aprova-proposta-para-conselho-estrategico-de-defesa-nacional/",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "titulo": "2h. Governo garante que CEDN não compromete contas públicas",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2487/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Montenegro avisou Seguro antes de anunciar que não aplicaria o IVA zero, segundo o Expresso",
+      "resumo": "Segundo informação do Expresso citada pela Rádio Observador, o primeiro-ministro, Luís Montenegro, informou o Presidente da República antes de anunciar, na entrevista à RTP de 25 de novembro, que o Governo não aplicaria o IVA zero; os dois voltaram ao assunto na reunião semanal de 2 de dezembro, no Montijo. O Governo diz aguardar a decisão de Belém, prevista para a próxima semana, quando o decreto do Orçamento for entregue ao Presidente.",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "4h. PM avisou Seguro sobre recusa de aplicação do IVA zero",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/4h-pm-avisou-seguro-sobre-recusa-de-aplicacao-do-iva-zero/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Miguel Albuquerque apoia a recusa de Montenegro e diz que o Tribunal Constitucional \"não devia existir\"",
+      "resumo": "À margem da entrega de casas de renda acessível no Funchal, a 3 de dezembro, o presidente do Governo Regional da Madeira e líder do PSD/Madeira, Miguel Albuquerque, classificou como \"muito boa\" a posição de Montenegro de não aplicar normas do Orçamento aprovadas pela oposição. Chamou \"artificial\" à crise política, disse que o Tribunal Constitucional tem \"uma natureza política\" e que as suas competências deviam passar para o Supremo Tribunal de Justiça.",
+      "data": "2026-12-03",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "OE2027: Albuquerque apoia recusa de Montenegro em adotar normas aprovadas",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094004/oe2027-albuquerque-apoia-recusa-de-montenegro-em-adotar-normas-aprovadas",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PSD anuncia que viabiliza os projetos da oposição sobre jogos e apostas online e propõe um selo para plataformas legais",
+      "resumo": "No debate de 3 de dezembro sobre jogos e apostas online, o deputado do PSD João Pedro Louro disse que o partido vai viabilizar os projetos de PS, Livre e BE, que seguem para votação na generalidade a 4 de dezembro, e apresentou um projeto de resolução que recomenda ao Governo a revisão do regime jurídico dos jogos e apostas online, incluindo a criação de um \"selo oficial e confiável\" para as plataformas legais.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Projetos da oposição relacionados com jogos online viabilizados pelo PSD",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094195/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Câmara de Lisboa, presidida por Carlos Moedas, quer prosseguir a hasta pública de terrenos depois de nova suspensão pelo tribunal",
+      "resumo": "Depois de o Tribunal Administrativo do Círculo de Lisboa ter voltado a suspender, a 3 de dezembro, a hasta pública de oito de dez terrenos municipais, numa providência cautelar associada a uma ação popular de José Sá Fernandes e outros cidadãos, a Câmara disse respeitar a decisão, que não é final, e pretender prosseguir com a venda. O vice-presidente Gonçalo Reis (PSD) acusou Sá Fernandes de incoerência por ter integrado executivos que venderam património municipal.",
+      "data": "2026-12-03",
+      "categoria": "justica",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Câmara de Lisboa respeita suspensão mas pretende prosseguir com hasta pública",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/camara-de-lisboa/hasta-publica/camara-de-lisboa-respeita-suspensao-mas-pretende-prosseguir-com-hasta-publica/20261203/6b11bb640cf2c0fc744b88d9",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É verdade ou é mentira que, quando o Grupo Parlamentar do PSD defendeu o IVA zero nos alimentos, a inflação estava a nível de 20%, enquanto hoje está nos 3%?",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-03",
+      "contexto": "Resposta a André Ventura no debate de urgência, depois de este lembrar que o PSD viabilizou o IVA zero do Governo de António Costa em 2023.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094098/oe2027-hugo-soares-aponta-namoro-escondido-pschega-ventura-diz-que-psd-apoiou-iva-zero",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o Eurostat, em fevereiro e março de 2023, quando o IVA zero foi debatido e aprovado, a inflação dos produtos alimentares e bebidas não alcoólicas em Portugal era de 21,5% e 19,6%, mas a inflação geral (IHPC) era de 8,6% e 8,0%. Hoje a inflação geral é de 3,4% (estimativa rápida de novembro de 2026) e a dos alimentos de 2,4% (outubro). Os 20% correspondem à inflação alimentar e não à geral, o que a frase não esclarece; a comparação no essencial está certa.",
+      "evidencias": [
+        {
+          "titulo": "IHPC, taxa de variação homóloga — alimentos e bebidas não alcoólicas (CP01), Portugal, out. 2022–out. 2026",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=PT&coicop18=CP01&unit=RCH_A&sinceTimePeriod=2022-10&format=JSON&lang=EN",
+          "data": "2026-12-01",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "IHPC, taxa de variação homóloga — índice geral, Portugal, out. 2022–nov. 2026",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=PT&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2022-10&format=JSON&lang=EN",
+          "data": "2026-12-01",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Quiseram transformar o Governo numa direção-geral do Parlamento, e isso é que não pode acontecer.",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-03",
+      "contexto": "Intervenção no debate de urgência, sobre a atuação de PS e Chega na especialidade do Orçamento, a que chamou \"gerinsonsa\".",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Ventura quer isentar de impostos o azeite com trufa. Quer que ricos e pobres paguem o mesmo quando vão aos supermercados.",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-03",
+      "contexto": "Intervenção no debate de urgência, sobre o projeto do Chega com a lista de alimentos para o IVA zero; segundo o Observador, referiu também o cherne e o queijo parmigiano.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094032/ao-minuto-primeiro-ministro-nao-quer-cumprir-a-lei-nem-com-democracia",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Afirmação equivalente à de 27 de novembro sobre a lista do projeto do Chega, verificada nesse dia: a lista usa categorias genéricas (inclui \"azeite\", \"queijos\" e massas secas sem distinção), pelo que produtos de gama alta ficariam abrangidos, mas o cherne não consta. Não se verificou se o azeite aromatizado com trufa caberia na categoria \"azeite\"; a isenção em causa é só de IVA.",
+      "evidencias": [
+        {
+          "titulo": "Lista de alimentos com IVA zero do Chega já deu entrada no Parlamento e é (quase) igual à de Costa (reprodução do projeto de lei)",
+          "entidade": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/cabaz-alimentar/iva-zero/lista-de-alimentos-com-iva-zero-do-chega-ja-deu-entrada-no-parlamento-e-e-quase-igual-a-de-costa-veja-as-diferencas/20261127/6b09bb2f0cf2c0fc744b7e28",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Eis a lista de alimentos que o Chega e o JPP querem com IVA zero",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3091593/eis-a-lista-de-alimentos-que-o-chega-e-jpp-querem-com-iva-zero",
+          "data": "2026-11-27",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-11-28#f2"
+    },
+    {
+      "id": "f4",
+      "texto": "No processo de especialidade foram aprovadas por PS e Chega, contra a AD, 133 alterações ao Orçamento. O Chega votou a favor de 110 propostas do PS. O PS votou a favor de 32 propostas do Chega.",
+      "literal": false,
+      "autor": "Carlos Abreu Amorim",
+      "cargo": "Ministro dos Assuntos Parlamentares",
+      "data": "2026-12-03",
+      "contexto": "Intervenção de encerramento do Governo no debate de urgência; paráfrase condensada a partir do Notícias ao Minuto (que cita os números 110 e 32 entre aspas) e do Observador.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094118/oe2027-governo-acusa-chega-e-ps-de-pretenderem-parlamentarizar-competencias-do-executivo",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma contagem pública, voto a voto, das propostas de cada partido aprovadas com o voto do outro. Os números do Governo têm variado: a 28 de novembro o primeiro-ministro falou de 121 propostas do PS aprovadas pelo Chega (103 contra a vontade do Governo) e de 55 do Chega aprovadas pelo PS; o balanço da Lusa indica 108 medidas do PS e 57 do Chega aprovadas na especialidade no total. As diferenças podem resultar de critérios de contagem distintos, que não são públicos.",
+      "evidencias": [
+        {
+          "titulo": "Oposição consegue 273 alterações ao OE2027 e Governo acena com défice (balanço da Lusa)",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/oposicao-consegue-273-alteracoes-ao-oe2027-e-governo-acena-com-defice",
+          "data": null,
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "OE2027: Governo vai verificar todas as normas orçamentais aprovadas por Chega e PS",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/",
+          "data": "2026-11-29",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O Governo executará o orçamento e lerá as normas que lhe foram impostas com o valor que elas têm: são recomendações políticas.",
+      "literal": true,
+      "autor": "Carlos Abreu Amorim",
+      "cargo": "Ministro dos Assuntos Parlamentares",
+      "data": "2026-12-03",
+      "contexto": "Intervenção no debate de urgência sobre a recusa do Governo em aplicar o IVA zero e o aumento permanente das pensões.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O PS e o Chega juntaram-se, casaram-se neste orçamento, para bloquear a governação, para criar défice no país, para aumentarem 150% os impostos sobre as rendas.",
+      "literal": false,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-03",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, em resposta a perguntas sobre o IVA zero; paráfrase próxima da citação da Lusa publicada pelo Observador.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/liveblogs/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-no-cabaz-alimentar-e-aumento-de-pensoes/",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A norma do PS aprovada com o Chega revoga, a partir de 2027, a taxa reduzida de IRS de 10% para senhorios com rendas até 2.300 euros por mês, que o Governo baixara de 25%; passar de 10% para 25% é um aumento de 150% da taxa. A conta vale para a taxa autónoma geral e só para esses contratos; o aumento é um imposto sobre os senhorios, não diretamente sobre os inquilinos, e o próprio Governo anunciou que não aplicará esta revogação, que na norma aprovada está ligada à criação do IVA zero. O porta-voz do PSD descreveu a mesma subida como \"15 pontos percentuais\".",
+      "evidencias": [
+        {
+          "titulo": "IRS de 10% para rendas até 2.300 euros acaba em 2027 à revelia do Governo",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3087237/irs-de-10-para-rendas-ate-2300-euros-acaba-em-2027-a-revelia-do-governo",
+          "data": "2026-11-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "\"PS e Chega escolheram esta semana aumentar as rendas dos portugueses\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3088008/ps-e-chega-escolheram-esta-semana-aumentar-a-renda-dos-portugueses",
+          "data": "2026-11-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A economia portuguesa está a crescer acima da média da União Europeia e mesmo acima da média da OCDE, o desemprego é residual em todo o país.",
+      "literal": true,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e presidente do PSD/Madeira",
+      "data": "2026-12-03",
+      "contexto": "Declarações à margem de uma cerimónia de entrega de casas de renda acessível no Funchal, para justificar que a crise política é \"artificial\".",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094004/oe2027-albuquerque-apoia-recusa-de-montenegro-em-adotar-normas-aprovadas",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o Eurostat, o PIB português cresceu 2,4% em termos homólogos no 3.º trimestre de 2026, contra 1,5% na UE, e cresceu acima da média da UE em todos os trimestres desde o início de 2025. A taxa de desemprego em Portugal era de 5,7% em outubro de 2026 (6,2% na UE): abaixo da média europeia, mas \"residual\" é uma qualificação discutível. A comparação com a OCDE não pôde ser confirmada (o sítio da OCDE não estava acessível).",
+      "evidencias": [
+        {
+          "titulo": "PIB a preços constantes, variação homóloga (namq_10_gdp), Portugal e UE27, 2025T1–2026T3",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=PT&geo=EU27_2020&unit=CLV_PCH_SM&s_adj=SCA&na_item=B1GQ&sinceTimePeriod=2025-Q1&format=JSON&lang=EN",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Taxa de desemprego mensal (une_rt_m), Portugal e UE27, maio–outubro de 2026",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=PT&geo=EU27_2020&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2026-05&format=JSON&lang=EN",
+          "data": "2026-12-02",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O Tribunal Constitucional tem uma natureza política e eu sempre fui contra as decisões do Tribunal Constitucional. O Tribunal Constitucional não devia existir.",
+      "literal": true,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e presidente do PSD/Madeira",
+      "data": "2026-12-03",
+      "contexto": "Declarações no Funchal sobre uma eventual intervenção do Tribunal Constitucional na questão das normas do Orçamento.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094004/oe2027-albuquerque-apoia-recusa-de-montenegro-em-adotar-normas-aprovadas",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O primeiro-ministro foi transparente. Não foi arrogante, foi transparente.",
+      "literal": true,
+      "autor": "Inês Palma Ramalho",
+      "cargo": "Vice-presidente do PSD",
+      "data": "2026-12-03",
+      "contexto": "Programa Entre Políticos, da Antena 1, em resposta a críticas do PS à recusa do Governo em aplicar normas do Orçamento.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "José Sá Fernandes integrou executivos municipais que, ao longo de 14 anos, alienaram sistematicamente património municipal, através de dezenas de vendas que ascenderam a mais de 600 milhões de euros.",
+      "literal": false,
+      "autor": "Gonçalo Reis",
+      "cargo": "Vice-presidente da Câmara Municipal de Lisboa (PSD)",
+      "data": "2026-12-03",
+      "contexto": "Resposta escrita à Lusa sobre a suspensão cautelar da hasta pública de terrenos municipais, pedida numa ação popular subscrita por Sá Fernandes; paráfrase da citação publicada.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/camara-de-lisboa/hasta-publica/camara-de-lisboa-respeita-suspensao-mas-pretende-prosseguir-com-hasta-publica/20261203/6b11bb640cf2c0fc744b88d9",
+        "data_publicacao": "2026-12-03"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada durante a recolha uma série pública das alienações de património da Câmara de Lisboa entre 2007 e 2021 que permita confirmar o total de 600 milhões de euros. O PS respondeu, segundo a mesma notícia, que essas vendas serviram para abater uma dívida herdada em 2007 de 965 milhões de euros, o que não contradiz o montante mas acrescenta contexto.",
+      "evidencias": [
+        {
+          "titulo": "Câmara de Lisboa respeita suspensão mas pretende prosseguir com hasta pública",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/camara-de-lisboa/hasta-publica/camara-de-lisboa-respeita-suspensao-mas-pretende-prosseguir-com-hasta-publica/20261203/6b11bb640cf2c0fc744b88d9",
+          "data": "2026-12-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "ECO",
+      "Eurostat"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha fez-se a partir dos feeds RSS de Observador (incluindo noticiários da Rádio Observador), Notícias ao Minuto, RTP, ECO, CNN Portugal, Correio da Manhã e Público; o WebSearch não foi usado por tender a devolver resultados antigos.",
+      "Público recusa leitura automática (403): 'Governo insiste que IVA zero é inconstitucional, PS aberto a negociar alternativas', 'União Europeia terá papel reforçado no novo Conceito Estratégico de Defesa Nacional' e 'Governo não muda nada na sua estratégia apesar da crise orçamental' vistos só pelo título; rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "O artigo do ECO 'Governo insiste que IVA zero e pensões são apenas recomendações e afasta crise política' é de acesso pago e não foi lido; o do Conceito Estratégico de Defesa Nacional foi lido na parte aberta.",
+      "ine.pt e o sítio da OCDE não estavam acessíveis a partir deste ambiente; os dados de inflação, PIB e desemprego vêm da API do Eurostat.",
+      "As transcrições dos noticiários da Rádio Observador são geradas automaticamente; o que se tirou delas está em paráfrase. A notícia de que Montenegro avisou Seguro é do Expresso, conhecida só pela citação da Rádio Observador.",
+      "O debate parlamentar e a conferência de imprensa do Conselho de Ministros não foram vistos em vídeo nem no Diário da Assembleia da República; usaram-se os relatos escritos (RTP, Observador, Notícias ao Minuto, CM, Lusa).",
+      "A afirmação de Hugo Soares de que Portugal tem um sistema semipresidencialista e não parlamentar e a de Abreu Amorim sobre acórdãos do Tribunal Constitucional desde 1987 não foram incluídas como afirmações por falta de fonte primária consultada a tempo.",
+      "Nenhum fact-check publicado na janela sobre o partido foi encontrado; psd.pt, portugal.gov.pt e parlamento.pt não consultados.",
+      "Declarações de membros do Governo não filiados no PSD (como a secretária de Estado da Administração Pública, na negociação com os sindicatos da função pública marcada para 4 de dezembro) ficaram de fora, conforme o âmbito.",
+      "A recolha terminou por volta das 06:55 de 4 de dezembro (Lisboa)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 4,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 4
+    }
+  }
+}
