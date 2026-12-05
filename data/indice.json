@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-04T06:56:17+00:00",
+  "atualizado_em": "2026-12-05T06:54:21+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-05",
+        "ficheiro": "data/relatorios/chega/2026-12-05.json",
+        "resumo": "O presidente da Assembleia da República, Aguiar-Branco, não admitiu o projeto de lei do Chega com a lista de alimentos com IVA zero, por repetir uma iniciativa já rejeitada nesta sessão legislativa. No Parlamento, André Ventura desafiou o Presidente da República a esclarecer se \"deu respaldo\" ao Governo na recusa em aplicar normas do Orçamento e acusou o PS de ceder ao Governo; o Livre fez queixa à ERC contra as televisões pela exposição dada a Ventura. Das duas afirmações factuais verificadas, uma é maioritariamente verdadeira (a norma do IVA zero aprovada no Orçamento) e uma enganadora (a de que o PS desistiu do IVA zero).",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-04",
         "ficheiro": "data/relatorios/chega/2026-12-04.json",
@@ -213,6 +229,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-05",
+        "ficheiro": "data/relatorios/ps/2026-12-05.json",
+        "resumo": "Em Gondomar, José Luís Carneiro acusou o Governo de indiferença à pobreza, elogiou a Presidência Aberta de Seguro e anunciou que o PS vai percorrer o país até julho de 2027, quando fará os segundos Estados Gerais no Porto. No Parlamento, PSD e CDS-PP chumbaram os projetos do PS sobre jogo online depois de o PSD ter dito que os viabilizaria, e o projeto socialista sobre equilíbrio de género nas empresas foi aprovado por unanimidade. Das três afirmações factuais, duas são verdadeiras e uma, a do Natal \"mais caro de sempre\", é maioritariamente verdadeira.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 6
+        }
+      },
+      {
         "data": "2026-12-04",
         "ficheiro": "data/relatorios/ps/2026-12-04.json",
         "resumo": "No debate de urgência sobre a recusa do Governo em aplicar o IVA zero, o PS recusou entrar num \"campeonato de listas\" de alimentos e disse-se disponível para conversar sobre medidas contra o custo de vida; António Mendonça Mendes admitiu que o IVA zero seja substituído por outra medida. Pedro Nuno Santos criticou na CNN o \"centrismo\" de José Luís Carneiro. Das seis afirmações factuais, três são verdadeiras, duas maioritariamente verdadeiras e uma não verificável.",
@@ -406,6 +438,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-05",
+        "ficheiro": "data/relatorios/psd/2026-12-05.json",
+        "resumo": "No aniversário da morte de Sá Carneiro, Luís Montenegro evocou o fundador do PSD no Porto e, questionado sobre a notícia de que avisou Seguro antes de recusar o IVA zero, disse que tudo o que se diz sobre as reuniões com o Presidente é \"especulação\". O presidente da Assembleia da República, Aguiar-Branco, não admitiu os projetos do Chega e do BE sobre o IVA zero, e no Parlamento o PSD votou contra os projetos sobre jogo online que tinha dito que ia viabilizar e contra a proibição de os governantes comprarem ações, aprovada na generalidade. Das duas afirmações factuais, uma é verdadeira (os 46 anos de Sá Carneiro) e outra não é verificável.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 6
+        }
+      },
       {
         "data": "2026-12-04",
         "ficheiro": "data/relatorios/psd/2026-12-04.json",

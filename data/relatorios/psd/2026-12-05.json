@@ -1,0 +1,409 @@
+{
+  "partido": "psd",
+  "data": "2026-12-05",
+  "gerado_em": "2026-12-05T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-04",
+    "ate": "2026-12-05"
+  },
+  "resumo": "No aniversário da morte de Sá Carneiro, Luís Montenegro evocou o fundador do PSD no Porto e, questionado sobre a notícia de que avisou Seguro antes de recusar o IVA zero, disse que tudo o que se diz sobre as reuniões com o Presidente é \"especulação\". O presidente da Assembleia da República, Aguiar-Branco, não admitiu os projetos do Chega e do BE sobre o IVA zero, e no Parlamento o PSD votou contra os projetos sobre jogo online que tinha dito que ia viabilizar e contra a proibição de os governantes comprarem ações, aprovada na generalidade. Das duas afirmações factuais, uma é verdadeira (os 46 anos de Sá Carneiro) e outra não é verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro assinala os 46 anos da morte de Sá Carneiro e diz que o fundador seria \"muito convergente\" com o rumo do Governo",
+      "resumo": "A 4 de dezembro, aniversário da queda do avião em Camarate (1980), o presidente do PSD e primeiro-ministro, Luís Montenegro, publicou um vídeo nas redes sociais a evocar Francisco Sá Carneiro como \"a nossa maior referência\" doutrinária e ideológica. Ao fim da tarde, no Porto, depositou uma coroa de flores no monumento da Praça Francisco Sá Carneiro, acompanhado de Paulo Rangel e com a presença de Carlos Abreu Amorim, e disse que Sá Carneiro \"seria muito convergente\" com o que o PSD e o Governo têm feito. Seguiu-se uma missa na Igreja de Santo António das Antas, em que esteve também o presidente do CDS-PP, Nuno Melo, em memória de Sá Carneiro e de Adelino Amaro da Costa.",
+      "data": "2026-12-04",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Montenegro diz que evocar Sá Carneiro é manter caminho \"com convicção\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094419/montenegro-diz-que-evocar-sa-carneiro-e-manter-caminho-com-conviccao-e-verticalidade",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Montenegro critica \"especulação\" sobre reunião com Seguro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/04/tudo-o-que-se-disser-sobre-reunioes-e-especulacao-montenegro-destaca-recato-e-confidencialidade-de-encontros-com-seguro/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro diz que o que se disser sobre as reuniões com o Presidente da República \"é apenas e só especulação\"",
+      "resumo": "Questionado no Porto, a 4 de dezembro, sobre a notícia do Expresso segundo a qual avisou António José Seguro antes de anunciar que não aplicaria normas do Orçamento como o IVA zero, Luís Montenegro não confirmou nem desmentiu: disse que as reuniões com o Presidente da República decorrem \"com recato\" e confidencialidade e que tudo o que se disser sobre elas \"é apenas e só especulação\". No mesmo dia, em Beja, Seguro disse ter uma \"perfeita relação\" com o primeiro-ministro e também recusou revelar as conversas. É um desenvolvimento da notícia do Expresso registada no relatório de 4 de dezembro.",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "O que se disser sobre reuniões entre PR e PM é \"apenas e só especulação\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094789/o-que-se-disser-sobre-reunioes-entre-pr-e-pm-e-apenas-e-so-especulacao-montenegro-c-audio",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Montenegro critica \"especulação\" sobre reunião com Seguro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/04/tudo-o-que-se-disser-sobre-reunioes-e-especulacao-montenegro-destaca-recato-e-confidencialidade-de-encontros-com-seguro/",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Presidente da República afirma que tem \"perfeita relação\" com Montenegro",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3094801/pr-afirma-que-tem-perfeita-relacao-com-primeiro-ministro-e-nao-revela-conversas",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Aguiar-Branco não admite os projetos do Chega e do BE sobre o IVA zero e admite, com reservas, o do JPP",
+      "resumo": "O presidente da Assembleia da República, José Pedro Aguiar-Branco (PSD), recusou a admissão dos projetos de lei do Chega e do Bloco de Esquerda que isentavam de IVA um conjunto de bens alimentares, invocando a proibição constitucional de renovar na mesma sessão legislativa iniciativas definitivamente rejeitadas; segundo a Lusa, o Parlamento rejeitou projetos destes partidos sobre o tema a 24 de setembro. Nos despachos, divulgados a 4 de dezembro, deixou também reservas quanto à norma-travão, por as iniciativas separarem a isenção do IVA da revogação do regime de IRS das rendas aprovada no Orçamento. O projeto do JPP sobre o mesmo tema foi admitido com reservas e baixou à comissão de Orçamento e Finanças; segundo a Lusa, as decisões coincidem com a análise dos serviços do Parlamento.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero no cabaz alimentar",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar_n1783406",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094624/oe2027-aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PSD e CDS-PP votam contra os projetos sobre jogo online que o PSD tinha dito que ia viabilizar",
+      "resumo": "Nas votações de 4 de dezembro, PSD e CDS-PP votaram contra todos os projetos de lei do PS, Livre e BE sobre jogos e apostas online e contra dois projetos de resolução do PCP e do PAN, que assim foram rejeitados; só foi aprovado o projeto de resolução do PSD. Na véspera, no debate, o deputado do PSD João Pedro Louro tinha dito que o partido ia \"viabilizar todas as iniciativas\". O PS (Armando Mouriço) falou de \"quebra de palavra\" e o Livre (Paulo Muacho) de \"exercício de hipocrisia\"; a notícia não inclui explicação do PSD para a mudança. É o desenvolvimento do acontecimento a6 do relatório de 4 de dezembro.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PSD vota contra o projeto do Livre que proíbe membros do Governo de comprar ações, aprovado na generalidade",
+      "resumo": "A 4 de dezembro, o Parlamento aprovou na generalidade um projeto de lei do Livre que proíbe os membros do Governo de comprar ações durante o mandato e nos seis meses seguintes, obriga a comunicar compras e vendas de títulos e cria um registo público de escusas por conflito de interesses; PSD, CDS-PP e IL votaram contra e o PCP absteve-se. O projeto segue para a comissão de Orçamento e Finanças. No mesmo dia foi aprovada, só com a abstenção do PCP, a proposta de lei do Governo sobre abuso de mercado e conflitos de interesses.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "AR aprova proposta para proibir membros do Governo de comprar ações",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3094617/parlamento-aprova-proposta-do-livre-para-proibir-membros-do-governo-de-comprar-acoes",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Parlamento proíbe membros do Governo de comprar ações e obriga a declarar 'alvo' dos investimentos",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/04/parlamento-proibe-membros-do-governo-de-comprar-acoes-e-obriga-a-declarar-alvo-dos-investimentos/",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "AR aprova regras do Governo para abuso de mercado e conflitos de interesses",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094646/ar-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesses",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Lusa Verifica confirma que a conta de Montenegro no Instagram seguiu um influenciador que difunde desinformação",
+      "resumo": "A Lusa Verifica confirmou que a conta oficial de Luís Montenegro no Instagram esteve várias horas a seguir a de um influenciador conhecido por partilhar desinformação, como o próprio tinha anunciado a 2 de dezembro. O diretor do gabinete de comunicação do primeiro-ministro, Pedro Esteves, admitiu o facto, disse que a opção \"foi imediatamente desativada\" e que não foi possível identificar quem a ativou, e garantiu que o primeiro-ministro não segue nem conta seguir essa conta.",
+      "data": "2026-12-04",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "É verdade que Montenegro seguiu influenciador que partilha desinformação?",
+          "meio": "Notícias ao Minuto (Lusa Verifica)",
+          "url": "https://www.noticiasaominuto.com/politica/3094565/lusa-verifica-e-verdade-que-o-primeiro-ministro-seguiu-um-influenciador-que-partilha-desinformacao-nas-redes-mas-ja-nao-segue-nem-conta-seguir",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Ministra do Ambiente ordena auditoria às lamas das ETAR e defende uma nova autoridade de fiscalização de resíduos",
+      "resumo": "A ministra do Ambiente e Energia, Maria da Graça Carvalho, determinou a 4 de dezembro uma auditoria a todo o sistema de gestão de lamas das ETAR, a cargo da IGAMAOT, depois de uma operação policial com 16 detidos por suspeitas de encaminhamento irregular de lamas para terrenos agrícolas e florestais. Em Faro, disse que \"o sistema não funcionou\" e que o Governo quer criar uma entidade que concentre a fiscalização dos resíduos, hoje repartida por várias entidades, sem indicar calendário. É um desenvolvimento do grupo de coordenação criado a 30 de novembro (relatório de 1 de dezembro).",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ministra do Ambiente ordena auditoria ao sistema de gestão de lamas das ETAR",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/ministra-do-ambiente-ordena-auditoria-ao-sistema-de-gestao-de-lamas-das-etar_n1783334",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Governo quer criar autoridade de fiscalização no tratamento de resíduos",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3094533/governo-quer-nova-autoridade-de-fiscalizacao-em-residuos",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Faz hoje 46 anos que Francisco Sá Carneiro nos deixou, tinha precisamente 46 anos de idade.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-04",
+      "contexto": "Vídeo publicado nas redes sociais no aniversário da morte de Sá Carneiro, citado pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094419/montenegro-diz-que-evocar-sa-carneiro-e-manter-caminho-com-conviccao-e-verticalidade",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Sá Carneiro nasceu no Porto a 19 de julho de 1934 e morreu na queda do avião em Camarate a 4 de dezembro de 1980, pelo que tinha 46 anos; 4 de dezembro de 2026 marca 46 anos sobre a sua morte. A data de nascimento vem da cronologia do Instituto Sá Carneiro, publicada pelo PSD, e de um texto do Observador; a data da morte vem da Lusa. Não se consultou registo civil nem uma fonte oficial do Estado.",
+      "evidencias": [
+        {
+          "titulo": "Cronologia da vida de Sá Carneiro de 1934 a 1980 (encarte do Instituto Sá Carneiro)",
+          "entidade": "PSD / Instituto Sá Carneiro",
+          "url": "https://www.psd.pt/sites/default/files/2020-12/IFSC-CM-Encarte-Sa%CC%81-Carneiro-25%2C7x32cm.pdf",
+          "data": "2020-12-04",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "O agitador de dois regimes",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/o-agitador-de-dois-regimes/",
+          "data": "2020-12-04",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro diz que evocar Sá Carneiro é manter caminho \"com convicção\" (data da morte, Lusa)",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094419/montenegro-diz-que-evocar-sa-carneiro-e-manter-caminho-com-conviccao-e-verticalidade",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O nosso grande fundador e inspirador, Francisco Sá Carneiro, se tivesse de fazer uma apreciação, naturalmente seria muito convergente com aquilo que nós temos vindo a fazer ao longo de todos os anos.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-04",
+      "contexto": "Declarações junto ao monumento a Sá Carneiro, no Porto, antes da missa em sua memória.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/04/tudo-o-que-se-disser-sobre-reunioes-e-especulacao-montenegro-destaca-recato-e-confidencialidade-de-encontros-com-seguro/",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Hoje, a maior evocação que lhe fazemos é continuar a concretizar estes princípios com a mesma energia, com a mesma força, com a mesma convicção, com a mesma firmeza e com a verticalidade de quem tem um caminho para prosseguir e uma finalidade a alcançar.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-04",
+      "contexto": "Vídeo publicado nas redes sociais a evocar Sá Carneiro.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094419/montenegro-diz-que-evocar-sa-carneiro-e-manter-caminho-com-conviccao-e-verticalidade",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso de orientação política; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "As reuniões entre Sua Excelência o Presidente da República e o primeiro-ministro foram sempre, têm sido e vão continuar a ser, realizadas com recato e com um respeito absoluto pela confidencialidade daquilo que nelas é tratado.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-04",
+      "contexto": "Resposta, no Porto, à notícia do Expresso segundo a qual avisou o Presidente da República antes de anunciar que não aplicaria o IVA zero e outras normas do Orçamento.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/04/tudo-o-que-se-disser-sobre-reunioes-e-especulacao-montenegro-destaca-recato-e-confidencialidade-de-encontros-com-seguro/",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O conteúdo das reuniões semanais entre o Presidente da República e o primeiro-ministro não é público, e ambos se recusaram a confirmar ou desmentir a notícia do Expresso. Seguro disse, no mesmo dia, que as reuniões obedecem ao \"critério do recato\". Não há dados públicos que permitam confirmar ou refutar a afirmação, que inclui também um compromisso para o futuro.",
+      "evidencias": [
+        {
+          "titulo": "Presidente da República afirma que tem \"perfeita relação\" com Montenegro",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3094801/pr-afirma-que-tem-perfeita-relacao-com-primeiro-ministro-e-nao-revela-conversas",
+          "data": "2026-12-04",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Noticiário das 19h (Rádio Observador), com as declarações de Montenegro e a referência à notícia do Expresso",
+          "entidade": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2239/",
+          "data": "2026-12-04",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Tudo aquilo que se disser sobre essas reuniões é apenas e só especulação, porque eu tenho a certeza que nem eu nem o Presidente da República falamos, e nunca vamos falar [sobre as reuniões].",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-04",
+      "contexto": "Mesma resposta, no Porto, sobre a notícia do Expresso.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/04/tudo-o-que-se-disser-sobre-reunioes-e-especulacao-montenegro-destaca-recato-e-confidencialidade-de-encontros-com-seguro/",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "A presente decisão de não admissão funda-se, exclusivamente, na violação da proibição constitucional de renovação de iniciativas definitivamente rejeitadas, sem prejuízo das reservas suscitadas quanto à observância da norma-travão.",
+      "literal": true,
+      "autor": "José Pedro Aguiar-Branco",
+      "cargo": "Presidente da Assembleia da República",
+      "data": "2026-12-04",
+      "contexto": "Despacho de não admissão dos projetos de lei do Chega e do BE sobre IVA zero num cabaz alimentar, a que a Lusa teve acesso.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/economia/aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar_n1783406",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Fundamentação jurídica de uma decisão de admissibilidade; regista-se sem veredicto. A premissa de que iniciativas iguais foram rejeitadas nesta sessão legislativa (a 24 de setembro, segundo a Lusa) não foi confirmada numa fonte primária.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Do meu ponto de vista, o sistema não funcionou. É isso que nós queremos ver, onde é que falhou, não com um intuito persecutório, mas com o intuito de melhorar o sistema, que é muito complexo.",
+      "literal": true,
+      "autor": "Maria da Graça Carvalho",
+      "cargo": "Ministra do Ambiente e Energia",
+      "data": "2026-12-04",
+      "contexto": "Declarações aos jornalistas em Faro sobre a gestão das lamas das ETAR, no dia em que ordenou uma auditoria ao sistema.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3094533/governo-quer-nova-autoridade-de-fiscalizacao-em-residuos",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O Governo quer criar uma nova autoridade de fiscalização para o setor dos resíduos, que concentre competências hoje dispersas por várias entidades — \"uma ASAE no ambiente\" —, sem calendário definido.",
+      "literal": false,
+      "autor": "Maria da Graça Carvalho",
+      "cargo": "Ministra do Ambiente e Energia",
+      "data": "2026-12-04",
+      "contexto": "Anúncio feito em Faro, a propósito das falhas detetadas na fiscalização das lamas das ETAR; paráfrase a partir da Lusa, com a expressão \"É precisa uma ASAE no ambiente\" citada literalmente.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3094533/governo-quer-nova-autoridade-de-fiscalizacao-em-residuos",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; regista-se sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "ECO",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "Lusa Verifica",
+      "PSD (Instituto Sá Carneiro)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; o vídeo de Montenegro sobre Sá Carneiro entra pela citação da Lusa.",
+      "A recolha fez-se a partir dos feeds RSS de Observador (incluindo noticiários da Rádio Observador), Notícias ao Minuto, RTP, ECO, CNN Portugal e Correio da Manhã; o WebSearch foi usado como complemento e devolveu sobretudo resultados antigos. O feed do Público não respondeu e os feeds de DN, JN e dnoticias.pt não estavam disponíveis, pelo que a cobertura regional (Madeira, Açores) e autárquica do PSD é limitada.",
+      "O artigo do ECO sobre o projeto do Livre foi lido só na parte aberta; o do ECO sobre o desconto no ISP (decisão do Governo sem protagonista do PSD identificado) não entrou.",
+      "britannica.com, infopedia.pt, portugal.gov.pt e fundacao-sacarneiro.pt não estavam acessíveis a partir deste ambiente; a data de nascimento de Sá Carneiro vem de uma publicação do PSD e de um texto do Observador, sem fonte oficial do Estado. rr.pt e poligrafo.iol.pt não tentados por bloqueio conhecido.",
+      "A premissa do despacho de Aguiar-Branco (rejeição de iniciativas iguais a 24 de setembro) não foi confirmada em parlamento.pt nem no Diário da Assembleia da República; a afirmação da ministra do Ambiente sobre a dispersão das competências de fiscalização de resíduos não foi incluída como factual por não ter sido possível ler o regime geral de gestão de resíduos no Diário da República a tempo.",
+      "A mudança de voto do PSD nos projetos sobre jogo online tem uma só fonte (Lusa, via Notícias ao Minuto) e não foi encontrada explicação do PSD.",
+      "Declarações de membros do Governo não filiados no PSD ou cuja filiação não foi confirmada (secretária de Estado da Administração Pública na negociação salarial com a função pública; ministra da Saúde sobre a reforma do SNS; Nuno Melo, do CDS-PP) e do vice-presidente do Governo dos Açores, Artur Lima (CDS-PP), ficaram de fora, conforme o âmbito.",
+      "psd.pt (para além do documento sobre Sá Carneiro), portugal.gov.pt e parlamento.pt não consultados para comunicados ou intervenções da janela.",
+      "A recolha terminou por volta das 06:55 de 5 de dezembro (Lisboa)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 6
+    }
+  }
+}

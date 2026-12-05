@@ -1,0 +1,412 @@
+{
+  "partido": "ps",
+  "data": "2026-12-05",
+  "gerado_em": "2026-12-05T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-04",
+    "ate": "2026-12-05"
+  },
+  "resumo": "Em Gondomar, José Luís Carneiro acusou o Governo de indiferença à pobreza, elogiou a Presidência Aberta de Seguro e anunciou que o PS vai percorrer o país até julho de 2027, quando fará os segundos Estados Gerais no Porto. No Parlamento, PSD e CDS-PP chumbaram os projetos do PS sobre jogo online depois de o PSD ter dito que os viabilizaria, e o projeto socialista sobre equilíbrio de género nas empresas foi aprovado por unanimidade. Das três afirmações factuais, duas são verdadeiras e uma, a do Natal \"mais caro de sempre\", é maioritariamente verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro acusa o Governo de indiferença à pobreza e elogia a Presidência Aberta de Seguro",
+      "resumo": "Em Gondomar, a 4 de dezembro, o secretário-geral do PS, José Luís Carneiro, disse que o Governo não pode continuar \"insensível, indiferente à pobreza\" e elogiou a Presidência Aberta do Presidente da República por mostrar as dificuldades das famílias. Disse estar disponível para \"dar todos os passos\", dando como exemplos o abono de família e cheques diretos às famílias mais pobres. Sobre a decisão de Aguiar-Branco de não admitir os projetos do Chega e do BE sobre o IVA zero, respondeu que quem pode implementar as medidas é o Governo e não a Assembleia da República.",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro acusa Governo de indiferença e saúda Presidência Aberta de Seguro",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro_n1783471",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Carneiro acusa Governo de indiferença e saúda Seguro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/04/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro anuncia que o PS vai percorrer o país até julho e realizar os segundos Estados Gerais no Porto",
+      "resumo": "No jantar de Natal do PS de Gondomar, a 4 de dezembro, José Luís Carneiro anunciou que entre janeiro e julho de 2027 o partido percorrerá o país para apresentar propostas em áreas como economia, saúde, habitação, educação e cultura. Em julho, no Porto, o PS fará o segundo encontro dos Estados Gerais para preparar um \"contrato político\" com uma visão para os próximos 10 anos.",
+      "data": "2026-12-04",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro anuncia PS na rua entre janeiro e julho: Preparar Estados Gerais",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094843/carneiro-anuncia-ps-na-rua-entre-janeiro-e-julho-para-preparar-novos-estados-gerais",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PSD e CDS-PP votam contra os projetos do PS sobre jogo online; PS fala em \"quebra de palavra\"",
+      "resumo": "Na votação de 4 de dezembro, PSD e CDS-PP votaram contra os dois projetos de lei do PS sobre jogo e apostas online, bem como os do Livre e do BE, que foram rejeitados; só foi aprovado um projeto de resolução do PSD. Na véspera, no debate, o deputado do PSD João Pedro Louro tinha dito que o partido iria viabilizar todas as iniciativas. O deputado socialista Armando Mouriço classificou o sucedido como \"politicamente inaceitável\".",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Projetos da oposição relacionados com jogos online viabilizados pelo PSD",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094195/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd",
+          "data_publicacao": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Projeto do PS sobre equilíbrio de género nas administrações de empresas é aprovado por unanimidade",
+      "resumo": "A 4 de dezembro, o Parlamento aprovou a proposta de lei do Governo sobre o equilíbrio de género nos cargos dirigentes de empresas cotadas, com a abstenção do Chega, IL e PCP. Os projetos do PS e do PAN sobre o mesmo tema foram aprovados por unanimidade. O PS propõe elevar para 40% o limiar de representação do sexo sub-representado; no debate, Elza Pais (PS) disse que a proposta do Governo não corrige as desigualdades identificadas.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Proposta de lei sobre equilíbrio de género em cargos dirigentes aprovada",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094618/proposta-de-lei-relacionada-com-equilibrio-de-genero-em-cargos-dirigentes-viabilizada-na-ar",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Marina Gonçalves questiona a queda das coimas da CMVM no debate sobre abuso de mercado",
+      "resumo": "No debate de 4 de dezembro da proposta de lei do Governo sobre abuso de mercado e conflitos de interesses, aprovada só com a abstenção do PCP, a deputada do PS Marina Gonçalves questionou a descida do valor das coimas aplicadas pela CMVM entre 2021 e 2024. No mesmo debate foi aprovado na generalidade o projeto do Livre que proíbe membros do Governo de comprar ações, com votos contra de PSD, CDS-PP e IL e a abstenção do PCP.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "AR aprova regras do Governo para abuso de mercado e conflitos de interesses",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094646/ar-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesses",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "AR aprova proposta para proibir membros do Governo de comprar ações",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3094617/parlamento-aprova-proposta-do-livre-para-proibir-membros-do-governo-de-comprar-acoes",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Ventura acusa o PS de \"ceder\" ao Governo no IVA zero",
+      "resumo": "A 4 de dezembro, o presidente do Chega, André Ventura, acusou o PS de recuar na pressão ao Governo sobre o IVA zero, referindo-se às declarações de António Mendonça Mendes, que admitira outras soluções. Disse ser \"constrangedor ver como o PS cede, se rende e desiste facilmente\". No debate de urgência da véspera, Eurico Brilhante Dias tinha dito que o PS estava \"disponível para conversar\".",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Dois pesos na oposição. Ventura vê PS a \"ceder\" ao Governo e denuncia \"benevolência\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/dois-pesos-na-oposicao-ventura-ve-ps-a-ceder-ao-governo-e-denuncia-benevolencia_n1783355",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Expresso: Duarte Cordeiro é o nome preferido no PS para a Câmara de Lisboa em 2029",
+      "resumo": "Segundo o Expresso, citado pelo Notícias ao Minuto a 4 de dezembro, Duarte Cordeiro é o preferido da concelhia, da federação distrital e da direção nacional do PS para disputar a Câmara de Lisboa em 2029. Cordeiro, que não foi acusado no processo Tutti Frutti, disse anteriormente à Renascença que o momento de escolher candidaturas é \"daqui a dois anos\".",
+      "data": "2026-12-04",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS. Duarte Cordeiro é o preferido para disputar Câmara de Lisboa em 2029",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3094339/ps-duarte-cordeiro-e-o-preferido-para-disputar-camara-de-lisboa-em-2029",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "As famílias portuguesas vão ter o Natal mais caro de sempre, porque houve um aumento de 11% no cabaz de 16 bens alimentares essenciais",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-04",
+      "contexto": "Declarações aos jornalistas em Gondomar, antes do jantar de Natal do PS de Gondomar, a 4 de dezembro. Usou o dado para acusar o Governo de indiferença perante o custo de vida.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro_n1783471",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O número vem do cabaz de Natal de 16 produtos monitorizado pela DECO PROteste, que a 3 de dezembro atingiu 60,22 euros, o valor mais alto desde que é acompanhado (início de 2022). Subiu quase 6 euros desde o início do ano (cerca de 11% sobre cerca de 54 euros) e 10,8% face a há um ano, pelo que os 11% estão certos em arredondamento. As ressalvas: \"de sempre\" refere-se a uma série que começa em 2022 e a valores nominais, e é um cabaz de Natal (inclui bacalhau, peru, chocolate), não um cabaz de bens essenciais do dia a dia.",
+      "evidencias": [
+        {
+          "titulo": "Ceia de natal nunca foi tão cara e bacalhau sobe 34%",
+          "entidade": "Correio da Manhã (dados DECO PROteste)",
+          "url": "https://www.cmjornal.pt/economia/detalhe/ceia-de-natal-nunca-foi-tao-cara-e-bacalhau-sobe-34",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Vai ser o Natal mais caro de sempre. Só o bacalhau aumentou 34%",
+          "entidade": "CNN Portugal (dados DECO PROteste)",
+          "url": "https://cnnportugal.iol.pt/geral/20261203/vai-ser-o-natal-mais-caro-de-sempre-so-o-bacalhau-aumentou-34/20261203/6b1138cc0cf22114c9129c48",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Governo não pode continuar insensível, indiferente à pobreza, às desigualdades que se têm abatido sobre a sociedade portuguesa",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-04",
+      "contexto": "Declarações aos jornalistas em Gondomar, antes do jantar de Natal do PS de Gondomar, a 4 de dezembro.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/04/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro/",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor sobre a ação do Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Quem pode implementar as medidas é o Governo e não a Assembleia da República",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-04",
+      "contexto": "Declarações aos jornalistas em Gondomar, antes do jantar de Natal do PS de Gondomar, a 4 de dezembro. Respondia sobre a decisão do presidente da Assembleia da República de não admitir os projetos do Chega e do BE sobre o IVA zero no cabaz alimentar.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro_n1783471",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Posição política sobre a separação de competências entre Governo e Parlamento na execução do IVA zero; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Nós estamos disponíveis para dar passos em frente, porque sempre que a direita governa, aquilo que acontece é que nós andamos para trás e nós queremos que ande para a frente",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-04",
+      "contexto": "Declarações aos jornalistas em Gondomar, antes do jantar de Natal do PS de Gondomar, a 4 de dezembro. Explicava que os \"passos\" seriam medidas como o abono de família e cheques diretos às famílias mais pobres.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/04/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro/",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político genérico sobre os governos de direita; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Até ao próximo mês de julho do ano que vem, vamos percorrer todo o país e em julho faremos, aqui no Porto, o segundo grande encontro dos Estados Gerais do país para prepararmos um contrato político com a sociedade portuguesa",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-04",
+      "contexto": "Discurso no jantar de Natal do PS de Gondomar, a 4 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094843/carneiro-anuncia-ps-na-rua-entre-janeiro-e-julho-para-preparar-novos-estados-gerais",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso sobre a agenda do partido em 2027; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O PSD garantiu na véspera que viabilizaria todos os projetos sobre jogo online e, na votação, chumbou-os; houve \"quebra de palavra\" e \"falta de seriedade\", o que é \"politicamente inaceitável\".",
+      "literal": false,
+      "autor": "Armando Mouriço",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-04",
+      "contexto": "Declaração no final do período de votações no Parlamento, a 4 de dezembro, depois do chumbo dos projetos do PS, Livre e BE sobre jogo e apostas online.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "A parte verificável é a mudança do PSD entre o debate e a votação. A 3 de dezembro, o deputado do PSD João Pedro Louro disse que o partido \"vai viabilizar todas as iniciativas\"; a 4 de dezembro, PSD e CDS-PP votaram contra todos os projetos de lei, que foram rejeitados, e só foi aprovado um projeto de resolução do PSD. A classificação como \"quebra de palavra\" e \"falta de seriedade\" é um juízo político e não é avaliada.",
+      "evidencias": [
+        {
+          "titulo": "Projetos da oposição relacionados com jogos online viabilizados pelo PSD",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094195/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O valor das coimas aplicadas pela CMVM passou de mais de 11 milhões de euros em 2021 para 527 mil euros em 2024.",
+      "literal": false,
+      "autor": "Marina Gonçalves",
+      "cargo": "Deputada do PS",
+      "data": "2026-12-04",
+      "contexto": "Debate no Parlamento, a 4 de dezembro, da proposta de lei do Governo sobre abuso de mercado e conflitos de interesses; perguntou se o regulador tem instrumentos suficientes para fiscalizar estas infrações.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094646/ar-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesses",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo os relatórios anuais da CMVM, citados pela imprensa, o regulador aplicou 38 coimas no valor de 11,57 milhões de euros em 2021 e 18 coimas no valor de 527.500 euros em 2024. Para contexto, em 2022 o total já tinha descido para 910 mil euros (21 coimas): os montantes anuais variam muito consoante os processos concluídos em cada ano.",
+      "evidencias": [
+        {
+          "titulo": "CMVM aplicou 18 coimas no valor de 527,5 mil euros em 2024",
+          "entidade": "Correio da Manhã (Lusa, relatório anual da CMVM)",
+          "url": "https://www.cmjornal.pt/sociedade/detalhe/cmvm-aplicou-18-coimas-no-valor-de-527-5-mil-euros-em-2024",
+          "data": "2025-06-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "CMVM fecha 2022 com aumento de 42% dos lucros para quase três milhões de euros",
+          "entidade": "ECO (relatório anual da CMVM)",
+          "url": "https://eco.sapo.pt/2023/06/29/cmvm-fecha-2022-com-aumento-de-42-dos-lucros-para-quase-tres-milhoes-de-euros/",
+          "data": "2023-06-29",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "A questão central deste debate é a distribuição efetiva do poder económico",
+      "literal": true,
+      "autor": "Elza Pais",
+      "cargo": "Deputada do PS",
+      "data": "2026-12-04",
+      "contexto": "Debate no Parlamento, a 4 de dezembro, da proposta de lei do Governo sobre o equilíbrio de género nos cargos dirigentes de empresas cotadas; o PS propôs elevar para 40% o limiar do sexo sub-representado.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3094618/proposta-de-lei-relacionada-com-equilibrio-de-genero-em-cargos-dirigentes-viabilizada-na-ar",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo sobre o centro do debate; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Numa estrada onde o risco para as pessoas e bens é uma realidade, não é aceitável que uma intervenção desta importância continue sem decisões concretas e sem prazos definidos",
+      "literal": true,
+      "autor": "Gualberto Rita",
+      "cargo": "Deputado do PS na Assembleia Legislativa dos Açores",
+      "data": "2026-12-04",
+      "contexto": "Nota de imprensa do grupo parlamentar do PS/Açores, a 4 de dezembro, sobre a segunda fase da estrada Furnas-Povoação, em São Miguel.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3094623/psacores-defende-medidas-urgentes-para-seguranca-na-estrada-furnas-povoacao",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo sobre a atuação do Governo Regional; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "RTP",
+      "Observador",
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "ECO",
+      "ps.pt (feed)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Observador (incl. noticiários da Rádio Observador), Notícias ao Minuto, RTP, ECO, CNN Portugal e Correio da Manhã; o WebSearch devolve sobretudo resultados antigos e serviu sobretudo para verificar afirmações. O feed do Observador só cobria a partir das 21h de 4 de dezembro; os feeds do Público, DN, Expresso, SIC e JN não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: iol.pt, nit.pt, 24noticias.sapo.pt, executivedigest.sapo.pt, diariodistrito.sapo.pt, forbespt.com, deco.proteste.pt, jornaldenegocios.pt, cmvm.pt e psparlamento.pt. Os dados da DECO PROteste e da CMVM foram lidos em reproduções da imprensa (CM, CNN Portugal, ECO); a página do ECO de 2026 sobre o debate de abuso de mercado não teve texto extraível.",
+      "A notícia do Expresso sobre Duarte Cordeiro foi lida apenas na versão do Notícias ao Minuto.",
+      "ps.pt (feed) não tinha publicações na janela; parlamento.pt não consultado, pelo que os sentidos de voto do PS nas votações de 4 de dezembro que a imprensa não detalhou não foram confirmados.",
+      "A afirmação de Gualberto Rita (PS/Açores) sobre os prazos anunciados pelo Governo Regional para o estudo da estrada Furnas-Povoação não foi verificada por falta de fonte primária acessível; registou-se apenas a sua opinião. A audição urgente do ministro da Educação pedida pelo PS e pelo Chega ficou de fora por o requerimento ter sido votado a 3 de dezembro, fora da janela.",
+      "Nenhum fact-check publicado na janela sobre o PS foi encontrado; poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido.",
+      "A recolha terminou por volta das 06:55 (hora de Lisboa) de 5 de dezembro."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 6
+    }
+  }
+}

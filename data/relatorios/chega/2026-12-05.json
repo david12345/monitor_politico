@@ -1,0 +1,356 @@
+{
+  "partido": "chega",
+  "data": "2026-12-05",
+  "gerado_em": "2026-12-05T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-04",
+    "ate": "2026-12-05"
+  },
+  "resumo": "O presidente da Assembleia da República, Aguiar-Branco, não admitiu o projeto de lei do Chega com a lista de alimentos com IVA zero, por repetir uma iniciativa já rejeitada nesta sessão legislativa. No Parlamento, André Ventura desafiou o Presidente da República a esclarecer se \"deu respaldo\" ao Governo na recusa em aplicar normas do Orçamento e acusou o PS de ceder ao Governo; o Livre fez queixa à ERC contra as televisões pela exposição dada a Ventura. Das duas afirmações factuais verificadas, uma é maioritariamente verdadeira (a norma do IVA zero aprovada no Orçamento) e uma enganadora (a de que o PS desistiu do IVA zero).",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Aguiar-Branco não admite o projeto de lei do Chega sobre a lista de alimentos com IVA zero",
+      "resumo": "O presidente da Assembleia da República, José Pedro Aguiar-Branco, recusou a 4 de dezembro a admissão dos projetos do Chega e do BE que fixam a isenção de IVA num conjunto de alimentos, invocando a proibição constitucional de renovar iniciativas definitivamente rejeitadas: a 24 de setembro o Parlamento chumbou na generalidade projetos dos dois partidos sobre o mesmo tema. O despacho refere ainda reservas quanto à norma-travão, porque o projeto do Chega autonomiza a isenção sem as alterações ao IRS das rendas associadas à norma do Orçamento. É um novo desenvolvimento do projeto que o Chega entregou a 27 de novembro; o projeto do JPP sobre o mesmo tema foi admitido com reservas.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero no cabaz alimentar",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar_n1783406",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094624/oe2027-aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura desafia o Presidente da República a esclarecer se \"deu respaldo\" à recusa do Governo em aplicar normas do Orçamento",
+      "resumo": "Em declarações aos jornalistas no Parlamento, a 4 de dezembro, André Ventura reagiu à notícia do Expresso de que Luís Montenegro avisou previamente António José Seguro de que não aplicaria medidas como o IVA zero. Ventura quer saber se o Presidente foi informado e se deu respaldo ao primeiro-ministro. Disse que uma moção de censura não é desejável neste momento e não excluiu pedir a fiscalização sucessiva do Orçamento, mas considerou indesejável provocar eleições.",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Ventura questiona apoio de Seguro às rejeições de Montenegro",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/04/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Ventura quer saber: Seguro \"deu respaldo\" a PM para \"não cumprir lei\"?",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094534/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei-c-audio",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura acusa o PS de ceder ao Governo no IVA zero",
+      "resumo": "Na mesma declaração de 4 de dezembro, André Ventura criticou o PS depois de o deputado socialista António Mendonça Mendes ter dito à Rádio Observador que o partido está disponível para aprovar outras medidas contra o custo de vida se o Governo não aplicar o IVA zero. Ventura disse que o PS \"cede, se rende e desiste\" e que o Chega continua a exigir a aplicação do IVA zero no início do ano, admitindo flexibilidade do Governo na definição da lista de alimentos.",
+      "data": "2026-12-04",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Dois pesos na oposição. Ventura vê PS a \"ceder\" ao Governo e denuncia \"benevolência\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/dois-pesos-na-oposicao-ventura-ve-ps-a-ceder-ao-governo-e-denuncia-benevolencia_n1783355",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "13h. Ventura questiona apoio do PR às rejeições no Orçamento",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2524/",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Livre apresenta queixa à ERC contra as televisões pela cobertura dada a André Ventura",
+      "resumo": "O Livre apresentou a 4 de dezembro uma queixa à Entidade Reguladora para a Comunicação Social contra a RTP, a SIC, a TVI e a Medialivre (CMTV e Now), por \"tratamento desproporcionado e discriminatório a favor\" do presidente do Chega. O partido contabiliza pelo menos 40 entrevistas exclusivas ou de formato longo de Ventura entre 8 de fevereiro e 27 de novembro, 20 delas no grupo Medialivre. O porta-voz Jorge Pinto negou querer interferir na independência editorial; a imprensa consultada não registou resposta do Chega.",
+      "data": "2026-12-04",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Livre faz queixa à ERC sobre Ventura: \"Levado ao colo pelas televisões\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094330/livre-denuncia-tratamento-desproporcionado-das-tvs-a-ventura",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Chega abstém-se na proposta do Governo sobre equilíbrio de género nas empresas cotadas e vota a favor da reforma do Tribunal Arbitral do Desporto",
+      "resumo": "Nas votações de 4 de dezembro, o Chega absteve-se na proposta de lei do Governo sobre o equilíbrio de género nos cargos dirigentes de empresas cotadas, aprovada; pela bancada, Vanessa Barata defendeu que homens e mulheres devem ser tratados de forma igual perante a lei. O Chega votou a favor, com PSD, IL e CDS-PP, da proposta de lei que altera o Tribunal Arbitral do Desporto, aprovada na generalidade, embora os deputados Idalina Durães e Marcus Santos tenham criticado o recurso a autorização legislativa. Absteve-se ainda no projeto do PS sobre o Fundo de Desenvolvimento Desportivo, chumbado com os votos contra de PSD e CDS-PP.",
+      "data": "2026-12-04",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Parlamento aprova proposta do Governo sobre equilíbrio de género nas empresas cotadas, com abstenção de Chega, IL e PCP",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/04/parlamento-aprova-proposta-do-governo-sobre-equilibrio-de-genero-nas-empresas-cotadas-com-abstencao-de-chega-il-e-pcp",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Parlamento aprova reforma do Tribunal Arbitral do Desporto",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/desporto/3094651/parlamento-aprova-reforma-do-tribunal-arbitral-do-desporto",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "titulo": "Confederação \"perplexa\" com chumbo do Fundo de Desenvolvimento Desportivo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3094737/confederacao-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Comissão de Educação aprova pedido do Chega para ouvir o ministro sobre o emprego científico e rejeita o pedido sobre o Natal nas escolas",
+      "resumo": "A Comissão de Educação e Ciência aprovou por unanimidade, a 3 de dezembro, os requerimentos do PS e do Chega para ouvir com urgência o ministro Fernando Alexandre sobre o fim de programas de emprego científico (FCT Tenure e Aliança Ciência). Foi rejeitado, com os votos contra de PSD, PS e IL, outro requerimento do Chega para ouvir o ministro sobre as celebrações de Natal nas escolas públicas. A notícia foi publicada a 4 de dezembro.",
+      "data": "2026-12-03",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Parlamento quer ouvir ministro da Educação sobre fim de programas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094496/parlamento-quer-ouvir-ministro-sobre-fim-de-programas",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "\"Lei das Burcas\", aprovada por proposta do Chega, tem 14 autos e nenhum contra mulheres",
+      "resumo": "Segundo o Notícias ao Minuto, que cita a PSP e o jornal Público, desde a entrada em vigor da lei que proíbe a ocultação do rosto em espaços públicos, a 23 de setembro, foram levantados 14 autos pela PSP e pela GNR, todos a homens de rosto tapado (sobretudo com balaclavas), dez deles em manifestações sobre habitação. Nenhum envolveu o uso de burca. O artigo recorda que André Ventura disse em plenário, em outubro de 2025, que o objetivo era proibir que \"as mulheres andem de burca em Portugal\".",
+      "data": "2026-12-04",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Lei das Burcas conta com 14 autos em Portugal. E nenhum é contra mulheres",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3094356/lei-das-burcas-conta-com-14-autos-em-portugal-e-nenhum-e-contra-mulheres",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "[O PS já tinha] cedido ao Governo e desistido da aplicação do IVA zero",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-04",
+      "contexto": "Declaração aos jornalistas nos Passos Perdidos da Assembleia da República, em reação à entrevista de António Mendonça Mendes (PS) à Rádio Observador; citação reproduzida pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3094534/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei-c-audio",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "enganador",
+      "explicacao": "Na entrevista à Rádio Observador, António Mendonça Mendes disse que o PS está disponível para aprovar outra medida de apoio às famílias se o Governo não aplicar o IVA zero (\"Se não é o IVA zero, o governo que diga como é que quer fazer\"), mas manteve que cabe ao Governo criar a lista de alimentos. Há, portanto, uma abertura do PS a alternativas, mas não um abandono declarado da medida; o líder parlamentar Eurico Brilhante Dias disse no debate de 3 de dezembro que o PS está \"disponível para conversar\" mas não vai \"desistir dos portugueses\". Apresentar a abertura a alternativas como desistência omite este contexto.",
+      "evidencias": [
+        {
+          "titulo": "7h. IVA zero? PS disponível para aprovar outras medidas",
+          "entidade": "Observador (Rádio Observador, transcrição automática)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2583/",
+          "data": "2026-12-04",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "4h. PM avisou Seguro sobre recusa de aplicação do IVA zero",
+          "entidade": "Observador (Rádio Observador, transcrição automática)",
+          "url": "https://observador.pt/programas/noticiario/4h-pm-avisou-seguro-sobre-recusa-de-aplicacao-do-iva-zero/",
+          "data": "2026-12-04",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Dois pesos na oposição. Ventura vê PS a \"ceder\" ao Governo e denuncia \"benevolência\"",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/dois-pesos-na-oposicao-ventura-ve-ps-a-ceder-ao-governo-e-denuncia-benevolencia_n1783355",
+          "data": "2026-12-04",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "É constrangedor ver como um partido cede ao primeiro contratempo, cede à pressão do Governo, mostra bem porque é que hoje há outro líder da oposição que não o PS",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-04",
+      "contexto": "Declaração aos jornalistas na Assembleia da República sobre a posição do PS quanto ao IVA zero; citação reproduzida pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3094534/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei-c-audio",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo de valor sobre a atuação do PS; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Se António José Seguro não fizer nada neste caso, é uma desautorização permanente do Parlamento e do Presidente da República",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-04",
+      "contexto": "Declaração aos jornalistas na Assembleia da República, depois da notícia do Expresso de que o primeiro-ministro avisou o Presidente de que não aplicaria o IVA zero.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/04/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político sobre o papel do Presidente da República; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O que o Governo quer criar como nova jurisprudência é os governos poderem não cumprir o orçamento.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-04",
+      "contexto": "Resposta sobre a possibilidade de o Chega pedir a fiscalização sucessiva do Orçamento; Ventura acrescentou que essa regra se aplicaria também a um futuro governo do PSD ou do Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3094534/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei-c-audio",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Interpretação das intenções do Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Foi aprovada uma lei na Assembleia da República que determina que os alimentos devem baixar o imposto que incide sobre eles, no cabaz básico",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-04",
+      "contexto": "Declaração nos Passos Perdidos da Assembleia da República, reproduzida no noticiário das 13h da Rádio Observador (transcrição automática). Na mesma frase referiu a norma de atualização permanente das pensões, que não foi verificada aqui.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2524/",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O Orçamento do Estado para 2027 inclui uma norma, proposta pelo PS e aprovada com o apoio do Chega, segundo a qual \"o Governo define um conjunto de bens alimentares essenciais a sujeitar a uma taxa de IVA de 0%\" entre 1 de janeiro e 31 de março de 2027, revogando em simultâneo a taxa de IRS de 10% das rendas moderadas. A afirmação está certa no essencial, mas omite que a medida é temporária (três meses), que está ligada à alteração do IRS das rendas e que o Governo a considera uma recomendação sem força vinculativa, questão que ainda não foi decidida pelo Presidente da República ou pelo Tribunal Constitucional.",
+      "evidencias": [
+        {
+          "titulo": "OE2027: Fim do IRS de 10% nas rendas é independente do IVA zero",
+          "entidade": "Notícias ao Minuto (Lusa), com o texto da norma do OE2027",
+          "url": "https://www.noticiasaominuto.com/economia/3094904/oe2027-fim-do-irs-de-10-nas-rendas-e-independente-do-iva-zero-fiscalistas",
+          "data": "2026-12-05",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero no cabaz alimentar",
+          "entidade": "RTP (Lusa), com o despacho do presidente da Assembleia da República",
+          "url": "https://www.rtp.pt/noticias/economia/aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar_n1783406",
+          "data": "2026-12-04",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Ventura quer saber: Seguro \"deu respaldo\" a PM para \"não cumprir lei\"?",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094534/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei-c-audio",
+          "data": "2026-12-04",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Homens e mulheres devem ser tratados de forma igual perante a lei",
+      "literal": true,
+      "autor": "Vanessa Barata",
+      "cargo": "Deputada do Chega",
+      "data": "2026-12-04",
+      "contexto": "Intervenção no debate em plenário da proposta de lei do Governo sobre o equilíbrio de género nos cargos dirigentes de empresas cotadas, na qual o Chega se absteve.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/04/parlamento-aprova-proposta-do-governo-sobre-equilibrio-de-genero-nas-empresas-cotadas-com-abstencao-de-chega-il-e-pcp",
+        "data_publicacao": "2026-12-04"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Posição de princípio; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "Público (só títulos)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS de Observador, Notícias ao Minuto (que inclui o texto integral das peças da Lusa), RTP, ECO, CNN Portugal e Correio da Manhã e da lista de títulos do Público; nos feeds de ECO, CNN Portugal e Correio da Manhã não surgiram peças sobre o Chega na janela que não estivessem já cobertas. O WebSearch devolveu sobretudo resultados antigos e serviu só de complemento.",
+      "O feed do Observador só cobria a partir das 21:30 de 4 de dezembro; os noticiários da Rádio Observador anteriores foram encontrados por pesquisa. As transcrições desses noticiários são geradas automaticamente e podem conter erros.",
+      "Público recusa leitura automática (403): os artigos \"Ventura quer saber se Seguro 'deu respaldo' ao Governo e condena 'cedência' do PS\" e \"Livre acusa televisões de levarem André Ventura 'ao colo'\" foram vistos só pelo título; poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido. Os feeds de Expresso, SIC Notícias, JN, TSF e DN não devolveram conteúdo utilizável.",
+      "Os textos do despacho de Aguiar-Branco, da norma do OE2027 e das votações foram lidos através da imprensa; parlamento.pt e chega.pt não foram consultados. A norma sobre a atualização das pensões, referida por Ventura em f5, não foi verificada.",
+      "Votações do Chega em órgãos autárquicos (Mangualde, Nazaré, Benavente) noticiadas na janela não foram incluídas por terem relevância local.",
+      "A recolha terminou por volta das 07:00 de 5 de dezembro (hora de Lisboa)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 4
+    }
+  }
+}
