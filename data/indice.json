@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T06:54:21+00:00",
+  "atualizado_em": "2026-12-06T06:53:44+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-06",
+        "ficheiro": "data/relatorios/chega/2026-12-06.json",
+        "resumo": "Num sábado sem atividade parlamentar, não foram encontradas na imprensa consultada declarações públicas de André Ventura nem de outros dirigentes do Chega. O partido apareceu apenas nas palavras de Hugo Soares, secretário-geral do PSD, que disse que a nova iniciativa do Chega sobre o IVA zero é uma tentativa de \"corrigir em lei\" o que fez \"de errado\" no Orçamento. Não há afirmações do Chega a registar.",
+        "n_acontecimentos": 1,
+        "n_afirmacoes": 0,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 0
+        }
+      },
       {
         "data": "2026-12-05",
         "ficheiro": "data/relatorios/chega/2026-12-05.json",
@@ -229,6 +245,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-06",
+        "ficheiro": "data/relatorios/ps/2026-12-06.json",
+        "resumo": "José Luís Carneiro disse na Póvoa de Varzim que, se o Governo não gosta do IVA zero, \"que aplique outras\" medidas, e em Baião que só a AD não viabilizou as propostas contra o custo de vida; Hugo Soares respondeu que o líder socialista \"está perdido\". O líder do PS/Açores, Francisco César, deixou uma mensagem de solidariedade às vítimas do mau tempo em São Miguel. Das quatro afirmações factuais, uma é verdadeira, duas maioritariamente verdadeiras e uma não verificável.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-05",
         "ficheiro": "data/relatorios/ps/2026-12-05.json",
         "resumo": "Em Gondomar, José Luís Carneiro acusou o Governo de indiferença à pobreza, elogiou a Presidência Aberta de Seguro e anunciou que o PS vai percorrer o país até julho de 2027, quando fará os segundos Estados Gerais no Porto. No Parlamento, PSD e CDS-PP chumbaram os projetos do PS sobre jogo online depois de o PSD ter dito que os viabilizaria, e o projeto socialista sobre equilíbrio de género nas empresas foi aprovado por unanimidade. Das três afirmações factuais, duas são verdadeiras e uma, a do Natal \"mais caro de sempre\", é maioritariamente verdadeira.",
@@ -438,6 +470,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-06",
+        "ficheiro": "data/relatorios/psd/2026-12-06.json",
+        "resumo": "Hugo Soares, secretário-geral do PSD, respondeu a José Luís Carneiro dizendo que o Governo tem \"grande sensibilidade social\" e que por isso o país vai para a \"6.ª baixa consecutiva do IRS\", e acusou a oposição de se ter metido numa \"trapalhada\" com o IVA zero. Nos Açores, o presidente do Governo Regional, José Manuel Bolieiro, garantiu apoios às famílias atingidas pelo mau tempo em São Miguel. A única afirmação factual, a da sexta baixa do IRS, é maioritariamente verdadeira.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-05",
         "ficheiro": "data/relatorios/psd/2026-12-05.json",

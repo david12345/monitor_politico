@@ -1,0 +1,328 @@
+{
+  "partido": "ps",
+  "data": "2026-12-06",
+  "gerado_em": "2026-12-06T07:40:00+00:00",
+  "janela": {
+    "de": "2026-12-05",
+    "ate": "2026-12-06"
+  },
+  "resumo": "José Luís Carneiro disse na Póvoa de Varzim que, se o Governo não gosta do IVA zero, \"que aplique outras\" medidas, e em Baião que só a AD não viabilizou as propostas contra o custo de vida; Hugo Soares respondeu que o líder socialista \"está perdido\". O líder do PS/Açores, Francisco César, deixou uma mensagem de solidariedade às vítimas do mau tempo em São Miguel. Das quatro afirmações factuais, uma é verdadeira, duas maioritariamente verdadeiras e uma não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro diz que, se o Governo não gosta do IVA zero, \"que aplique outras\" medidas",
+      "resumo": "Na Póvoa de Varzim, à margem da conferência \"A Europa connosco – 50 anos depois\", a 5 de dezembro, o secretário-geral do PS, José Luís Carneiro, reafirmou que o IVA zero num cabaz alimentar \"deve ser aplicado\" e que, se o Governo discorda, deve adotar outras medidas. Disse que o Orçamento \"é um mau orçamento\" que ficou \"um pouco menos mau\" com as propostas aprovadas no Parlamento e justificou a abstenção do PS por evitar uma crise política. Deixou também uma palavra de solidariedade aos açorianos afetados pelo mau tempo.",
+      "data": "2026-12-05",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Medidas aprovadas na AR? \"Se o Governo não gosta, que aplique outras\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3095082/ps-diz-que-se-governo-nao-gosta-do-iva-zero-na-alimentacao-que-aplique-outras-medidas",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "titulo": "PS diz que Governo deve aplicar outras medidas se não gostar do IVA zero",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/iva-zero/iva-zero-na-alimentacao/ps-diz-que-governo-deve-aplicar-outras-medidas-se-nao-gostar-do-iva-zero/20261205/6b145dfb0cf22114c912a21e",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Em Baião, Carneiro diz que só a AD não viabilizou as propostas contra o custo de vida",
+      "resumo": "Ao fim do dia 5 de dezembro, em Baião, José Luís Carneiro respondeu a Hugo Soares dizendo que, à exceção da AD, as bancadas parlamentares entendem as dificuldades das famílias, e que o primeiro-ministro tem o dever de cumprir o Orçamento ou de apresentar outras medidas. Afirmou que as descidas do IRS aprovadas pelo Governo deixaram de fora mais de dois milhões de portugueses e que o PS não entra em \"jogadas políticas\".",
+      "data": "2026-12-05",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "2h. Carneiro diz que AD desconhece dificuldades das pessoas",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2489/",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "6h. Câmara de Lisboa quer avançar com hasta de 10 terrenos",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2574/",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Hugo Soares acusa Carneiro de estar \"perdido\" e de se ter metido numa \"trapalhada\"",
+      "resumo": "O secretário-geral do PSD, Hugo Soares, respondeu a 5 de dezembro às críticas de Carneiro dizendo que o Governo tem \"grande sensibilidade social\", que o líder do PS \"está perdido\" e que a oposição se meteu numa \"trapalhada\" com o IVA zero. Desafiou Carneiro e Ventura a continuarem a conversar para apresentarem soluções.",
+      "data": "2026-12-05",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Soares acusa Carneiro de estar \"perdido\". \"Governo tem sensibilidade\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095105/hugo-soares-psd-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido-c-audio",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "titulo": "Hugo Soares rejeita que Governo seja insensível e acusa Carneiro de estar perdido",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/hugo-soares-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Líder do PS/Açores manifesta solidariedade às populações afetadas pelo mau tempo em São Miguel",
+      "resumo": "Numa publicação no Facebook a 5 de dezembro, citada pela Lusa, o líder do PS/Açores, Francisco César, manifestou preocupação com as inundações em São Miguel, deixou uma palavra de solidariedade às famílias afetadas e de reconhecimento aos bombeiros, à Proteção Civil e às autarquias, e pediu à população que siga as recomendações das autoridades.",
+      "data": "2026-12-05",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Líder do PS/Açores manifesta solidariedade às populações afetadas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3094995/mau-tempo-lider-do-psacores-manifesta-solidariedade-as-populacoes-afetadas",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "titulo": "Líder do PS/Açores manifesta solidariedade às populações afetadas",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/lider-do-ps-acores-manifesta-solidariedade-as-populacoes-afetadas",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O cabaz de bens alimentares essencial teve um aumento de cerca de 11% nos seus custos",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-05",
+      "contexto": "Declarações aos jornalistas na Póvoa de Varzim, a 5 de dezembro, ao acusar o Governo de insensibilidade. Repete o número usado em Gondomar a 4 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3095082/ps-diz-que-se-governo-nao-gosta-do-iva-zero-na-alimentacao-que-aplique-outras-medidas",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "É a mesma afirmação verificada no relatório de 5 de dezembro: o número vem do cabaz de Natal de 16 produtos da DECO PROteste, que subiu cerca de 11% desde o início do ano e 10,8% face a há um ano. A ressalva mantém-se: é um cabaz de Natal (inclui bacalhau, peru e chocolate), não um cabaz de bens essenciais do dia a dia.",
+      "evidencias": [
+        {
+          "titulo": "Ceia de natal nunca foi tão cara e bacalhau sobe 34%",
+          "entidade": "Correio da Manhã (dados DECO PROteste)",
+          "url": "https://www.cmjornal.pt/economia/detalhe/ceia-de-natal-nunca-foi-tao-cara-e-bacalhau-sobe-34",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Vai ser o Natal mais caro de sempre. Só o bacalhau aumentou 34%",
+          "entidade": "CNN Portugal (dados DECO PROteste)",
+          "url": "https://cnnportugal.iol.pt/geral/20261203/vai-ser-o-natal-mais-caro-de-sempre-so-o-bacalhau-aumentou-34/20261203/6b1138cc0cf22114c9129c48",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-05#f1"
+    },
+    {
+      "id": "f2",
+      "texto": "Essas soluções foram apoiadas depois por outros partidos. Foram apoiadas pelo LIVRE, pelo PAN, pelo JPP, viabilizada com a abstenção do PCP e depois também teve o voto do Chega.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-05",
+      "contexto": "Declarações na Póvoa de Varzim, a 5 de dezembro, quando confrontado com o facto de PS e Chega terem aprovado juntos alterações ao Orçamento, como o IVA zero num cabaz alimentar.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/iva-zero/iva-zero-na-alimentacao/ps-diz-que-governo-deve-aplicar-outras-medidas-se-nao-gostar-do-iva-zero/20261205/6b145dfb0cf22114c912a21e",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo a Lusa, a proposta do PS de IVA zero num cabaz alimentar foi aprovada na especialidade, a 19 de novembro, com os votos contra de PSD, CDS-PP e IL, a abstenção do PCP e os votos a favor das restantes bancadas, incluindo Chega, Livre, PAN e JPP (e também o BE, que Carneiro não citou). A descrição corresponde à votação. Notar que os votos do Chega foram decisivos para a aprovação.",
+      "evidencias": [
+        {
+          "titulo": "Isenção de IVA do cabaz alimentar proposta pelo PS aprovada com apoio do Chega",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/cabaz-alimentar/iva/isencao-de-iva-do-cabaz-alimentar-proposta-pelo-ps-aprovada-com-apoio-do-chega/20261120/6affe40d0cf22114c91282e3",
+          "data": "2026-11-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Isenção de IVA do cabaz alimentar vai mesmo avançar: O que se sabe?",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3087366/isencao-de-iva-do-cabaz-alimentar-vai-mesmo-avancar-o-que-se-sabe",
+          "data": "2026-11-23",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "À exceção da AD, todas as bancadas parlamentares viabilizaram as propostas do Orçamento contra o custo de vida, o que mostra que a maioria do Parlamento entende as dificuldades das famílias",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-05",
+      "contexto": "Declarações aos jornalistas em Baião, na noite de 5 de dezembro, em resposta a Hugo Soares (transcrição automática da Rádio Observador; disse \"só a AD é que não viabilizou essas propostas\").",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2489/",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No essencial está certo: a proposta do IVA zero foi aprovada com o voto favorável ou a abstenção de todas as bancadas exceto as que votaram contra. Mas não foi \"só a AD\": a IL também votou contra, ao lado de PSD e CDS-PP. A imprecisão não muda a conclusão de que a medida teve maioria no Parlamento.",
+      "evidencias": [
+        {
+          "titulo": "Isenção de IVA do cabaz alimentar proposta pelo PS aprovada com apoio do Chega",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/cabaz-alimentar/iva/isencao-de-iva-do-cabaz-alimentar-proposta-pelo-ps-aprovada-com-apoio-do-chega/20261120/6affe40d0cf22114c91282e3",
+          "data": "2026-11-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Isenção de IVA do cabaz alimentar vai mesmo avançar: O que se sabe?",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3087366/isencao-de-iva-do-cabaz-alimentar-vai-mesmo-avancar-o-que-se-sabe",
+          "data": "2026-11-23",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "As medidas do IRS que o Governo aprovou deixaram mais de dois milhões de portugueses de fora dos benefícios",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-05",
+      "contexto": "Declarações aos jornalistas em Baião, na noite de 5 de dezembro (transcrição automática da Rádio Observador).",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2489/",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A ideia de fundo é conhecida: quem tem rendimentos abaixo do mínimo de existência não paga IRS e por isso não beneficia das descidas de taxas. Mas não foi encontrada, em fonte primária acessível, a contagem atual de pessoas ou agregados nessa situação que permita confirmar o número de \"mais de dois milhões\", nem ficou claro se Carneiro fala de pessoas ou de agregados.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Se o Governo não gosta dessas, que aplique outras",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-05",
+      "contexto": "Declarações na Póvoa de Varzim, a 5 de dezembro, sobre o IVA zero.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3095082/ps-diz-que-se-governo-nao-gosta-do-iva-zero-na-alimentacao-que-aplique-outras-medidas",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Posição política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Orçamento do Estado é um mau orçamento, que ficou um pouco menos mau com as propostas e soluções aprovadas pelo Parlamento",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-05",
+      "contexto": "Declarações na Póvoa de Varzim, a 5 de dezembro.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/iva-zero/iva-zero-na-alimentacao/ps-diz-que-governo-deve-aplicar-outras-medidas-se-nao-gostar-do-iva-zero/20261205/6b145dfb0cf22114c912a21e",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Nestes momentos de aflição, a segurança das pessoas tem de ser a nossa primeira prioridade",
+      "literal": true,
+      "autor": "Francisco César",
+      "cargo": "Presidente do PS/Açores",
+      "data": "2026-12-05",
+      "contexto": "Publicação no Facebook sobre as inundações em São Miguel, citada pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3094995/mau-tempo-lider-do-psacores-manifesta-solidariedade-as-populacoes-afetadas",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Mensagem de solidariedade; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "Observador",
+      "Correio da Manhã",
+      "RTP",
+      "ECO",
+      "ps.pt (feed)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto, RTP, ECO, CNN Portugal e Observador (incl. noticiários da Rádio Observador, transcritos automaticamente) e das páginas de Política do Correio da Manhã e do Observador; o WebSearch devolveu sobretudo resultados antigos. O feed do Observador só tinha 3 entradas; os feeds do Público, DN, Expresso, JN, SIC, TSF e Renascença não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: 24noticias.sapo.pt, jornaleconomico.sapo.pt e news.google.com; o artigo do ECO de 5 de dezembro não teve texto extraível.",
+      "parlamento.pt não consultado: sábado sem plenário. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:40 (hora de Lisboa) de 6 de dezembro.",
+      "As declarações de Carneiro em Baião só foram encontradas nos noticiários da Rádio Observador (transcrição automática), pelo que f3 e f4 se registam como paráfrase.",
+      "Não foi encontrada fonte primária acessível (Autoridade Tributária, INE) com o número atual de contribuintes sem IRS a pagar.",
+      "ps.pt (feed) sem publicações na janela."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

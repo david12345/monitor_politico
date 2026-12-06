@@ -1,0 +1,66 @@
+{
+  "partido": "chega",
+  "data": "2026-12-06",
+  "gerado_em": "2026-12-06T07:40:00+00:00",
+  "janela": {
+    "de": "2026-12-05",
+    "ate": "2026-12-06"
+  },
+  "resumo": "Num sábado sem atividade parlamentar, não foram encontradas na imprensa consultada declarações públicas de André Ventura nem de outros dirigentes do Chega. O partido apareceu apenas nas palavras de Hugo Soares, secretário-geral do PSD, que disse que a nova iniciativa do Chega sobre o IVA zero é uma tentativa de \"corrigir em lei\" o que fez \"de errado\" no Orçamento. Não há afirmações do Chega a registar.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Hugo Soares diz que Ventura tenta \"corrigir em lei\" o IVA zero e desafia-o a conversar com Carneiro",
+      "resumo": "A 5 de dezembro, antes de participar num evento da JSD, o secretário-geral e líder parlamentar do PSD, Hugo Soares, disse que as \"sucessivas tentativas\" de José Luís Carneiro de apresentar novas medidas e de André Ventura de \"corrigir em lei\" o que fez \"de errado\" no Orçamento provam que a oposição se meteu numa \"trapalhada\". Desafiou os dois líderes a continuarem a conversar para apresentar soluções e a deixar \"os jogos e as tricas partidárias\". Refere-se ao projeto de lei do Chega com a lista de alimentos com IVA zero, que Aguiar-Branco não admitiu a 4 de dezembro; o BE anunciou no mesmo dia que vai recorrer para o plenário da não admissão do seu projeto, não tendo sido noticiado recurso do Chega.",
+      "data": "2026-12-05",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "00h. Hugo Soares diz que oposição caiu em \"trapalhada\"",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2490/",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "BE recorre da decisão de PAR de não admitir projeto sobre IVA zero",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3095121/be-recorre-para-plenario-da-decisao-de-aguiar-branco-de-nao-admitir-projeto-sobre-iva-zero",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "CNN Portugal",
+      "ECO",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto, RTP, ECO, CNN Portugal e Observador (incl. noticiários da Rádio Observador, transcritos automaticamente) e das páginas de Política do Correio da Manhã e do Observador; o WebSearch devolveu sobretudo resultados antigos. O feed do Observador só tinha 3 entradas; os feeds do Público, DN, Expresso, JN, SIC, TSF e Renascença não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: 24noticias.sapo.pt, jornaleconomico.sapo.pt e news.google.com; o artigo do ECO de 5 de dezembro não teve texto extraível.",
+      "parlamento.pt não consultado: sábado sem plenário. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:40 (hora de Lisboa) de 6 de dezembro.",
+      "chega.pt não respondeu (sem feed). Pesquisas dirigidas (Ventura, deputados do Chega, Chega/Açores e o mau tempo em São Miguel, jantares de Natal) não devolveram notícias da janela; não se exclui atividade do partido divulgada só em redes sociais ou em imprensa regional não consultada."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 1,
+    "n_afirmacoes": 0,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 0
+    }
+  }
+}

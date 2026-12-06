@@ -1,0 +1,204 @@
+{
+  "partido": "psd",
+  "data": "2026-12-06",
+  "gerado_em": "2026-12-06T07:40:00+00:00",
+  "janela": {
+    "de": "2026-12-05",
+    "ate": "2026-12-06"
+  },
+  "resumo": "Hugo Soares, secretário-geral do PSD, respondeu a José Luís Carneiro dizendo que o Governo tem \"grande sensibilidade social\" e que por isso o país vai para a \"6.ª baixa consecutiva do IRS\", e acusou a oposição de se ter metido numa \"trapalhada\" com o IVA zero. Nos Açores, o presidente do Governo Regional, José Manuel Bolieiro, garantiu apoios às famílias atingidas pelo mau tempo em São Miguel. A única afirmação factual, a da sexta baixa do IRS, é maioritariamente verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Hugo Soares rejeita que o Governo seja insensível e acusa Carneiro de estar \"perdido\"",
+      "resumo": "À margem de uma homenagem a antigos sociais-democratas na Trofa, a 5 de dezembro, o secretário-geral do PSD, Hugo Soares, respondeu às críticas de José Luís Carneiro dizendo que o Governo tem dado \"grande mostra de sensibilidade social\" e que a melhor forma de as famílias enfrentarem o custo de vida é terem mais rendimento disponível. Disse que Carneiro \"está perdido\", que a oposição está \"sem norte\" e que o Parlamento não pode obrigar o Governo a legislar. Mais tarde, antes de um evento da JSD, acusou PS e Chega de se terem metido numa \"trapalhada\" e desafiou Carneiro e Ventura a conversarem para apresentar soluções.",
+      "data": "2026-12-05",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Soares acusa Carneiro de estar \"perdido\". \"Governo tem sensibilidade\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095105/hugo-soares-psd-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido-c-audio",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "titulo": "Hugo Soares rejeita que Governo seja insensível e acusa Carneiro de estar perdido",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/hugo-soares-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "titulo": "00h. Hugo Soares diz que oposição caiu em \"trapalhada\"",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2490/",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Bolieiro garante apoios às famílias afetadas pelo mau tempo em São Miguel",
+      "resumo": "Depois da chuva forte da madrugada de 5 de dezembro na ilha de São Miguel, o presidente do Governo dos Açores e líder do PSD/Açores, José Manuel Bolieiro, visitou a freguesia de Santa Cruz, na Lagoa, e disse que o executivo vai apoiar a reparação de casas e a reposição de viaturas sem seguro através do fundo regional de emergência climática. Apontou para cerca de 90 desalojados, 30 dos quais acolhidos pelo Instituto de Segurança Social, e estimou, \"sob reserva\", prejuízos acima de 2 milhões de euros nas infraestruturas regionais, sem contar os danos privados e municipais.",
+      "data": "2026-12-05",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo dos Açores garante ajudas a quem teve prejuízos em São Miguel",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095101/governo-dos-acores-garante-ajudas-a-quem-teve-prejuizos-em-sao-miguel",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "titulo": "19h. Açores. Mau tempo causa prejuízos de 2 milhões",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2240/",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É precisamente porque o Governo tem grande sensibilidade social que nós vamos para a 6.ª baixa consecutiva do IRS",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Secretário-geral do PSD",
+      "data": "2026-12-05",
+      "contexto": "Declarações aos jornalistas na Trofa, a 5 de dezembro, em resposta a José Luís Carneiro, que acusara o Governo de insensibilidade perante o custo de vida.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095105/hugo-soares-psd-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido-c-audio",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Pela contagem da Lusa, a descida de IRS aprovada em outubro e aplicada nas retenções desde novembro de 2026 foi o quinto desagravamento desde que Montenegro é primeiro-ministro (meio de 2024, janeiro de 2025, meio de 2025, janeiro de 2026 e novembro de 2026); com o Orçamento para 2027, que atualiza os escalões em 3,88% e sobe o mínimo de existência, seria o sexto. Duas ressalvas: em 2027 as taxas ficam iguais às de 2026 (o desagravamento vem da atualização dos escalões, tal como em janeiro de 2025), e a descida de meados de 2024 resultou de uma proposta do PS, depois de chumbada a do PSD e CDS-PP.",
+      "evidencias": [
+        {
+          "titulo": "Nova descida do IRS em 2026 é a quinta desde que Montenegro é primeiro-ministro",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/nova-descida-do-irs-em-2026-e-a-quinta-desde-que-montenegro-e-primeiro-ministro",
+          "data": "2026-09-08",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro anunciou nova descida do IRS. É a quinta desde que é primeiro-ministro",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-anunciou-nova-descida-do-irs-a-quinta-desde-que-primeiro-ministro",
+          "data": "2026-09-08",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "OE2027. Chumbadas propostas da oposição para baixar IRS e aprovadas as descidas do Governo",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/oe2027-chumbadas-propostas-da-oposicao-para-baixar-irs-e-aprovadas-as-descidas-do-governo_n1780303",
+          "data": "2026-11-19",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Creio sinceramente que o deputado José Luís Carneiro está perdido. A oposição em Portugal está sem norte",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Secretário-geral do PSD",
+      "data": "2026-12-05",
+      "contexto": "Declarações aos jornalistas na Trofa, a 5 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095105/hugo-soares-psd-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido-c-audio",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político sobre o líder do PS; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Hoje creio que já não há um português que tenha dúvidas, nem mesmo José Luís Carneiro, tem dúvidas de que o Parlamento não pode obrigar o Governo a legislar",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Secretário-geral do PSD",
+      "data": "2026-12-05",
+      "contexto": "Declarações aos jornalistas na Trofa, a 5 de dezembro, sobre a norma do Orçamento que manda o Governo definir a lista de alimentos com IVA zero.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/hugo-soares-rejeita-que-governo-seja-insensivel-e-acusa-carneiro-de-estar-perdido",
+        "data_publicacao": "2026-12-05"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Interpretação jurídica e política contestada pela oposição; a questão não foi decidida por nenhum tribunal, pelo que se regista sem veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Carneiro e Ventura devem continuar a conversar para encontrar soluções para o país e deixar de lado os jogos e as tricas partidárias, como pediu o Presidente da República",
+      "literal": false,
+      "autor": "Hugo Soares",
+      "cargo": "Secretário-geral do PSD",
+      "data": "2026-12-05",
+      "contexto": "Declarações antes de um evento da JSD, a 5 de dezembro (transcrição automática da Rádio Observador).",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2490/",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Apelo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Correio da Manhã",
+      "Observador",
+      "RTP",
+      "Diário de Notícias",
+      "CNN Portugal",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto, RTP, ECO, CNN Portugal e Observador (incl. noticiários da Rádio Observador, transcritos automaticamente) e das páginas de Política do Correio da Manhã e do Observador; o WebSearch devolveu sobretudo resultados antigos. O feed do Observador só tinha 3 entradas; os feeds do Público, DN, Expresso, JN, SIC, TSF e Renascença não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: 24noticias.sapo.pt, jornaleconomico.sapo.pt e news.google.com; o artigo do ECO de 5 de dezembro não teve texto extraível.",
+      "parlamento.pt não consultado: sábado sem plenário. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:40 (hora de Lisboa) de 6 de dezembro.",
+      "Não foram encontradas declarações públicas de Luís Montenegro nem de ministros do PSD na janela. A Convenção Nacional Autárquica da JSD, no Porto, estava anunciada para sábado, mas não se encontrou notícia sobre o que lá foi dito.",
+      "psd.pt e portugal.gov.pt sem publicações da janela no feed consultado.",
+      "Ficou de fora a acusação do Ministério Público a Manuel Pinto de Abreu, antigo secretário de Estado do Mar de Passos Coelho, por não se ter confirmado a filiação partidária e o tema ser alheio à atividade do partido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}
