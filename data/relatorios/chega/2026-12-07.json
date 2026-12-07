@@ -1,0 +1,82 @@
+{
+  "partido": "chega",
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-07T07:35:00+00:00",
+  "janela": {
+    "de": "2026-12-06",
+    "ate": "2026-12-07"
+  },
+  "resumo": "Num domingo sem atividade parlamentar, não foram encontradas na imprensa consultada declarações públicas de André Ventura nem de outros dirigentes do Chega. O partido não reagiu à intenção do Governo de privatizar já 100% da TAP (a IL antecipou que o Chega será contra) e foi criticado por João Cotrim Figueiredo, da IL, pelo papel no Orçamento. Não há afirmações do Chega a registar.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega não reage à intenção do Governo de privatizar já 100% da TAP; IL antecipa que o partido será contra",
+      "resumo": "A 6 de dezembro, o secretário de Estado das Infraestruturas e Habitação, Hugo Espírito Santo, defendeu em Marraquexe que a proposta da Lufthansa para comprar 100% da TAP, por 2.552 milhões de euros, deve avançar já. A RTP diz que tentou ouvir o Chega e o PS, sem sucesso. O líder parlamentar da IL, Mário Amorim Lopes, disse prever que o Chega terá \"uma posição muito parecida com a do PCP\" e será contra; a privatização total terá de ser votada no Parlamento.",
+      "data": "2026-12-06",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Do \"crime da TAP\" à \"surpresa\". Oposição quer mais explicações do Governo sobre antecipação de venda total da companhia aérea",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/do-crime-da-tap-a-surpresa-oposicao-quer-mais-explicacoes-do-governo-sobre-antecipacao-de-venda-total-da-companhia-aerea_n1783789",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "TAP: IL diz que privatização total será \"boa notícia\" para contribuintes e questiona posição do PS",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/06/tap-il-diz-que-privatizacao-total-sera-boa-noticia-para-contribuintes-e-questiona-posicao-do-ps-atualizada/",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Cotrim Figueiredo diz que o Chega fez \"um papel lastimável\" no Orçamento",
+      "resumo": "No seu espaço de comentário na SIC Notícias, a 6 de dezembro, o eurodeputado e antigo líder da IL João Cotrim Figueiredo disse que o Orçamento para 2027 é uma \"batata quente\" para o Presidente da República, por causa de um \"imbróglio político\" e de um \"imbróglio constitucional\" criados pelo Governo, pelo PS e pelo Chega. Disse que o Chega fez \"um papel lastimável\" e acabou por perceber \"que tinha feito asneira\", por não ter voltado a referir o apoio que deu à medida sobre a tributação das rendas.",
+      "data": "2026-12-06",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Orçamento é \"batata quente\". \"AR fica desautorizada, PS sai pessimamente\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3095443/orcamento-e-batata-quente-ar-fica-desautorizada-ps-sai-pessimamente",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "CNN Portugal",
+      "Observador",
+      "ECO",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto (Política e País), RTP, ECO, CNN Portugal e Observador (incl. noticiários da Rádio Observador, transcritos automaticamente) e das páginas de Política do Correio da Manhã, da CNN Portugal e das secções partidárias do Observador; o WebSearch devolveu sobretudo resultados antigos. Os feeds do Público, DN e Expresso não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: jornaleconomico.sapo.pt e 24noticias.sapo.pt; os artigos do ECO de 6 de dezembro não tiveram texto extraível.",
+      "parlamento.pt não consultado: domingo sem plenário. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:30 (hora de Lisboa) de 7 de dezembro.",
+      "chega.pt não consultado (sem feed; costuma não responder). Pesquisas dirigidas (Ventura, Chega e TAP, Chega/Açores e o mau tempo em São Miguel) não devolveram declarações do partido na janela; não se exclui atividade divulgada só em redes sociais ou em imprensa regional não consultada."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 0,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 0
+    }
+  }
+}

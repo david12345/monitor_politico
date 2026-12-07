@@ -1,0 +1,112 @@
+{
+  "partido": "psd",
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-07T07:35:00+00:00",
+  "janela": {
+    "de": "2026-12-06",
+    "ate": "2026-12-07"
+  },
+  "resumo": "Não foram encontradas na imprensa consultada declarações de dirigentes do PSD, nem do primeiro-ministro ou de ministros do PSD, neste domingo. O partido foi alvo de críticas: o líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD e o Governo \"vivem num outro mundo\" ao responderem ao custo de vida com descidas do IRS, e a IL disse que o PSD \"chega tarde\" à privatização total da TAP, que o Governo quer avançar já. Não há afirmações do PSD a registar.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "PS responde a Hugo Soares e diz que o PSD e o Governo \"vivem num outro mundo\"",
+      "resumo": "Em declarações à Lusa a 6 de dezembro, o líder parlamentar do PS, Eurico Brilhante Dias, respondeu a Hugo Soares, que na véspera invocara a \"sexta baixa consecutiva do IRS\", dizendo que o PSD \"ainda não percebeu\" que dois milhões de portugueses não pagam IRS e que as descidas do imposto para quem ganha menos \"são mínimas ou inexistentes\". Insistiu para que o Governo aplique o IVA zero aprovado no Orçamento ou medidas alternativas, como ajudas diretas.",
+      "data": "2026-12-06",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS acusa Governo PSD de viver \"noutro mundo\" e pede medidas para rendimentos mais baixos",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos_n1783717",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "PS acusa \"PSD e Governo de viverem num outro mundo\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095270/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos-c-audio",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "IL diz que o PSD \"chega tarde\" à privatização total da TAP, que o Governo quer avançar já",
+      "resumo": "A 6 de dezembro, o secretário de Estado das Infraestruturas e Habitação, Hugo Espírito Santo, defendeu que a proposta da Lufthansa para 100% da TAP, de 2.552 milhões de euros, deve avançar já; em outubro, Luís Montenegro tinha apontado a privatização total até 2028. O líder parlamentar da IL, Mário Amorim Lopes, saudou a intenção, mas disse que o PSD \"chega uma vez mais tarde\" a esta conclusão e que há cerca de um ano votou contra uma proposta da IL para a venda total. Livre e PCP criticaram a decisão e pediram explicações.",
+      "data": "2026-12-06",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo diz que contexto mudou e que se deve privatizar 100% da TAP já",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/tap-privatizacao/lufthansa-tap/governo-diz-que-contexto-mudou-e-que-se-deve-privatizar-100-da-tap-ja/20261206/6b15762a0cf29f111c0f5f0d",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "TAP: IL diz que privatização total será \"boa notícia\" para contribuintes e questiona posição do PS",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/06/tap-il-diz-que-privatizacao-total-sera-boa-noticia-para-contribuintes-e-questiona-posicao-do-ps-atualizada/",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "Do \"crime da TAP\" à \"surpresa\". Oposição quer mais explicações do Governo sobre antecipação de venda total da companhia aérea",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/do-crime-da-tap-a-surpresa-oposicao-quer-mais-explicacoes-do-governo-sobre-antecipacao-de-venda-total-da-companhia-aerea_n1783789",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Cotrim Figueiredo diz que Montenegro deu razões \"com uma perna um bocadinho curta\" para não aplicar normas do Orçamento",
+      "resumo": "No seu espaço de comentário na SIC Notícias, a 6 de dezembro, o eurodeputado e antigo líder da IL João Cotrim Figueiredo disse que o Orçamento para 2027 é uma \"batata quente\" para o Presidente da República, por causa de um \"imbróglio político\" e de um \"imbróglio constitucional\" criados pelo Governo, pelo PS e pelo Chega. Lembrou que o primeiro-ministro se apoia em três acórdãos do Tribunal Constitucional (1987, 2011 e 2022), mas disse que essas decisões \"não fazem propriamente jurisprudência\", e que as razões que Montenegro deu na RTP têm \"uma perna um bocadinho curta\".",
+      "data": "2026-12-06",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Orçamento é \"batata quente\". \"AR fica desautorizada, PS sai pessimamente\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3095443/orcamento-e-batata-quente-ar-fica-desautorizada-ps-sai-pessimamente",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "CNN Portugal",
+      "Observador",
+      "ECO",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto (Política e País), RTP, ECO, CNN Portugal e Observador (incl. noticiários da Rádio Observador, transcritos automaticamente) e das páginas de Política do Correio da Manhã, da CNN Portugal e das secções partidárias do Observador; o WebSearch devolveu sobretudo resultados antigos. Os feeds do Público, DN e Expresso não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: jornaleconomico.sapo.pt e 24noticias.sapo.pt; os artigos do ECO de 6 de dezembro não tiveram texto extraível.",
+      "parlamento.pt não consultado: domingo sem plenário. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:30 (hora de Lisboa) de 7 de dezembro.",
+      "As declarações de Hugo Espírito Santo, secretário de Estado das Infraestruturas e Habitação, sobre a TAP não se registam como afirmações do PSD: não foi encontrada fonte atual que confirme a sua filiação partidária.",
+      "Os autarcas açorianos ouvidos sobre o mau tempo em São Miguel (por exemplo, o presidente da Câmara da Ribeira Grande, Jaime Vieira) não entram porque as notícias da janela não indicam o partido e não foi possível confirmá-lo.",
+      "psd.pt respondeu mas sem texto extraível (página gerada por JavaScript)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 0,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 0
+    }
+  }
+}

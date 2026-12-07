@@ -1,0 +1,266 @@
+{
+  "partido": "ps",
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-07T07:35:00+00:00",
+  "janela": {
+    "de": "2026-12-06",
+    "ate": "2026-12-07"
+  },
+  "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD e o Governo \"vivem num outro mundo\" ao responderem ao custo de vida com descidas do IRS, que deixam de fora quem não paga o imposto, e voltou a pedir o IVA zero ou ajudas diretas. O deputado Carlos Pereira criticou na CNN Portugal a intenção do Governo de privatizar já 100% da TAP. Das três afirmações factuais, uma é verdadeira, uma maioritariamente verdadeira e uma não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Brilhante Dias diz que o PSD e o Governo \"vivem num outro mundo\" e pede o IVA zero ou ajudas diretas",
+      "resumo": "Em declarações à Lusa a 6 de dezembro, o líder parlamentar do PS, Eurico Brilhante Dias, respondeu a Hugo Soares dizendo que as descidas do IRS deixam de fora dois milhões de portugueses que não pagam o imposto por terem rendimentos baixos. Pediu ao Governo que aplique o IVA zero aprovado no Orçamento ou alternativas, como o crédito fiscal para alimentação proposto pela Ordem dos Nutricionistas ou ajudas diretas, e lembrou que o documento ainda está na redação final antes de seguir para o Presidente da República.",
+      "data": "2026-12-06",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS acusa Governo PSD de viver \"noutro mundo\" e pede medidas para rendimentos mais baixos",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos_n1783717",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "PS acusa \"PSD e Governo de viverem num outro mundo\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095270/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos-c-audio",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Deputado Carlos Pereira critica a intenção do Governo de privatizar já 100% da TAP",
+      "resumo": "Na CNN Portugal, a 6 de dezembro, o deputado do PS Carlos Pereira comentou a intenção, anunciada nesse dia pelo secretário de Estado Hugo Espírito Santo, de avançar já com a venda de 100% da TAP à Lufthansa, considerando-a uma decisão tomada \"a mata-cavalos\" e \"muito pouco responsável\". A IL questionou qual é a posição do PS de José Luís Carneiro; em outubro, o dirigente Filipe Santos Costa tinha dito que o PS era, \"neste momento\", a favor de uma privatização parcial.",
+      "data": "2026-12-06",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS critica decisão do Governo de avançar com privatização da TAP a \"mata-cavalos\": \"É muito pouco responsável\"",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/videos/ps-critica-decisao-do-governo-de-avancar-com-privatizacao-da-tap-a-mata-cavalos-e-muito-pouco-responsavel/6b15b4ee0cf294b9345ecfea",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "titulo": "TAP: IL diz que privatização total será \"boa notícia\" para contribuintes e questiona posição do PS",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/06/tap-il-diz-que-privatizacao-total-sera-boa-noticia-para-contribuintes-e-questiona-posicao-do-ps-atualizada/",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Cotrim Figueiredo atribui ao PS \"a grande responsabilidade\" pelo impasse no Orçamento",
+      "resumo": "No seu espaço de comentário na SIC Notícias, a 6 de dezembro, o eurodeputado e antigo líder da IL João Cotrim Figueiredo disse que o Orçamento para 2027 é uma \"batata quente\" para o Presidente da República, por causa de um \"imbróglio político\" e de um \"imbróglio constitucional\" criados pelo Governo, pelo PS e pelo Chega. Disse que \"a AR fica um pouco desautorizada e o PS sai pessimamente\" e que \"a grande responsabilidade\" é do PS, por ter acordado quatro condições com o Governo e depois apresentado cerca de 200 propostas de alteração.",
+      "data": "2026-12-06",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Orçamento é \"batata quente\". \"AR fica desautorizada, PS sai pessimamente\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3095443/orcamento-e-batata-quente-ar-fica-desautorizada-ps-sai-pessimamente",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O PSD ainda não percebeu que dois milhões de portugueses não pagam IRS porque têm rendimentos muito baixos e que esses portugueses precisam de apoio para este momento difícil",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-06",
+      "contexto": "Declarações à Lusa a 6 de dezembro, em resposta a Hugo Soares, que na véspera defendera as descidas do IRS como resposta ao custo de vida.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos_n1783717",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "nao_verificavel",
+      "explicacao": "É a mesma ideia que José Luís Carneiro defendeu a 5 de dezembro, já registada como não verificável: quem tem rendimentos abaixo do mínimo de existência não paga IRS, mas não foi encontrada fonte primária acessível com a contagem atual que confirme os \"dois milhões\", nem se o número se refere a pessoas ou a agregados.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": "2026-12-06#f4"
+    },
+    {
+      "id": "f2",
+      "texto": "Não votou só o PS, votou o JPP, o PAN, o BE, o Livre e também a extrema-direita a redução para um cabaz alimentar do IVA para 0%",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-06",
+      "contexto": "Declarações à Lusa a 6 de dezembro, em resposta a Hugo Soares, que na véspera defendera as descidas do IRS como resposta ao custo de vida. Questionado sobre se o PS apresentará uma medida alternativa ao IVA zero.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos_n1783717",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo a Lusa, a proposta do PS de IVA zero num cabaz alimentar foi aprovada na especialidade, a 19 de novembro, com os votos contra de PSD, CDS-PP e IL, a abstenção do PCP e os votos a favor das restantes bancadas: Chega (a que Brilhante Dias chama \"extrema-direita\"), BE, Livre, PAN e JPP. É equivalente à afirmação de Carneiro verificada a 6 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Isenção de IVA do cabaz alimentar proposta pelo PS aprovada com apoio do Chega",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/cabaz-alimentar/iva/isencao-de-iva-do-cabaz-alimentar-proposta-pelo-ps-aprovada-com-apoio-do-chega/20261120/6affe40d0cf22114c91282e3",
+          "data": "2026-11-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Isenção de IVA do cabaz alimentar vai mesmo avançar: O que se sabe?",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3087366/isencao-de-iva-do-cabaz-alimentar-vai-mesmo-avancar-o-que-se-sabe",
+          "data": "2026-11-23",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-06#f2"
+    },
+    {
+      "id": "f3",
+      "texto": "Nós temos defendido o IVA zero porque ele mostrou grande eficácia quando foi implementado pelo Governo do PS. E não é uma opinião, foi um estudo feito pelo Banco de Portugal",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-06",
+      "contexto": "Declarações à Lusa a 6 de dezembro, em resposta a Hugo Soares, que na véspera defendera as descidas do IRS como resposta ao custo de vida.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos_n1783717",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O estudo de Bernardino, Duque Gabriel, Quelhas e Silva-Pereira, publicado em 2024 como working paper no sítio do Banco de Portugal, concluiu que a descida do IVA de 2023 passou \"quase completamente\" para os preços pagos pelas famílias, o que apoia a eficácia nesse sentido. Duas ressalvas: o estudo é dos autores e não vincula o Banco de Portugal, e o próprio estudo registou uma subida de preços de cerca de 1,3% entre o anúncio e a entrada em vigor; além disso, o Banco de Portugal estimou em 2023 que só 19% da despesa com a medida chegaria ao quinto mais pobre da população, contra 23% para o mais rico, o que põe em causa a eficácia como apoio dirigido.",
+      "evidencias": [
+        {
+          "titulo": "IVA Zero chegou (mesmo) às famílias, aponta estudo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/apesar-dos-receios-de-medina-supermercados-fizeram-mesmo-o-iva-zero-chegar-as-familias/",
+          "data": "2024-04-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Benefício do IVA 0 é 20% maior para os mais ricos",
+          "entidade": "Observador (Boletim Económico do Banco de Portugal)",
+          "url": "https://observador.pt/2023/06/16/beneficio-do-iva-zero-e-20-maior-para-os-mais-ricos-do-que-para-os-mais-pobres/",
+          "data": "2023-06-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "A verdade é que o PSD e o Governo, em particular, vivem num outro mundo",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-06",
+      "contexto": "Declarações à Lusa a 6 de dezembro, em resposta a Hugo Soares, que na véspera defendera as descidas do IRS como resposta ao custo de vida.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos_n1783717",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "opiniao",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Juízo político sobre o PSD e o Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Não podem ficar de braços cruzados ou de braços caídos sem apoiar as pessoas num momento tão difícil",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-06",
+      "contexto": "Declarações à Lusa a 6 de dezembro, em resposta a Hugo Soares, que na véspera defendera as descidas do IRS como resposta ao custo de vida. Sobre o pedido de apoios ao Governo para o Natal.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095270/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos-c-audio",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Apelo político ao Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "É muito pouco responsável",
+      "literal": true,
+      "autor": "Carlos Pereira",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-06",
+      "contexto": "Comentário na CNN Portugal, a 6 de dezembro, sobre a intenção do Governo de avançar já com a privatização de 100% da TAP (citação do título da peça em vídeo).",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/videos/ps-critica-decisao-do-governo-de-avancar-com-privatizacao-da-tap-a-mata-cavalos-e-muito-pouco-responsavel/6b15b4ee0cf294b9345ecfea",
+        "data_publicacao": "2026-12-06"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político sobre a decisão do Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "CNN Portugal",
+      "Observador",
+      "ECO",
+      "Correio da Manhã",
+      "ps.pt (feed)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto (Política e País), RTP, ECO, CNN Portugal e Observador (incl. noticiários da Rádio Observador, transcritos automaticamente) e das páginas de Política do Correio da Manhã, da CNN Portugal e das secções partidárias do Observador; o WebSearch devolveu sobretudo resultados antigos. Os feeds do Público, DN e Expresso não estavam disponíveis.",
+      "Inacessíveis a partir deste ambiente: jornaleconomico.sapo.pt e 24noticias.sapo.pt; os artigos do ECO de 6 de dezembro não tiveram texto extraível.",
+      "parlamento.pt não consultado: domingo sem plenário. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:30 (hora de Lisboa) de 7 de dezembro.",
+      "As declarações de Carlos Pereira só foram encontradas numa peça em vídeo da CNN Portugal, sem transcrição; regista-se apenas a frase citada no título e a descrição da peça.",
+      "A RTP e o Jornal Económico (este último só pelo excerto da pesquisa) dizem que não obtiveram reação do PS à privatização total da TAP; a CNN Portugal ouviu Carlos Pereira ao fim da tarde.",
+      "O working paper do Banco de Portugal sobre o IVA zero (WP 04/2024) não pôde ser descarregado; usou-se a descrição publicada pelo Observador. Não foi encontrada fonte primária acessível com o número atual de contribuintes sem IRS a pagar.",
+      "A frase de Brilhante Dias de que as descidas de IRS para rendimentos mais baixos \"são mínimas ou inexistentes\" não foi registada como afirmação por ser parcial na fonte e não haver simulação publicada que permita verificá-la.",
+      "ps.pt (feed) sem publicações na janela."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

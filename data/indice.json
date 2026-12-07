@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-06T06:53:44+00:00",
+  "atualizado_em": "2026-12-07T06:53:02+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-07",
+        "ficheiro": "data/relatorios/chega/2026-12-07.json",
+        "resumo": "Num domingo sem atividade parlamentar, não foram encontradas na imprensa consultada declarações públicas de André Ventura nem de outros dirigentes do Chega. O partido não reagiu à intenção do Governo de privatizar já 100% da TAP (a IL antecipou que o Chega será contra) e foi criticado por João Cotrim Figueiredo, da IL, pelo papel no Orçamento. Não há afirmações do Chega a registar.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 0,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 0
+        }
+      },
       {
         "data": "2026-12-06",
         "ficheiro": "data/relatorios/chega/2026-12-06.json",
@@ -245,6 +261,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-07",
+        "ficheiro": "data/relatorios/ps/2026-12-07.json",
+        "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD e o Governo \"vivem num outro mundo\" ao responderem ao custo de vida com descidas do IRS, que deixam de fora quem não paga o imposto, e voltou a pedir o IVA zero ou ajudas diretas. O deputado Carlos Pereira criticou na CNN Portugal a intenção do Governo de privatizar já 100% da TAP. Das três afirmações factuais, uma é verdadeira, uma maioritariamente verdadeira e uma não verificável.",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-06",
         "ficheiro": "data/relatorios/ps/2026-12-06.json",
         "resumo": "José Luís Carneiro disse na Póvoa de Varzim que, se o Governo não gosta do IVA zero, \"que aplique outras\" medidas, e em Baião que só a AD não viabilizou as propostas contra o custo de vida; Hugo Soares respondeu que o líder socialista \"está perdido\". O líder do PS/Açores, Francisco César, deixou uma mensagem de solidariedade às vítimas do mau tempo em São Miguel. Das quatro afirmações factuais, uma é verdadeira, duas maioritariamente verdadeiras e uma não verificável.",
@@ -470,6 +502,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-07",
+        "ficheiro": "data/relatorios/psd/2026-12-07.json",
+        "resumo": "Não foram encontradas na imprensa consultada declarações de dirigentes do PSD, nem do primeiro-ministro ou de ministros do PSD, neste domingo. O partido foi alvo de críticas: o líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD e o Governo \"vivem num outro mundo\" ao responderem ao custo de vida com descidas do IRS, e a IL disse que o PSD \"chega tarde\" à privatização total da TAP, que o Governo quer avançar já. Não há afirmações do PSD a registar.",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 0,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 0
+        }
+      },
       {
         "data": "2026-12-06",
         "ficheiro": "data/relatorios/psd/2026-12-06.json",
