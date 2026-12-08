@@ -1,0 +1,301 @@
+{
+  "partido": "ps",
+  "data": "2026-12-08",
+  "gerado_em": "2026-12-08T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-07",
+    "ate": "2026-12-08"
+  },
+  "resumo": "José Luís Carneiro chamou \"imprópria\" a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas e pediu a Montenegro que esclareça e eventualmente corrija; disse que o PS tomará posição \"no tempo e na forma\" adequados. À noite, Carneiro e Carlos César reuniram-se na Praia com o Presidente de Cabo Verde e defenderam a mobilidade estudantil. O PS/Açores quer ouvir o IPMA sobre o aviso dado antes das enxurradas em São Miguel. Na tracking poll da Pitagórica o PS mantém a liderança com 29%, menos 0,7 pontos.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro chama \"imprópria\" a declaração do secretário de Estado sobre a venda total da TAP e pede esclarecimentos a Montenegro",
+      "resumo": "Em Lisboa, depois de depositar uma coroa de flores no jazigo de Mário Soares, a 7 de dezembro, o secretário-geral do PS disse que a defesa da venda imediata de 100% da TAP, feita em Marraquexe pelo secretário de Estado Hugo Espírito Santo, foi \"imprópria\" e \"imponderada\", e pediu ao primeiro-ministro que esclareça e eventualmente corrija. Disse que o PS tomará posição sobre a venda total \"no tempo e na forma\" adequados e que a direção da bancada vai receber o presidente executivo da Lufthansa.",
+      "data": "2026-12-07",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "PS pede explicação a Montenegro sobre \"declaração imprópria\"",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/07/tap-carneiro-pede-esclarecimentos-a-montenegro-sobre-declaracao-impropria-de-secretario-de-estado/",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "titulo": "TAP. PS desafia Montenegro a esclarecer posição sobre venda de 100%",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3095695/tap-carneiro-pede-esclarecimentos-a-montenegro-sobre-declaracao-impropria-de-secretario-de-estado",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro responde que, por si, a venda total da TAP \"já estava decidida\" e promete diálogo com os partidos",
+      "resumo": "Ao fim da tarde, o primeiro-ministro disse que o secretário de Estado nada disse de novo, que se dependesse só dele e do Governo a venda de 100% \"já estava decidida\" e que o tema merece debate com os partidos, sem \"imposição temporal\". O ministro Miguel Pinto Luz já tinha dito que \"não há aceleração\" do calendário.",
+      "data": "2026-12-07",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "\"Se dependesse só de mim e do Governo\", venda de 100% da TAP \"já estava decidida\", diz Montenegro",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/montenegro/governo/se-dependesse-so-de-mim-e-do-governo-venda-de-100-da-tap-ja-estava-decidida-diz-montenegro/20261207/6b1702af0cf294b9345ed258",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "titulo": "TAP: Secretário de Estado admitiu privatizar já, oposição atacou e Governo desdramatizou",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/tap-secretario-de-estado-admitiu-privatizar-ja-oposicao-atacou-e-governo-desdramatizou",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Carneiro e Carlos César reúnem-se com o Presidente de Cabo Verde e defendem a mobilidade estudantil",
+      "resumo": "Na cidade da Praia, onde vão assistir na terça-feira à posse de José Maria Neves para um segundo mandato, o secretário-geral e o presidente do PS reuniram-se com o chefe de Estado cabo-verdiano. Carneiro defendeu a \"fluidez\" da mobilidade de estudantes entre os dois países e mecanismos de cooperação europeia com a Macaronésia.",
+      "data": "2026-12-07",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Líder do PS quer manter \"fluidez\" na mobilidade estudantil com Cabo Verde",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095984/lider-do-ps-quer-manter-fluidez-na-mobilidade-estudantil-com-cabo-verde",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Líder do PS/Açores vai pedir a audição do IPMA e propõe apoios imediatos às famílias de São Miguel",
+      "resumo": "Francisco César, presidente do PS/Açores e deputado à Assembleia da República, anunciou que vai requerer a audição do IPMA em comissão parlamentar para explicar porque manteve o aviso amarelo antes das enxurradas de sábado e porque esteve inoperacional o radar de São Miguel. Propôs alojamento temporário, um balcão único nas freguesias afetadas, contas correntes caucionadas com garantia regional e o reforço de verbas do Açores 2030.",
+      "data": "2026-12-07",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS/Açores quer ouvir IPMA e propõe apoio imediato às famílias",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095798/mau-tempo-francisco-cesar-psacores-quer-ouvir-ipma-e-propoe-apoio-imediato-as-familias",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Tracking poll: PS mantém a liderança com 29%, mas a distância para a AD cai para 3,2 pontos",
+      "resumo": "Na tracking poll da Pitagórica para TVI, CNN Portugal e SOL de 7 de dezembro, o PS perde 0,7 pontos, para 29%, à frente do Chega (25,9%) e da AD (25,8%). José Luís Carneiro continua a ser o preferido para primeiro-ministro entre os três líderes apresentados, com 34,5%, contra 30% de Montenegro.",
+      "data": "2026-12-07",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Tracking Poll: AD sobe pela sexta semana consecutiva e fica a apenas uma décima do Chega",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/tracking-poll/sondagem/tracking-poll-ad-sobe-pela-sexta-semana-consecutiva-e-fica-a-apenas-uma-decima-do-chega/20261207/6b16bc400cf29f111c0f60c7",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Uma declaração imprópria, num local inadequado e em termos incorretos, mas admito que tivesse sido feita sem o conhecimento do primeiro-ministro",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações aos jornalistas em Lisboa sobre a defesa, pelo secretário de Estado das Infraestruturas, da venda imediata de 100% da TAP.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/07/tap-carneiro-pede-esclarecimentos-a-montenegro-sobre-declaracao-impropria-de-secretario-de-estado/",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Uma declaração sobre um assunto de caráter tão estratégico, feita numa feira em Marraquexe, mostra falta de sentido de Estado e até sentido de probidade no desempenho de funções públicas e de funções políticas",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações aos jornalistas em Lisboa sobre a TAP. As declarações do secretário de Estado foram feitas no 51.º congresso da APAVT, em Marraquexe.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/07/tap-carneiro-pede-esclarecimentos-a-montenegro-sobre-declaracao-impropria-de-secretario-de-estado/",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "A privatização que foi feita, cerca de 49% da companhia, foi assente em condições fundamentais",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações aos jornalistas em Lisboa, sobre a posição do PS quanto à venda total da TAP.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/07/tap-carneiro-pede-esclarecimentos-a-montenegro-sobre-declaracao-impropria-de-secretario-de-estado/",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O decreto-lei de julho de 2025 previa alienar na primeira fase 49,9% do capital: 44,9% por venda direta a um investidor e até 5% aos trabalhadores. A Lufthansa entra com 44,9% (até 49,9% se os trabalhadores não exercerem a opção) e o contrato foi assinado a 3 de novembro, mas a operação só deve ficar concluída no início de 2028, depois da pronúncia da Comissão Europeia; dizer que já \"foi feita\" é por isso impreciso.",
+      "evidencias": [
+        {
+          "titulo": "Iniciado processo de privatização da TAP",
+          "entidade": "XXV Governo Constitucional (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/iniciado-processo-de-privatizacao-da-tap",
+          "data": "2025-07-10",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "TAP: Secretário de Estado admitiu privatizar já, oposição atacou e Governo desdramatizou",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/tap-secretario-de-estado-admitiu-privatizar-ja-oposicao-atacou-e-governo-desdramatizou",
+          "data": "2026-12-07",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Nós tomaremos uma posição política no tempo e na forma que sejam adequados",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-07",
+      "contexto": "Resposta sobre a posição do PS quanto à privatização de 100% da TAP.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/07/tap-carneiro-pede-esclarecimentos-a-montenegro-sobre-declaracao-impropria-de-secretario-de-estado/",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Nós temos sido intransigentes defensores do acordo de mobilidade da CPLP.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações na Praia, após reunião com o Presidente de Cabo Verde, José Maria Neves.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095984/lider-do-ps-quer-manter-fluidez-na-mobilidade-estudantil-com-cabo-verde",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Autoavaliação política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O IPMA manteve o aviso amarelo para chuva quando, segundo o próprio Instituto, já havia dados de radar que apontavam para precipitação compatível com um aviso laranja.",
+      "literal": false,
+      "autor": "Francisco César",
+      "cargo": "Presidente do PS/Açores e deputado à Assembleia da República",
+      "data": "2026-12-07",
+      "contexto": "Comunicado em que anuncia o pedido de audição do IPMA após as enxurradas em São Miguel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095798/mau-tempo-francisco-cesar-psacores-quer-ouvir-ipma-e-propoe-apoio-imediato-as-familias",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada a declaração do IPMA a que Francisco César se refere nem informação pública sobre os dados de radar disponíveis antes das enxurradas; o deputado pede precisamente essa explicação na audição.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O Governo Regional deve assegurar alojamento temporário aos desalojados, criar um balcão único nas freguesias afetadas e negociar com a banca contas correntes caucionadas com garantia da região.",
+      "literal": false,
+      "autor": "Francisco César",
+      "cargo": "Presidente do PS/Açores e deputado à Assembleia da República",
+      "data": "2026-12-07",
+      "contexto": "Propostas apresentadas no mesmo comunicado sobre o mau tempo em São Miguel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095798/mau-tempo-francisco-cesar-psacores-quer-ouvir-ipma-e-propoe-apoio-imediato-as-familias",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Proposta política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "RTP",
+      "ECO",
+      "portugal.gov.pt",
+      "ps.pt (feed)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto (Política e País), RTP, ECO, CNN Portugal, Correio da Manhã e Observador e das páginas de Política do Correio da Manhã, da CNN Portugal, da RTP e das secções partidárias do Observador; o WebSearch devolveu sobretudo resultados antigos. Os feeds do Público, DN, Expresso e JN não estavam disponíveis.",
+      "parlamento.pt não consultado: segunda-feira sem plenário e 8 de dezembro é feriado. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:05 (hora de Lisboa) de 8 de dezembro.",
+      "ps.pt (feed) sem publicações na janela.",
+      "Não foi encontrada a nota ou declaração do IPMA referida por Francisco César."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

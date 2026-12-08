@@ -1,0 +1,237 @@
+{
+  "partido": "chega",
+  "data": "2026-12-08",
+  "gerado_em": "2026-12-08T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-07",
+    "ate": "2026-12-08"
+  },
+  "resumo": "O Chega reagiu ao mau tempo em São Miguel pedindo a audição urgente, na Assembleia da República, do presidente do Governo dos Açores, da Proteção Civil, da Liga dos Bombeiros e do IPMA, invocando \"falhas\" nos alertas; nos Açores, o partido marcou um debate de urgência. O grupo parlamentar questionou o Governo sobre o fecho da urgência de obstetrícia de Portalegre e, ao Correio da Manhã, André Ventura ligou o cartaz \"Volta para a tua terra\", lançado pelo Chega de Beja, à remigração aprovada na convenção de novembro. Na tracking poll da Pitagórica o Chega desceu para 25,9%, uma décima à frente da AD; o partido continuou sem posição pública sobre a privatização total da TAP.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega pede audição urgente do presidente do Governo dos Açores, da Proteção Civil e do IPMA sobre o mau tempo",
+      "resumo": "Em comunicado a 7 de dezembro, o grupo parlamentar do Chega anunciou que vai pedir na Comissão de Reforma do Estado e Poder Local a audição, com urgência, do presidente do Governo Regional dos Açores, José Manuel Bolieiro, e dos presidentes da Autoridade Nacional de Emergência e Proteção Civil, da Liga dos Bombeiros Portugueses e do IPMA. Justificou o pedido com \"a gravidade dos acontecimentos, os danos registados e as falhas verificadas nos sistemas de alerta prévio\" após as enxurradas de sábado em São Miguel.",
+      "data": "2026-12-07",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega quer ouvir Bolieiro na Assembleia sobre mau tempo nos Açores",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095774/mau-tempo-chega-quer-ouvir-presidente-do-governo-dos-acores-na-assembleia-da-republica",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "titulo": "IPMA chamado ao Parlamento",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ipma-chamado-ao-parlamento",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Chega questiona o Governo sobre o fecho da urgência de obstetrícia de Portalegre",
+      "resumo": "O grupo parlamentar do Chega enviou à ministra da Saúde, Ana Paula Martins, uma pergunta sobre o encerramento da urgência de Obstetrícia e Ginecologia do hospital de Portalegre, fechada por falta de médicos das 00:00 de 7 de dezembro às 08:00 de quarta-feira. Pede a dotação atual de especialistas, os encerramentos no hospital desde janeiro de 2025, o número de utentes encaminhados para outras unidades e as vagas abertas e preenchidas na ULS Alto Alentejo desde 2023.",
+      "data": "2026-12-07",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Fecho da urgência de obstetrícia de Portalegre? Chega questiona Governo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095880/chega-questiona-governo-sobre-fecho-da-urgencia-de-obstetricia-de-portalegre",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Chega de Beja lança o cartaz \"Volta para a tua terra\"; Ventura liga-o à remigração",
+      "resumo": "A concelhia do Chega em Beja inaugurou a 5 de dezembro, junto ao aeroporto de Beja, um atrelado com lonas a que chama \"primeiro protótipo do Volta para a tua terra\", dirigido a imigrantes ilegais, com cadastro, condenados ou \"subsidiodependentes\"; o presidente da concelhia falou num vídeo ao lado do deputado António Carneiro, líder da distrital. Questionado pelo Correio da Manhã, André Ventura disse que é a política assumida na convenção do partido em novembro, onde defendeu a remigração.",
+      "data": "2026-12-07",
+      "categoria": "campanha",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega lança máquina \"Volta para a tua terra\" contra imigrantes ilegais e com cadastro",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-lanca-maquina-volta-para-a-tua-terra-contra-imigrantes-ilegais-e-com-cadastro",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega/Açores marca debate de urgência sobre prevenção de catástrofes e pede contas do plano contra inundações",
+      "resumo": "O Chega/Açores anunciou um debate de urgência na Assembleia Legislativa, na próxima semana, sobre ordenamento do território e prevenção de catástrofes, e enviou um requerimento ao Governo Regional sobre a execução do Plano de Gestão de Riscos de Inundações dos Açores 2022–2027 e a limpeza de ribeiras em São Miguel desde 2021. O líder parlamentar, José Pacheco, referiu relatos de desvios de cursos de água e drenagens obstruídas, que diz deverem ser investigados.",
+      "data": "2026-12-07",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Mau tempo: Chega/Açores promove debate de urgência no parlamento regional",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095930/mau-tempo-chegaacores-promove-debate-de-urgencia-no-parlamento-regional",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "titulo": "Açores. Chega pede explicações sobre prevenção de cheias após enxurradas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095683/mau-tempo-chegaacores-quer-ponto-de-situacao-do-plano-de-gestao-de-riscos-de-inundacoes",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Tracking poll: Chega desce para 25,9% e fica uma décima à frente da AD",
+      "resumo": "Na tracking poll da Pitagórica para TVI, CNN Portugal e SOL divulgada a 7 de dezembro, o Chega recua 1,3 pontos face a 30 de novembro, para 25,9%, e a AD sobe para 25,8%; o PS lidera com 29%. Entre os três líderes apresentados, 16,2% preferem André Ventura para primeiro-ministro.",
+      "data": "2026-12-07",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Tracking Poll: AD sobe pela sexta semana consecutiva e fica a apenas uma décima do Chega",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/tracking-poll/sondagem/tracking-poll-ad-sobe-pela-sexta-semana-consecutiva-e-fica-a-apenas-uma-decima-do-chega/20261207/6b16bc400cf29f111c0f60c7",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Queremos que quem tenha vindo para Portugal para cometer crimes vá embora. E que os nossos emigrantes lá fora regressem a Portugal para ajudar a fazer o nosso país crescer. Precisamos muito disso",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-07",
+      "contexto": "Declarações ao Correio da Manhã sobre o cartaz \"Volta para a tua terra\" lançado pelo Chega de Beja.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/chega-lanca-maquina-volta-para-a-tua-terra-contra-imigrantes-ilegais-e-com-cadastro",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Posição política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A política do cartaz \"Volta para a tua terra\" foi a assumida pelo Chega na convenção de novembro, no Entroncamento, onde Ventura defendeu a remigração.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-07",
+      "contexto": "Paráfrase do Correio da Manhã da reação de Ventura ao cartaz lançado pelo Chega de Beja.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/chega-lanca-maquina-volta-para-a-tua-terra-contra-imigrantes-ilegais-e-com-cadastro",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "imigracao",
+      "veredicto": "verdadeiro",
+      "explicacao": "Na 7.ª Convenção Nacional do Chega, no Entroncamento, os delegados aprovaram a 22 de novembro uma moção temática que defendia a remigração e Ventura disse no encerramento \"Sim, nós queremos a remigração\". Como contexto: na convenção Ventura definiu remigração sobretudo como o regresso de quem não aceite os \"valores\" do país, enquanto o cartaz de Beja visa imigrantes ilegais, condenados ou \"subsidiodependentes\".",
+      "evidencias": [
+        {
+          "titulo": "Ventura afirma na convenção do Chega: \"Sim, nós queremos a remigração\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3088397/ventura-afirma-sim-nos-queremos-a-remigracao",
+          "data": "2026-11-22",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "O apelo à unidade e o ataque a Montenegro: o discurso de André Ventura nas entrelinhas",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/o-apelo-a-unidade-e-o-ataque-a-montenegro-o-discurso-de-andre-ventura-nas-entrelinhas/",
+          "data": "2026-11-21",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "A gravidade dos acontecimentos, os danos registados e as falhas verificadas nos sistemas de alerta prévio justificam ouvir com urgência o presidente do Governo dos Açores, a Proteção Civil, a Liga dos Bombeiros e o IPMA.",
+      "literal": false,
+      "autor": "Grupo Parlamentar do Chega",
+      "cargo": "Comunicado do grupo parlamentar",
+      "data": "2026-12-07",
+      "contexto": "Comunicado sobre o pedido de audições na Assembleia da República após as enxurradas em São Miguel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095774/mau-tempo-chega-quer-ouvir-presidente-do-governo-dos-acores-na-assembleia-da-republica",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Justificação política de um pedido de audição; as alegadas falhas nos alertas ainda não foram objeto de apuramento oficial publicado, por isso não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Não podemos impedir que chova, mas temos o dever de prevenir as catástrofes. Quando vemos determinadas situações a repetirem-se nos mesmos locais quando chove um pouco mais, fica a sensação de que alguma coisa falhou",
+      "literal": true,
+      "autor": "José Pacheco",
+      "cargo": "Líder parlamentar do Chega na Assembleia Legislativa dos Açores",
+      "data": "2026-12-07",
+      "contexto": "Comunicado do Chega/Açores a anunciar um debate de urgência sobre prevenção de catástrofes.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095930/mau-tempo-chegaacores-promove-debate-de-urgencia-no-parlamento-regional",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Avaliação política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "Observador",
+      "RTP",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto (Política e País), RTP, ECO, CNN Portugal, Correio da Manhã e Observador e das páginas de Política do Correio da Manhã, da CNN Portugal, da RTP e das secções partidárias do Observador; o WebSearch devolveu sobretudo resultados antigos. Os feeds do Público, DN, Expresso e JN não estavam disponíveis.",
+      "parlamento.pt não consultado: segunda-feira sem plenário e 8 de dezembro é feriado. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:05 (hora de Lisboa) de 8 de dezembro.",
+      "chega.pt não consultado (sem feed; costuma não responder). Pesquisas dirigidas (Ventura, Chega e TAP) não devolveram reação do partido à privatização total da TAP na janela; a ronda de reações do Correio da Manhã só refere PS, PCP, BE, Livre, PAN e IL.",
+      "Não foram registadas como afirmações as frases do presidente da concelhia de Beja, por não ser dirigente nacional, deputado ou autarca.",
+      "O valor de cerca de 18 milhões de euros que o Chega/Açores atribui ao Plano de Gestão de Riscos de Inundações não foi registado: não se conseguiu confirmá-lo nos documentos do plano."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}

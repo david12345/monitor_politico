@@ -1,0 +1,390 @@
+{
+  "partido": "psd",
+  "data": "2026-12-08",
+  "gerado_em": "2026-12-08T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-07",
+    "ate": "2026-12-08"
+  },
+  "resumo": "Luís Montenegro disse que, se dependesse só dele e do Governo, a venda de 100% da TAP à Lufthansa \"já estava decidida\", mas que o tema merece debate com os partidos; o ministro Miguel Pinto Luz garantiu que não há \"aceleração\" do calendário, depois de o secretário de Estado Hugo Espírito Santo ter defendido a venda imediata. Num dia dedicado ao setor social no Minho, Montenegro prometeu apoio aos Açores após o mau tempo e defendeu as medidas do Governo para as instituições sociais. Na tracking poll da Pitagórica a AD subiu pela sexta semana, para 25,8%, a uma décima do Chega.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro diz que, se dependesse só dele, a venda de 100% da TAP \"já estava decidida\"",
+      "resumo": "Em Vila Verde (Braga), a 7 de dezembro, o primeiro-ministro disse que a proposta da Lufthansa para os restantes 50,1% da TAP é \"uma oportunidade de ouro\", mas que o assunto merece \"amadurecimento\" e debate com a sociedade e os partidos, sem \"nenhuma imposição temporal\". Segundo o Correio da Manhã, disse que o secretário de Estado Hugo Espírito Santo nada disse de novo e prometeu dialogar com os partidos.",
+      "data": "2026-12-07",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "\"Se dependesse só de mim e do Governo\", venda de 100% da TAP \"já estava decidida\", diz Montenegro",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/montenegro/governo/se-dependesse-so-de-mim-e-do-governo-venda-de-100-da-tap-ja-estava-decidida-diz-montenegro/20261207/6b1702af0cf294b9345ed258",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "titulo": "TAP: Secretário de Estado admitiu privatizar já, oposição atacou e Governo desdramatizou",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/tap-secretario-de-estado-admitiu-privatizar-ja-oposicao-atacou-e-governo-desdramatizou",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Pinto Luz garante que não há \"aceleração\" no calendário da privatização total da TAP",
+      "resumo": "O ministro das Infraestruturas e Habitação, Miguel Pinto Luz, disse à Lusa que \"não há aceleração absolutamente nenhuma dos calendários\" e que a discussão é de \"semântica\", mas que a venda total, com troca de ações que tornaria o Estado acionista da Lufthansa, tem de começar a ser debatida. Lembrou que o objetivo de privatizar 100% constava do programa eleitoral da AD e do programa do Governo.",
+      "data": "2026-12-07",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Pinto Luz garante que não há aceleração no calendário da privatização de 100% da TAP e quer debate",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-garante-que-nao-ha-aceleracao-no-calendario-da-privatizacao-de-100-da-tap-e-quer-debate",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "titulo": "TAP: Secretário de Estado admitiu privatizar já, oposição atacou e Governo desdramatizou",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/tap-secretario-de-estado-admitiu-privatizar-ja-oposicao-atacou-e-governo-desdramatizou",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Montenegro promete apoio na \"reparação de danos\" causados pelo mau tempo nos Açores",
+      "resumo": "Em Vila Verde, Montenegro disse que o Governo está em contacto com o Governo Regional \"desde a primeira hora\", que a prioridade é desobstruir vias e alojar os desalojados e que se seguirá uma fase de reparação de danos, com apoio público que diz que o Governo nunca deixará de garantir. As enxurradas de sábado em São Miguel causaram 102 ocorrências e dezenas de desalojados.",
+      "data": "2026-12-07",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Luís Montenegro promete apoio na \"reparação de danos\" nos Açores",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095905/mau-tempo-montenegro-promete-apoio-na-reparacao-de-danos-nos-acores",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Montenegro dedica o dia ao setor social e defende políticas \"coerentes e consistentes\"",
+      "resumo": "Na inauguração da requalificação do Centro Social de Silveiros, em Barcelos, Montenegro disse que não há \"uma medida\" que resolva tudo e enumerou ações do Governo para o setor social: a duplicação da consignação do IRS, uma futura lei de financiamento do setor social e novos lugares em creches e lares.",
+      "data": "2026-12-07",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Montenegro diz que país precisa de políticas \"coerentes e consistentes\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095654/montenegro-diz-que-pais-precisa-de-politicas-coerentes-e-consistentes",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Tracking poll: AD sobe pela sexta semana e fica a uma décima do Chega",
+      "resumo": "Na tracking poll da Pitagórica para TVI, CNN Portugal e SOL de 7 de dezembro, a AD (PSD/CDS-PP) sobe 1,7 pontos, para 25,8%, a maior subida semanal do estudo, contra 25,9% do Chega e 29% do PS. A aprovação de Montenegro passa de 32% para 33,8% e a do Governo para 35,7%; 59% desaprovam o Governo.",
+      "data": "2026-12-07",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Tracking Poll: AD sobe pela sexta semana consecutiva e fica a apenas uma décima do Chega",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/tracking-poll/sondagem/tracking-poll-ad-sobe-pela-sexta-semana-consecutiva-e-fica-a-apenas-uma-decima-do-chega/20261207/6b16bc400cf29f111c0f60c7",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PSD/Açores acusa o BE de \"instrumentalização política\" do mau tempo",
+      "resumo": "O grupo parlamentar do PSD na Assembleia Legislativa dos Açores criticou, em comunicado, o pedido do BE de audições urgentes ao IPMA, à Proteção Civil e ao Governo Regional sobre as enxurradas em São Miguel, dizendo que \"as intempéries não são palco para ninguém\" e que não foge ao escrutínio.",
+      "data": "2026-12-07",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PSD/Açores critica BE por ter pedido audições parlamentares urgentes",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3095810/mau-tempo-psdacores-critica-be-por-ter-pedido-audicoes-parlamentares-urgentes",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Se dependesse só de mim e do Governo, já estava decidido. Não há dúvidas quanto a isso, porque nós temos essa oportunidade.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-07",
+      "contexto": "Declarações aos jornalistas em Vila Verde sobre a venda dos restantes 50,1% da TAP à Lufthansa.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/montenegro/governo/se-dependesse-so-de-mim-e-do-governo-venda-de-100-da-tap-ja-estava-decidida-diz-montenegro/20261207/6b1702af0cf294b9345ed258",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Declaração de intenção política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Temos uma oportunidade, que é uma oportunidade de ouro, de valorização, de recuperação do capital investido dos portugueses na TAP. Estamos a falar de cerca de 2.500 milhões de euros em pagamento",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-07",
+      "contexto": "Declarações aos jornalistas em Vila Verde sobre a proposta da Lufthansa para 100% da TAP.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/montenegro/governo/se-dependesse-so-de-mim-e-do-governo-venda-de-100-da-tap-ja-estava-decidida-diz-montenegro/20261207/6b1702af0cf294b9345ed258",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "A Lufthansa ofereceu 1.201 milhões de euros por até 49,9% do capital e uma proposta adicional de 1.351 milhões pelos restantes 50,1%, num total de 2.552 milhões. Como contexto, dos 1.351 milhões só 863 seriam pagos em dinheiro e 488 em troca de ações da Lufthansa, como o próprio Montenegro refere ao falar dos dividendos dessa participação.",
+      "evidencias": [
+        {
+          "titulo": "\"Se dependesse só de mim e do Governo\", venda de 100% da TAP \"já estava decidida\", diz Montenegro",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/montenegro/governo/se-dependesse-so-de-mim-e-do-governo-venda-de-100-da-tap-ja-estava-decidida-diz-montenegro/20261207/6b1702af0cf294b9345ed258",
+          "data": "2026-12-07",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Pinto Luz garante que não há aceleração no calendário da privatização de 100% da TAP e quer debate",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-garante-que-nao-ha-aceleracao-no-calendario-da-privatizacao-de-100-da-tap-e-quer-debate",
+          "data": "2026-12-07",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Duplicámos a possibilidade de consignação das receitas de IRS às instituições sociais, que eram de 0,5% e agora são de 1%",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-07",
+      "contexto": "Discurso na inauguração da requalificação do Centro Social de Silveiros, em Barcelos.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095654/montenegro-diz-que-pais-precisa-de-politicas-coerentes-e-consistentes",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "verdadeiro",
+      "explicacao": "O Conselho de Ministros aprovou em maio de 2024 a proposta que duplicou de 0,5% para 1% o limite da consignação do IRS a instituições solidárias, culturais, religiosas e ambientais; a Lei n.º 42/2024, publicada a 14 de novembro de 2024, aplica-a desde a campanha de IRS de 2025.",
+      "evidencias": [
+        {
+          "titulo": "Limite da consignação de IRS passará de 0,5% para 1%",
+          "entidade": "XXIV Governo Constitucional (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc24/comunicacao/noticias/limite-da-consignacao-de-irs-passara-de-05-para-1",
+          "data": "2024-05-02",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Publicada em Diário da República lei que duplica parcela do IRS que contribuintes podem consignar",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2024/11/14/publicada-em-diario-da-republica-lei-que-duplica-parcela-do-irs-que-contribuintes-podem-consignar/",
+          "data": "2024-11-14",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo criou 7.543 lugares em creches e 2.446 lugares em estruturas residenciais para idosos.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-07",
+      "contexto": "Discurso em Barcelos sobre as medidas do Governo para o setor social.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095654/montenegro-diz-que-pais-precisa-de-politicas-coerentes-e-consistentes",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada fonte oficial acessível com estes números. Uma notícia indexada (não foi possível abri-la) refere 7.543 lugares de creche \"criados ou remodelados\" com verbas do PRR, o que, a confirmar-se, incluiria requalificações e obras lançadas antes deste Governo; para os 2.446 lugares em lares não se encontrou nenhuma fonte.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O país precisa que as várias políticas e as várias decisões sejam coerentes, sejam consistentes e se perceba a relação que elas têm umas com as outras. As coisas não acontecem por acaso, nem há uma medida, uma decisão, que vá agora resolver tudo de uma vez.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-07",
+      "contexto": "Discurso em Barcelos, na inauguração da requalificação do Centro Social de Silveiros.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095654/montenegro-diz-que-pais-precisa-de-politicas-coerentes-e-consistentes",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Governo nunca deixará de garantir apoio público na reparação dos danos, \"neste como noutros episódios de fenómenos climáticos extremos\".",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-07",
+      "contexto": "Declarações em Vila Verde sobre o mau tempo em São Miguel, Açores.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095905/mau-tempo-montenegro-promete-apoio-na-reparacao-de-danos-nos-acores",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Não há aceleração absolutamente nenhuma dos calendários, não há um atropelamento nenhum dos consensos que são necessários para se conseguir esse objetivo.",
+      "literal": true,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-07",
+      "contexto": "Declarações à Lusa depois de o secretário de Estado Hugo Espírito Santo ter defendido a venda imediata de 100% da TAP.",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-garante-que-nao-ha-aceleracao-no-calendario-da-privatizacao-de-100-da-tap-e-quer-debate",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Declaração sobre a intenção do Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O objetivo de privatizar 100% da TAP foi incluído no programa eleitoral da Aliança Democrática e no programa do Governo.",
+      "literal": false,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-07",
+      "contexto": "Paráfrase da Lusa, em declarações sobre a polémica da venda total da TAP.",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-garante-que-nao-ha-aceleracao-no-calendario-da-privatizacao-de-100-da-tap-e-quer-debate",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Os programas não foram consultados diretamente. As fontes encontradas confirmam que a privatização da TAP consta dos programas (Montenegro disse-o em julho de 2025, ao aprovar a venda de 49,9%), mas o DN noticiou em junho de 2025 que o programa do Governo previa uma \"primeira fase\" com uma participação minoritária, sem que se tenha confirmado se a meta dos 100% está escrita.",
+      "evidencias": [
+        {
+          "titulo": "Iniciado processo de privatização da TAP",
+          "entidade": "XXV Governo Constitucional (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/iniciado-processo-de-privatizacao-da-tap",
+          "data": "2025-07-10",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Governo adia privatização total da TAP devido à oposição do Chega e do PS",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/governo-adia-privatização-total-da-tap-devido-à-oposição-do-chega-e-do-ps",
+          "data": "2025-06-17",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "As intempéries não são palco para ninguém. Há famílias fora de casa, habitações e ruas por limpar e equipes no terreno que não param desde sábado. Este é um momento de solidariedade, responsabilidade e respeito por quem enfrenta as consequências do mau tempo, não de aproveitamento político",
+      "literal": true,
+      "autor": "Grupo Parlamentar do PSD/Açores",
+      "cargo": "Comunicado do grupo parlamentar na Assembleia Legislativa dos Açores",
+      "data": "2026-12-07",
+      "contexto": "Comunicado em reação ao pedido do BE de audições urgentes sobre o mau tempo em São Miguel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3095810/mau-tempo-psdacores-critica-be-por-ter-pedido-audicoes-parlamentares-urgentes",
+        "data_publicacao": "2026-12-07"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Crítica política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "CNN Portugal",
+      "Correio da Manhã",
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "ECO",
+      "portugal.gov.pt",
+      "Diário de Notícias"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Recolha feita a partir dos feeds RSS de Notícias ao Minuto (Política e País), RTP, ECO, CNN Portugal, Correio da Manhã e Observador e das páginas de Política do Correio da Manhã, da CNN Portugal, da RTP e das secções partidárias do Observador; o WebSearch devolveu sobretudo resultados antigos. Os feeds do Público, DN, Expresso e JN não estavam disponíveis.",
+      "parlamento.pt não consultado: segunda-feira sem plenário e 8 de dezembro é feriado. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:05 (hora de Lisboa) de 8 de dezembro.",
+      "psd.pt (feed) sem entradas legíveis; comunicados do Governo em portugal.gov.pt usados só como evidência.",
+      "Não se apurou se o secretário de Estado Hugo Espírito Santo é filiado no PSD; as suas declarações de 6 de dezembro já tinham sido referidas no relatório de 7 de dezembro e aparecem aqui só como contexto.",
+      "A notícia indexada sobre os lugares de creche do PRR (hrportugal.sapo.pt) não pôde ser aberta; o ECO de 7 de dezembro sobre Montenegro e a TAP não teve texto extraível."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 5
+    }
+  }
+}

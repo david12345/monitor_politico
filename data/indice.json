@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T06:53:02+00:00",
+  "atualizado_em": "2026-12-08T06:54:16+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-08",
+        "ficheiro": "data/relatorios/chega/2026-12-08.json",
+        "resumo": "O Chega reagiu ao mau tempo em São Miguel pedindo a audição urgente, na Assembleia da República, do presidente do Governo dos Açores, da Proteção Civil, da Liga dos Bombeiros e do IPMA, invocando \"falhas\" nos alertas; nos Açores, o partido marcou um debate de urgência. O grupo parlamentar questionou o Governo sobre o fecho da urgência de obstetrícia de Portalegre e, ao Correio da Manhã, André Ventura ligou o cartaz \"Volta para a tua terra\", lançado pelo Chega de Beja, à remigração aprovada na convenção de novembro. Na tracking poll da Pitagórica o Chega desceu para 25,9%, uma décima à frente da AD; o partido continuou sem posição pública sobre a privatização total da TAP.",
+        "n_acontecimentos": 5,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-07",
         "ficheiro": "data/relatorios/chega/2026-12-07.json",
@@ -261,6 +277,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-08",
+        "ficheiro": "data/relatorios/ps/2026-12-08.json",
+        "resumo": "José Luís Carneiro chamou \"imprópria\" a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas e pediu a Montenegro que esclareça e eventualmente corrija; disse que o PS tomará posição \"no tempo e na forma\" adequados. À noite, Carneiro e Carlos César reuniram-se na Praia com o Presidente de Cabo Verde e defenderam a mobilidade estudantil. O PS/Açores quer ouvir o IPMA sobre o aviso dado antes das enxurradas em São Miguel. Na tracking poll da Pitagórica o PS mantém a liderança com 29%, menos 0,7 pontos.",
+        "n_acontecimentos": 5,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
+      {
         "data": "2026-12-07",
         "ficheiro": "data/relatorios/ps/2026-12-07.json",
         "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD e o Governo \"vivem num outro mundo\" ao responderem ao custo de vida com descidas do IRS, que deixam de fora quem não paga o imposto, e voltou a pedir o IVA zero ou ajudas diretas. O deputado Carlos Pereira criticou na CNN Portugal a intenção do Governo de privatizar já 100% da TAP. Das três afirmações factuais, uma é verdadeira, uma maioritariamente verdadeira e uma não verificável.",
@@ -502,6 +534,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-08",
+        "ficheiro": "data/relatorios/psd/2026-12-08.json",
+        "resumo": "Luís Montenegro disse que, se dependesse só dele e do Governo, a venda de 100% da TAP à Lufthansa \"já estava decidida\", mas que o tema merece debate com os partidos; o ministro Miguel Pinto Luz garantiu que não há \"aceleração\" do calendário, depois de o secretário de Estado Hugo Espírito Santo ter defendido a venda imediata. Num dia dedicado ao setor social no Minho, Montenegro prometeu apoio aos Açores após o mau tempo e defendeu as medidas do Governo para as instituições sociais. Na tracking poll da Pitagórica a AD subiu pela sexta semana, para 25,8%, a uma décima do Chega.",
+        "n_acontecimentos": 6,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-07",
         "ficheiro": "data/relatorios/psd/2026-12-07.json",
