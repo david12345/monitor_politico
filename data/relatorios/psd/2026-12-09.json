@@ -1,0 +1,170 @@
+{
+  "partido": "psd",
+  "data": "2026-12-09",
+  "gerado_em": "2026-12-09T07:25:00+00:00",
+  "janela": {
+    "de": "2026-12-08",
+    "ate": "2026-12-09"
+  },
+  "resumo": "No feriado de 8 de dezembro não foram encontradas declarações de Luís Montenegro nem de Hugo Soares. O PSD esteve sobretudo no centro das críticas de André Ventura, que acusou o primeiro-ministro de procurar uma \"crise artificial\" com a venda total da TAP. O ministro Paulo Rangel esteve na posse do Presidente de Cabo Verde a preparar a cimeira bilateral de 2027 e o deputado Francisco Figueira pediu ao Papa apoio à candidatura de Vila Viçosa à UNESCO.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura acusa Montenegro de procurar \"uma crise\" com a venda total da TAP e de ter faltado à palavra",
+      "resumo": "O presidente do Chega acusou o primeiro-ministro e presidente do PSD de tentar criar uma \"nova crise artificial\" ao assumir, a 7 de dezembro, que por vontade do Governo a venda de 100% da TAP à Lufthansa já estaria decidida, e de lhe ter garantido que não avançaria sem consenso. Apontou também a mudança de voto do PSD nos projetos sobre jogo online. Não foi encontrada resposta de dirigentes do PSD ou do Governo na janela.",
+      "data": "2026-12-08",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Privatização da TAP. Ventura acusa Montenegro de \"amadorismo\" e de criar \"nova crise artificial\"",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/pais/privatizacao-da-tap-ventura-acusa-montenegro-de-amadorismo-e-de-criar-nova-crise-artificial_n1784139",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "Privatização da TAP? \"Temos um primeiro-ministro à procura de uma crise\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096239/privatizacao-da-tap-temos-um-primeiro-ministro-a-procura-de-uma-crise",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Rangel acompanha Marcelo na posse do Presidente de Cabo Verde e prepara a cimeira bilateral de 2027",
+      "resumo": "O ministro dos Negócios Estrangeiros, Paulo Rangel, esteve na Praia na posse de José Maria Neves para um segundo mandato, a 8 de dezembro, acompanhando o ex-Presidente Marcelo Rebelo de Sousa, que representou António José Seguro. Rangel anunciou uma reunião de trabalho com o chefe da diplomacia cabo-verdiana, Manuel Amante da Rosa, para preparar a cimeira entre os dois governos prevista para 2027 em Cabo Verde.",
+      "data": "2026-12-08",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Portugal prepara cimeira bilateral de 2027 durante posse do presidente de Cabo Verde",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/portugal-prepara-cimeira-bilateral-de-2027-durante-posse-do-presidente-de-cabo-verde",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "Portugal presente na posse de PR cabo-verdiano e a preparar cimeira bilateral",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/portugal-presente-na-posse-de-pr-cabo-verdiano-e-a-preparar-cimeira-bilateral",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Deputado do PSD por Évora escreve ao Papa a pedir apoio à candidatura de Vila Viçosa a Património Mundial",
+      "resumo": "Francisco Figueira, deputado do PSD eleito por Évora e 1.º secretário da Mesa da Assembleia da República, enviou a 8 de dezembro, feriado da Imaculada Conceição, uma carta ao Papa Leão XIV, através da Nunciatura Apostólica, a pedir o apoio da diplomacia do Vaticano, observador permanente junto da UNESCO, à candidatura de Vila Viçosa, que diz estar na fase final de apreciação.",
+      "data": "2026-12-08",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Deputado do PSD por Évora pede ao Papa Leão XIV apoio a Vila Viçosa Património Mundial",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/deputado-do-psd-por-evora-pede-ao-papa-leao-xiv-apoio-a-vila-vicosa-patrimonio-mundial",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Vou ter uma reunião de trabalho com o ministro Manuel Amante da Rosa justamente para se preparar essa cimeira que decorrerá, com certeza, em 2027",
+      "literal": false,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-08",
+      "contexto": "Declarações na Praia, à margem da posse de José Maria Neves. A notícia cita entre aspas só parte da frase (\"reunião de trabalho com o ministro Manuel Amante da Rosa [...] justamente para se preparar essa cimeira que decorrerá, com certeza, em 2027\").",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/portugal-prepara-cimeira-bilateral-de-2027-durante-posse-do-presidente-de-cabo-verde",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Face à ligação histórica de mais de cinco séculos de Vila Viçosa com o Vaticano, entendi que hoje, feriado da Imaculada Conceição, era o dia indicado para fazer esta chamada de atenção e solicitude de apoio à candidatura",
+      "literal": true,
+      "autor": "Francisco Figueira",
+      "cargo": "Deputado do PSD eleito por Évora",
+      "data": "2026-12-08",
+      "contexto": "Declarações à Lusa sobre a carta enviada ao Papa Leão XIV.",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/deputado-do-psd-por-evora-pede-ao-papa-leao-xiv-apoio-a-vila-vicosa-patrimonio-mundial",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Encontrando-se a candidatura na fase final de apreciação pela UNESCO, é necessário mobilizar todos os esforços para garantir esse reconhecimento.",
+      "literal": false,
+      "autor": "Francisco Figueira",
+      "cargo": "Deputado do PSD eleito por Évora",
+      "data": "2026-12-08",
+      "contexto": "Declarações à Lusa sobre a candidatura de Vila Viçosa a Património Mundial; só \"na fase final\" e \"é necessário mobilizar todos os esforços para garantir esse reconhecimento\" estão entre aspas na fonte.",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/deputado-do-psd-por-evora-pede-ao-papa-leao-xiv-apoio-a-vila-vicosa-patrimonio-mundial",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 3,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "RTP",
+      "Notícias ao Minuto",
+      "Observador",
+      "Correio da Manhã",
+      "Diário de Notícias"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "8 de dezembro foi feriado (Imaculada Conceição): sem plenário nem votações; parlamento.pt não consultado.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se sobretudo pelas páginas de Política do Observador, Notícias ao Minuto, Correio da Manhã e DN. As páginas do Público, Expresso, TSF, JN e RTP (lista de Política) não devolveram conteúdo legível; jornaleconomico.sapo.pt, diarioviseu.pt, sol.iol.pt, expressodasilhas.cv, balai.cv e vatican.va não estavam acessíveis neste ambiente. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:20 (hora de Lisboa) de 9 de dezembro.",
+      "psd.pt consultado: sem comunicados novos na janela (o mais recente é de 29 de novembro). portugal.gov.pt não consultado para a janela.",
+      "As declarações de Montenegro sobre a TAP de 7 de dezembro já constam do relatório de 8 de dezembro; o Correio da Manhã situa na terça-feira uma frase do primeiro-ministro que outras fontes dão como dita na segunda-feira, pelo que não foi registada.",
+      "A frase sobre a subida de Cabo Verde no Índice de Desenvolvimento Humano não foi registada: a notícia não deixa claro se é de Paulo Rangel ou de Marcelo Rebelo de Sousa.",
+      "Não foi registada a acusação, publicada no Facebook por um familiar de António Lobo Antunes, de que Carlos Moedas usou inteligência artificial num discurso: é uma publicação de um particular e a notícia não inclui resposta do autarca.",
+      "A referência de Francisco Figueira à visita de João Paulo II a Vila Viçosa em 14 de maio de 1982 não foi verificada porque vatican.va não estava acessível."
+    ]
+  }
+}

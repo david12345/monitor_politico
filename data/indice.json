@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-08T06:54:16+00:00",
+  "atualizado_em": "2026-12-09T06:53:26+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-09",
+        "ficheiro": "data/relatorios/chega/2026-12-09.json",
+        "resumo": "No feriado de 8 de dezembro, André Ventura acusou Luís Montenegro de tentar criar uma \"nova crise artificial\" com a venda total da TAP e levantou a hipótese de uma \"negociata\", sem a fundamentar; ainda assim, admitiu discutir a privatização a 100% mediante cinco garantias. O Chega pediu a audição urgente da ministra da Justiça sobre o ciberataque ao ministério e, segundo o DN, propôs separar o IVA zero num artigo próprio na redação final do Orçamento.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-08",
         "ficheiro": "data/relatorios/chega/2026-12-08.json",
@@ -277,6 +293,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-09",
+        "ficheiro": "data/relatorios/ps/2026-12-09.json",
+        "resumo": "No feriado de 8 de dezembro, com José Luís Carneiro e Carlos César em Cabo Verde, o PS não fez declarações públicas novas encontradas na imprensa consultada. O DN noticiou que a privatização total da TAP reabriu uma divisão antiga na direção socialista e que o partido prepara uma posição pública; Carneiro disse que o tema será avaliado \"no tempo e na forma adequada\".",
+        "n_acontecimentos": 1,
+        "n_afirmacoes": 3,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-08",
         "ficheiro": "data/relatorios/ps/2026-12-08.json",
         "resumo": "José Luís Carneiro chamou \"imprópria\" a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas e pediu a Montenegro que esclareça e eventualmente corrija; disse que o PS tomará posição \"no tempo e na forma\" adequados. À noite, Carneiro e Carlos César reuniram-se na Praia com o Presidente de Cabo Verde e defenderam a mobilidade estudantil. O PS/Açores quer ouvir o IPMA sobre o aviso dado antes das enxurradas em São Miguel. Na tracking poll da Pitagórica o PS mantém a liderança com 29%, menos 0,7 pontos.",
@@ -534,6 +566,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-09",
+        "ficheiro": "data/relatorios/psd/2026-12-09.json",
+        "resumo": "No feriado de 8 de dezembro não foram encontradas declarações de Luís Montenegro nem de Hugo Soares. O PSD esteve sobretudo no centro das críticas de André Ventura, que acusou o primeiro-ministro de procurar uma \"crise artificial\" com a venda total da TAP. O ministro Paulo Rangel esteve na posse do Presidente de Cabo Verde a preparar a cimeira bilateral de 2027 e o deputado Francisco Figueira pediu ao Papa apoio à candidatura de Vila Viçosa à UNESCO.",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 3,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-08",
         "ficheiro": "data/relatorios/psd/2026-12-08.json",

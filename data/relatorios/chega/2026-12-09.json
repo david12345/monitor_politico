@@ -1,0 +1,318 @@
+{
+  "partido": "chega",
+  "data": "2026-12-09",
+  "gerado_em": "2026-12-09T07:25:00+00:00",
+  "janela": {
+    "de": "2026-12-08",
+    "ate": "2026-12-09"
+  },
+  "resumo": "No feriado de 8 de dezembro, André Ventura acusou Luís Montenegro de tentar criar uma \"nova crise artificial\" com a venda total da TAP e levantou a hipótese de uma \"negociata\", sem a fundamentar; ainda assim, admitiu discutir a privatização a 100% mediante cinco garantias. O Chega pediu a audição urgente da ministra da Justiça sobre o ciberataque ao ministério e, segundo o DN, propôs separar o IVA zero num artigo próprio na redação final do Orçamento.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura acusa Montenegro de tentar criar uma \"nova crise artificial\" com a venda total da TAP e fala em \"negociata\"",
+      "resumo": "Em conferência de imprensa na sede do partido, em Lisboa, a 8 de dezembro, o presidente do Chega reagiu à defesa da venda imediata de 100% da TAP pelo secretário de Estado Hugo Espírito Santo. Disse que a \"pressa inusitada\" se explica ou por uma \"negociata\" ou pela pressa de \"encaixar recursos\", sem apresentar elementos sobre a primeira hipótese, e acusou Montenegro de querer desviar atenções da mudança de voto do PSD no jogo online e da Spinumviva. Afirmou ainda que o primeiro-ministro lhe garantiu \"cara a cara\" que não avançaria sem consenso político. Na véspera, o DN notava que o Chega ainda não se tinha pronunciado.",
+      "data": "2026-12-08",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Privatização da TAP. Ventura acusa Montenegro de \"amadorismo\" e de criar \"nova crise artificial\"",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/pais/privatizacao-da-tap-ventura-acusa-montenegro-de-amadorismo-e-de-criar-nova-crise-artificial_n1784139",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "Privatização da TAP? \"Temos um primeiro-ministro à procura de uma crise\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096239/privatizacao-da-tap-temos-um-primeiro-ministro-a-procura-de-uma-crise",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Chega põe cinco condições para admitir a privatização total da TAP",
+      "resumo": "Ventura reiterou que o Chega é, para já, favorável apenas à privatização parcial, mas admitiu discutir a venda total se houver cinco garantias públicas: salvaguarda das rotas para as comunidades emigrantes, devolução aos contribuintes do dinheiro investido, fim das nomeações políticas, manutenção do hub de Lisboa e um plano social de investimento com o produto da venda. Classificou-a como \"uma posição algo moderada\" e disse que não pedirá reunião ao primeiro-ministro.",
+      "data": "2026-12-08",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Privatização da TAP. Ventura acusa Montenegro de \"amadorismo\" e de criar \"nova crise artificial\"",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/pais/privatizacao-da-tap-ventura-acusa-montenegro-de-amadorismo-e-de-criar-nova-crise-artificial_n1784139",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "Chega lança suspeitas sobre a venda da TAP",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-lanca-suspeitas-sobre-a-venda-da-tap",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Chega pede audição urgente da ministra da Justiça e do coordenador da cibersegurança sobre o ciberataque ao ministério",
+      "resumo": "Na mesma conferência de imprensa, Ventura anunciou que o Chega quer ouvir no Parlamento a ministra da Justiça, Rita Alarcão Júdice, e o coordenador nacional da cibersegurança sobre o ataque que alterou, na madrugada de 8 de dezembro, uma página do Ministério da Justiça com caricaturas de Seguro, Montenegro e do próprio Ventura, e que dirigiu perguntas ao ministério. O ministério disse tratar-se de um \"defacement\" circunscrito a um portal, sem afetar o Citius nem os portais do IRN e do INPI; Ventura disse não ter conhecimento de que tenham sido subtraídos dados.",
+      "data": "2026-12-08",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega quer ouvir ministra da Justiça \"com urgência\" na AR",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/08/chega-quer-ouvir-no-parlamento-com-urgencia-ministra-da-justica-sobre-ciberataque/",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "Chega quer ouvir no parlamento \"com urgência\" ministra da Justiça sobre ciberataque",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-quer-ouvir-no-parlamento-com-urgencia-ministra-da-justica-sobre-ciberataque",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega propõe pôr o IVA zero num artigo próprio na redação final do Orçamento para 2027",
+      "resumo": "Segundo o DN, o Chega apresentou à Comissão de Orçamento um requerimento para separar o IVA zero, hoje nos n.ºs 2 e 5 do artigo 63.º-A, das alterações ao IRS das rendas moderadas, num artigo autónomo. A redação final é votada a 9 de dezembro e as alterações exigem a concordância de todos os membros da comissão; se alguma bancada votar contra, segue para Belém a versão aprovada em votação final global a 24 de novembro. O presidente da comissão, Rui Afonso, é deputado do Chega.",
+      "data": "2026-12-08",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega faz última tentativa para inscrever IVA Zero no OE2027 antes do envio para Belém",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-quer-colocar-iva-zero-num-artigo-autnomo-e-mudar-redao-final-do-oramento-do-estado",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "Redação final do OE para 2027 fixada quarta-feira, mas ainda é incerta data de saída do decreto para Belém",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/redacao-final-do-oe-para-2027-fixada-quarta-feira-mas-ainda-e-incerta-data-de-saida-do-decreto-para-belem",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Já não temos um primeiro-ministro a governar, temos um primeiro-ministro à procura de uma crise a qualquer momento e de confronto com partidos da oposição",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, em Lisboa, sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096239/privatizacao-da-tap-temos-um-primeiro-ministro-a-procura-de-uma-crise",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Houve aqui pressa inusitada de fazer um negócio por dois motivos: ou porque há uma negociata pelo meio ou porque há uma pressa brutal de encaixar recursos",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, em Lisboa, sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas. Ventura não apresentou elementos que sustentem a hipótese de \"negociata\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096239/privatizacao-da-tap-temos-um-primeiro-ministro-a-procura-de-uma-crise",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Suspeita formulada como hipótese, sem factos concretos apresentados; não é verificável como afirmação factual e não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Na semana passada, o PSD mudou de posição e chumbou os projetos para regular o jogo online, um dia depois de ter anunciado que os viabilizaria.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, em Lisboa, sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas. Ventura deu este caso como exemplo de assunto de que o Governo quereria desviar atenções.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096239/privatizacao-da-tap-temos-um-primeiro-ministro-a-procura-de-uma-crise",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Na quinta-feira, 3 de dezembro, o deputado do PSD João Pedro Louro disse no debate que o partido ia \"viabilizar todas as iniciativas\"; na sexta-feira, 4 de dezembro, PSD e CDS-PP votaram contra todos os projetos de lei do PS, Livre e BE sobre jogo e apostas online, que foram rejeitados. Ventura atribuiu a decisão ao Governo, mas a votação foi das bancadas do PSD e do CDS-PP.",
+      "evidencias": [
+        {
+          "titulo": "PSD chumbou projetos sobre jogos online que prometeu aprovar",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/04/psd-chumbou-projetos-de-lei-sobre-jogos-online-menos-de-24-horas-depois-de-prometer-viabiliza-los/",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Luís Montenegro garantiu-lhe pessoalmente, há poucas semanas, que não avançaria com a privatização total da TAP sem consenso político.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, em Lisboa, sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096239/privatizacao-da-tap-temos-um-primeiro-ministro-a-procura-de-uma-crise",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Refere uma conversa privada entre os dois líderes, sem registo público; não foi encontrada resposta do primeiro-ministro na imprensa consultada. Como contexto, a 7 de dezembro Montenegro disse que a venda total merece \"abrangência\" e debate com os partidos e que não há \"imposição temporal\", e o Observador noticiou que o Governo não tenciona alterar o decreto-lei da privatização sem consenso mais alargado.",
+      "evidencias": [
+        {
+          "titulo": "TAP volta ao centro do jogo político. Governo quer vender tudo, PS trava e Ventura ainda em silêncio",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/tap-volta-ao-centro-do-jogo-poltico-governo-quer-vender-tudo-ps-trava-e-ventura-ainda-em-silncio",
+          "data": "2026-12-08",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O Estado investiu 3,2 mil milhões de euros na TAP, que os contribuintes devem reaver numa privatização total.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, em Lisboa, sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas. Paráfrase da Lusa de uma das cinco garantias que o Chega exige.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/pais/privatizacao-da-tap-ventura-acusa-montenegro-de-amadorismo-e-de-criar-nova-crise-artificial_n1784139",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Em dezembro de 2021, depois de Bruxelas aprovar o plano de reestruturação, o Governo indicou um auxílio de Estado autorizado de cerca de 3,2 mil milhões de euros: 2.550 milhões na reestruturação e 569 milhões em compensações covid de 2020 (3.119 milhões), faltando a compensação do 1.º semestre de 2021. O número usado corresponde ao total oficial divulgado, como aproximação.",
+      "evidencias": [
+        {
+          "titulo": "Comissão Europeia aprova plano de reestruturação da TAP",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/pt/gc22/comunicacao/noticias/comissao-europeia-aprova-plano-de-reestruturacao-da-tap",
+          "data": "2021-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Apoios à TAP chegam aos 3.200 ME, refere o ministro das Infraestruturas",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/apoios-a-tap-chegam-aos-3200-me-refere-o-ministro-das-infraestruturas_n1371955",
+          "data": "2021-12-21",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Se estas garantias forem todas asseguradas pelo consórcio da Lufthansa dessas garantias dependerá essa resposta do Chega",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, em Lisboa, sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/pais/privatizacao-da-tap-ventura-acusa-montenegro-de-amadorismo-e-de-criar-nova-crise-artificial_n1784139",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Deve merecer-nos uma reflexão que o próprio Ministério que tutela a Justiça em Portugal seja 'hackeado' com caricaturas, seja do líder do Chega, seja do Presidente da República, seja do primeiro-ministro",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-08",
+      "contexto": "Conferência de imprensa na sede do Chega, a propósito do ciberataque a uma página do Ministério da Justiça.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/08/chega-quer-ouvir-no-parlamento-com-urgencia-ministra-da-justica-sobre-ciberataque/",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 4
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "RTP",
+      "Notícias ao Minuto",
+      "Observador",
+      "Correio da Manhã",
+      "Diário de Notícias",
+      "Governo de Portugal (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "8 de dezembro foi feriado (Imaculada Conceição): sem plenário nem votações; parlamento.pt não consultado.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se sobretudo pelas páginas de Política do Observador, Notícias ao Minuto, Correio da Manhã e DN. As páginas do Público, Expresso, TSF, JN e RTP (lista de Política) não devolveram conteúdo legível; jornaleconomico.sapo.pt, diarioviseu.pt, sol.iol.pt, expressodasilhas.cv, balai.cv e vatican.va não estavam acessíveis neste ambiente. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:20 (hora de Lisboa) de 9 de dezembro.",
+      "chega.pt não consultado (costuma não responder).",
+      "Não foi registada como verificável a afirmação de Ventura de que o Chega \"sempre\" foi favorável à privatização da TAP: só se encontraram posições de 2025 (a favor da venda parcial, contra a total), insuficientes para a avaliar."
+    ]
+  }
+}

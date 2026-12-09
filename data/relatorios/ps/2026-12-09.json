@@ -1,0 +1,129 @@
+{
+  "partido": "ps",
+  "data": "2026-12-09",
+  "gerado_em": "2026-12-09T07:25:00+00:00",
+  "janela": {
+    "de": "2026-12-08",
+    "ate": "2026-12-09"
+  },
+  "resumo": "No feriado de 8 de dezembro, com José Luís Carneiro e Carlos César em Cabo Verde, o PS não fez declarações públicas novas encontradas na imprensa consultada. O DN noticiou que a privatização total da TAP reabriu uma divisão antiga na direção socialista e que o partido prepara uma posição pública; Carneiro disse que o tema será avaliado \"no tempo e na forma adequada\".",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Privatização total da TAP divide a cúpula do PS; Carneiro diz que a posição virá \"no tempo e na forma adequada\"",
+      "resumo": "O DN noticiou a 8 de dezembro, citando fontes da Comissão Política, do Secretariado Nacional e outros dirigentes, que a venda de 100% da TAP está em debate interno e que há trabalho para uma posição pública a breve prazo. Ao DN, José Luís Carneiro disse que o tema deve ser tratado como estratégico e \"com sentido de Estado\"; o deputado Frederico Francisco, antigo secretário de Estado das Infraestruturas, disse que \"não há dados novos\" e que sem maioria o Estado perde capacidade de decisão. O jornal recorda que Fernando Medina defendia a venda total e Pedro Nuno Santos só a parcial.",
+      "data": "2026-12-08",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Privatização total da TAP reabre divisão histórica na cúpula do PS",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/privatizao-total-da-tap-reabre-diviso-histrica-na-cpula-do-ps",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "titulo": "TAP volta ao centro do jogo político. Governo quer vender tudo, PS trava e Ventura ainda em silêncio",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/tap-volta-ao-centro-do-jogo-poltico-governo-quer-vender-tudo-ps-trava-e-ventura-ainda-em-silncio",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É um assunto que deve ser tratado como assunto estratégico. Com sentido de Estado. No tempo e na forma adequada será avaliado",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações ao DN sobre a eventual privatização total da TAP, publicadas a 8 de dezembro.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/privatizao-total-da-tap-reabre-diviso-histrica-na-cpula-do-ps",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Não há dados novos, não há alteração de circunstâncias. É necessário ter um mecanismo que acione garantias, porque a TAP é uma empresa estratégica, e, sem maioria, o Estado português não consegue ter tomada de decisão",
+      "literal": true,
+      "autor": "Frederico Francisco",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações ao DN sobre a defesa da venda imediata de 100% da TAP pelo secretário de Estado das Infraestruturas, publicadas a 8 de dezembro.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/privatizao-total-da-tap-reabre-diviso-histrica-na-cpula-do-ps",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Não percebo como o Governo pode achar que terá palavra a dizer",
+      "literal": true,
+      "autor": "Frederico Francisco",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-07",
+      "contexto": "Declarações ao DN sobre o papel do Estado numa TAP totalmente privatizada, publicadas a 8 de dezembro.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/privatizao-total-da-tap-reabre-diviso-histrica-na-cpula-do-ps",
+        "data_publicacao": "2026-12-08"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 1,
+    "n_afirmacoes": 3,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Diário de Notícias",
+      "Observador",
+      "Notícias ao Minuto",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "8 de dezembro foi feriado (Imaculada Conceição): sem plenário nem votações; parlamento.pt não consultado.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se sobretudo pelas páginas de Política do Observador, Notícias ao Minuto, Correio da Manhã e DN. As páginas do Público, Expresso, TSF, JN e RTP (lista de Política) não devolveram conteúdo legível; jornaleconomico.sapo.pt, diarioviseu.pt, sol.iol.pt, expressodasilhas.cv, balai.cv e vatican.va não estavam acessíveis neste ambiente. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "A recolha terminou por volta das 07:20 (hora de Lisboa) de 9 de dezembro.",
+      "ps.pt consultado: sem comunicados novos na janela.",
+      "A presença de Carneiro e César na posse de José Maria Neves, na Praia, só aparece em fontes que não foi possível abrir (Expresso das Ilhas, Balai); não foi registada como acontecimento. A audiência com o Presidente cabo-verdiano consta do relatório de 8 de dezembro.",
+      "As declarações de Carneiro e Frederico Francisco ao DN foram feitas na segunda-feira, 7 de dezembro, mas só publicadas a 8."
+    ]
+  }
+}
