@@ -1,0 +1,501 @@
+{
+  "partido": "psd",
+  "data": "2026-12-10",
+  "gerado_em": "2026-12-10T06:52:00+00:00",
+  "janela": {
+    "de": "2026-12-09",
+    "ate": "2026-12-10"
+  },
+  "resumo": "O dia do PSD foi marcado pelo Orçamento: Hugo Soares acusou o Chega de \"birra\" por chumbar a redação final do OE2027, que segue sem correções, e Aguiar-Branco disse-se confiante numa solução depois de falar com Ventura; o plenário admitiu, contra o PSD, o projeto do BE sobre IVA zero. Hugo Soares assumiu a mudança de voto no jogo online e negou pressões. Montenegro chamou \"troca\" à venda dos restantes 50,1% da TAP e Pinto Luz defendeu que essa discussão tem de começar já.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega chumba a redação final do Orçamento para 2027; Hugo Soares chama-lhe \"partido infantil\" e Aguiar-Branco procura solução",
+      "resumo": "Na Comissão de Orçamento e Finanças, a 9 de dezembro, o Chega votou contra a redação final do OE2027 preparada pelos serviços do Parlamento, depois de PSD e CDS-PP terem rejeitado, por a considerarem \"inovatória\", a sua proposta de incluir a lista de alimentos com IVA zero; prevalece assim o texto sem correções saído da especialidade. O líder parlamentar do PSD, Hugo Soares, acusou o Chega de \"birra\" e de enviar ao Presidente da República um Orçamento \"com gralhas, com erros, com normas contraditórias\". O presidente da Assembleia da República, José Pedro Aguiar-Branco (PSD), falou e reuniu-se com André Ventura e disse-se confiante numa solução \"rápida\".",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Chega opõe-se à redação final e Orçamento segue para Belém sem correções. \"É um partido infantil\", acusa PSD",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Aguiar-Branco e Ventura falaram após Chega ter chumbado redação final",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096814/oe2027-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "OE2027? Aguiar-Branco confiante em solução para bloqueio do Chega",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3096928/oe2027-aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Plenário admite o projeto do BE sobre IVA zero contra os votos do PSD, CDS-PP e IL",
+      "resumo": "A 9 de dezembro, o plenário aprovou o recurso do BE contra a decisão de Aguiar-Branco de não admitir o seu projeto de IVA zero para bens alimentares, com votos a favor de Chega, PS, Livre, PCP, BE, PAN e JPP e contra de PSD, CDS-PP e IL. Hugo Soares lamentou que tenha sido \"boicotado\" o parecer do presidente da Assembleia e disse que a medida \"viola a Lei Travão\". O BE agendou o debate para 6 de janeiro.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "OE2027. Plenário aprova recurso do BE e decide admitir iniciativa sobre IVA zero",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-plenrio-aprova-recurso-do-be-e-decide-admitir-iniciativa-sobre-iva-zero",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Chega opõe-se à redação final e Orçamento segue para Belém sem correções. \"É um partido infantil\", acusa PSD",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Hugo Soares assume a mudança de voto no jogo online e rejeita \"pressão externa\"",
+      "resumo": "Desenvolvimento do chumbo dos projetos sobre jogo online de 4 de dezembro: a 9 de dezembro, depois de o PS sugerir \"pressão externa\" e de André Ventura falar em possível conflito de interesses do primeiro-ministro, o líder parlamentar do PSD assumiu ter dado a ordem de votar contra, para evitar uma \"alhada jurídica\" com \"iniciativas contraditórias\". Negou qualquer pressão, acusou PS e Chega de \"ignorância e má-fé\" e defendeu que deve ser o Governo a rever o regime do jogo online.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PSD rejeita qualquer pressão no jogo 'online' e acusa PS e Chega de ignorância e má-fé",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Hugo Soares assume responsabilidade por voto sobre jogo online para evitar \"alhada jurídica\" e nega que chumbo favoreça Solverde",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/hugo-soares-assume-responsabilidade-por-voto-sobre-jogo-online-para-evitar-alhada-juridica-e-nega-que-chumbo-favoreca-solverde/",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Montenegro diz que a venda dos restantes 50,1% da TAP é \"uma troca\" e não uma privatização",
+      "resumo": "Na abertura do fórum Millennium Portugal Exportador, em Santa Maria da Feira, a 9 de dezembro, o primeiro-ministro descreveu a proposta da Lufthansa para os 50,1% da TAP ainda do Estado como uma troca por 5% do grupo alemão e disse que o contrato garantiria a sede em Lisboa, as rotas e um investimento de cerca de 4.000 milhões de euros em aeronaves. Pediu que o tema seja refletido com \"serenidade\" e sem \"fogachos de opinião\". É um desenvolvimento das declarações de 7 de dezembro sobre a venda total.",
+      "data": "2026-12-09",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Montenegro diz que negócio da TAP é uma troca e não uma privatização",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/montenegro-diz-que-negocio-da-tap-e-uma-troca-e-nao-uma-privatizacao/",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Venda total da TAP: Pinto Luz defende que \"a discussão tem de ser feita já\"",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/venda-total-da-tap-pinto-luz-defende-que-a-discussao-tem-de-ser-feita-ja",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Pinto Luz no Parlamento: discussão da venda total da TAP \"tem de ser feita já\" e \"zero intervenção política\" no comboio do Presidente",
+      "resumo": "Na Comissão de Infraestruturas, Mobilidade e Habitação, a 9 de dezembro, o ministro Miguel Pinto Luz defendeu que a discussão da venda dos restantes 50,1% da TAP tem de começar já, porque a proposta da Lufthansa deixa de valer quando Bruxelas decidir sobre a venda parcial, o que pode acontecer em seis meses. Negou intervenção política na alegada supressão de um comboio no Alentejo para a viagem do Presidente da República e admitiu estar \"incomodado\" com o atraso do Mecanismo de Continuidade Territorial para Açores e Madeira.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Pinto Luz: \"Discussão para a privatização total da TAP tem de começar já. Temos de dar uma resposta cabal à Lufthansa em seis meses\"",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/pinto-luz-discusso-para-a-privatizao-total-da-tap-tem-de-comear-j-temos-de-ter-uma-resposta-para-dar-lufthansa-em-seis-meses",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Pinto Luz garante \"zero intervenção política\" na supressão de comboio para viagem de Seguro",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/pinto-luz-garante-zero-interveno-poltica-na-supresso-de-comboio-para-viagem-de-seguro",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Ministro das Infraestruturas incomodado com atrasos do mecanismo de continuidade territorial",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/ministro-das-infraestruturas-incomodado-com-atrasos-do-mecanismo-de-continuidade-territorial/",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Ministério Público acusa deputada do PSD Dulcineia Moura de falsificação de recenseamento eleitoral",
+      "resumo": "Segundo a revista Sábado, citada pelo Observador a 9 de dezembro, o Ministério Público acusou a vice-presidente da bancada do PSD Dulcineia Moura de ter mudado a morada para Figueira de Castelo Rodrigo para votar nas autárquicas de 2021, em que o marido, Carlos Condesso, era candidato do PSD. A defesa alega que o crime já prescreveu e que o levantamento da imunidade parlamentar foi concedido para outro processo. Uma acusação não é uma condenação.",
+      "data": "2026-12-09",
+      "categoria": "justica",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "MP acusa deputada do PSD por alegada participação em esquema eleitoral",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/09/mp-acusa-deputada-do-psd-por-alegada-participacao-em-esquema-eleitoral-dulcineia-moura-tera-alterado-morada-para-poder-votar-no-marido/",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Rangel reafirma em Rabat o apoio de Portugal ao plano de autonomia marroquino para o Saara Ocidental",
+      "resumo": "O ministro dos Negócios Estrangeiros, Paulo Rangel, reuniu-se a 9 de dezembro em Rabat com o homólogo marroquino, Nasser Bourita, e reiterou o apoio de Portugal à proposta de autonomia regional do Saara Ocidental sob soberania marroquina, que classificou como a solução \"mais séria\", \"credível\" e \"construtiva\". A Frente Polisário reclama um referendo de autodeterminação.",
+      "data": "2026-12-09",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Portugal reafirma em Rabat apoio à autonomia marroquina no Saara Ocidental e quer aprofundar parceria bilateral",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/portugal-reafirma-em-rabat-apoio-a-autonomia-marroquina-no-saara-ocidental-e-quer-aprofundar-parceria-bilateral/",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Chega é mesmo um partido infantil. É um partido de birra, é um partido que amua e cuja consequência não é mais do que um Orçamento do Estado que vai para o Presidente da República, pela primeira vez, sem ser corrigido pelos serviços da Assembleia da República",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar do PSD",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas no Parlamento depois de o Chega chumbar a redação final do OE2027. A parte de que é \"a primeira vez\" que tal acontece não foi verificada: não foram encontrados dados públicos sobre redações finais anteriores.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A consequência da votação do Chega é que o Orçamento do Estado vai para o seu Presidente da República com gralhas, com erros e até com normas contraditórias",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar do PSD",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas no Parlamento; deu como exemplo uma norma que limita a 2027 a isenção de comissões no reembolso antecipado do crédito à habitação e outra que a torna permanente.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096814/oe2027-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Com o chumbo da redação final pelo Chega, prevalece o texto saído das votações na especialidade, sem as correções dos serviços; a Lusa descreve-o como tendo \"gralhas e erros de redação diversos\" e na comissão foram apontados erros como Cinfães listado no distrito do Porto e \"dois artigos 2.º\". O exemplo concreto das normas contraditórias sobre o crédito à habitação não foi confirmado no texto do Orçamento, e o presidente da Assembleia procurava ainda uma solução antes do envio para Belém.",
+      "evidencias": [
+        {
+          "titulo": "Aguiar-Branco e Ventura falaram após Chega ter chumbado redação final",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096814/oe2027-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Chega opõe-se à redação final e Orçamento segue para Belém sem correções. \"É um partido infantil\", acusa PSD",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "OE2027? Aguiar-Branco confiante em solução para bloqueio do Chega",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3096928/oe2027-aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Eu quero dizer de forma muito clara a todas e a todos os portugueses, o Grupo Parlamentar do PSD não toma decisão nenhuma com base em nenhuma pressão externa",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar do PSD",
+      "data": "2026-12-09",
+      "contexto": "Resposta, no Parlamento, às acusações do PS e do Chega sobre a mudança de voto do PSD nos projetos sobre jogo online.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há dados públicos que permitam confirmar ou refutar as razões internas de uma decisão de voto. As acusações do PS e do Chega também não apresentaram provas de pressão; Hugo Soares assumiu ter sido ele a decidir a mudança.",
+      "evidencias": [
+        {
+          "titulo": "Hugo Soares assume responsabilidade por voto sobre jogo online para evitar \"alhada jurídica\" e nega que chumbo favoreça Solverde",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/hugo-soares-assume-responsabilidade-por-voto-sobre-jogo-online-para-evitar-alhada-juridica-e-nega-que-chumbo-favoreca-solverde/",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Os projetos sobre jogo online não chumbaram por causa do PSD: teriam sido aprovados se o PS e o Chega tivessem votado a favor.",
+      "literal": false,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar do PSD",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas no Parlamento sobre as votações de 4 de dezembro. Só \"Elas não chumbaram por causa do PSD\" está entre aspas na fonte; o resto é paráfrase da Lusa.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "enganador",
+      "explicacao": "É certo que PS e Chega juntos teriam votos para aprovar os projetos e que o Chega se absteve ou votou contra. Mas os projetos caíram porque PSD e CDS-PP votaram contra, um dia depois de o PSD ter anunciado no plenário que os ia \"viabilizar\"; a abstenção do PSD teria bastado para os deixar passar à especialidade. Dizer que não chumbaram por causa do PSD omite que o voto contra do PSD foi decisivo na votação tal como ocorreu. A dúvida entre este veredicto e \"maioritariamente verdadeiro\" está na leitura da frase, cuja parte aritmética é correta.",
+      "evidencias": [
+        {
+          "titulo": "PSD rejeita qualquer pressão no jogo 'online' e acusa PS e Chega de ignorância e má-fé",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Hugo Soares assume responsabilidade por voto sobre jogo online para evitar \"alhada jurídica\" e nega que chumbo favoreça Solverde",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/hugo-soares-assume-responsabilidade-por-voto-sobre-jogo-online-para-evitar-alhada-juridica-e-nega-que-chumbo-favoreca-solverde/",
+          "data": "2026-12-09",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data": "2026-12-04",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "É uma troca, não é uma privatização",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-09",
+      "contexto": "Abertura do fórum Millennium Portugal Exportador, em Santa Maria da Feira, sobre a proposta da Lufthansa para os restantes 50,1% da TAP. Como contexto, a proposta inclui 863 milhões de euros em dinheiro além das ações.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/montenegro-diz-que-negocio-da-tap-e-uma-troca-e-nao-uma-privatizacao/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O objetivo é trocar os 50,1% que o Estado tem por 5% da Lufthansa e com isso perspetivar o dividendo respetivo para todo o sempre",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-09",
+      "contexto": "Fórum Millennium Portugal Exportador, Santa Maria da Feira. A fonte cita entre aspas \"trocar os 50,1% que o Estado tem por 5% da Lufthansa e com isso perspetivar o dividendo respetivo para todo o sempre\".",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/montenegro-diz-que-negocio-da-tap-e-uma-troca-e-nao-uma-privatizacao/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Pela proposta da Lufthansa, os restantes 50,1% da TAP seriam pagos com 863 milhões de euros em dinheiro e 488 milhões em ações que dariam ao Estado 5% do grupo alemão. A participação de 5% está correta, mas descrever a operação só como uma troca omite a parte em dinheiro, que é a maior.",
+      "evidencias": [
+        {
+          "titulo": "Pinto Luz: \"Discussão para a privatização total da TAP tem de começar já. Temos de dar uma resposta cabal à Lufthansa em seis meses\"",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/pinto-luz-discusso-para-a-privatizao-total-da-tap-tem-de-comear-j-temos-de-ter-uma-resposta-para-dar-lufthansa-em-seis-meses",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Venda total da TAP: Pinto Luz defende que \"a discussão tem de ser feita já\"",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/venda-total-da-tap-pinto-luz-defende-que-a-discussao-tem-de-ser-feita-ja",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O prémio oferecido pela Lufthansa, em caso de compra de 100% da TAP, é superior em 18% ao preço pago pela primeira fatia do capital.",
+      "literal": false,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-09",
+      "contexto": "Audição na Comissão de Infraestruturas, Mobilidade e Habitação. Paráfrase do Correio da Manhã, que refere \"superior em 18% ao preço por 49,9% do capital\".",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/venda-total-da-tap-pinto-luz-defende-que-a-discussao-tem-de-ser-feita-ja",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Com os valores da proposta, a Lufthansa paga 1.025 milhões por 44,9% (cerca de 22,8 milhões por ponto percentual) e 1.351 milhões, entre dinheiro e ações, pelos restantes 50,1% (cerca de 27,0 milhões por ponto), o que dá cerca de 18% a mais. Se se comparar com o total de 1.201 milhões da primeira fase (que inclui ajustamentos e a parte reservada aos trabalhadores), a diferença é de cerca de 12%; o número depende da base usada.",
+      "evidencias": [
+        {
+          "titulo": "Pinto Luz: \"Discussão para a privatização total da TAP tem de começar já. Temos de dar uma resposta cabal à Lufthansa em seis meses\"",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/pinto-luz-discusso-para-a-privatizao-total-da-tap-tem-de-comear-j-temos-de-ter-uma-resposta-para-dar-lufthansa-em-seis-meses",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Venda total da TAP: Pinto Luz defende que \"a discussão tem de ser feita já\"",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/venda-total-da-tap-pinto-luz-defende-que-a-discussao-tem-de-ser-feita-ja",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "É falso que o comboio tenha sido retirado de circulação",
+      "literal": true,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-09",
+      "contexto": "Audição parlamentar, em resposta à IL, sobre uma notícia do Público segundo a qual a CP suprimiu um comboio entre Casa Branca e Beja para preparar a automotora usada pelo Presidente da República. O ministro disse que a supressão foi a 30 de novembro, por avaria.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/pinto-luz-garante-zero-interveno-poltica-na-supresso-de-comboio-para-viagem-de-seguro",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A versão do ministro (avaria a 30 de novembro, regresso ao serviço a 2 de dezembro) contraria a notícia do Público, que não foi possível ler. Não foram encontrados dados públicos da CP sobre as supressões desses dias que permitam decidir.",
+      "evidencias": [
+        {
+          "titulo": "Pinto Luz garante \"zero intervenção política\" na supressão de comboio para viagem de Seguro",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/pinto-luz-garante-zero-interveno-poltica-na-supresso-de-comboio-para-viagem-de-seguro",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Estou confiante que será resolvida",
+      "literal": true,
+      "autor": "José Pedro Aguiar-Branco",
+      "cargo": "Presidente da Assembleia da República",
+      "data": "2026-12-09",
+      "contexto": "Declarações após inaugurar a árvore de Natal do Parlamento e depois de se reunir com André Ventura sobre o bloqueio do Chega à redação final do OE2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3096928/oe2027-aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "Portugal tem vindo a sustentar no plano internacional a proposta que o Reino de Marrocos fez sobre o Saara [Ocidental], que é a de haver uma autonomia regional, que tem cada vez mais apoios e que nos parece uma proposta não apenas a mais séria e mais credível para uma solução pacífica do problema, como a mais construtiva",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-09",
+      "contexto": "Declarações em Rabat após reunião com o ministro marroquino Nasser Bourita.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/portugal-reafirma-em-rabat-apoio-a-autonomia-marroquina-no-saara-ocidental-e-quer-aprofundar-parceria-bilateral/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 4
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "psd.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha fez-se pelas páginas de Política do Notícias ao Minuto, Observador, Correio da Manhã e DN. portugal.gov.pt, parlamento.pt e os sítios da Lufthansa estavam bloqueados neste ambiente; poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido. Não foi encontrado nenhum fact-check publicado na janela.",
+      "psd.pt consultado: a página de notícias não mostra datas e não tinha comunicados identificáveis como da janela.",
+      "O debate quinzenal com o primeiro-ministro é a 10 de dezembro, depois do fim da recolha (cerca das 07:00 de Lisboa); fica para o relatório seguinte.",
+      "A notícia do Público sobre a supressão do comboio no Alentejo não foi lida; a afirmação de Pinto Luz ficou como não verificável.",
+      "Não foi verificada a afirmação de Montenegro de que Portugal seria \"o único Estado acionista da quarta maior companhia aérea do mundo\": a posição no ranking depende do critério e não foi possível consultar fontes primárias sobre a estrutura acionista atual da Lufthansa.",
+      "A afirmação do deputado Hugo Carneiro (PSD) sobre o efeito nas freguesias de um Orçamento sem redação final não foi registada: o DN descreve-a de forma contraditória (\"aumento\" e \"menos\" um milhão de euros).",
+      "A afirmação de Hugo Soares de que os projetos sobre jogo online \"só beneficiariam\" operadores legais como a Solverde não foi registada como facto; o Observador nota que alguns projetos também restringiam operadores legais.",
+      "A acusação a Dulcineia Moura tem uma única fonte lida (Observador, que cita a revista Sábado, não consultada); não foi encontrada reação da deputada além da posição da sua advogada no processo."
+    ]
+  }
+}

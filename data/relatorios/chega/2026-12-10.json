@@ -1,0 +1,497 @@
+{
+  "partido": "chega",
+  "data": "2026-12-10",
+  "gerado_em": "2026-12-10T06:58:00+00:00",
+  "janela": {
+    "de": "2026-12-09",
+    "ate": "2026-12-10"
+  },
+  "resumo": "O Chega votou contra a redação final do Orçamento para 2027 na Comissão de Orçamento depois de PSD e CDS-PP recusarem incluir a lista de alimentos com IVA zero, o que deixa seguir para Belém o texto sem as correções dos serviços; Aguiar-Branco reuniu-se com André Ventura e disse-se confiante numa solução. No mesmo dia, o Chega aprovou com o PS um requerimento para o Governo enviar a lista de alimentos usada nas contas do IVA zero e votou a favor do recurso do BE que levou o plenário a admitir o projeto bloquista sobre o tema. Ventura voltou a pedir explicações ao PSD sobre o jogo online, insinuando um conflito de interesses sem o concretizar.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega vota contra a redação final do Orçamento para 2027 e o texto segue sem as correções dos serviços",
+      "resumo": "A 9 de dezembro, na Comissão de Orçamento e Finanças, o Chega votou contra a proposta de redação final do OE2027 preparada pelos serviços do Parlamento, depois de PSD e CDS-PP rejeitarem o requerimento do Chega para acrescentar ao texto a lista de alimentos com IVA zero (desenvolvimento da proposta noticiada a 8 de dezembro). Como a fixação da redação final não admite votos contra, prevalece a versão aprovada na especialidade, com gralhas e normas contraditórias. O deputado Eduardo Teixeira disse que o Chega \"não é contra o orçamento de estado\", mas contra uma redação que permite ao Governo não aplicar o IVA zero; o líder parlamentar do PSD, Hugo Soares, acusou o Chega de \"birra\" e de \"infantilidade\".",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "OE2027: Comissão decide redação final antes de envio para Belém",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Aguiar-Branco e Ventura falaram após Chega ter chumbado redação final",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096814/oe2027-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "PSD acusa Chega de birra na redação final do OE2027 e diz respeitar \"tempo do Presidente da República\"",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/psd-acusa-chega-de-birra-na-redacao-final-do-oe2027-e-diz-respeitar-tempo-do-presidente-da-republica",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura reúne-se com Aguiar-Branco sobre o impasse na redação final; presidente da AR diz-se confiante numa solução",
+      "resumo": "O presidente da Assembleia da República, José Pedro Aguiar-Branco, contactou André Ventura logo após o voto do Chega e, segundo a assessoria do partido, reuniu-se ao fim da tarde de 9 de dezembro com Ventura e com o presidente da Comissão de Orçamento, Rui Afonso (Chega). Ventura disse querer garantir que o processo decorre \"dentro da legalidade\" e que haverá descida do preço dos alimentos em janeiro, e pediu \"bom senso\" para resolver a questão ainda na redação final. Depois, Aguiar-Branco disse estar confiante numa solução, que \"tem de ser rápido\", sem dar pormenores; o resultado da reunião não era conhecido no fecho da recolha.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Ventura vai reunir-se com Aguiar-Branco depois de chumbar redação final",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096809/oe2027-ventura-vai-reunir-se-com-aguiar-branco-depois-de-chumbar-redacao-final",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Aguiar-Branco confiante numa solução para ultrapassar bloqueio do Chega à redação final do OE2027",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final-do-oe2027",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Chega e PS aprovam requerimento para o Governo enviar a lista de alimentos usada na estimativa do IVA zero",
+      "resumo": "Na mesma reunião da Comissão de Orçamento, a 9 de dezembro, o Chega votou com o PS a favor de um requerimento socialista que pede ao Governo a lista de alimentos em que assenta a estimativa de perda de receita do IVA zero (cerca de 200 milhões de euros por trimestre, segundo o requerimento). PSD e CDS-PP votaram contra e a IL absteve-se. O deputado do Chega Eduardo Teixeira acusou o Governo de \"não querer dizer\" qual é a lista. Chega e PS aprovaram também, com o Livre, um pedido de análise da UTAO aos quadros atualizados do relatório do Orçamento.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS e Chega forçam envio de lista de alimentos do IVA Zero",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero/",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "OE2027: Comissão decide redação final antes de envio para Belém",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega vota a favor do recurso do BE e plenário admite o projeto bloquista sobre IVA zero",
+      "resumo": "A 9 de dezembro, o plenário aprovou o recurso do BE contra a decisão de Aguiar-Branco de não admitir o projeto bloquista que isenta de IVA um conjunto de alimentos, com votos a favor de Chega, PS, Livre, PCP, BE, PAN e JPP e votos contra de PSD, CDS-PP e IL. O projeto do Chega sobre o mesmo tema, também não admitido a 4 de dezembro, não foi objeto deste recurso. O BE agendou o debate para 6 de janeiro; Hugo Soares incluiu o Chega numa \"maioria de esquerda socialista\" que \"boicotou\" o parecer do presidente da AR.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "OE2027. Plenário aprova recurso do BE e decide admitir iniciativa sobre IVA zero",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-plenrio-aprova-recurso-do-be-e-decide-admitir-iniciativa-sobre-iva-zero",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "PSD acusa Chega de birra na redação final do OE2027 e diz respeitar \"tempo do Presidente da República\"",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/psd-acusa-chega-de-birra-na-redacao-final-do-oe2027-e-diz-respeitar-tempo-do-presidente-da-republica",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Ventura desafia o PSD a explicar a mudança de voto no jogo online e pede meios para a Comissão de Combate à Fraude no SNS",
+      "resumo": "Em declarações na Assembleia da República a 9 de dezembro, André Ventura desafiou Luís Montenegro, como líder do PSD, a explicar porque o partido chumbou os projetos sobre jogo online depois de anunciar que os viabilizaria, e voltou a questionar se há \"algum conflito de interesses\", sem apresentar elementos concretos. No mesmo dia, Hugo Soares negou qualquer pressão externa e disse que seria \"um erro\" o PSD dar o voto decisivo a \"iniciativas contraditórias\". Ventura anunciou ainda que o Chega vai voltar a questionar por escrito a ministra da Saúde sobre os meios da Comissão de Combate à Fraude no SNS, presidida pelo juiz Carlos Alexandre.",
+      "data": "2026-12-09",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega questiona \"conflito de interesses\" no jogo online",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Chega desafia PSD a esclarecer porque quis \"sabotar a votação\" sobre jogo online",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-questiona-psd-porque-quis-sabotar-a-votacao-sobre-jogo-online",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Ventura mantém a exigência de aplicar parte do produto da venda da TAP num programa social",
+      "resumo": "Questionado a 9 de dezembro sobre o facto de a lei-quadro das privatizações destinar as receitas à amortização de dívida e a novas aplicações de capital no setor produtivo, Ventura manteve \"exatamente e integralmente\" a condição, apresentada a 8 de dezembro, de um plano social de investimento com o dinheiro de uma privatização total da TAP. Argumentou que a lei não impede que o encaixe orçamental \"direta e indiretamente\" derivado da venda seja aplicado num programa social. É um desenvolvimento das cinco garantias anunciadas na véspera.",
+      "data": "2026-12-09",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chega questiona \"conflito de interesses\" no jogo online",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Chega desafia PSD a esclarecer porque quis \"sabotar a votação\" sobre jogo online",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-questiona-psd-porque-quis-sabotar-a-votacao-sobre-jogo-online",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Deputada do Chega eleita pelos Açores questiona o Governo sobre o financiamento do POSEI",
+      "resumo": "A 9 de dezembro, a deputada Ana Martins, eleita pelos Açores, dirigiu perguntas ao ministro da Agricultura e Mar sobre as garantias de financiamento do POSEI, o programa de apoio à agricultura das regiões ultraperiféricas, no quadro da negociação do próximo orçamento europeu. Pede o montante mínimo que Portugal pretende assegurar, a dotação defendida para os Açores e a quantificação das insuficiências de financiamento entre 2021 e 2026.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Chega quer saber garantias do POSEI para os Açores",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/chega-questiona-governo-sobre-garantias-de-financiamento-do-posei-para-a-agricultura-acoriana/",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Chega faz a proposta do IVA zero que os outros partidos não aceitam, o Chega aceita uma proposta do IVA zero de outro partido para garantir que os alimentos descem mesmo os seus preços. Depois de o primeiro-ministro dizer que não vai cumprir, o Chega vem ao Parlamento com uma lista para que ela seja incluída pelo Parlamento, o Governo e o PSD rejeitam. Por fim, o Chega tenta incluí-lo na redação final do orçamento e o PSD, o CDS e o PS rejeitam",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois de o Chega ter votado contra a redação final do Orçamento do Estado para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096809/oe2027-ventura-vai-reunir-se-com-aguiar-branco-depois-de-chumbar-redacao-final",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A sequência está certa no essencial: o Parlamento já tinha rejeitado nesta sessão legislativa iniciativas do Chega sobre IVA zero; o IVA zero do Orçamento resulta de uma norma do PS aprovada com o Chega; o projeto do Chega com a lista não foi admitido pelo presidente da AR, Aguiar-Branco (PSD), e PSD e CDS-PP votaram contra a proposta do Chega na redação final. Há duas imprecisões: a não admissão do projeto foi decisão do presidente da Assembleia, não do Governo, e a imprensa consultada não regista um voto do PS contra a proposta do Chega na redação final (o DN só refere PSD e CDS-PP; o PS pediu que se aprovasse a versão dos serviços).",
+      "evidencias": [
+        {
+          "titulo": "OE2027: Comissão decide redação final antes de envio para Belém",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "OE2027. Plenário aprova recurso do BE e decide admitir iniciativa sobre IVA zero",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-plenrio-aprova-recurso-do-be-e-decide-admitir-iniciativa-sobre-iva-zero",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PS e Chega forçam envio de lista de alimentos do IVA Zero",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero/",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PSD acusa Chega de birra na redação final do OE2027 e diz respeitar \"tempo do Presidente da República\"",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/psd-acusa-chega-de-birra-na-redacao-final-do-oe2027-e-diz-respeitar-tempo-do-presidente-da-republica",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "se qualquer Governo pode dizer que não cumpre aquilo que é aqui aprovado, não vale a pena haver nem redações iniciais, nem finais, nem de meio",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois de o Chega ter votado contra a redação final do Orçamento do Estado para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096809/oe2027-ventura-vai-reunir-se-com-aguiar-branco-depois-de-chumbar-redacao-final",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "ou nunca teve a intenção de cumprir, é grave, ou houve, desde o início, uma espécie de conluio entre PS e PSD, para que isto nunca fosse, na verdade, avante",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, sobre a recusa do PSD em incluir a lista de alimentos com IVA zero na redação final do Orçamento. Ventura não apresentou elementos que sustentem a hipótese de \"conluio\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096809/oe2027-ventura-vai-reunir-se-com-aguiar-branco-depois-de-chumbar-redacao-final",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Suspeita formulada como hipótese, sem factos concretos apresentados; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "vamos mesmo ter descida do preço dos alimentos em janeiro",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, ao anunciar a conversa com o presidente da Assembleia da República sobre a redação final do Orçamento.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3096809/oe2027-ventura-vai-reunir-se-com-aguiar-branco-depois-de-chumbar-redacao-final",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O PSD mudou deliberada e ostensivamente de posição numa votação sobre o jogo online: deixou de querer a regulação e decidiu à última hora chumbar as propostas.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, ao desafiar o PSD a explicar a mudança de voto nos projetos sobre jogo online.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Afirmação equivalente à verificada a 9 de dezembro: a 3 de dezembro o PSD anunciou que ia viabilizar as iniciativas e a 4 de dezembro votou contra, com o CDS-PP, os projetos de PS, Livre e BE sobre jogo online. A 9 de dezembro o líder parlamentar do PSD, Hugo Soares, confirmou a mudança e justificou-a por considerar \"um erro\" dar o voto decisivo a \"iniciativas contraditórias\". O caráter \"deliberado\" é uma leitura política.",
+      "evidencias": [
+        {
+          "titulo": "PSD chumbou projetos sobre jogos online que prometeu aprovar",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/04/psd-chumbou-projetos-de-lei-sobre-jogos-online-menos-de-24-horas-depois-de-prometer-viabiliza-los/",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Chega desafia PSD a esclarecer porque quis \"sabotar a votação\" sobre jogo online",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-questiona-psd-porque-quis-sabotar-a-votacao-sobre-jogo-online",
+          "data": "2026-12-09",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-09#f3"
+    },
+    {
+      "id": "f6",
+      "texto": "Toda a gente sabe o que é que está em causa e os conflitos de interesses sobre o próprio primeiro-ministro",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República sobre a mudança de voto do PSD no jogo online. Ventura não concretizou que conflito de interesses estaria em causa; Hugo Soares recusou qualquer pressão externa e acusou PS e Chega de \"ignorância e má-fé\".",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Insinuação sem facto concreto identificado; não é verificável como afirmação factual e não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A lei-quadro das privatizações não impede que o encaixe orçamental resultante, direta e indiretamente, da privatização da TAP seja aplicado num programa social.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, questionado sobre a exigência do Chega de um plano social de investimento com o dinheiro de uma privatização total da TAP.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "enganador",
+      "explicacao": "A Constituição (artigo 293.º) determina que as receitas das reprivatizações sejam usadas apenas para amortizar dívida pública e do setor empresarial do Estado, para o serviço da dívida das nacionalizações ou para novas aplicações de capital no setor produtivo, e a lei-quadro das privatizações (Lei n.º 11/90, artigo 16.º) repete esses destinos, como lembrou a Lusa. A receita direta da venda não pode, por isso, financiar um programa social. Efeitos indiretos, como a poupança em juros por haver menos dívida, não estão abrangidos por essa regra, o que dá alguma base à parte \"indireta\" do argumento; daí \"enganador\" e não um veredicto mais severo. Não foi possível abrir o texto consolidado da lei no Diário da República.",
+      "evidencias": [
+        {
+          "titulo": "Constituição da República Portuguesa (VII Revisão Constitucional, 2005), artigo 293.º",
+          "entidade": "Assembleia da República",
+          "url": "https://www.parlamento.pt/Legislacao/Documents/constpt2005.pdf",
+          "data": "2005-08-12",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Chega questiona \"conflito de interesses\" no jogo online",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+          "data": "2026-12-09",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Chega desafia PSD a esclarecer porque quis \"sabotar a votação\" sobre jogo online",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/chega-questiona-psd-porque-quis-sabotar-a-votacao-sobre-jogo-online",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "o Governo quis criar uma comissão só de papel, sem lhe dar nenhuns meios, nenhuma capacidade e nenhuma competência para combater a fraude e o desperdício",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas na Assembleia da República sobre a Comissão de Combate à Fraude no SNS. No mesmo dia, o presidente da comissão, Carlos Alexandre, disse aos deputados que a comissão tem quatro dos seis elementos previstos e não tem acesso a dados \"granulares\" da despesa, mas que tem o empenho da ministra para resolver o acesso.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo sobre a intenção do Governo; não leva veredicto. Os constrangimentos de meios estão descritos no contexto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Foi o Bloco Central que aprovou o Orçamento do Estado.",
+      "literal": false,
+      "autor": "Eduardo Teixeira",
+      "cargo": "Deputado do Chega",
+      "data": "2026-12-09",
+      "contexto": "Reunião da Comissão de Orçamento e Finanças sobre a redação final do OE2027, em resposta ao deputado da IL Mário Amorim Lopes, que falou numa \"coligação\" entre PS e Chega.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O OE2027 foi aprovado em votação final global com os votos a favor do PSD e do CDS-PP e a abstenção do PS e do JPP; o Chega votou contra. O PS viabilizou o Orçamento, mas não votou a favor, por isso dizer que o \"Bloco Central\" (PSD e PS) o aprovou simplifica: a aprovação dependeu da abstenção socialista.",
+      "evidencias": [
+        {
+          "titulo": "Proposta de Orçamento do Estado para 2027 aprovada em votação final global",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/orcamento-do-estado-para-2027-submetido-a-votacao-final-global-no-parlamento_e1781227",
+          "data": "2026-11-24",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro abre hoje último debate quinzenal do ano (OE e TAP no centro)",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3097047/pm-abre-hoje-ultimo-debate-quinzenal-do-ano-com-polemicas-do-oe2027-e-tap-no-centro",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "Não faz sentido investir centenas de milhares de euros na valorização das margens quando o próprio rio continua a apresentar condições ambientais preocupantes, sem que o problema de fundo esteja resolvido",
+      "literal": true,
+      "autor": "António Parada",
+      "cargo": "Vereador do Chega na Câmara Municipal de Matosinhos",
+      "data": "2026-12-09",
+      "contexto": "Comunicado depois de o executivo municipal de Matosinhos aprovar, com o voto contra do Chega, o projeto de execução do Parque da Paz, em Leça do Balio (848.749,71 euros, a candidatar ao Norte 2030).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3096912/chega-em-matosinhos-critica-investimento-de-848-mil-euros-no-parque-da-paz",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 6
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "Correio da Manhã",
+      "Diário de Notícias",
+      "RTP",
+      "Assembleia da República (parlamento.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Notícias ao Minuto, Observador, Correio da Manhã e DN. As listagens da RTP, ECO, Público, Expresso, SIC Notícias e CNN Portugal não devolveram ligações legíveis para a janela; jornaleconomico.sapo.pt, sapo.pt, zap.aeiou.pt e pgdlisboa.pt estavam bloqueados neste ambiente e o Diário da República não devolveu o texto da Lei n.º 11/90. poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "O resultado da reunião de Ventura com Aguiar-Branco ao fim da tarde de 9 de dezembro não tinha sido noticiado até ao fecho da recolha.",
+      "O debate quinzenal com o primeiro-ministro, a 10 de dezembro, fica fora da janela.",
+      "A recolha terminou por volta das 06:55 (hora de Lisboa) de 10 de dezembro.",
+      "chega.pt não consultado; as páginas de iniciativas e votações do parlamento.pt não foram consultadas (só a Constituição publicada no sítio do Parlamento), pelo que as votações descritas vêm da imprensa."
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "partido": "ps",
+  "data": "2026-12-10",
+  "gerado_em": "2026-12-10T06:51:00+00:00",
+  "janela": {
+    "de": "2026-12-09",
+    "ate": "2026-12-10"
+  },
+  "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD mudou o voto sobre o jogo online por \"pressão externa\" e anunciou que vai chamar ao Parlamento os ministros da Economia e da Saúde; o PSD acusou PS e Chega de \"ignorância e má-fé\". Na Comissão de Orçamento, PS e Chega aprovaram um requerimento socialista para o Governo enviar a lista de alimentos usada na estimativa do IVA zero, e o PS apelou, sem sucesso, à aprovação da redação final do OE2027, chumbada pelo Chega. As duas afirmações factuais são verdadeiras na parte verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Brilhante Dias diz que o PSD mudou o voto sobre jogo online por \"pressão externa\" e PS vai chamar ministros da Economia e da Saúde",
+      "resumo": "A 9 de dezembro, no Parlamento, o líder parlamentar do PS, Eurico Brilhante Dias, disse que a única conclusão possível é que o PSD sofreu \"alguma pressão externa\" para mudar, em menos de 24 horas, o voto sobre os projetos de jogo online chumbados a 4 de dezembro, e referiu a \"suspeita\" de influência dos casinos junto do primeiro-ministro; recusou nomear grupos empresariais. Anunciou que o PS vai pedir uma audição conjunta, com urgência, do ministro da Economia e da ministra da Saúde. É um desenvolvimento novo do chumbo noticiado no relatório de 5 de dezembro. O líder parlamentar do PSD, Hugo Soares, respondeu que o partido não decide com base em pressões externas e acusou PS e Chega de \"ignorância e má-fé\".",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Jogo online: PSD acusado de mudar voto por \"pressão externa\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/09/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "PS acusa PSD de ter mudado voto sobre jogo 'online' por \"pressão externa\"",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/ps-acusa-psd-de-ter-mudado-voto-sobre-jogo-online-por-presso-externa",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "PSD rejeita qualquer pressão no jogo 'online' e acusa PS e Chega de ignorância e má-fé",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Comissão de Orçamento aprova requerimento do PS para o Governo enviar a lista de alimentos usada na estimativa do IVA zero",
+      "resumo": "Na Comissão de Orçamento, Finanças e Administração Pública, a 9 de dezembro, foi aprovado um requerimento do PS para que o Governo envie ao Parlamento a lista de alimentos considerada na estimativa da perda de receita do IVA zero em 2027. Votaram a favor PS e Chega, contra PSD e CDS-PP, e a IL absteve-se. O deputado Miguel Costa Matos defendeu que os cidadãos \"merecem saber qual foi o cabaz de bens\" usado; PSD e CDS-PP chamaram ao pedido um \"fait divers\" e \"um requerimento sem objeto\". Na mesma reunião foi aprovado, com votos de PS, Chega e Livre, um requerimento do PS para a UTAO analisar a atualização dos quadros do Relatório do OE2027.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS e Chega forçam envio de lista de alimentos do IVA Zero",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/09/ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero/",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "OE2027: Comissão decide redação final antes de envio para Belém",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PS apela à aprovação da redação final do OE2027, que o Chega chumba na comissão",
+      "resumo": "Na mesma reunião de 9 de dezembro, o Chega votou contra a redação final do Orçamento do Estado para 2027 preparada pelos serviços do Parlamento, depois de não ter sido aceite a sua proposta de incluir no texto a lista de bens com IVA zero; sem consenso, segue a versão aprovada na especialidade, sem correções. Miguel Costa Matos (PS) apelou à viabilização da redação final para que o orçamento tivesse \"clareza jurídica\". O presidente do Chega, André Ventura, disse depois que PSD, CDS-PP e PS rejeitaram a inclusão da lista e falou numa possível \"espécie de conluio entre PS e PSD\".",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "OE2027: Comissão decide redação final antes de envio para Belém",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Ventura vai reunir-se com Aguiar-Branco depois de chumbar redação final",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3096809/oe2027-ventura-vai-reunir-se-com-aguiar-branco-depois-de-chumbar-redacao-final",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS vota a favor do recurso do BE que leva o plenário a admitir o projeto do IVA zero",
+      "resumo": "A 9 de dezembro, o plenário aprovou o recurso do BE contra a decisão do presidente da Assembleia da República, José Pedro Aguiar-Branco, de não admitir o projeto do BE que isenta de IVA um conjunto de bens alimentares. O PS votou a favor, com Chega, Livre, PCP, BE, PAN e JPP; PSD, CDS-PP e IL votaram contra. O BE agendou o debate para 6 de janeiro.",
+      "data": "2026-12-09",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "OE2027. Plenário aprova recurso do BE e decide admitir iniciativa sobre IVA zero",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-plenrio-aprova-recurso-do-be-e-decide-admitir-iniciativa-sobre-iva-zero",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "titulo": "Orçamento já não segue esta quarta-feira para Belém (liveblog)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/envio-do-oe2027-para-belem-pode-acontecer-ja-hoje/",
+          "data_publicacao": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O ministro da Economia avançou que o Governo, ele próprio, avançaria com uma iniciativa legislativa. E por isso, deixe-me dizer que a única conclusão a que posso chegar é que o Grupo Parlamentar do PSD foi sujeito a alguma pressão externa que o levou a mudar, em menos de 24 horas, a sua posição",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas no Parlamento sobre o chumbo, a 4 de dezembro, dos projetos de lei sobre jogo online.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/09/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "A parte verificável é a mudança de posição do PSD em menos de 24 horas, já verificada a 5 de dezembro: a 3 de dezembro o deputado do PSD João Pedro Louro disse que o partido \"vai viabilizar todas as iniciativas\" e a 4 de dezembro PSD e CDS-PP votaram contra todos os projetos de lei. A conclusão de que houve \"pressão externa\" é uma inferência política que não se pode confirmar nem refutar; o PSD nega-a e diz que mudou por considerar as iniciativas contraditórias. A referência ao anúncio do ministro da Economia não foi verificada.",
+      "evidencias": [
+        {
+          "titulo": "Projetos da oposição relacionados com jogos online viabilizados pelo PSD",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094195/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Projetos de lei sobre jogo online chumbados pelo PSD e CDS-PP na AR",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
+          "data": "2026-12-04",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PSD rejeita qualquer pressão no jogo 'online' e acusa PS e Chega de ignorância e má-fé",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-05#f6"
+    },
+    {
+      "id": "f2",
+      "texto": "Isto é particularmente grave quando se sabe que este é um Governo que tem vivido sob a suspeita de ter no jogo, e em particular no jogo nos casinos, forte pressão e influência junto do primeiro-ministro",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas no Parlamento sobre o chumbo, a 4 de dezembro, dos projetos de lei sobre jogo online.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/09/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "É um problema de saúde pública, como disse, e por isso o Grupo Parlamentar do Partido Socialista irá chamar para audição conjunta, com a urgência possível, não apenas o senhor ministro da Economia, mas também a senhora ministra da Saúde",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-09",
+      "contexto": "Declarações aos jornalistas no Parlamento sobre o chumbo, a 4 de dezembro, dos projetos de lei sobre jogo online.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/09/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "promessa",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "As estimativas do Governo para o custo do IVA Zero – cerca de 800 milhões de euros anuais, segundo o ministro de Estado e das Finanças, ou seja, 200 milhões de euros por trimestre, valor que coincide com a redução da receita de IVA inscrita nos quadros revistos – assentam necessariamente num cabaz concreto de bens",
+      "literal": true,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": null,
+      "data": "2026-12-09",
+      "contexto": "Texto do requerimento do PS aprovado na Comissão de Orçamento, Finanças e Administração Pública, citado pela Lusa.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/09/ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "A parte principal já foi verificada a 4 de dezembro: o ministro das Finanças, Joaquim Miranda Sarmento, estimou o IVA zero do cabaz em cerca de 800 milhões de euros anuais e, a 21 de novembro, em 200 milhões por trimestre, o período de aplicação previsto na norma. Que esse valor coincide com a redução de receita de IVA nos quadros revistos do OE2027 não foi confirmado numa fonte primária; o deputado do BE Fabian Figueiredo também disse que o ministro apresentou mapas novos com uma simulação do custo. Não foi encontrada publicação da lista de bens usada no cálculo.",
+      "evidencias": [
+        {
+          "titulo": "\"Cenário mais provável é que o Governo, com muito esforço, consiga manter o equilíbrio das contas públicas\" em 2027, diz Miranda Sarmento",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/21/cenario-mais-provavel-e-que-o-governo-com-muito-esforco-consiga-manter-o-equilibrio-das-contas-publicas-em-2027-diz-miranda-sarmento/",
+          "data": "2026-11-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Miranda Sarmento: baixar IVA em combustíveis e cabaz implica que \"haja défice\" (800 milhões anuais para o cabaz)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/miranda-sarmento-ecoa-aviso-baixar-iva-em-combustiveis-e-cabaz-implica-que-haja-defice_n1766586",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "OE2027. Plenário aprova recurso do BE e decide admitir iniciativa sobre IVA zero",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-plenrio-aprova-recurso-do-be-e-decide-admitir-iniciativa-sobre-iva-zero",
+          "data": "2026-12-09",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-04#f1"
+    },
+    {
+      "id": "f5",
+      "texto": "Os cidadãos merecem saber qual foi o cabaz de bens que o Governo usou como referência para estimar em 200 milhões de euros o impacto orçamental do IVA zero.",
+      "literal": false,
+      "autor": "Miguel Costa Matos",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-09",
+      "contexto": "Discussão do requerimento do PS na Comissão de Orçamento, Finanças e Administração Pública.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/09/ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero/",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Apelo ao seu melhor espírito para que possamos viabilizar para que este orçamento possa sair daqui com a dignidade que merece",
+      "literal": true,
+      "autor": "Miguel Costa Matos",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-09",
+      "contexto": "Votação da redação final do OE2027 na Comissão de Orçamento, depois de o Chega anunciar o voto contra.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso",
+        "data_publicacao": "2026-12-09"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 4
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "Notícias ao Minuto",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu resultados antigos; a recolha fez-se pelas páginas de Política do Observador (incluindo o liveblog de 9 de dezembro), DN, Notícias ao Minuto, Correio da Manhã e CNN Portugal. As páginas do Público, Expresso, SIC Notícias e JN não devolveram conteúdo legível; poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; nenhum fact-check publicado na janela foi encontrado.",
+      "O artigo do DN \"Chega rejeita redação final e deixa texto com gralhas\" não devolveu o corpo do texto; o sentido de voto do PS sobre a proposta do Chega para a redação final só aparece na versão de André Ventura, por isso não é dado como facto.",
+      "O debate quinzenal com o primeiro-ministro realiza-se a 10 de dezembro, depois do fim da recolha (cerca das 07:00 de Lisboa), e fica para o relatório seguinte.",
+      "ps.pt consultado: a notícia mais recente (publicada a 9 de dezembro) relata a sessão de 5 de dezembro na Póvoa de Varzim e a homenagem a Mário Soares de 7 de dezembro, fora da janela ou já cobertas.",
+      "parlamento.pt não consultado; as votações citadas vêm da imprensa (Lusa)."
+    ]
+  }
+}

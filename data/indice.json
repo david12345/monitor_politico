@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-09T06:53:26+00:00",
+  "atualizado_em": "2026-12-10T06:54:00+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-10",
+        "ficheiro": "data/relatorios/chega/2026-12-10.json",
+        "resumo": "O Chega votou contra a redação final do Orçamento para 2027 na Comissão de Orçamento depois de PSD e CDS-PP recusarem incluir a lista de alimentos com IVA zero, o que deixa seguir para Belém o texto sem as correções dos serviços; Aguiar-Branco reuniu-se com André Ventura e disse-se confiante numa solução. No mesmo dia, o Chega aprovou com o PS um requerimento para o Governo enviar a lista de alimentos usada nas contas do IVA zero e votou a favor do recurso do BE que levou o plenário a admitir o projeto bloquista sobre o tema. Ventura voltou a pedir explicações ao PSD sobre o jogo online, insinuando um conflito de interesses sem o concretizar.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 6
+        }
+      },
       {
         "data": "2026-12-09",
         "ficheiro": "data/relatorios/chega/2026-12-09.json",
@@ -293,6 +309,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-10",
+        "ficheiro": "data/relatorios/ps/2026-12-10.json",
+        "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD mudou o voto sobre o jogo online por \"pressão externa\" e anunciou que vai chamar ao Parlamento os ministros da Economia e da Saúde; o PSD acusou PS e Chega de \"ignorância e má-fé\". Na Comissão de Orçamento, PS e Chega aprovaram um requerimento socialista para o Governo enviar a lista de alimentos usada na estimativa do IVA zero, e o PS apelou, sem sucesso, à aprovação da redação final do OE2027, chumbada pelo Chega. As duas afirmações factuais são verdadeiras na parte verificável.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 4
+        }
+      },
+      {
         "data": "2026-12-09",
         "ficheiro": "data/relatorios/ps/2026-12-09.json",
         "resumo": "No feriado de 8 de dezembro, com José Luís Carneiro e Carlos César em Cabo Verde, o PS não fez declarações públicas novas encontradas na imprensa consultada. O DN noticiou que a privatização total da TAP reabriu uma divisão antiga na direção socialista e que o partido prepara uma posição pública; Carneiro disse que o tema será avaliado \"no tempo e na forma adequada\".",
@@ -566,6 +598,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-10",
+        "ficheiro": "data/relatorios/psd/2026-12-10.json",
+        "resumo": "O dia do PSD foi marcado pelo Orçamento: Hugo Soares acusou o Chega de \"birra\" por chumbar a redação final do OE2027, que segue sem correções, e Aguiar-Branco disse-se confiante numa solução depois de falar com Ventura; o plenário admitiu, contra o PSD, o projeto do BE sobre IVA zero. Hugo Soares assumiu a mudança de voto no jogo online e negou pressões. Montenegro chamou \"troca\" à venda dos restantes 50,1% da TAP e Pinto Luz defendeu que essa discussão tem de começar já.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-09",
         "ficheiro": "data/relatorios/psd/2026-12-09.json",
