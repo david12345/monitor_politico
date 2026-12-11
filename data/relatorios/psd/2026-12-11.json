@@ -1,0 +1,475 @@
+{
+  "partido": "psd",
+  "data": "2026-12-11",
+  "gerado_em": "2026-12-11T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-10",
+    "ate": "2026-12-11"
+  },
+  "resumo": "No último debate quinzenal do ano, Luís Montenegro manteve que o Governo não aplicará o IVA zero nem a nova taxa de IRS sobre rendas, admitiu governar em duodécimos e recusou responder sobre o jogo online, passando a palavra ao ministro da Economia. A redação final do Orçamento foi aprovada depois de o Chega recuar, com críticas de Miranda Sarmento e Hugo Soares ao partido. Em Lisboa, o orçamento municipal de Carlos Moedas foi chumbado pela oposição, e as sondagens do dia dão a AD a subir mas ainda em terceiro.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No último debate quinzenal do ano, Montenegro mantém a recusa de aplicar o IVA zero e o aumento do IRS sobre as rendas",
+      "resumo": "A 10 de dezembro, o primeiro-ministro abriu o debate quinzenal com um balanço do ano, anunciou 1,3 milhões de euros da Segurança Social para as famílias afetadas pelo mau tempo nos Açores e voltou a classificar o IVA zero como \"ineficaz e socialmente injusto\". Disse que, \"no que depender do Governo\", não aplicará o IVA zero nem a taxa de 10% de IRS nos contratos de arrendamento, acusou o Parlamento de \"invadir a esfera executiva\" e admitiu governar em duodécimos se o Orçamento não entrar em vigor a 1 de janeiro. Defendeu a venda total da TAP à Lufthansa: \"Isto não é bom, é muito bom\".",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Montenegro pede escusa no regresso da Spinumviva ao Parlamento",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Mau tempo. Açores recebem 1,3 milhões de euros da República",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/acores-recebem-13-milhoes-de-euros-da-republica-para-apoiar-vitimas-do-mau-tempo-em-sao-miguel/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro recusa responder sobre o jogo online e passa a palavra ao ministro da Economia",
+      "resumo": "Questionado pelo Livre sobre o chumbo, pelo PSD, dos projetos da oposição para regular o jogo online, Montenegro disse ter \"dentro do Governo uma decisão de não intervir em nada que diga respeito a este assunto\" e passou a palavra ao ministro da Economia, Manuel Castro Almeida, que referiu duas iniciativas do Governo \"praticamente prontas\" (um código da publicidade e uma alteração ao regime jurídico). A Solverde, grupo de casinos, foi cliente da Spinumviva, empresa da família do primeiro-ministro. Jorge Pinto (Livre) insinuou uma relação com uma \"avença\"; Montenegro respondeu que os partidos \"vivem na tentação de insinuar, de lançar suspeições\".",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Montenegro pede escusa no regresso da Spinumviva ao Parlamento",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Redação final do Orçamento aprovada; Miranda Sarmento chama \"risível\" a exigência do Chega e Hugo Soares critica o bloqueio",
+      "resumo": "A redação final do OE2027 foi aprovada a 10 de dezembro na Comissão de Orçamento depois de o Chega juntar uma declaração sobre o IVA zero (desenvolvimento do bloqueio de 9 de dezembro). Antes, o ministro das Finanças, Joaquim Miranda Sarmento, acusou o Chega de \"total impreparação\" e disse que a redação final é um trabalho técnico dos serviços. No debate quinzenal, Hugo Soares ironizou com a \"grande valentia\" do Chega e apontou erros da versão não corrigida, como Cinfães descrito no distrito do Porto. O presidente da AR, José Pedro Aguiar-Branco (PSD), que negociou a saída, disse que o acordo \"não é uma vitória de ninguém\".",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Governo acusa Chega de \"impreparação\" e \"descoordenação\"",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/miranda-sarmento-acusa-chega-de-impreparacao-e-desrespeito-pelo-parlamento-por-exigencia-sobre-iva-zero/",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "OE2027: Redação final aprovada após Chega juntar declaração sobre IVA zero",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-aprovada-aps-chega-juntar-declarao-sobre-iva-zero",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Aguiar-Branco afirma que acordo sobre OE2027 não é vitória de ninguém e poupou país a dificuldades",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/aguiar-branco-afirma-que-acordo-sobre-oe2027-nao-e-vitoria-de-ninguem-e-poupou-pais-a-dificuldades",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Assembleia Municipal de Lisboa chumba o orçamento de Carlos Moedas para 2027",
+      "resumo": "A 10 de dezembro, a proposta de orçamento da Câmara de Lisboa para 2027 (1.463 milhões de euros), apresentada pela governação PSD/CDS-PP/IL liderada por Carlos Moedas (PSD), foi rejeitada na Assembleia Municipal com os votos contra de toda a oposição: PS, Chega, Livre, BE, PCP, PEV e PAN. É a primeira vez que Moedas vê um orçamento chumbado; pode apresentar novo documento ou gerir com as contas de 2026 em duodécimos. Até à publicação das notícias consultadas, Moedas não tinha anunciado o que faria.",
+      "data": "2026-12-10",
+      "categoria": "interno",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Chega vota contra e Orçamento Municipal de Lisboa é reprovado",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-vota-contra-e-oramento-municipal-de-lisboa-reprovado",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "BE desdramatiza chumbo do orçamento de Lisboa para 2027: \"A crise no município é Carlos Moedas\"",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/be-desdramatiza-chumbo-do-orcamento-de-lisboa-para-2027-a-crise-no-municipio-e-carlos-moedas/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Sondagens: AD sobe nas duas, mas continua em terceiro lugar",
+      "resumo": "Nas sondagens publicadas a 10 e 11 de dezembro, a AD (PSD/CDS-PP) sobe 1,3 pontos para 22,7% na Intercampus (CM/CMTV/NOW/Jornal de Negócios, 610 entrevistas, margem de 4,5%) e 0,9 pontos para 21,3% no barómetro Aximage (DN, 510 entrevistas, margem de 4,3%), ficando em terceiro em ambas. Na Intercampus, André Ventura ultrapassa Luís Montenegro na preferência para primeiro-ministro.",
+      "data": "2026-12-10",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Sondagens: PS perde terreno em 1.º, AD sobe mas fica em 3.º",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/10/sondagens-ps-mantem-lideranca-a-perder-terreno-e-ad-sobe-mas-nao-sai-do-terceiro-lugar/",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Sondagem Intercampus: Ventura ultrapassa Montenegro e aproxima-se de Carneiro",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/sondagem-intercampus-ventura-ultrapassa-montenegro-e-aproxima-se-de-carneiro",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Parlamento aprova contribuição de 33% sobre lucros extraordinários das petrolíferas proposta pelo Governo",
+      "resumo": "A 10 de dezembro, a Assembleia da República aprovou a proposta do Governo que cria a Contribuição de Solidariedade Temporária sobre o Setor Petrolífero: 33% sobre a parte dos lucros tributáveis de 2026 que exceda em mais de 20% a média dos dois anos anteriores, com receita destinada a apoios às famílias, bombeiros, setor social e transportes. Votaram contra a IL, abstiveram-se PCP, CDS-PP e PAN, e os restantes partidos votaram a favor.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Parlamento aprova contribuição de 33% sobre lucros extraordinários das petrolíferas",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/parlamento-aprova-contribuicao-de-33-sobre-lucros-extraordinarios-das-petroliferas",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Montenegro escolhe Gil Vicente Ginja para diretor do Serviço de Informações de Segurança",
+      "resumo": "O gabinete do primeiro-ministro anunciou a 10 de dezembro a indigitação de Gil Vicente Ginja, diretor interino e antigo diretor-adjunto, para dirigir o SIS, sucedendo a Neiva da Cruz, que saiu em julho. Antes da nomeação, terá de ser ouvido numa audição conjunta das comissões de Assuntos Constitucionais e de Defesa, que ainda não estava agendada.",
+      "data": "2026-12-10",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Gil Vicente Ginja é a escolha de Montenegro para liderar o Serviço de Informações de Segurança",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/10/gil-vicente-ginja-e-a-escolha-de-montenegro-para-liderar-o-servico-de-informacoes-de-seguranca/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É uma medida para manchete e não para fazer efeito concreto na vida das pessoas",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Sobre o IVA zero num cabaz alimentar aprovado no Orçamento para 2027.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O efeito do IVA zero no preço é reduzido: é um apoio que equivale a nove cêntimos por dia.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Em resposta ao secretário-geral do PS, José Luís Carneiro.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O primeiro-ministro não explicou o cálculo (por pessoa, por agregado, nem com que lista de alimentos), e as fontes consultadas não o publicam. A estimativa do Governo para a perda de receita, cerca de 800 milhões de euros por ano (relatório de 2026-12-10), dividida pela população daria mais do que nove cêntimos por pessoa e por dia, mas perda de receita e efeito no preço não são a mesma coisa. Sem a base do cálculo não é possível decidir.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Não há [corte de investimento] no próximo ano porque executámos o PRR a 100%.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Em resposta ao secretário-geral do PCP, Paulo Raimundo, que acusou o Governo de cortes no investimento.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não é claro a que execução se refere. Se for aos marcos e metas, que tinham de estar cumpridos até 31 de agosto de 2026, as fontes consultadas não trazem o balanço final. Se for ao investimento, os pagamentos aos beneficiários estavam em 61% do montante contratado no fim de julho de 2026, e a 9 de dezembro o secretário de Estado das Florestas avisava que parte dos contratos de transformação da paisagem ainda não tinha começado. Sem saber o indicador, não é possível dar veredicto.",
+      "evidencias": [
+        {
+          "titulo": "PRR. Pagamentos atingem 13.552 milhões com execução nos 75%",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3028702/prr-pagamentos-atingem-13552-milhoes-com-execucao-nos-75",
+          "data": "2026-07-28",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Florestais arriscam perder contratos por má execução",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/metade-das-entidades-florestais-nao-justificou-adiantamentos-do-prr-e-arrisca-perder-contratos-ate-ao-fim-do-ano/",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "A venda da TAP à Lufthansa tem uma valorização financeira imediata de 2,552 mil milhões de euros, a que se somam os dividendos de uma futura participação de 5% no grupo alemão.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Em defesa da venda total da TAP.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O total bate certo com a proposta: 1.201 milhões na primeira fase (49,9%) e 1.351 milhões pelos restantes 50,1% dão 2.552 milhões. Mas parte da segunda fase, cerca de 488 milhões, é paga em ações que dão os 5% da Lufthansa, e não em dinheiro, e a segunda fase depende da decisão das autoridades europeias sobre a primeira, que pode demorar seis meses, por isso chamar \"imediato\" a todo o valor é impreciso. Sobre a decomposição dos valores, ver o relatório do PSD de 2026-12-10 (f6).",
+      "evidencias": [
+        {
+          "titulo": "Montenegro pede escusa no regresso da Spinumviva ao Parlamento",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+          "data": "2026-12-11",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Ventura falta à verdade quando diz que o Chega nunca foi contra a privatização da TAP, porque o partido pôs uma providência cautelar em 2022 contra as negociações.",
+      "literal": false,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Intervenção dirigida ao presidente do Chega.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Em novembro de 2022, o Chega anunciou uma providência cautelar no Supremo Tribunal Administrativo para suspender as negociações da venda da TAP, e Ventura disse que a companhia \"devia ser mantida na esfera pública\". Ventura afirmou, porém, que a ação não visava impedir o negócio, mas obter informação, e a fonte consultada não confirma a entrada nem o desfecho da providência.",
+      "evidencias": [
+        {
+          "titulo": "Chega em tribunal para parar privatização da TAP",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2022/11/05/chega-avanca-com-providencia-cautelar-para-evitar-privatizacao-da-tap/",
+          "data": "2022-11-05",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "A redação final é um trabalho técnico dos serviços da Assembleia da República, não é dos grupos parlamentares, não é dos partidos, para corrigir deficiências jurídicas; não é para alterar o seu conteúdo ou para adicionar conteúdo.",
+      "literal": false,
+      "autor": "Joaquim Miranda Sarmento",
+      "cargo": "Ministro das Finanças",
+      "data": "2026-12-10",
+      "contexto": "Declarações à chegada à reunião do Eurogrupo, em Bruxelas, sobre a exigência do Chega para desbloquear a redação final do OE2027.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/10/miranda-sarmento-acusa-chega-de-impreparacao-e-desrespeito-pelo-parlamento-por-exigencia-sobre-iva-zero/",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A redação final resulta da harmonização das normas aprovadas, com correção de gralhas e revisão linguística preparadas pelos serviços, e não altera o conteúdo do que foi votado. Mas não é só dos serviços: tem de ser aprovada na comissão, os partidos propõem reajustes e, como se viu a 9 de dezembro, um grupo parlamentar pode bloqueá-la. O presidente da AR lembrou que os partidos dispõem da declaração de voto para registar reservas.",
+      "evidencias": [
+        {
+          "titulo": "OE2027: Redação final aprovada após Chega juntar declaração sobre IVA zero",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-aprovada-aps-chega-juntar-declarao-sobre-iva-zero",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Aguiar-Branco afirma que acordo sobre OE2027 não é vitória de ninguém e poupou país a dificuldades",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/aguiar-branco-afirma-que-acordo-sobre-oe2027-nao-e-vitoria-de-ninguem-e-poupou-pais-a-dificuldades",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "No que depender do Governo, a partir de 1 de janeiro, não aplicaremos uma taxa de 10% nos contratos de arrendamento",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Em resposta à presidente da IL, Mariana Leitão.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "promessa",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Promessa; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Tenho dentro do Governo uma decisão de não intervir em nada que diga respeito a este assunto",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Sobre o jogo online, depois de questionado pelo Livre; a Solverde, grupo de casinos, foi cliente da Spinumviva, empresa da família do primeiro-ministro.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "corrupcao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há registo público, nas fontes consultadas, de um despacho ou ato formal de escusa do primeiro-ministro nesta matéria. O que se sabe é que, no debate, passou a resposta ao ministro da Economia, Manuel Castro Almeida.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro pede escusa no regresso da Spinumviva ao Parlamento",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Os portugueses são demasiado inteligentes para confiarem a essa dupla [PS e Chega] a governação.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Comentário à intervenção do CDS-PP sobre a aproximação entre PS e Chega no Orçamento.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 3,
+      "sem_veredicto": 3
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Observador",
+      "Notícias ao Minuto"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Observador, Correio da Manhã, Diário de Notícias e Notícias ao Minuto (esta só devolveu duas ligações legíveis). A peça do DN sobre o balanço do debate quinzenal e o barómetro DN/Aximage não devolveram o corpo do texto; os números do barómetro vêm do Observador.",
+      "poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; o sítio do INE (ine.pt) não devolveu o destaque sobre rendimento e condições de vida, pelo que os dados de pobreza vêm da imprensa. Nenhum fact-check publicado na janela foi encontrado.",
+      "As votações descritas vêm da imprensa; as páginas de votações do parlamento.pt não foram consultadas.",
+      "A recolha terminou por volta das 07:00 (hora de Lisboa) de 11 de dezembro.",
+      "A peça do CM sobre o debate escreve \"até 2024\" para a recuperação do dinheiro investido na TAP; o DN noticia \"até 2040\", o que é coerente com o contexto, e a gralha não é usada como afirmação."
+    ]
+  }
+}

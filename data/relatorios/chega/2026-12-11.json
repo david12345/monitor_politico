@@ -1,0 +1,377 @@
+{
+  "partido": "chega",
+  "data": "2026-12-11",
+  "gerado_em": "2026-12-11T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-10",
+    "ate": "2026-12-11"
+  },
+  "resumo": "O Chega levantou o bloqueio à redação final do Orçamento para 2027, que foi aprovada depois de o partido juntar uma declaração em que defende que o IVA zero é obrigatório para o Governo; o ministro das Finanças chamou à exigência \"risível\". No debate quinzenal, André Ventura acusou Montenegro de faltar à palavra na TAP e de aumentar a pobreza, com dados do INE em parte certos. Em Lisboa, o voto contra do Chega foi decisivo para o chumbo do orçamento municipal de Carlos Moedas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega viabiliza a redação final do Orçamento para 2027 depois de juntar uma declaração sobre o IVA zero",
+      "resumo": "A 10 de dezembro, um dia depois de ter bloqueado a redação final do OE2027, o Chega aceitou-a numa reunião de cerca de 15 minutos da Comissão de Orçamento (desenvolvimento do bloqueio noticiado a 10 de dezembro). O deputado Eduardo Teixeira disse que o partido \"aceita a redação final\" \"em nome do interesse nacional\". De manhã, o Chega exigira uma declaração anexa ao decreto que tornasse vinculativa para o Governo a aplicação do IVA zero, que segundo fontes parlamentares não tinha consenso; ficou uma declaração do partido a acompanhar o texto, solução que o presidente da AR, Aguiar-Branco, sugerira como declaração de voto. O decreto fica em condições de seguir para o Presidente da República.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "OE2027: Redação final aprovada após Chega juntar declaração sobre IVA zero",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-aprovada-aps-chega-juntar-declarao-sobre-iva-zero",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "OE2027. Chega exige declaração anexa ao decreto para vincular Governo ao IVA zero em troca da aprovação da redação final",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-exige-declarao-anexa-ao-decreto-para-vincular-governo-ao-iva-zero",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Aguiar-Branco afirma que acordo sobre OE2027 não é vitória de ninguém e poupou país a dificuldades",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/aguiar-branco-afirma-que-acordo-sobre-oe2027-nao-e-vitoria-de-ninguem-e-poupou-pais-a-dificuldades",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "No debate quinzenal, Ventura acusa Montenegro de faltar à palavra na TAP e de aumentar a pobreza",
+      "resumo": "No último debate quinzenal do ano, a 10 de dezembro, André Ventura acusou o primeiro-ministro de \"faltar à palavra\" ao Chega sobre a privatização da TAP, disse que o partido \"nunca foi contra a privatização\" e exigiu a recuperação dos 3,2 mil milhões de euros investidos. Com os dados do INE divulgados nesse dia, acusou o Governo de ter aumentado o número de pessoas em risco de pobreza. Montenegro respondeu que o Chega tenta \"aproveitar a pobreza como instrumento de combate político\" e prometeu meios para a Comissão de Combate à Fraude no SNS; o líder parlamentar do PSD, Hugo Soares, lembrou a providência cautelar anunciada pelo Chega em 2022 contra a venda da TAP.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Montenegro pede escusa no regresso da Spinumviva ao Parlamento",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-pede-escusa-no-regresso-da-spinumviva-ao-parlamento",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Chega vota contra e a Assembleia Municipal de Lisboa chumba o orçamento de Carlos Moedas para 2027",
+      "resumo": "A 10 de dezembro, os seis deputados municipais do Chega votaram contra a proposta de orçamento da Câmara de Lisboa para 2027 (1.463 milhões de euros), apresentada pela coligação PSD/CDS-PP/IL liderada por Carlos Moedas. Com os votos contra de toda a oposição (PS, Chega, Livre, BE, PCP, PEV e PAN), o documento foi rejeitado; segundo o DN, os votos do Chega eram determinantes e nem a abstenção bastaria. A Câmara pode apresentar novo documento ou gerir com as contas de 2026 em duodécimos.",
+      "data": "2026-12-10",
+      "categoria": "interno",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Chega vota contra e Orçamento Municipal de Lisboa é reprovado",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-vota-contra-e-oramento-municipal-de-lisboa-reprovado",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "BE desdramatiza chumbo do orçamento de Lisboa para 2027: \"A crise no município é Carlos Moedas\"",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/be-desdramatiza-chumbo-do-orcamento-de-lisboa-para-2027-a-crise-no-municipio-e-carlos-moedas/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ministro das Finanças acusa o Chega de \"impreparação\" pela exigência sobre o IVA zero",
+      "resumo": "Em Bruxelas, à chegada ao Eurogrupo a 10 de dezembro, o ministro das Finanças, Joaquim Miranda Sarmento, acusou o Chega de \"total impreparação, total descoordenação e desrespeito\" pelas regras das instituições e classificou como \"risível\" a condição de juntar à redação final uma declaração vinculativa sobre o IVA zero. Argumentou que a redação final é um trabalho técnico dos serviços da Assembleia e não serve para alterar o conteúdo das normas.",
+      "data": "2026-12-10",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo acusa Chega de \"impreparação\" e \"descoordenação\"",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/miranda-sarmento-acusa-chega-de-impreparacao-e-desrespeito-pelo-parlamento-por-exigencia-sobre-iva-zero/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Sondagens: Chega sobe para 23,8% na Intercampus e desce para 27,3% na Aximage",
+      "resumo": "Duas sondagens publicadas a 10 e 11 de dezembro dão resultados diferentes ao Chega: na Intercampus (CM/CMTV/NOW/Jornal de Negócios, 610 entrevistas, margem de erro de 4,5%) sobe 1,6 pontos para 23,8%, em segundo lugar; no barómetro Aximage (DN, 510 entrevistas, margem de 4,3%) desce 0,3 pontos para 27,3%, em empate técnico com o PS. Na Intercampus, André Ventura passa à frente de Luís Montenegro na preferência para primeiro-ministro e fica a 4,3 pontos de José Luís Carneiro.",
+      "data": "2026-12-10",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Sondagens: PS perde terreno em 1.º, AD sobe mas fica em 3.º",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/10/sondagens-ps-mantem-lideranca-a-perder-terreno-e-ad-sobe-mas-nao-sai-do-terceiro-lugar/",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Sondagem Intercampus: Ventura ultrapassa Montenegro e aproxima-se de Carneiro",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/sondagem-intercampus-ventura-ultrapassa-montenegro-e-aproxima-se-de-carneiro",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Chega e PS aprovam na comissão de inquérito ao INEM a entrega imediata de documentos; PSD protesta",
+      "resumo": "Na comissão parlamentar de inquérito ao INEM, Chega e PS aprovaram, contra o PSD, uma deliberação para que o ex-chefe de gabinete da ministra da Saúde, Jorge Mendes, entregasse de imediato os documentos que tinha consigo na audição de 9 de dezembro. A 10 de dezembro, o deputado do PSD Miguel Guimarães apresentou um protesto, alegando falta de base legal e dúvidas de inconstitucionalidade, e pediu a reapreciação da deliberação.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD apresenta protesto por deliberação aprovada na comissão de inquérito ao INEM",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/psd-apresenta-protesto-por-deliberacao-aprovada-na-comissao-de-inquerito-ao-inem",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Parlamento aprova projeto do Chega sobre proteção legal dos advogados, a par dos do PSD, PS e PAN",
+      "resumo": "A 10 de dezembro, o plenário aprovou os projetos de lei do Chega, PSD, PS e PAN que reforçam a proteção legal dos advogados em situações como parentalidade, doença grave, gravidez de risco e morte de familiares, prevendo, entre outros aspetos, a suspensão de prazos processuais. Os projetos do PCP, Livre e BE sobre a mesma matéria foram rejeitados.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Projetos de lei do PSD, PS, Chega e PAN sobre proteção de advogados aprovados",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/projetos-de-lei-do-psd-ps-chega-e-pan-sobre-protecao-de-advogados-aprovados",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "dois milhões de portugueses vivem com menos de 778 euros por mês",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Ventura citou os dados do INE sobre rendimento e condições de vida divulgados nesse dia.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Os 778 euros mensais (9.340 euros anuais por adulto equivalente) são o limiar de risco de pobreza do INE para os rendimentos de 2025, e a taxa de risco de pobreza subiu para 16,6%, o que corresponde a cerca de 1,8 milhões de pessoas abaixo desse valor. O número de \"mais de 2,1 milhões\" divulgado pelo INE refere-se a outro indicador, o risco de pobreza ou exclusão social (19,1%), que inclui também privação material e baixa intensidade de trabalho. A ordem de grandeza está certa, mas o número de pessoas abaixo dos 778 euros fica abaixo de dois milhões.",
+      "evidencias": [
+        {
+          "titulo": "Mais de dois milhões de pessoas em risco de pobreza",
+          "entidade": "Correio da Manhã (dados do INE)",
+          "url": "https://www.cmjornal.pt/economia/detalhe/mais-de-dois-milhoes-de-pessoas-em-risco-de-pobreza",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "RSI cobre só 20% dos portugueses em pobreza extrema",
+          "entidade": "Observador (Lusa), relatório da Nova SBE",
+          "url": "https://observador.pt/2026/12/10/beneficiarios-do-rsi-cairam-60-em-15-anos-e-cobrem-so-20-dos-portugueses-em-risco-de-pobreza-extrema/",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Conseguiu aumentar ainda mais o número das pessoas em risco de pobreza",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Dirigido ao primeiro-ministro, Luís Montenegro.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo os dados do INE divulgados a 10 de dezembro (inquérito de 2026 sobre os rendimentos de 2025, já sob o atual Governo), a taxa de risco de pobreza subiu para 16,6% e a de risco de pobreza ou exclusão social passou de 18,6% para 19,1%, mais 110 mil pessoas num ano. O aumento é factual; atribuí-lo ao Governo é um juízo político que não se verifica aqui.",
+      "evidencias": [
+        {
+          "titulo": "Mais de dois milhões de pessoas em risco de pobreza",
+          "entidade": "Correio da Manhã (dados do INE)",
+          "url": "https://www.cmjornal.pt/economia/detalhe/mais-de-dois-milhoes-de-pessoas-em-risco-de-pobreza",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Chega nunca foi contra a privatização da TAP.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Ventura acusou Montenegro de faltar à palavra ao Chega sobre a venda total da TAP.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "enganador",
+      "explicacao": "Em novembro de 2022, Ventura defendeu que a TAP \"devia ser mantida na esfera pública\" e anunciou uma providência cautelar no Supremo Tribunal Administrativo para suspender as negociações da venda, embora dissesse que o objetivo não era impedir o negócio, mas obter informação. Mais tarde o Chega admitiu a privatização parcial e, em dezembro de 2026, pôs condições à venda total. Dizer que o partido \"nunca\" foi contra omite essa posição de 2022.",
+      "evidencias": [
+        {
+          "titulo": "Chega em tribunal para parar privatização da TAP",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2022/11/05/chega-avanca-com-providencia-cautelar-para-evitar-privatizacao-da-tap/",
+          "data": "2022-11-05",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Os 3,2 mil milhões de euros que os contribuintes investiram na TAP têm de ser recuperados.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. A propósito da possível venda total da TAP à Lufthansa.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "A mesma afirmação foi verificada a 9 de dezembro: o auxílio de Estado autorizado à TAP ronda os 3,2 mil milhões de euros, segundo os números oficiais divulgados em 2021. Ver o relatório de 2026-12-09.",
+      "evidencias": [
+        {
+          "titulo": "Comissão Europeia aprova plano de reestruturação da TAP",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/pt/gc22/comunicacao/noticias/comissao-europeia-aprova-plano-de-reestruturacao-da-tap",
+          "data": "2021-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Apoios à TAP chegam aos 3.200 ME, refere o ministro das Infraestruturas",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/apoios-a-tap-chegam-aos-3200-me-refere-o-ministro-das-infraestruturas_n1371955",
+          "data": "2021-12-21",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-09#f5"
+    },
+    {
+      "id": "f5",
+      "texto": "Não estejamos sempre a salvar empresas públicas para depois virem outros comprá-las.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "A aceitação do IVA zero no Orçamento reveste-se de caráter necessariamente vinculativo e terá o Governo de a considerar e cumprir na entrada em vigor do Orçamento.",
+      "literal": false,
+      "autor": "Grupo parlamentar do Chega",
+      "cargo": "Proposta de declaração anexa ao decreto do OE2027",
+      "data": "2026-12-10",
+      "contexto": "Condição apresentada ao presidente da Assembleia da República para levantar o bloqueio à redação final do Orçamento para 2027; ficou como declaração do partido a acompanhar o texto.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/chega-exige-declarao-anexa-ao-decreto-para-vincular-governo-ao-iva-zero",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Interpretação jurídica e posição política sobre o alcance da norma; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 2
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Observador",
+      "Notícias ao Minuto"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Observador, Correio da Manhã, Diário de Notícias e Notícias ao Minuto (esta só devolveu duas ligações legíveis). A peça do DN sobre o balanço do debate quinzenal e o barómetro DN/Aximage não devolveram o corpo do texto; os números do barómetro vêm do Observador.",
+      "poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; o sítio do INE (ine.pt) não devolveu o destaque sobre rendimento e condições de vida, pelo que os dados de pobreza vêm da imprensa. Nenhum fact-check publicado na janela foi encontrado.",
+      "As votações descritas vêm da imprensa; as páginas de votações do parlamento.pt não foram consultadas.",
+      "A recolha terminou por volta das 07:00 (hora de Lisboa) de 11 de dezembro."
+    ]
+  }
+}

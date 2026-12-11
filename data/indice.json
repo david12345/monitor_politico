@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-10T06:54:00+00:00",
+  "atualizado_em": "2026-12-11T06:54:32+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-11",
+        "ficheiro": "data/relatorios/chega/2026-12-11.json",
+        "resumo": "O Chega levantou o bloqueio à redação final do Orçamento para 2027, que foi aprovada depois de o partido juntar uma declaração em que defende que o IVA zero é obrigatório para o Governo; o ministro das Finanças chamou à exigência \"risível\". No debate quinzenal, André Ventura acusou Montenegro de faltar à palavra na TAP e de aumentar a pobreza, com dados do INE em parte certos. Em Lisboa, o voto contra do Chega foi decisivo para o chumbo do orçamento municipal de Carlos Moedas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 2
+        }
+      },
       {
         "data": "2026-12-10",
         "ficheiro": "data/relatorios/chega/2026-12-10.json",
@@ -309,6 +325,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-11",
+        "ficheiro": "data/relatorios/ps/2026-12-11.json",
+        "resumo": "No último debate quinzenal do ano, José Luís Carneiro acusou Montenegro de \"três faltas graves\" e de se pôr \"acima do Parlamento\" ao recusar aplicar o IVA zero; de manhã, num hospital de Lisboa, pediu ao primeiro-ministro que se concentre na saúde. O Parlamento levantou a imunidade do deputado socialista Humberto Brito, suspeito de prevaricação, e o PS ajudou a chumbar o orçamento de Carlos Moedas em Lisboa. As sondagens do dia mantêm o PS à frente, mas a perder terreno.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-10",
         "ficheiro": "data/relatorios/ps/2026-12-10.json",
         "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, disse que o PSD mudou o voto sobre o jogo online por \"pressão externa\" e anunciou que vai chamar ao Parlamento os ministros da Economia e da Saúde; o PSD acusou PS e Chega de \"ignorância e má-fé\". Na Comissão de Orçamento, PS e Chega aprovaram um requerimento socialista para o Governo enviar a lista de alimentos usada na estimativa do IVA zero, e o PS apelou, sem sucesso, à aprovação da redação final do OE2027, chumbada pelo Chega. As duas afirmações factuais são verdadeiras na parte verificável.",
@@ -598,6 +630,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-11",
+        "ficheiro": "data/relatorios/psd/2026-12-11.json",
+        "resumo": "No último debate quinzenal do ano, Luís Montenegro manteve que o Governo não aplicará o IVA zero nem a nova taxa de IRS sobre rendas, admitiu governar em duodécimos e recusou responder sobre o jogo online, passando a palavra ao ministro da Economia. A redação final do Orçamento foi aprovada depois de o Chega recuar, com críticas de Miranda Sarmento e Hugo Soares ao partido. Em Lisboa, o orçamento municipal de Carlos Moedas foi chumbado pela oposição, e as sondagens do dia dão a AD a subir mas ainda em terceiro.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 3,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-10",
         "ficheiro": "data/relatorios/psd/2026-12-10.json",

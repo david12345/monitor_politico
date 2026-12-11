@@ -1,0 +1,337 @@
+{
+  "partido": "ps",
+  "data": "2026-12-11",
+  "gerado_em": "2026-12-11T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-10",
+    "ate": "2026-12-11"
+  },
+  "resumo": "No último debate quinzenal do ano, José Luís Carneiro acusou Montenegro de \"três faltas graves\" e de se pôr \"acima do Parlamento\" ao recusar aplicar o IVA zero; de manhã, num hospital de Lisboa, pediu ao primeiro-ministro que se concentre na saúde. O Parlamento levantou a imunidade do deputado socialista Humberto Brito, suspeito de prevaricação, e o PS ajudou a chumbar o orçamento de Carlos Moedas em Lisboa. As sondagens do dia mantêm o PS à frente, mas a perder terreno.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No debate quinzenal, Carneiro acusa Montenegro de \"três faltas graves\" e diz que o primeiro-ministro \"não está acima do Parlamento\"",
+      "resumo": "A 10 de dezembro, José Luís Carneiro acusou o primeiro-ministro de \"três faltas graves\": de coerência quanto ao custo de vida, de responsabilidade política perante o Parlamento e de competência na Saúde. Defendeu o IVA zero como \"uma medida eficaz e socialmente justa\" e perguntou se Montenegro pode escolher as normas aprovadas pela Assembleia que cumpre. Montenegro respondeu que o efeito no preço é reduzido, que foi o Parlamento que se confrontou com o Governo e que o PS não está \"preparado para governar\". Hugo Soares (PSD) usou declarações de Pedro Nuno Santos sobre imigração para criticar o PS.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Montenegro termina debate com pedido ao parlamento para entregar \"um orçamento inteligível\"",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro visita o Hospital Dona Estefânia e desafia Montenegro a concentrar-se na saúde",
+      "resumo": "Na manhã de 10 de dezembro, o secretário-geral do PS reuniu-se com a administração do Hospital Dona Estefânia, em Lisboa, e pediu ao primeiro-ministro que deixe as \"manobras de diversão\" e se concentre na saúde, citando listas de espera para consultas e cirurgias. Recusou comentar o impasse na redação final do Orçamento ou a TAP para não desviar o foco do tema.",
+      "data": "2026-12-10",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro desafia Montenegro a concentrar-se na área da saúde",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/carneiro-desafia-montenegro-a-concentrar-se-na-area-da-saude-e-deixar-manobras-de-diversao/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Parlamento levanta a imunidade do deputado do PS Humberto Brito, suspeito de prevaricação",
+      "resumo": "A 10 de dezembro, a Assembleia da República autorizou o levantamento da imunidade parlamentar do deputado socialista Humberto Brito, eleito pelo Porto, para ser constituído arguido num processo do Tribunal da Comarca do Porto Este por alegados crimes de prevaricação, abuso de poder e violação de regras urbanísticas. Ouvido na Comissão de Transparência, o deputado pediu que se ponderassem a origem anónima da denúncia e o facto de os atos do processo de obras serem atribuídos a trabalhadores municipais e a outro membro do executivo.",
+      "data": "2026-12-10",
+      "categoria": "justica",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Humberto Brito com imunidade parlamentar levantada por prevaricação",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3097594/humberto-brito-ps-com-imunidade-parlamentar-levantada-por-alegado-crime-de-prevaricacao",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS vota contra e a Assembleia Municipal de Lisboa chumba o orçamento de Carlos Moedas",
+      "resumo": "A 10 de dezembro, o PS, maior bancada da Assembleia Municipal de Lisboa (24 deputados, incluindo presidentes de junta), votou contra a proposta de orçamento para 2027 da governação PSD/CDS-PP/IL de Carlos Moedas, como tinha anunciado e pelo segundo ano consecutivo. Com os votos contra de toda a oposição, incluindo o Chega, o orçamento foi rejeitado. O presidente da Assembleia Municipal, o socialista André Moz Caldas, disse ao DN que Moedas devia evitar a \"dramatização\" e pode negociar um novo documento.",
+      "data": "2026-12-10",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega vota contra e Orçamento Municipal de Lisboa é reprovado",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-vota-contra-e-oramento-municipal-de-lisboa-reprovado",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "BE desdramatiza chumbo do orçamento de Lisboa para 2027: \"A crise no município é Carlos Moedas\"",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/10/be-desdramatiza-chumbo-do-orcamento-de-lisboa-para-2027-a-crise-no-municipio-e-carlos-moedas/",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Sondagens: PS mantém a liderança, mas perde terreno nas duas",
+      "resumo": "Nas sondagens publicadas a 10 e 11 de dezembro, o PS desce 0,7 pontos para 25,6% na Intercampus (CM/CMTV/NOW/Jornal de Negócios, 610 entrevistas, margem de 4,5%) e 2,1 pontos para 27,9% no barómetro Aximage (DN, 510 entrevistas, margem de 4,3%), ficando nesta em empate técnico com o Chega. Na Intercampus, Carneiro continua a ser o preferido para primeiro-ministro, mas a vantagem sobre André Ventura cai de 9,4 para 4,3 pontos.",
+      "data": "2026-12-10",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Sondagens: PS perde terreno em 1.º, AD sobe mas fica em 3.º",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/10/sondagens-ps-mantem-lideranca-a-perder-terreno-e-ad-sobe-mas-nao-sai-do-terceiro-lugar/",
+          "data_publicacao": "2026-12-10"
+        },
+        {
+          "titulo": "Sondagem Intercampus: Ventura ultrapassa Montenegro e aproxima-se de Carneiro",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/sondagem-intercampus-ventura-ultrapassa-montenegro-e-aproxima-se-de-carneiro",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PS e Chega aprovam na comissão de inquérito ao INEM a entrega imediata de documentos; PSD protesta",
+      "resumo": "Na comissão de inquérito ao INEM, PS e Chega aprovaram, contra o PSD, uma deliberação para que o ex-chefe de gabinete da ministra da Saúde, Jorge Mendes, entregasse de imediato documentação que os deputados do PS pretendiam, na audição de 9 de dezembro. A 10 de dezembro, o PSD apresentou um protesto por falta de base legal e pediu a reapreciação da deliberação.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD apresenta protesto por deliberação aprovada na comissão de inquérito ao INEM",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/psd-apresenta-protesto-por-deliberacao-aprovada-na-comissao-de-inquerito-ao-inem",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Parlamento aprova projeto do PS sobre proteção legal dos advogados, a par dos do PSD, Chega e PAN",
+      "resumo": "A 10 de dezembro, o plenário aprovou os projetos de lei do PS, PSD, Chega e PAN que reforçam a proteção legal dos advogados em situações como parentalidade, doença grave, gravidez de risco e morte de familiares, com suspensão de prazos processuais. Os projetos do PCP, Livre e BE foram rejeitados.",
+      "data": "2026-12-10",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Projetos de lei do PSD, PS, Chega e PAN sobre proteção de advogados aprovados",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/projetos-de-lei-do-psd-ps-chega-e-pan-sobre-protecao-de-advogados-aprovados",
+          "data_publicacao": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Tínhamos em final de agosto 288 mil pessoas à espera de cirurgia e tínhamos 1 milhão e 200 mil portugueses à espera de primeira consulta hospitalar.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-10",
+      "contexto": "Declarações aos jornalistas após uma visita ao Hospital Dona Estefânia, em Lisboa.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/10/carneiro-desafia-montenegro-a-concentrar-se-na-area-da-saude-e-deixar-manobras-de-diversao/",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O número de cirurgias é coerente com os dados do Portal da Transparência do SNS: 284.210 inscritos em julho de 2026, o valor mais alto de sempre, com uma subida de 2% num mês. Mas as fontes abertas não trazem o número de agosto nem o total de utentes à espera de primeira consulta hospitalar em 2026, pelo que não foi possível confirmar o 1,2 milhões.",
+      "evidencias": [
+        {
+          "titulo": "Utentes a aguardar cirurgia no valor mais alto de sempre",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/especiais/numero-de-utentes-a-aguardar-cirurgia-atinge-valor-mais-alto-de-sempre-284-mil-pessoas-producao-cirurgica-do-sns-continua-em-queda/",
+          "data": "2026-10-29",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "SNS com quebra no número de cirurgias e primeiras consultas",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/2026/06/03/sns-regista-nova-quebra-nas-cirurgias-e-aumento-das-listas-de-espera-em-2026-primeiras-consultas-tambem-em-queda/",
+          "data": "2026-06-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Menos consultas, menos cirurgias, menos cirurgias oncológicas, tempos médios de espera a serem ultrapassados todos os dias",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-10",
+      "contexto": "Declarações aos jornalistas após uma visita ao Hospital Dona Estefânia, em Lisboa, sobre a situação do SNS.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/10/carneiro-desafia-montenegro-a-concentrar-se-na-area-da-saude-e-deixar-manobras-de-diversao/",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Os dados do Portal da Transparência do SNS mostram menos cirurgias programadas em 2026 (200.077 no primeiro trimestre, menos 5,6% do que em 2025) e mais doentes à espera de cirurgia fora dos tempos máximos (30,5% em julho). Nas consultas, o total recuperou em março, mas as primeiras consultas diminuíram no primeiro trimestre, pelo que \"menos consultas\" é só parcialmente exato; os números de cirurgias oncológicas não foram confirmados nas fontes abertas.",
+      "evidencias": [
+        {
+          "titulo": "SNS com quebra no número de cirurgias e primeiras consultas",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/2026/06/03/sns-regista-nova-quebra-nas-cirurgias-e-aumento-das-listas-de-espera-em-2026-primeiras-consultas-tambem-em-queda/",
+          "data": "2026-06-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Utentes a aguardar cirurgia no valor mais alto de sempre",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/especiais/numero-de-utentes-a-aguardar-cirurgia-atinge-valor-mais-alto-de-sempre-284-mil-pessoas-producao-cirurgica-do-sns-continua-em-queda/",
+          "data": "2026-10-29",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Quando foi aplicada [o IVA zero] produziu efeitos imediatos e beneficia especialmente as famílias mais pobres",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Em defesa da norma do IVA zero aprovada no Orçamento para 2027.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Afirmação equivalente verificada a 7 de dezembro: o estudo publicado em 2024 no sítio do Banco de Portugal concluiu que a descida do IVA de 2023 passou quase completamente para os preços, o que apoia o efeito imediato, com ressalvas. A parte de beneficiar \"especialmente\" os mais pobres não foi verificada nessa ocasião. Ver o relatório de 2026-12-07.",
+      "evidencias": [
+        {
+          "titulo": "IVA Zero chegou (mesmo) às famílias, aponta estudo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/apesar-dos-receios-de-medina-supermercados-fizeram-mesmo-o-iva-zero-chegar-as-familias/",
+          "data": "2024-04-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Benefício do IVA 0 é 20% maior para os mais ricos",
+          "entidade": "Observador (Boletim Económico do Banco de Portugal)",
+          "url": "https://observador.pt/2023/06/16/beneficio-do-iva-zero-e-20-maior-para-os-mais-ricos-do-que-para-os-mais-pobres/",
+          "data": "2023-06-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-07#f3"
+    },
+    {
+      "id": "f4",
+      "texto": "O primeiro-ministro não está acima do Parlamento.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026. Sobre a recusa do Governo em aplicar normas aprovadas no Orçamento para 2027.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O senhor primeiro-ministro pode escolher as medidas da Assembleia da República que cumpre e as que não vai cumprir?",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "as pessoas estão pior e o governo não quer saber",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-10",
+      "contexto": "Debate quinzenal com o primeiro-ministro na Assembleia da República, o último de 2026.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-enfrenta-oposio-no-primeiro-debate-aps-recusar-aplicar-medidas-do-oe2027",
+        "data_publicacao": "2026-12-10"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Observador",
+      "Notícias ao Minuto"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Observador, Correio da Manhã, Diário de Notícias e Notícias ao Minuto (esta só devolveu duas ligações legíveis). A peça do DN sobre o balanço do debate quinzenal e o barómetro DN/Aximage não devolveram o corpo do texto; os números do barómetro vêm do Observador.",
+      "poligrafo.iol.pt e rr.pt não tentados por bloqueio conhecido; o sítio do INE (ine.pt) não devolveu o destaque sobre rendimento e condições de vida, pelo que os dados de pobreza vêm da imprensa. Nenhum fact-check publicado na janela foi encontrado.",
+      "As votações descritas vêm da imprensa; as páginas de votações do parlamento.pt não foram consultadas.",
+      "A recolha terminou por volta das 07:00 (hora de Lisboa) de 11 de dezembro."
+    ]
+  }
+}
