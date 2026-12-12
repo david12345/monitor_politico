@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-11T06:54:32+00:00",
+  "atualizado_em": "2026-12-12T06:55:32+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-12",
+        "ficheiro": "data/relatorios/chega/2026-12-12.json",
+        "resumo": "O deputado Bruno Nunes deixou o grupo parlamentar do Chega, recusou renunciar ao mandato e acusou André Ventura de lhe ter exigido uma carta de renúncia sem data; o partido expulsou-o no mesmo dia e a bancada fica com 59 deputados. Ventura disse que a decisão foi do deputado, falou em \"dores de crescimento\" e acusou Carlos Moedas de vitimização após o chumbo do orçamento de Lisboa.",
+        "n_acontecimentos": 5,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-11",
         "ficheiro": "data/relatorios/chega/2026-12-11.json",
@@ -325,6 +341,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-12",
+        "ficheiro": "data/relatorios/ps/2026-12-12.json",
+        "resumo": "José Luís Carneiro disse que o PS é a favor da regionalização mas que o referendo só avança quando houver condições políticas, chamou \"boa iniciativa\" ao Pacto da Saúde do Presidente e acusou o Governo de falhar os compromissos na saúde; recusou falar sobre a TAP e o Orçamento. A nível local, deputados do PS por Coimbra pediram garantias sobre a Maternidade Daniel de Matos e o vereador do PS em Gaia criticou um contrato da Águas de Gaia.",
+        "n_acontecimentos": 6,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-11",
         "ficheiro": "data/relatorios/ps/2026-12-11.json",
         "resumo": "No último debate quinzenal do ano, José Luís Carneiro acusou Montenegro de \"três faltas graves\" e de se pôr \"acima do Parlamento\" ao recusar aplicar o IVA zero; de manhã, num hospital de Lisboa, pediu ao primeiro-ministro que se concentre na saúde. O Parlamento levantou a imunidade do deputado socialista Humberto Brito, suspeito de prevaricação, e o PS ajudou a chumbar o orçamento de Carlos Moedas em Lisboa. As sondagens do dia mantêm o PS à frente, mas a perder terreno.",
@@ -630,6 +662,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-12",
+        "ficheiro": "data/relatorios/psd/2026-12-12.json",
+        "resumo": "Luís Montenegro encerrou as comemorações dos 50 anos do 25 de Abril com o anúncio do edifício para o Centro Interpretativo e elogios à \"maturidade democrática\". O ministro da Presidência, Leitão Amaro, disse que a venda total da TAP teve uma resposta \"muito construtiva\" e prometeu diálogo com os partidos, e Aguiar-Branco pediu a reapreciação de pedidos de informação das comissões de inquérito, depois de uma exposição de Abreu Amorim.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-11",
         "ficheiro": "data/relatorios/psd/2026-12-11.json",

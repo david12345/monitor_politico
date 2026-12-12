@@ -1,0 +1,327 @@
+{
+  "partido": "chega",
+  "data": "2026-12-12",
+  "gerado_em": "2026-12-12T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-11",
+    "ate": "2026-12-12"
+  },
+  "resumo": "O deputado Bruno Nunes deixou o grupo parlamentar do Chega, recusou renunciar ao mandato e acusou André Ventura de lhe ter exigido uma carta de renúncia sem data; o partido expulsou-o no mesmo dia e a bancada fica com 59 deputados. Ventura disse que a decisão foi do deputado, falou em \"dores de crescimento\" e acusou Carlos Moedas de vitimização após o chumbo do orçamento de Lisboa.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Bruno Nunes deixa o grupo parlamentar do Chega, passa a deputado não inscrito e é expulso do partido",
+      "resumo": "A 11 de dezembro, o deputado Bruno Nunes pediu ao presidente da Assembleia da República para passar a deputado não inscrito, pedido publicado no Diário da Assembleia da República, e declarou que não renuncia ao mandato. Na carta, diz que no início do mandato assinou, \"por exigência expressa do presidente do partido\", uma carta de renúncia sem data, e pede que não seja aceite se for apresentada. Horas depois, o Conselho de Jurisdição Nacional do Chega anunciou a pena de expulsão, com sete anos até uma eventual nova inscrição. O grupo parlamentar do Chega passa de 60 para 59 deputados, um a mais do que o PS.",
+      "data": "2026-12-11",
+      "categoria": "interno",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Chega expulsa Bruno Nunes e impede-o de voltar à militância durante sete anos. Deputado recusa-se a renunciar ao mandato",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-expulsa-bruno-nunes-e-impede-o-de-voltar-militncia-durante-sete-anos-deputado-recusa-se-a-renunciar-ao-mandato",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Bruno Nunes expulso do Chega após sair da bancada",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/11/bruno-nunes-do-chega-passa-a-deputado-nao-inscrito/",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Bruno Nunes foi expulso do Chega, revela Conselho de Jurisdição Nacional do partido",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/bruno-nunes-foi-expulso-do-chega-revela-conselho-de-jurisdicao-nacional-do-partido",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura diz que a saída de Bruno Nunes foi decisão do deputado e fala em \"dores de crescimento\"",
+      "resumo": "À entrada de uma reunião com autarcas do Chega em Lisboa, a 11 de dezembro, André Ventura lamentou a saída de Bruno Nunes, disse que a decisão foi do deputado e não do partido e que isso não vai \"desfocar\" o Chega. Atribuiu o caso a \"dores de crescimento\" de um partido que, segundo disse, passou os 100 mil militantes. Não respondeu diretamente quando questionado sobre se usaria a carta de renúncia que Bruno Nunes diz ter assinado, remetendo para \"questões internas\".",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Não foi uma decisão nossa. Lamento que aconteça\": Ventura reage à saída de Bruno Nunes do partido",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Bruno Nunes expulso do Chega após sair da bancada",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/11/bruno-nunes-do-chega-passa-a-deputado-nao-inscrito/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura acusa Moedas e o PSD de \"vitimização\" depois do chumbo do orçamento de Lisboa",
+      "resumo": "A 11 de dezembro, Ventura acusou o presidente da Câmara de Lisboa, Carlos Moedas, de se vitimizar depois do chumbo do orçamento municipal para 2027 na Assembleia Municipal (votado a 10 de dezembro, com votos contra de toda a oposição, incluindo o Chega), e disse que o partido procurou negociar sem sucesso. Segundo o DN, Ventura reuniu-se antes com o vereador e os deputados municipais do Chega e terá decidido o sentido de voto, tendo em conta também a inclusão na vereação de Ana Simões Silva, eleita pelo Chega e agora independente.",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "\"Não foi uma decisão nossa. Lamento que aconteça\": Ventura reage à saída de Bruno Nunes do partido",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Bruno Nunes fez pedido para deixar bancada do Chega e passará a deputado não inscrito",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-fez-pedido-para-deixar-bancada-do-chega-e-passar-a-deputado-no-inscrito",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega é o único partido a votar contra a cedência de um edifício municipal para o Centro Interpretativo do 25 de Abril",
+      "resumo": "A proposta da Câmara de Lisboa que cede gratuitamente à Associação 25 de Abril, por 20 anos renováveis, um imóvel junto ao Campo das Cebolas para o Centro Interpretativo do 25 de Abril foi aprovada em reunião privada do executivo com o voto contra do Chega e os votos a favor de todos os outros (PS, Livre, BE, PCP e a coligação PSD/CDS-PP/IL), segundo fonte oficial da autarquia citada pela Lusa. A cedência foi anunciada pelo primeiro-ministro a 11 de dezembro.",
+      "data": "2026-12-11",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Centro Interpretativo do 25 de Abril terá sede junto ao Campo das Cebolas após câmara de Lisboa ceder imóvel",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/centro-interpretativo-do-25-de-abril-tera-sede-junto-ao-campo-das-cebolas-apos-camara-de-lisboa-ceder-imovel/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Vereador do Chega em Évora vota contra o orçamento municipal, aprovado com os votos do PS",
+      "resumo": "Na reunião da Câmara de Évora de 10 de dezembro, o vereador do Chega, Rúben Miguéis, votou contra a segunda proposta de orçamento para 2027 (105,2 milhões de euros), aprovada com os votos do PS e a abstenção da CDU, e contra a revisão do Plano de Urbanização. Disse que Évora fica \"condenada a mais anos de estagnação\" e acusou PS e CDU de serem \"a muleta\" um do outro.",
+      "data": "2026-12-10",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Câmara de Évora aprova camarário com votos do PS e da CDU",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098301/psd-contra-geringonca-do-ps-e-cdu-em-evora-que-aprovou-orcamento-camarario",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Esta foi uma decisão que foi tomada pelo deputado Bruno Nunes, não foi uma decisão nossa. Eu lamento que aconteça, mas isso não vai desfocar o Chega do caminho que o Chega tem que fazer",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-11",
+      "contexto": "Declarações aos jornalistas à entrada de uma reunião com autarcas do Chega, em Lisboa, sobre a saída de Bruno Nunes do grupo parlamentar.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O Chega tornou-se um partido muito grande, passou a marca dos 100 mil militantes.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-11",
+      "contexto": "Declarações aos jornalistas sobre a saída de Bruno Nunes, que atribuiu a \"dores de crescimento\" do partido.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/11/bruno-nunes-do-chega-passa-a-deputado-nao-inscrito/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O número de militantes de um partido não é publicado por nenhuma entidade independente; o Chega não divulgou, nas fontes consultadas, os dados que sustentam o número. A CNN Portugal (Lusa) reproduz a mesma afirmação sem a confirmar. Não é possível decidir.",
+      "evidencias": [
+        {
+          "titulo": "Bruno Nunes expulso do Chega após sair da bancada",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/11/bruno-nunes-do-chega-passa-a-deputado-nao-inscrito/",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "\"Não foi uma decisão nossa. Lamento que aconteça\": Ventura reage à saída de Bruno Nunes do partido",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Chega está a disputar o primeiro lugar em quase todas as sondagens.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-11",
+      "contexto": "Apelo aos eleitos do partido, nas declarações aos jornalistas sobre a saída de Bruno Nunes (paráfrase do Observador).",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/11/bruno-nunes-do-chega-passa-a-deputado-nao-inscrito/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Nas três sondagens mais recentes o Chega está em segundo lugar, atrás do PS: 23,8% contra 25,6% na Intercampus, 27,3% contra 27,9% na Aximage (empate técnico) e 25,9% contra 29% na tracking poll da Pitagórica. Está perto do primeiro lugar, dentro da margem de erro em duas delas, mas não lidera em nenhuma, e \"quase todas\" generaliza a partir de poucas sondagens.",
+      "evidencias": [
+        {
+          "titulo": "Sondagens: PS perde terreno em 1.º, AD sobe mas fica em 3.º",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/10/sondagens-ps-mantem-lideranca-a-perder-terreno-e-ad-sobe-mas-nao-sai-do-terceiro-lugar/",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Sondagem Intercampus: Ventura ultrapassa Montenegro e aproxima-se de Carneiro",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/sondagem-intercampus-ventura-ultrapassa-montenegro-e-aproxima-se-de-carneiro",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Tracking poll: AD sobe pela sexta semana consecutiva e fica a apenas uma décima do Chega",
+          "entidade": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/tracking-poll/sondagem/tracking-poll-ad-sobe-pela-sexta-semana-consecutiva-e-fica-a-apenas-uma-decima-do-chega/20261207/6b16bc400cf29f111c0f60c7",
+          "data": "2026-12-07",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O PSD, e isto aplica-se também a nível nacional, adquiriu agora esta estratégia de vitimização permanente",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-11",
+      "contexto": "Sobre a reação de Carlos Moedas ao chumbo do orçamento municipal de Lisboa para 2027.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O Chega procurou negociar o orçamento municipal de Lisboa com Carlos Moedas, mas não foi possível.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-11",
+      "contexto": "Declarações aos jornalistas sobre o chumbo do orçamento de Lisboa para 2027 (paráfrase da Lusa).",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O DN noticia que Ventura se reuniu com o vereador e os deputados municipais do Chega e \"estabeleceu princípios de negociação\" com o executivo de Moedas antes de decidir o voto contra, o que é compatível com a afirmação. Não há nas fontes consultadas versão da Câmara sobre as negociações nem pormenores do que foi proposto, pelo que não é possível decidir.",
+      "evidencias": [
+        {
+          "titulo": "Bruno Nunes fez pedido para deixar bancada do Chega e passará a deputado não inscrito",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-fez-pedido-para-deixar-bancada-do-chega-e-passar-a-deputado-no-inscrito",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "\"Não foi uma decisão nossa. Lamento que aconteça\": Ventura reage à saída de Bruno Nunes do partido",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/andre-ventura/bruno-nunes/nao-foi-uma-decisao-nossa-lamento-que-aconteca-ventura-reage-a-saida-de-bruno-nunes-do-partido/20261211/6b1c36fe0cf29f111c0f6948",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Votei contra um orçamento sem coragem, que não enfrenta as dificuldades financeiras da câmara, nem reduz a dívida",
+      "literal": true,
+      "autor": "Rúben Miguéis",
+      "cargo": "Vereador do Chega na Câmara Municipal de Évora",
+      "data": "2026-12-10",
+      "contexto": "Justificação, nas redes sociais citadas pela Lusa, do voto contra o orçamento municipal de Évora para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098301/psd-contra-geringonca-do-ps-e-cdu-em-evora-que-aprovou-orcamento-camarario",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 3
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Notícias ao Minuto",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Observador, Correio da Manhã, Diário de Notícias, Notícias ao Minuto e CNN Portugal e pela lista de Política do Público.",
+      "O Público começou a recusar a leitura automática (erro do servidor e depois 403) a meio da recolha: as peças do Público sobre o dia (incluindo um fact-check publicado a 11 de dezembro e a peça sobre a cerimónia dos 50 anos do 25 de Abril) não foram lidas e nada entra com base apenas nos seus títulos. Os sítios sabado.pt, 24noticias.sapo.pt, pressnet.pt, madeira.rtp.pt, alentejoilustrado.pt e base.gov.pt foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "As votações descritas vêm da imprensa; as páginas de votações do parlamento.pt não foram consultadas.",
+      "A recolha terminou por volta das 07:00 (hora de Lisboa) de 12 de dezembro.",
+      "A peça do Público que diz que Ventura terá assumido a existência da carta de renúncia não foi lida (bloqueio), pelo que essa reação não é referida. O comunicado do Conselho de Jurisdição no sítio chega.pt não foi consultado diretamente; o texto vem da RTP, DN e CM.",
+      "O número de deputados por grupo parlamentar vem da imprensa (Lusa); a página de composição do parlamento.pt não foi consultada."
+    ]
+  }
+}

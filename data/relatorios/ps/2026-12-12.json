@@ -1,0 +1,361 @@
+{
+  "partido": "ps",
+  "data": "2026-12-12",
+  "gerado_em": "2026-12-12T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-11",
+    "ate": "2026-12-12"
+  },
+  "resumo": "José Luís Carneiro disse que o PS é a favor da regionalização mas que o referendo só avança quando houver condições políticas, chamou \"boa iniciativa\" ao Pacto da Saúde do Presidente e acusou o Governo de falhar os compromissos na saúde; recusou falar sobre a TAP e o Orçamento. A nível local, deputados do PS por Coimbra pediram garantias sobre a Maternidade Daniel de Matos e o vereador do PS em Gaia criticou um contrato da Águas de Gaia.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro diz que o referendo à regionalização só avança \"quando houver condições políticas\"",
+      "resumo": "A 11 de dezembro, na sede do PS, antes de um almoço com presidentes de câmara eleitos pelo PS em 1976, José Luís Carneiro disse que o PS é a favor da regionalização mas que não há condições para o referendo porque o primeiro-ministro \"já disse que é contra\". Apontou como prioridades para o poder local um novo estatuto dos eleitos locais, uma nova lei eleitoral autárquica, uma nova lei de financiamento das autarquias e a reposição da Inspeção-Geral das autarquias locais. Recusou falar sobre a TAP e o Orçamento para 2027.",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS \"a favor da regionalização\". Referendo? \"Quando houver condições\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098106/carneiro-avancara-com-referendo-a-regionalizacao-quando-houver-condicoes-politicas",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro chama \"boa iniciativa\" ao Pacto da Saúde do Presidente e acusa o Governo de falhar os compromissos na saúde",
+      "resumo": "No mesmo dia em que a Presidência divulgou o documento base do Pacto para a Saúde 2030, Carneiro disse que o PS deu o seu contributo, que há \"campo para um caminho comum\" (autonomia das administrações hospitalares, financiamento plurianual, cuidados primários) e prometeu uma posição fechada do partido \"o mais breve possível\". Acusou o Governo de não ter cumprido \"um único compromisso\" na saúde em dois anos e meio.",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Boa iniciativa\". Carneiro vê \"caminho comum\" sobre Pacto da Saúde",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098070/carneiro-ve-possibilidade-de-caminho-comum-sobre-pacto-da-saude-uma-boa-iniciativa-do-pr",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "300 compromissos e 15 áreas de intervenção: Seguro recebe proposta para o Pacto para a Saúde 2030",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/presidente-da-republica/300-compromissos-e-15-areas-de-intervencao-seguro-recebe-proposta-para-o-pacto-para-a-saude-2030/20261211/6b1bc7480cf22114c912abc6",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Deputados do PS eleitos por Coimbra pedem garantias sobre a passagem da urgência de ginecologia para a Maternidade Daniel de Matos",
+      "resumo": "Numa pergunta à ministra da Saúde, a 11 de dezembro, os deputados do PS Pedro Delgado Alves, Isabel Cruz e Pedro Coimbra perguntam se a Maternidade Daniel de Matos tem meios para receber, a partir de 12 de dezembro, a urgência de ginecologia dos HUC, e qual o ponto da construção da nova maternidade de Coimbra. A ULS de Coimbra diz que a reorganização concentra a resposta de ginecologia e obstetrícia num espaço dedicado, com atendimento 24 horas.",
+      "data": "2026-12-11",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS exige garantias sobre reforço da maternidade Daniel de Matos antes de receber urgência de ginecologia dos HUC",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/ps-exige-garantias-sobre-reforco-da-maternidade-daniel-de-matos-antes-de-receber-urgencia-de-ginecologia-dos-huc/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Câmara de Évora, liderada pelo PS, aprova orçamento para 2027 com a abstenção da CDU",
+      "resumo": "A 10 de dezembro, a Câmara de Évora aprovou a segunda proposta de orçamento para 2027 (105,2 milhões de euros), depois de a primeira ter sido chumbada a 30 de novembro, com os votos a favor dos três eleitos do PS, a abstenção da CDU e os votos contra do PSD e do Chega. O PSD falou numa \"geringonça\" local entre PS e CDU.",
+      "data": "2026-12-10",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Câmara de Évora aprova camarário com votos do PS e da CDU",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098301/psd-contra-geringonca-do-ps-e-cdu-em-evora-que-aprovou-orcamento-camarario",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Vereador do PS em Gaia critica a renovação do contrato da Águas de Gaia com a empresa de Poças Martins",
+      "resumo": "O vereador do PS na Câmara de Vila Nova de Gaia, João Paulo Correia, classificou de \"indecência política\" a renovação, publicada no Portal Base, do contrato de consultoria e direção operacional da empresa municipal Águas de Gaia com a GIDEA, de Poças Martins, no valor de 138 mil euros mais IVA, e perguntou à IL, parceira de coligação de Luís Filipe Menezes (PSD), se concorda.",
+      "data": "2026-12-11",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS/Gaia critica Menezes por renovar contrato com Poças Martins",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098304/psgaia-critica-menezes-por-renovar-contrato-com-pocas-martins",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Duarte Cordeiro diz que não é candidato à Câmara de Lisboa; concelhia do PS diz que é cedo para nomes",
+      "resumo": "Ao DN, o antigo ministro do Ambiente Duarte Cordeiro disse a 11 de dezembro que não é candidato nem faz sentido sê-lo \"a três anos de eleições\". O presidente da concelhia de Lisboa do PS, o deputado Davide Amado, disse que \"não é tempo de candidatos\" e que o foco deve ser a oposição. Desenvolvimento da notícia do Expresso referida no relatório de 5 de dezembro.",
+      "data": "2026-12-11",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Duarte Cordeiro e a possível corrida a Lisboa: \"Não faz sentido ser candidato a três anos de eleições\"",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/duarte-cordeiro-e-a-possvel-corrida-a-lisboa-no-faz-sentido-ser-candidato-a-trs-anos-de-eleies",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Nós somos a favor da regionalização. Quando houver condições políticas para que esse referendo possa ser realizado, deve ser realizado",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-11",
+      "contexto": "Declarações aos jornalistas na sede do PS, em Lisboa, antes de um almoço com autarcas eleitos pelo PS em 1976.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098106/carneiro-avancara-com-referendo-a-regionalizacao-quando-houver-condicoes-politicas",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O primeiro-ministro já disse que é contra a regionalização",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-11",
+      "contexto": "Justificação para não avançar já com o referendo à regionalização.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098106/carneiro-avancara-com-referendo-a-regionalizacao-quando-houver-condicoes-politicas",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Luís Montenegro disse em dezembro de 2025, no congresso da ANMP, que a regionalização não seria tratada nesta legislatura por ser um tempo \"inadequado e inoportuno\", e voltou a afastá-la em fevereiro de 2026; em 2022, como líder do PSD, recusou apoiar o referendo. Montenegro tem rejeitado avançar com a regionalização, mas nas fontes consultadas apresenta-o sobretudo como uma questão de oportunidade e não como oposição de princípio, daí a imprecisão.",
+      "evidencias": [
+        {
+          "titulo": "Regionalização não avança nesta legislatura, diz Montenegro aos autarcas em congresso",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2025/12/14/regionalizacao-nao-avanca-nesta-legislatura-diz-montenegro-aos-autarcas-em-congresso/",
+          "data": "2025-12-14",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro dá posse aos seus \"pontas de lança\" nas CCDR e volta a afastar regionalização",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/02/27/montenegro-da-posse-aos-seus-pontas-de-lanca-nas-ccdr-e-volta-a-afastar-regionalizacao/",
+          "data": "2026-02-27",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Combater o \"desgoverno\" na Saúde, a \"asfixia\" fiscal e dizer não à regionalização. As sete prioridades de Montenegro",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2022/07/03/combater-o-desgoverno-na-saude-a-asfixia-fiscal-e-dizer-nao-a-regionalizacao-as-sete-prioridades-de-montenegro/",
+          "data": "2022-07-03",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Não houve um único compromisso assumido pelo primeiro-ministro que tenha sido cumprido ao longo de dois anos e meio do Governo",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-11",
+      "contexto": "Sobre a saúde, à margem de um almoço com autarcas do PS, a propósito do Pacto para a Saúde.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098070/carneiro-ve-possibilidade-de-caminho-comum-sobre-pacto-da-saude-uma-boa-iniciativa-do-pr",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A afirmação é absoluta e não identifica os compromissos em causa; refutá-la ou confirmá-la exigiria avaliar um a um os compromissos do Governo na saúde, o que as fontes consultadas não fazem. Os dados já verificados neste monitor (menos cirurgias programadas e mais doentes fora dos tempos máximos em 2026) mostram dificuldades, mas não permitem concluir que nenhum compromisso foi cumprido.",
+      "evidencias": [
+        {
+          "titulo": "\"Boa iniciativa\". Carneiro vê \"caminho comum\" sobre Pacto da Saúde",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098070/carneiro-ve-possibilidade-de-caminho-comum-sobre-pacto-da-saude-uma-boa-iniciativa-do-pr",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Utentes a aguardar cirurgia no valor mais alto de sempre",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/especiais/numero-de-utentes-a-aguardar-cirurgia-atinge-valor-mais-alto-de-sempre-284-mil-pessoas-producao-cirurgica-do-sns-continua-em-queda/",
+          "data": "2026-10-29",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Houve menos consultas, não tem a ver com o número de utentes.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-11",
+      "contexto": "Sobre os indicadores da saúde, à margem de um almoço com autarcas do PS.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098070/carneiro-ve-possibilidade-de-caminho-comum-sobre-pacto-da-saude-uma-boa-iniciativa-do-pr",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Afirmação equivalente à verificada a 11 de dezembro (\"menos consultas, menos cirurgias\"). Os dados do Portal da Transparência do SNS mostram menos primeiras consultas e menos cirurgias programadas no primeiro trimestre de 2026, mas o total de consultas recuperou em março, pelo que \"menos consultas\" é só parcialmente exato.",
+      "evidencias": [
+        {
+          "titulo": "SNS com quebra no número de cirurgias e primeiras consultas",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/2026/06/03/sns-regista-nova-quebra-nas-cirurgias-e-aumento-das-listas-de-espera-em-2026-primeiras-consultas-tambem-em-queda/",
+          "data": "2026-06-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Utentes a aguardar cirurgia no valor mais alto de sempre",
+          "entidade": "Observador (dados do Portal da Transparência do SNS)",
+          "url": "https://observador.pt/especiais/numero-de-utentes-a-aguardar-cirurgia-atinge-valor-mais-alto-de-sempre-284-mil-pessoas-producao-cirurgica-do-sns-continua-em-queda/",
+          "data": "2026-10-29",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-11#f2"
+    },
+    {
+      "id": "f5",
+      "texto": "Uma matéria que deve suscitar acordo entre os diferentes partidos é haver uma lei de financiamento com caráter plurianual para meios e recursos para que o Ministério da Saúde e as administrações hospitalares não estejam permanentemente dependentes do garrote das finanças",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-11",
+      "contexto": "Sobre o Pacto para a Saúde proposto pelo Presidente da República.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098070/carneiro-ve-possibilidade-de-caminho-comum-sobre-pacto-da-saude-uma-boa-iniciativa-do-pr",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Em 2026 foram 170.000 euros. Em 2027 será igual montante. Em apenas dois anos, o Engenheiro Poças Martins leva para casa, através da sua empresa, 340.000 euros!",
+      "literal": true,
+      "autor": "João Paulo Correia",
+      "cargo": "Vereador do PS na Câmara Municipal de Vila Nova de Gaia",
+      "data": "2026-12-11",
+      "contexto": "Publicação citada pela Lusa sobre a renovação do contrato da Águas de Gaia com a empresa de Poças Martins.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098304/psgaia-critica-menezes-por-renovar-contrato-com-pocas-martins",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O contrato de 2026 com a GIDEA, empresa de Poças Martins, foi de 138 mil euros mais IVA, cerca de 170 mil euros, e a renovação publicada no Portal Base tem o mesmo valor de 138 mil euros. O custo para a Águas de Gaia em dois anos ronda assim os 340 mil euros, mas esse valor inclui IVA, que não fica para a empresa: sem IVA, a empresa recebe cerca de 276 mil euros, como o próprio vereador reconheceu à Lusa ao explicar a diferença.",
+      "evidencias": [
+        {
+          "titulo": "PS/Gaia critica Menezes por renovar contrato com Poças Martins",
+          "entidade": "Notícias ao Minuto (Lusa, dados do Portal Base)",
+          "url": "https://www.noticiasaominuto.com/politica/3098304/psgaia-critica-menezes-por-renovar-contrato-com-pocas-martins",
+          "data": "2026-12-11",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PS acusa autarquia de \"mega-chefia\" de 14 mil €/mês nas Águas de Gaia",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/2922733/ps-acusa-autarquia-de-mega-chefia-de-14-mil-mes-nas-aguas-de-gaia",
+          "data": "2026-01-20",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A reorganização concentra ainda mais a procura numa unidade que já enfrenta uma forte pressão assistencial, agravada pelo encerramento ou condicionamento de urgências de Ginecologia e Obstetrícia noutras unidades da Região Centro",
+      "literal": false,
+      "autor": "Deputados do PS eleitos por Coimbra",
+      "cargo": "Deputados do PS",
+      "data": "2026-12-11",
+      "contexto": "Comunicado e pergunta parlamentar à ministra da Saúde sobre a mudança da urgência de ginecologia dos HUC para a Maternidade Daniel de Matos.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/ps-exige-garantias-sobre-reforco-da-maternidade-daniel-de-matos-antes-de-receber-urgencia-de-ginecologia-dos-huc/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Notícias ao Minuto",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Observador, Correio da Manhã, Diário de Notícias, Notícias ao Minuto e CNN Portugal e pela lista de Política do Público.",
+      "O Público começou a recusar a leitura automática (erro do servidor e depois 403) a meio da recolha: as peças do Público sobre o dia (incluindo um fact-check publicado a 11 de dezembro e a peça sobre a cerimónia dos 50 anos do 25 de Abril) não foram lidas e nada entra com base apenas nos seus títulos. Os sítios sabado.pt, 24noticias.sapo.pt, pressnet.pt, madeira.rtp.pt, alentejoilustrado.pt e base.gov.pt foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "As votações descritas vêm da imprensa; as páginas de votações do parlamento.pt não foram consultadas.",
+      "A recolha terminou por volta das 07:00 (hora de Lisboa) de 12 de dezembro.",
+      "A peça do Público sobre o referendo à regionalização não foi lida (bloqueio); a versão usada é a da Lusa no Notícias ao Minuto. A peça do ECO de fevereiro de 2026 usada como evidência só devolveu o início do texto (conteúdo pago).",
+      "O Portal Base (base.gov.pt) foi recusado pela rede deste ambiente; os valores do contrato da Águas de Gaia vêm da Lusa."
+    ]
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "partido": "psd",
+  "data": "2026-12-12",
+  "gerado_em": "2026-12-12T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-11",
+    "ate": "2026-12-12"
+  },
+  "resumo": "Luís Montenegro encerrou as comemorações dos 50 anos do 25 de Abril com o anúncio do edifício para o Centro Interpretativo e elogios à \"maturidade democrática\". O ministro da Presidência, Leitão Amaro, disse que a venda total da TAP teve uma resposta \"muito construtiva\" e prometeu diálogo com os partidos, e Aguiar-Branco pediu a reapreciação de pedidos de informação das comissões de inquérito, depois de uma exposição de Abreu Amorim.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No encerramento dos 50 anos do 25 de Abril, Montenegro anuncia edifício para o Centro Interpretativo e elogia a \"maturidade democrática\"",
+      "resumo": "Na cerimónia de encerramento das comemorações dos 50 anos do 25 de Abril, a 11 de dezembro, na Torre do Tombo, com o Presidente da República, o primeiro-ministro anunciou que a Câmara de Lisboa e o Governo formalizaram a cedência de um edifício no centro de Lisboa para o Centro Interpretativo do 25 de Abril, projeto que se arrastava desde 2024. Montenegro elogiou os \"sinais de maturidade democrática\" e disse que em Portugal tem \"preponderado o respeito pelas instituições e o respeito pela Constituição\". A proposta de cedência, subscrita pelo vice-presidente da Câmara, Gonçalo Reis (PSD), foi aprovada com o voto contra do Chega.",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro: Câmara de Lisboa cede edifício para Centro do 25 de Abril",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098226/montenegro-camara-de-lisboa-cede-edificio-para-centro-do-25-de-abril",
+          "data_publicacao": "2026-12-11"
+        },
+        {
+          "titulo": "Centro Interpretativo do 25 de Abril terá sede junto ao Campo das Cebolas após câmara de Lisboa ceder imóvel",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/centro-interpretativo-do-25-de-abril-tera-sede-junto-ao-campo-das-cebolas-apos-camara-de-lisboa-ceder-imovel/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Leitão Amaro diz que a resposta à venda total da TAP é \"muito construtiva\" e promete diálogo com os partidos \"nos próximos meses\"",
+      "resumo": "Na conferência de imprensa do Conselho de Ministros de 11 de dezembro, o ministro da Presidência, António Leitão Amaro, disse que o país está a dar uma resposta \"muito construtiva\" à possibilidade de vender os restantes 50,1% da TAP à Lufthansa em troca de dinheiro e de uma participação no grupo alemão. Não fixou calendário, mas prometeu abordar o tema \"nos próximos meses\" com todos os partidos, em especial PS e Chega, e sublinhou que \"não foi aceite nenhuma proposta\".",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Governo vê resposta \"muito construtiva\" à venda total da TAP",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Aguiar-Branco manda reapreciar pedidos de informação das comissões de inquérito a Luís Neves e aos exames, a pedido de Abreu Amorim",
+      "resumo": "Num despacho conhecido a 11 de dezembro, o presidente da Assembleia da República, José Pedro Aguiar-Branco (PSD), pede aos presidentes das comissões de inquérito à atuação de Luís Neves na PJ e aos exames nacionais que reapreciem pedidos de informação ao Governo que \"extravasem o objeto do inquérito\". O despacho responde a uma exposição do ministro dos Assuntos Parlamentares, Carlos Abreu Amorim (PSD), que apontou pedidos com \"reservas quanto à amplitude\", como os relativos a um veículo BMW ou à totalidade da correspondência eletrónica entre membros do Governo.",
+      "data": "2026-12-11",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Aguiar-Branco quer travão a pedidos de informação que exorbitam objeto dos inquéritos a Luís Neves e exames",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/aguiar-branco-quer-travao-a-pedidos-de-informacao-que-exorbitam-objeto-dos-inqueritos-a-luis-neves-e-exames/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Barómetro Intercampus: Pinto Luz e Abreu Amorim entre os ministros com avaliação negativa",
+      "resumo": "No barómetro da Intercampus para CM, CMTV, NOW e Jornal de Negócios publicado a 12 de dezembro, os ministros da Administração Interna, Luís Neves, e da Saúde, Ana Paula Martins, continuam a ser os mais mal avaliados. Têm também avaliação negativa os ministros das Infraestruturas e Habitação, Miguel Pinto Luz, e dos Assuntos Parlamentares, Carlos Abreu Amorim, ambos do PSD. Segundo o CM, nenhum líder partidário tem nota positiva e o Governo aparece no fim da tabela da imagem das instituições.",
+      "data": "2026-12-12",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Barómetro Intercampus: Luís Neves e Ana Paula Martins são os piores ministros do Governo",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/barometro-intercampus-luis-neves-e-ana-paula-martins-sao-os-piores-ministros-do-governo",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Montenegro felicita o novo primeiro-ministro de Israel, Gadi Eisenkot",
+      "resumo": "Numa mensagem na rede X citada pela Lusa a 11 de dezembro, Luís Montenegro felicitou Gadi Eisenkot, que tomou posse como primeiro-ministro de Israel depois de o novo Governo ter sido aprovado no Knesset (58 votos a favor, 50 contra), afastando Benjamin Netanyahu. Disse que \"a aposta na paz e na estabilidade no Médio Oriente\" deve ser prosseguida \"com determinação\".",
+      "data": "2026-12-11",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Luís Montenegro felicita novo primeiro-ministro israelita",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/israel-luis-montenegro-felicta-novo-primeiro-ministro-gadi-eisenkot/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Vila Viçosa entrega a Montenegro a candidatura a Património Mundial e pede apoio",
+      "resumo": "A 11 de dezembro, o presidente da Câmara de Vila Viçosa, Inácio Esperança (eleito pela coligação PSD/CDS-PP/MPT/PPM), foi recebido na residência oficial do primeiro-ministro para entregar o dossiê da candidatura \"Vila Viçosa – Sede Ducal\" e pedir apoio diplomático e financeiro. Segundo o autarca, Montenegro \"disponibilizou-se para ajudar\". Desenvolvimento da carta enviada a 8 de dezembro pelo deputado do PSD Francisco Figueira ao Papa.",
+      "data": "2026-12-11",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Vila Viçosa entrega a Montenegro candidatura a Património Mundial e pede apoio",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/vila-vicosa-entrega-a-montenegro-candidatura-a-patrimonio-mundial-e-pede-apoio/",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "PSD de Évora fala em \"geringonça\" entre PS e CDU após aprovação do orçamento municipal",
+      "resumo": "Os dois vereadores do PSD votaram contra o orçamento da Câmara de Évora para 2027, aprovado a 10 de dezembro com os votos do PS e a abstenção da CDU. A concelhia do PSD disse que a aprovação \"confirma o regresso de uma 'geringonça a nível local'\" e que mantém \"falta de confiança\" no documento.",
+      "data": "2026-12-10",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Câmara de Évora aprova camarário com votos do PS e da CDU",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098301/psd-contra-geringonca-do-ps-e-cdu-em-evora-que-aprovou-orcamento-camarario",
+          "data_publicacao": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Apesar da complexidade, o presidente da Câmara de Lisboa, em conjunto com o Governo, formalizou a decisão de ceder um edifício no centro de Lisboa para o Centro Interpretativo",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-11",
+      "contexto": "Discurso na cerimónia de encerramento das comemorações dos 50 anos do 25 de Abril, na Torre do Tombo, em Lisboa.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/centro-interpretativo-do-25-de-abril-tera-sede-junto-ao-campo-das-cebolas-apos-camara-de-lisboa-ceder-imovel/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Fonte oficial da Câmara de Lisboa confirmou à Lusa que a proposta de cedência gratuita à Associação 25 de Abril, por 20 anos renováveis, de um imóvel na Rua Instituto Virgílio Machado, junto ao Campo das Cebolas, foi aprovada pelo executivo municipal, com o voto contra do Chega. A localização anterior, no Terreiro do Paço, tinha sido inviabilizada pela decisão do Governo de manter ali o Ministério da Administração Interna.",
+      "evidencias": [
+        {
+          "titulo": "Centro Interpretativo do 25 de Abril terá sede junto ao Campo das Cebolas após câmara de Lisboa ceder imóvel",
+          "entidade": "Observador (Lusa, fonte oficial da Câmara de Lisboa)",
+          "url": "https://observador.pt/2026/12/11/centro-interpretativo-do-25-de-abril-tera-sede-junto-ao-campo-das-cebolas-apos-camara-de-lisboa-ceder-imovel/",
+          "data": "2026-12-11",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro: Câmara de Lisboa cede edifício para Centro do 25 de Abril",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098226/montenegro-camara-de-lisboa-cede-edificio-para-centro-do-25-de-abril",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Tem preponderado o respeito pelas instituições e o respeito pela Constituição da República Portuguesa, a matriz principal dos valores e dos princípios de Abril",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-11",
+      "contexto": "Balanço das comemorações dos 50 anos do 25 de Abril, na Torre do Tombo.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098226/montenegro-camara-de-lisboa-cede-edificio-para-centro-do-25-de-abril",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Felicito o novo Primeiro-Ministro de Israel, Gadi Eisenkot. A aposta na paz e na estabilidade no Médio Oriente é um propósito maior, que deve ser prosseguido com determinação, em prol de todos.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-11",
+      "contexto": "Mensagem na rede social X após a tomada de posse do novo Governo israelita.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/israel-luis-montenegro-felicta-novo-primeiro-ministro-gadi-eisenkot/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Estado português fica a ter a segunda maior participação, com participação nos órgãos de governação, num dos maiores grupos de aviação do mundo",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-11",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, sobre a eventual venda dos restantes 50,1% da TAP à Lufthansa.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O comunicado do Governo de 14 de outubro diz que a proposta da Lufthansa prevê uma permuta de ações equivalente a 5% do grupo Lufthansa-TAP que \"permite ao Estado Português tornar-se o segundo maior acionista da entidade conjunta\". A única fonte é o próprio Governo; a estrutura acionista da Lufthansa e os termos de governação da proposta não foram confirmados em fonte independente, e o próprio ministro disse que \"não foi aceite nenhuma proposta\", pelo que o resultado é condicional.",
+      "evidencias": [
+        {
+          "titulo": "Governo seleciona a Lufthansa para aquisição de até 49,9% do capital social da TAP",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/governo-seleciona-a-lufthansa-para-aquisicao-de-ate-499-do-capital-social-da-tap",
+          "data": "2026-10-14",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Governo vê resposta \"muito construtiva\" à venda total da TAP",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A possibilidade de privatização total da TAP já tinha sido defendida pelo primeiro-ministro quando foi anunciada a escolha da Lufthansa, em outubro.",
+      "literal": false,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-11",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, sobre o diálogo com os partidos acerca da venda total da TAP (paráfrase da Lusa).",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A 14 de outubro, ao anunciar a escolha da Lufthansa para até 49,9% da TAP, o Governo e o primeiro-ministro apresentaram uma \"eventual segunda fase\" para a maioria do capital, a concluir até julho de 2028, como forma de recuperar o dinheiro público investido. A venda total foi assim apresentada como possibilidade e com um calendário até 2028, e não como decisão, o que a própria Lusa assinala.",
+      "evidencias": [
+        {
+          "titulo": "Primeiro-Ministro anuncia escolha da Lufthansa para a privatização parcial da TAP",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/-primeiro-ministro-anuncia-escolha-da-lufthansa-para-a-privatizacao-parcial-da-tap",
+          "data": "2026-10-14",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo seleciona a Lufthansa para aquisição de até 49,9% do capital social da TAP",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/governo-seleciona-a-lufthansa-para-aquisicao-de-ate-499-do-capital-social-da-tap",
+          "data": "2026-10-14",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo vê resposta \"muito construtiva\" à venda total da TAP",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Não interessa o que é que se disse no passado, porque não era isto que estava em causa no passado. Quando se discutia a privatização a 100% era vender e pronto, não é isto que está em causa",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-11",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, sobre as posições anteriores dos partidos quanto à privatização total da TAP.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Nos próximos meses, o Governo vai abordar a venda total da TAP com todas as forças políticas, em especial com os dois maiores partidos da oposição.",
+      "literal": false,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-11",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros (paráfrase da Lusa).",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "A aprovação do orçamento confirma o regresso de uma 'geringonça a nível local' entre o PS e a CDU",
+      "literal": false,
+      "autor": "PSD de Évora (concelhia)",
+      "cargo": "Comissão Política Concelhia de Évora do PSD",
+      "data": "2026-12-11",
+      "contexto": "Nota nas redes sociais, citada pela Lusa, sobre a aprovação do orçamento municipal de Évora para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098301/psd-contra-geringonca-do-ps-e-cdu-em-evora-que-aprovou-orcamento-camarario",
+        "data_publicacao": "2026-12-11"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  },
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "Portal do Governo (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelas páginas de Política do Observador, Correio da Manhã, Diário de Notícias, Notícias ao Minuto e CNN Portugal e pela lista de Política do Público.",
+      "O Público começou a recusar a leitura automática (erro do servidor e depois 403) a meio da recolha: as peças do Público sobre o dia (incluindo um fact-check publicado a 11 de dezembro e a peça sobre a cerimónia dos 50 anos do 25 de Abril) não foram lidas e nada entra com base apenas nos seus títulos. Os sítios sabado.pt, 24noticias.sapo.pt, pressnet.pt, madeira.rtp.pt, alentejoilustrado.pt e base.gov.pt foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "As votações descritas vêm da imprensa; as páginas de votações do parlamento.pt não foram consultadas.",
+      "A recolha terminou por volta das 07:00 (hora de Lisboa) de 12 de dezembro.",
+      "Ficaram de fora, conforme o âmbito, as declarações de membros do Governo não filiados no PSD ou cuja filiação não foi confirmada (ministro da Educação sobre a reforma do ensino aprovada em Conselho de Ministros; ministra da Saúde sobre a fraude no SNS e a greve dos enfermeiros; Nuno Melo, do CDS-PP, sobre a operação \"Rota Paralela\").",
+      "Um fact-check do Público (\"PSD votou contra proposta da IL que defendia privatização da TAP a 100% há um ano? Verdadeiro\") e uma entrevista do ministro da Coesão, Manuel Castro Almeida, ao Público não foram lidos por bloqueio e não entram.",
+      "A peça do CM sobre o barómetro Intercampus só devolveu o primeiro parágrafo; não há números das avaliações."
+    ]
+  }
+}
