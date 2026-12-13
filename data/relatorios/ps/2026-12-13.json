@@ -1,0 +1,352 @@
+{
+  "partido": "ps",
+  "data": "2026-12-13",
+  "gerado_em": "2026-12-13T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-12",
+    "ate": "2026-12-13"
+  },
+  "resumo": "José Luís Carneiro disse que o PS está disponível para mudar a Educação, mas exigiu ao Governo um amplo consenso, porque a reforma obriga a alterar a Lei de Bases. No dia das manifestações pela habitação, voltou a pedir que o Governo deixe cair a lei do arrendamento e acusou-o de \"indiferença\". No PS/Açores, Francisco César questionou o socorro nos aeroportos e Marco Martins falou em agravamento da pobreza.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro diz que o PS está disponível para mudar a Educação, mas exige ao Governo um amplo consenso",
+      "resumo": "Em Guimarães, a 12 de dezembro, à margem da inauguração da nova sede concelhia do PS e do encerramento da convenção autárquica local, José Luís Carneiro disse que o PS está disponível para melhorar as políticas de Educação, \"sem revolução\", e exigiu ao Governo que construa um amplo consenso com os partidos e a comunidade educativa. Lembrou que a reforma aprovada pelo Governo a 11 de dezembro obriga a alterar a Lei de Bases do Sistema Educativo e recusou, para já, pronunciar-se sobre o conteúdo das medidas.",
+      "data": "2026-12-12",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS disponível para melhorar Educação, mas exige ao Governo amplo consenso político",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/12/ps-disponivel-para-melhorar-educacao-mas-exige-ao-governo-amplo-consenso-politico/",
+          "data_publicacao": "2026-12-12"
+        },
+        {
+          "titulo": "Carneiro diz que PS está disponível para melhorar Educação, mas exige ao Governo amplo consenso político",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/carneiro-diz-que-ps-est-disponvel-para-melhorar-educao-mas-exige-ao-governo-amplo-consenso-poltico",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "No dia das manifestações pela habitação, Carneiro pede ao Governo que deixe cair a lei do arrendamento",
+      "resumo": "A 12 de dezembro, dia de manifestações pela habitação em várias cidades, o secretário-geral do PS voltou a pedir ao Governo que deixe cair a lei do arrendamento, que disse ter sido viabilizada com o Chega e que, segundo ele, desprotege famílias, jovens e idosos e facilita os despejos. Acusou o Governo de Luís Montenegro de falta de \"sensibilidade\" e de \"indiferença\".",
+      "data": "2026-12-12",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Em direto: manifestações pela habitação em 18 cidades do país (liveblog)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+          "data_publicacao": "2026-12-12"
+        },
+        {
+          "titulo": "Crise da habitação. Líder do PS acusa Governo de \"indiferença\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/crise-da-habitacao-lider-do-ps-acusa-governo-de-indiferenca_v1785106",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Deputada do PS diz que a reforma do ensino parece \"apressada\" e pede a base científica",
+      "resumo": "No programa Explicador da Rádio Observador, a 12 de dezembro, a deputada do PS Aida Carvalho, da Comissão de Educação e Ciência, disse que a reforma da escolaridade obrigatória parece \"apressada\", que não se conhecem os peritos e estudos que a sustentam e que o PS acompanhará o que tiver base científica, vendo \"com bons olhos\" a pluridocência no novo ensino primário. Respondeu às acusações de imobilismo feitas pelo deputado do PSD Pedro Alves.",
+      "data": "2026-12-12",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Ensino. PSD teme bloqueio, PS e Chega estão disponíveis (Explicador, Rádio Observador)",
+          "meio": "Observador",
+          "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Francisco César questiona o Governo sobre o socorro nos aeroportos dos Açores",
+      "resumo": "O deputado do PS e líder do PS/Açores Francisco César perguntou ao ministro das Infraestruturas e Habitação que diligências fez junto da ANA/VINCI sobre a mudança, a partir de março de 2027, do modelo dos serviços de salvamento e combate a incêndios nos aeroportos de Ponta Delgada, Santa Maria, Horta e Flores, hoje assegurados por associações de bombeiros, e sobre os postos de trabalho de mais de 60 bombeiros.",
+      "data": "2026-12-12",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Socialista questiona República sobre segurança em aeroportos dos Açores",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098655/francisco-cesar-questiona-republica-sobre-seguranca-das-operacoes-em-aeroportos-dos-acores",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PS/Açores diz que a pobreza e a desigualdade aumentaram na região",
+      "resumo": "Em nota de imprensa a 12 de dezembro, o deputado do PS/Açores Marco Martins disse que os dados do Inquérito às Condições de Vida e Rendimento (ICOR 2026) mostram mais açorianos em risco de pobreza e mais desigualdade, e pediu ao Governo Regional que avalie a eficácia das suas medidas. O Governo Regional tinha destacado, a 10 de dezembro, a descida da taxa de privação material e social de 15,7% para 11,4%.",
+      "data": "2026-12-12",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS/Açores diz que houve \"agravamento da pobreza\" na região",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098513/psacores-diz-que-houve-agravamento-da-pobreza-nos-acores",
+          "data_publicacao": "2026-12-12"
+        },
+        {
+          "titulo": "PS/Açores diz que houve \"agravamento da pobreza\" nos Açores",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ps-acores-diz-que-houve-agravamento-da-pobreza-nos-acores",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Recordo que, para promover as mudanças que o Governo quer na Educação, é necessário alterar a Lei de Bases do Sistema Educativo, que foi aprovada em 1986 por uma maioria, por um amplo consenso na Assembleia da República",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-12",
+      "contexto": "Declarações aos jornalistas em Guimarães sobre a reforma da escolaridade obrigatória aprovada pelo Governo.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/12/ps-disponivel-para-melhorar-educacao-mas-exige-ao-governo-amplo-consenso-politico/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "verdadeiro",
+      "explicacao": "O próprio Governo anuncia que, depois da consulta pública no primeiro trimestre de 2027, apresentará à Assembleia da República uma proposta de alteração da Lei de Bases do Sistema Educativo (Lei n.º 46/86). O grau de consenso da votação de 1986 não foi verificado. Na mesma declaração, Carneiro situou em 2006 e 2007 a universalização do ensino até ao 12.º ano, mas o Governo data de 2009 o alargamento da escolaridade obrigatória para 12 anos.",
+      "evidencias": [
+        {
+          "titulo": "Governo aprova proposta de Reforma da Escolaridade Obrigatória para discussão pública",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-aprova-proposta-de-reforma-da-escolaridade-obrigatoria-para-discussao-publica",
+          "data": "2026-12-11",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Fim dos cursos científico-humanísticos e ensino primário de seis anos: as mudanças aprovadas pelo Governo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/11/fim-dos-cursos-cientifico-humanisticos-e-ensino-primario-de-seis-anos-as-mudancas-aprovadas-pelo-governo/",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Nós não precisamos de uma revolução, precisamos de melhorias contínuas no modelo educativo",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-12",
+      "contexto": "Declarações aos jornalistas em Guimarães sobre a reforma do ensino.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/carneiro-diz-que-ps-est-disponvel-para-melhorar-educao-mas-exige-ao-governo-amplo-consenso-poltico",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Governo viabilizou com o Chega a lei do arrendamento, que facilita os despejos.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-12",
+      "contexto": "Declarações à comunicação social no dia das manifestações pela habitação, citadas no liveblog do Observador.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "verdadeiro",
+      "explicacao": "A proposta de lei do Governo que revê o regime do arrendamento urbano foi aprovada na generalidade a 30 de setembro com os votos a favor de PSD, IL e CDS-PP e a abstenção do Chega, depois de um acordo escrito entre Hugo Soares e André Ventura para alterações na especialidade. Entre as medidas descritas pela Lusa estão despejos mais céleres. As fontes consultadas não dizem se já houve votação final global.",
+      "evidencias": [
+        {
+          "titulo": "Proposta do Governo que altera regime do arrendamento aprovada na generalidade após abstenção do Chega",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/regime-de-arrendamento/nova-lei-de-arrendamento/proposta-do-governo-para-rever-regime-do-arrendamento-aprovada-na-generalidade/20260930/6abd7546d34e9a786e75a612",
+          "data": "2026-09-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PSD e Chega chegaram a acordo para alterar na especialidade proposta do Governo sobre arrendamento",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/pais/psd-e-chega-chegaram-a-acordo-para-alterar-na-especialidade-proposta-do-governo-sobre-arrendamento_n1768795",
+          "data": "2026-09-30",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo tem dificuldade em compreender as dificuldades das pessoas",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-12",
+      "contexto": "Declarações à comunicação social no dia das manifestações pela habitação.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Foi em 2008 e 2009 que o PS introduziu o inglês na matriz curricular obrigatória a partir do 3.º ano do 1.º ciclo.",
+      "literal": false,
+      "autor": "Aida Carvalho",
+      "cargo": "Deputada do PS",
+      "data": "2026-12-12",
+      "contexto": "Debate no programa Explicador da Rádio Observador, em resposta às acusações de imobilismo do PSD (transcrição automática; por isso paráfrase).",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "maioritariamente_falso",
+      "explicacao": "O inglês passou a disciplina obrigatória do currículo a partir do 3.º ano por um decreto-lei publicado em dezembro de 2014, com o Governo PSD/CDS, aplicado desde o ano letivo de 2015/2016. Antes disso, o inglês no 1.º ciclo era dado sobretudo nas Atividades de Enriquecimento Curricular, de frequência facultativa, onde em 2013 cerca de 90% das turmas o ofereciam. O elemento verdadeiro é que já havia ensino de inglês no 1.º ciclo antes de 2014, mas fora da matriz curricular obrigatória.",
+      "evidencias": [
+        {
+          "titulo": "Inglês obrigatório no 3.º ano",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/sociedade/detalhe/ingles_obrigatorio_no_3_ano",
+          "data": "2014-12-12",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Crato considera parecer fundamental para definir políticas",
+          "entidade": "Diário de Notícias (arquivo)",
+          "url": "https://www.dn.pt/arquivo/diario-de-noticias/crato-considera-parecer-fundamental-para-definir-politicas.html",
+          "data": "2014-01-13",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "A taxa de risco de pobreza nos Açores aumentou de 17,3% para 17,9%, mantendo-se acima da média nacional.",
+      "literal": false,
+      "autor": "Marco Martins",
+      "cargo": "Deputado do PS/Açores",
+      "data": "2026-12-12",
+      "contexto": "Nota de imprensa do PS/Açores sobre os resultados do ICOR 2026 na região.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098513/psacores-diz-que-houve-agravamento-da-pobreza-nos-acores",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Os resultados do ICOR para os Açores são publicados pelo SREA e pelo INE, cujos sítios não puderam ser consultados. A Lusa reproduz os números sem os confirmar, e o Governo Regional, ao divulgar os mesmos dados, destacou outros indicadores (privação material e social e risco de pobreza ou exclusão social, que desceram) e admitiu que \"nem todos os indicadores apresentam a evolução\" desejada, sem citar a taxa de risco de pobreza.",
+      "evidencias": [
+        {
+          "titulo": "PS/Açores diz que houve \"agravamento da pobreza\" na região",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098513/psacores-diz-que-houve-agravamento-da-pobreza-nos-acores",
+          "data": "2026-12-12",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Taxa de privação material e social dos Açores cai de 15,7 para 11,4%",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3097492/taxa-de-privacao-material-e-social-dos-acores-cai-de-15-7-para-11-4-em-2026",
+          "data": "2026-12-10",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Independentemente das opções de gestão da concessionária, o Estado português, enquanto concedente, tem responsabilidades no acompanhamento e na fiscalização do cumprimento das obrigações decorrentes do contrato de concessão",
+      "literal": true,
+      "autor": "Francisco César",
+      "cargo": "Deputado do PS e presidente do PS/Açores",
+      "data": "2026-12-12",
+      "contexto": "Nota do PS/Açores sobre a pergunta ao Governo relativa ao socorro nos aeroportos açorianos.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098655/francisco-cesar-questiona-republica-sobre-seguranca-das-operacoes-em-aeroportos-dos-acores",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "RTP",
+      "CNN Portugal",
+      "Notícias ao Minuto",
+      "Correio da Manhã",
+      "Portal do Governo (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e diretos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, Correio da Manhã e Diário de Notícias.",
+      "Recusados pela rede deste ambiente: sapo.pt, diariodistrito.sapo.pt, sabado.pt, jornaleconomico.sapo.pt, dnoticias.pt, acores.rtp.pt, jornalacores9.pt, acorianooriental.pt, news.google.com, ine.pt (403), srea.azores.gov.pt, cne.pt, dre.pt, dge.mec.pt, dges.gov.pt, oecd.org; publico.pt, jn.pt, tsf.pt, expresso.pt e sicnoticias.pt devolveram erro do servidor. O Diário da República (diariodarepublica.pt) não devolve texto sem JavaScript. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Sábado, 12 de dezembro, teve pouca atividade parlamentar; a janela vai das 00:00 de 12 de dezembro às 07:00 de 13 de dezembro (hora de Lisboa).",
+      "As peças em vídeo da RTP sobre Carneiro e a habitação só têm um parágrafo de texto; as citações vêm do liveblog do Observador.",
+      "O Explicador da Rádio Observador é publicado com transcrição automática por IA, que o próprio meio diz poder conter erros: as afirmações daí retiradas estão como paráfrase.",
+      "O decreto-lei de 2014 sobre o inglês no 1.º ciclo e os dados do ICOR 2026 do INE/SREA não foram abertos na fonte primária (sítios recusados); a verificação apoia-se na imprensa."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 1,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "partido": "chega",
+  "data": "2026-12-13",
+  "gerado_em": "2026-12-13T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-12",
+    "ate": "2026-12-13"
+  },
+  "resumo": "André Ventura defendeu, num direto no Instagram, a carta de renúncia sem data que os deputados do Chega assinaram, disse que o fizeram \"livremente\" e propôs mudar a lei para impedir que deputados passem a independentes. Bruno Nunes, expulso na véspera, prometeu explicar a saída nos próximos dias. No debate sobre a reforma do ensino, o Chega disse-se disponível para discutir, mas criticou a pressa do Governo.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura defende a carta de renúncia sem data assinada pelos deputados do Chega",
+      "resumo": "Num direto na rede social Instagram, a 12 de dezembro, André Ventura falou pela primeira vez da carta de renúncia sem data que Bruno Nunes diz ter assinado por exigência do presidente do partido. Disse que todos os deputados, incluindo ele próprio, a assinaram \"livremente e por sua vontade, depois das eleições e não antes\", como sinal de que o mandato pertence ao partido, e defendeu que se discuta uma mudança \"a nível legal\" para que os deputados não possam passar a independentes. Afirmou também que já falou com Bruno Nunes, sem revelar o teor da conversa. É um desenvolvimento do caso noticiado a 11 de dezembro.",
+      "data": "2026-12-12",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Em direto: manifestações pela habitação em 18 cidades do país (liveblog)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Bruno Nunes promete explicar nos próximos dias a saída do Chega; concelhia da Lourinhã agradece-lhe",
+      "resumo": "Na primeira declaração depois de passar a deputado não inscrito e de ser expulso do Chega, Bruno Nunes publicou nas redes sociais uma citação de Francisco Sá Carneiro e prometeu explicar \"nos próximos dias\" a sua \"visão pessoal\" e as razões da saída. No mesmo dia, a concelhia do Chega da Lourinhã publicou no Facebook uma mensagem de agradecimento a Bruno Nunes pelo trabalho dado ao partido desde a fundação.",
+      "data": "2026-12-12",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Deputado Bruno Nunes fala pela primeira vez após sair do Chega e cita Sá Carneiro",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/deputado-bruno-nunes-fala-pela-primeira-vez-apos-sair-do-chega-e-cita-sa-carneiro",
+          "data_publicacao": "2026-12-12"
+        },
+        {
+          "titulo": "Em direto: manifestações pela habitação em 18 cidades do país (liveblog)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ministro-sombra da Educação do Chega diz que o partido está disponível para discutir a reforma do ensino, mas critica a pressa",
+      "resumo": "No programa Explicador da Rádio Observador, a 12 de dezembro, Alexandre Franco de Sá, apresentado como ministro-sombra do Chega para a Educação, disse que o partido está disponível para discutir a reforma da escolaridade obrigatória aprovada pelo Governo a 11 de dezembro, mas que o Governo quer mudar sem pensar devidamente nos fundamentos e defendeu vantagens da monodocência nos primeiros anos. Segundo o programa, um deputado do Chega da Comissão de Educação foi convidado, mas não aceitou.",
+      "data": "2026-12-12",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Ensino. PSD teme bloqueio, PS e Chega estão disponíveis (Explicador, Rádio Observador)",
+          "meio": "Observador",
+          "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Todos os deputados do Chega, incluindo o próprio Ventura, assinaram a carta de renúncia livremente e por sua vontade, depois das eleições e não antes.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-12",
+      "contexto": "Direto na rede social Instagram, citado pelo Observador, sobre a saída de Bruno Nunes e a carta de renúncia sem data.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "As condições em que as cartas foram assinadas não são públicas e as versões são opostas: Bruno Nunes escreveu ao presidente da Assembleia da República que assinou a carta \"por exigência expressa do presidente do partido\" e retirou o consentimento para a sua utilização; Ventura diz que foi livre. Não há documento ou testemunho independente nas fontes consultadas que permita decidir.",
+      "evidencias": [
+        {
+          "titulo": "Em direto: manifestações pela habitação em 18 cidades do país (liveblog)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+          "data": "2026-12-12",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Chega expulsa Bruno Nunes e impede-o de voltar à militância durante sete anos. Deputado recusa-se a renunciar ao mandato",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-expulsa-bruno-nunes-e-impede-o-de-voltar-militncia-durante-sete-anos-deputado-recusa-se-a-renunciar-ao-mandato",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A minha interpretação, o meu entendimento, é que o mandato deve pertencer ao partido pelo qual fomos eleitos, porque nenhum de nós seria eleito sozinho.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-12",
+      "contexto": "Direto na rede social Instagram, citado pelo Observador, a justificar a carta de renúncia assinada pelos deputados.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O tema deve ser discutido para que haja uma mudança a nível legal que impeça os deputados de passarem a independentes.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-12",
+      "contexto": "Direto na rede social Instagram, citado pelo Observador; Ventura ressalvou que não falava especificamente do caso de Bruno Nunes.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo está a querer mudar o ensino sem pensar devidamente nos fundamentos e nas vias para essa mudança; há vantagens na monodocência para as crianças dos primeiros anos.",
+      "literal": false,
+      "autor": "Alexandre Franco de Sá",
+      "cargo": "Ministro-sombra da Educação do Chega",
+      "data": "2026-12-12",
+      "contexto": "Debate no programa Explicador da Rádio Observador sobre a reforma da escolaridade obrigatória (transcrição automática publicada pelo Observador; por isso paráfrase).",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Correio da Manhã",
+      "Diário de Notícias",
+      "Notícias ao Minuto"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e diretos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, Correio da Manhã e Diário de Notícias.",
+      "Recusados pela rede deste ambiente: sapo.pt, diariodistrito.sapo.pt, sabado.pt, jornaleconomico.sapo.pt, dnoticias.pt, acores.rtp.pt, jornalacores9.pt, acorianooriental.pt, news.google.com, ine.pt (403), srea.azores.gov.pt, cne.pt, dre.pt, dge.mec.pt, dges.gov.pt, oecd.org; publico.pt, jn.pt, tsf.pt, expresso.pt e sicnoticias.pt devolveram erro do servidor. O Diário da República (diariodarepublica.pt) não devolve texto sem JavaScript. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Sábado, 12 de dezembro, teve pouca atividade parlamentar; a janela vai das 00:00 de 12 de dezembro às 07:00 de 13 de dezembro (hora de Lisboa).",
+      "Uma participação criminal de um cidadão contra André Ventura junto da PGR, por eventual coação, noticiada a 12 de dezembro pelo Diário do Distrito/SAPO, não entrou: as duas páginas foram recusadas pela rede e nada entra só com base no excerto da pesquisa.",
+      "O direto de Ventura no Instagram não foi visto; as citações vêm do liveblog do Observador.",
+      "O Explicador da Rádio Observador é publicado com transcrição automática por IA, que o próprio meio diz poder conter erros: as afirmações daí retiradas estão como paráfrase.",
+      "Ficou de fora, por ser declaração de terceiros sem novo facto sobre o partido, a crítica da antiga líder do CDS-PP Assunção Cristas a Ventura pela expulsão de Bruno Nunes."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

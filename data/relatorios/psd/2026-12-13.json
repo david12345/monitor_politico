@@ -1,0 +1,234 @@
+{
+  "partido": "psd",
+  "data": "2026-12-13",
+  "gerado_em": "2026-12-13T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-12",
+    "ate": "2026-12-13"
+  },
+  "resumo": "Sábado sem atividade parlamentar: Luís Montenegro assinalou os 50 anos das primeiras eleições autárquicas em democracia e chamou ao poder local \"uma das grandes conquistas\" da democracia. O deputado Pedro Alves defendeu a reforma do ensino aprovada pelo Governo e acusou PS e Chega de imobilismo; em Gaia, o vice-presidente da Câmara, do PSD, saudou a cedência de um quartel para habitação.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro assinala os 50 anos das primeiras eleições autárquicas em democracia",
+      "resumo": "A 12 de dezembro, dia em que passaram 50 anos sobre as primeiras eleições autárquicas em democracia, realizadas em 1976, o primeiro-ministro Luís Montenegro escreveu na rede social X que o poder local \"é uma das grandes conquistas\" da democracia e que as autarquias refletem \"a portugalidade\". As assembleias municipais dos 308 municípios fizeram sessões comemorativas, que iniciam o programa oficial das comemorações.",
+      "data": "2026-12-12",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Primeiro-ministro destaca poder local como \"uma das grandes conquistas\" da democracia",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/primeiro-ministro-destaca-poder-local-como-uma-das-grandes-conquistas-da-democracia",
+          "data_publicacao": "2026-12-12"
+        },
+        {
+          "titulo": "Poder local? Montenegro destaca \"das grandes conquistas\" da democracia",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098532/poder-local-montenegro-destaca-das-grandes-conquistas-da-democracia",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Deputado do PSD defende a reforma do ensino e acusa PS e Chega de imobilismo",
+      "resumo": "No programa Explicador da Rádio Observador, a 12 de dezembro, o deputado do PSD Pedro Alves, da Comissão de Educação e Ciência, defendeu a reforma da escolaridade obrigatória aprovada pelo Governo a 11 de dezembro, que exige alterar a Lei de Bases do Sistema Educativo. Disse que o PSD quer o maior consenso possível, mas teme um \"bloqueio\"; acusou o PS de imobilismo nos oito anos em que governou e chamou ao Chega \"uma nova esquerda\".",
+      "data": "2026-12-12",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Ensino. PSD teme bloqueio, PS e Chega estão disponíveis (Explicador, Rádio Observador)",
+          "meio": "Observador",
+          "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Vice-presidente da Câmara de Gaia, do PSD, saúda a cedência dos terrenos do quartel da Serra do Pilar para habitação",
+      "resumo": "Firmino Pereira (PSD), vice-presidente da Câmara de Vila Nova de Gaia, disse em comunicado enviado à Lusa estar satisfeito por o Governo disponibilizar os terrenos do quartel da Serra do Pilar para habitação a custos moderados, depois de um ano de reivindicações, e estimou que ali possam ser construídas cerca de duas mil casas. O imóvel consta de uma lista de imóveis da Defesa Nacional destinados a habitação aprovada pelo despacho n.º 14422/2026, de 25 de novembro.",
+      "data": "2026-12-12",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Governo disponibiliza quartel da Serra do Pilar para habitação em Gaia",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098666/governo-disponibiliza-quartel-da-serra-do-pilar-para-habitacao-em-gaia",
+          "data_publicacao": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Há 50 anos, Portugal deu um passo decisivo na consolidação da democracia: os cidadãos escolheram, pela primeira vez, os seus representantes nas autarquias locais.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-12",
+      "contexto": "Publicação na rede social X, reproduzida pela Lusa, no dia dos 50 anos das primeiras eleições autárquicas em democracia.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098532/poder-local-montenegro-destaca-das-grandes-conquistas-da-democracia",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "As primeiras eleições autárquicas em democracia realizaram-se a 12 de dezembro de 1976, 50 anos antes da publicação, como referem a Lusa e as sessões comemorativas das 308 assembleias municipais. O \"pela primeira vez\" deve ler-se no sentido de eleições democráticas, que é como as fontes as descrevem.",
+      "evidencias": [
+        {
+          "titulo": "Poder local? Montenegro destaca \"das grandes conquistas\" da democracia",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098532/poder-local-montenegro-destaca-das-grandes-conquistas-da-democracia",
+          "data": "2026-12-12",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Primeiro-ministro destaca poder local como \"uma das grandes conquistas\" da democracia",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/primeiro-ministro-destaca-poder-local-como-uma-das-grandes-conquistas-da-democracia",
+          "data": "2026-12-12",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O poder local é uma das grandes conquistas da nossa democracia.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-12",
+      "contexto": "Publicação na rede social X sobre os 50 anos das primeiras eleições autárquicas.",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/primeiro-ministro-destaca-poder-local-como-uma-das-grandes-conquistas-da-democracia",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "As avaliações internacionais mostram um declínio das competências básicas dos alunos portugueses.",
+      "literal": false,
+      "autor": "Pedro Alves",
+      "cargo": "Deputado do PSD",
+      "data": "2026-12-12",
+      "contexto": "Debate no programa Explicador da Rádio Observador, a justificar a reforma da escolaridade obrigatória (transcrição automática; por isso paráfrase).",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No PISA 2022, o mais recente noticiado nas fontes consultadas, os alunos portugueses tiveram 472 pontos a Matemática (menos 20,6 do que em 2018) e 477 a Leitura (menos 15,2); a Ciências desceram 7,3 pontos, para 484. A descida a Matemática e Leitura é real, mas foi generalizada na OCDE, e os resultados portugueses ficaram perto da média; outras avaliações internacionais não foram consultadas.",
+      "evidencias": [
+        {
+          "titulo": "Alunos portugueses pioram a Matemática e a Leitura no PISA de 2022",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/pais/alunos-portugueses-pioram-a-matematica-e-a-leitura-no-pisa-de-2022_n1534784",
+          "data": "2023-12-05",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo aprova proposta de Reforma da Escolaridade Obrigatória para discussão pública",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-aprova-proposta-de-reforma-da-escolaridade-obrigatoria-para-discussao-publica",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O PS devia pedir desculpa aos portugueses pelos oito anos de governação em que não fez nada na educação; o Chega é uma nova esquerda, tão imobilista como o PS, o BE e o PCP.",
+      "literal": false,
+      "autor": "Pedro Alves",
+      "cargo": "Deputado do PSD",
+      "data": "2026-12-12",
+      "contexto": "Debate no programa Explicador da Rádio Observador sobre a reforma do ensino (transcrição automática; por isso paráfrase).",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Esta é uma grande notícia para Gaia e para ajudar a construir habitação a custos controlados e moderados que vai permitir a jovens e muitas famílias da classe média terem hipótese de ter uma casa",
+      "literal": true,
+      "autor": "Firmino Pereira",
+      "cargo": "Vice-presidente da Câmara de Vila Nova de Gaia (PSD)",
+      "data": "2026-12-12",
+      "contexto": "Comunicado enviado à Lusa sobre a cedência dos terrenos do quartel da Serra do Pilar para habitação.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098666/governo-disponibiliza-quartel-da-serra-do-pilar-para-habitacao-em-gaia",
+        "data_publicacao": "2026-12-12"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Correio da Manhã",
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "Portal do Governo (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e diretos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, Correio da Manhã e Diário de Notícias.",
+      "Recusados pela rede deste ambiente: sapo.pt, diariodistrito.sapo.pt, sabado.pt, jornaleconomico.sapo.pt, dnoticias.pt, acores.rtp.pt, jornalacores9.pt, acorianooriental.pt, news.google.com, ine.pt (403), srea.azores.gov.pt, cne.pt, dre.pt, dge.mec.pt, dges.gov.pt, oecd.org; publico.pt, jn.pt, tsf.pt, expresso.pt e sicnoticias.pt devolveram erro do servidor. O Diário da República (diariodarepublica.pt) não devolve texto sem JavaScript. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Sábado, 12 de dezembro, teve pouca atividade parlamentar; a janela vai das 00:00 de 12 de dezembro às 07:00 de 13 de dezembro (hora de Lisboa).",
+      "Ficaram de fora, conforme o âmbito, a reforma da escolaridade obrigatória aprovada em Conselho de Ministros a 11 de dezembro (fora da janela e apresentada pelo ministro da Educação, cuja filiação no PSD não foi confirmada) e as propostas do Governo sobre Defesa Nacional.",
+      "O Explicador da Rádio Observador é publicado com transcrição automática por IA, que o próprio meio diz poder conter erros: as afirmações daí retiradas estão como paráfrase.",
+      "O relatório da OCDE sobre o PISA 2022 não foi aberto (oecd.org recusado); os números vêm da RTP/Lusa."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 5,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}
