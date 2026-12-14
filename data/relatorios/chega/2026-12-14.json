@@ -1,0 +1,314 @@
+{
+  "partido": "chega",
+  "data": "2026-12-14",
+  "gerado_em": "2026-12-14T06:50:00+00:00",
+  "janela": {
+    "de": "2026-12-13",
+    "ate": "2026-12-14"
+  },
+  "resumo": "Numa conferência de imprensa na sede do partido, André Ventura defendeu que Bruno Nunes deve renunciar ao mandato porque os mandatos \"são do partido\", confirmou que também assinou a carta de renúncia e disse que a reforma do ensino do Governo tem \"aventureirismo e experimentalismo\", embora o Chega esteja aberto a trabalhá-la. Bruno Nunes, agora não inscrito, atribuiu a saída a divergências ideológicas e guerras internas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura confirma que também assinou a carta de renúncia e defende que Bruno Nunes deve deixar o mandato",
+      "resumo": "Em declarações aos jornalistas na sede do partido, em Lisboa, a 13 de dezembro, André Ventura confirmou que todos os deputados do Chega, incluindo ele, assinaram no arranque da legislatura uma carta em que se comprometem a renunciar ao mandato se deixarem o grupo parlamentar, negou que tenha sido uma exigência ou condição de candidatura e defendeu que Bruno Nunes deve renunciar. Disse que a passagem de 60 para 59 deputados tem impacto na representação do partido e desafiou os outros partidos a dizerem se têm cartas semelhantes. É um desenvolvimento do caso noticiado a 11 e 12 de dezembro: pela primeira vez, Ventura falou em conferência de imprensa.",
+      "data": "2026-12-13",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura defende renúncia de Bruno Nunes. Mandatos \"são do partido\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098825/ventura-defende-renuncia-de-bruno-nunes-considerando-que-os-mandatos-sao-do-partido",
+          "data_publicacao": "2026-12-13"
+        },
+        {
+          "titulo": "Cartas de renúncia no Chega. Ventura garante que também assinou",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/cartas-de-renuncia-no-chega-ventura-garante-que-tambem-assinou_v1785178",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Bruno Nunes aponta divergências ideológicas e conflitos internos para a saída do Chega",
+      "resumo": "Num vídeo publicado nas redes sociais a 13 de dezembro, o deputado não inscrito Bruno Nunes disse que não foi coagido a assinar a carta de renúncia (\"não me apontaram uma arma à cabeça\"), mas que as circunstâncias políticas mudaram e que não deixará o lugar na Assembleia da República. Apontou \"questões ideológicas importantes\" e guerras internas \"não sanadas\" como motivos, disse ter trocado dezenas de mensagens com André Ventura e prometeu mais explicações na quarta-feira. Respondeu ainda à vice-presidente da bancada do Chega Cristina Rodrigues, que o tinha criticado.",
+      "data": "2026-12-13",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Bruno Nunes aponta divergências ideológicas e guerras internas para saída do Chega",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-aponta-divergncias-ideolgicas-e-guerras-internas-para-sada-do-chega",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura acusa o Governo de \"experimentalismo\" na reforma do ensino, mas diz-se aberto a trabalhá-la",
+      "resumo": "Na mesma conferência de imprensa, André Ventura disse que a reforma da escolaridade obrigatória tem \"um certo aventureirismo e um certo experimentalismo\" e foi apresentada \"de forma atabalhoada\", mas apontou aspetos positivos, como a redução da matéria, o inglês desde o 1.º ano e a aproximação ao ensino profissional. Disse que o Chega não passará \"cheques em branco\" e que vai pedir ao ministro da Educação o plano detalhado e esclarecimentos sobre obras, o projeto-piloto e o acesso ao ensino superior.",
+      "data": "2026-12-13",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega acusa Governo de \"experimentalismo e aventureirismo\" na educação",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao_n1785196",
+          "data_publicacao": "2026-12-13"
+        },
+        {
+          "titulo": "Chega acusa Governo de \"experimentalismo e aventureirismo\" na educação",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098846/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ventura chama \"provocação\" à acampada pela habitação na Praça do Município e elogia a PSP",
+      "resumo": "Questionado sobre a colocação de tendas na Praça do Município, em Lisboa, retiradas pela PSP, André Ventura considerou-a \"uma mera provocação da extrema-esquerda mais radical\", saudou a atuação da polícia e criticou a ausência do presidente da Câmara, Carlos Moedas.",
+      "data": "2026-12-13",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chega acusa Governo de \"experimentalismo e aventureirismo\" na educação",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao_n1785196",
+          "data_publicacao": "2026-12-13"
+        },
+        {
+          "titulo": "Chega acusa Governo de \"experimentalismo e aventureirismo\" na educação",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098846/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Barómetro DN/Aximage: metade dos inquiridos avalia bem as alterações ao OE2027 impostas por PS e Chega",
+      "resumo": "Numa nova parte do barómetro DN/Aximage de dezembro (510 entrevistas), publicada a 13 de dezembro, 50% dos inquiridos avaliam positivamente a aprovação de propostas de PS e Chega não previstas no Orçamento do Estado para 2027 e 37% negativamente; 52% consideram que o confronto institucional que daí resultou prejudica o país. Entre os eleitores do Chega, 60% avaliam positivamente a iniciativa e 76% consideram importante o IVA zero num cabaz de alimentos.",
+      "data": "2026-12-13",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "OE2027. Maioria apoia medidas impostas por PS e Chega, mas receia conflito institucional",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-maioria-apoia-medidas-impostas-por-ps-e-chega-mas-receia-conflito-institucional",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "A passagem de 60 para 59 deputados tem impacto, porque isto toca na representação que o partido tem a nível nacional, nas comissões, na organização interna do parlamento, na liderança da oposição.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-13",
+      "contexto": "Declarações aos jornalistas na sede do partido, sobre a saída de Bruno Nunes do grupo parlamentar (paráfrase do texto da Lusa, que cita só parte entre aspas).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098825/ventura-defende-renuncia-de-bruno-nunes-considerando-que-os-mandatos-sao-do-partido",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "A parte verificável é o número de deputados: a carta de renúncia foi subscrita pelos 60 deputados eleitos pelo Chega e, com o pedido de Bruno Nunes para passar a deputado não inscrito, o grupo parlamentar fica com 59. O efeito concreto nas comissões e na organização do Parlamento não foi verificado.",
+      "evidencias": [
+        {
+          "titulo": "Bruno Nunes aponta divergências ideológicas e guerras internas para saída do Chega",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-aponta-divergncias-ideolgicas-e-guerras-internas-para-sada-do-chega",
+          "data": "2026-12-13",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Ventura defende renúncia de Bruno Nunes. Mandatos \"são do partido\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3098825/ventura-defende-renuncia-de-bruno-nunes-considerando-que-os-mandatos-sao-do-partido",
+          "data": "2026-12-13",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Foram os deputados todos que quiseram fazê-lo",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-13",
+      "contexto": "Declarações aos jornalistas na sede do partido; Ventura negou que a carta de renúncia tenha sido uma exigência ou um requisito de candidatura e disse que foi assinada depois das eleições.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098825/ventura-defende-renuncia-de-bruno-nunes-considerando-que-os-mandatos-sao-do-partido",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Mesma afirmação já avaliada a 13 de dezembro. As versões continuam opostas: Bruno Nunes escreveu ao presidente da Assembleia da República que assinou \"por exigência expressa\" de Ventura, embora a 13 de dezembro tenha dito que não foi coagido (\"não me apontaram uma arma à cabeça\"). Não há documento ou testemunho independente que permita decidir.",
+      "evidencias": [
+        {
+          "titulo": "Bruno Nunes aponta divergências ideológicas e guerras internas para saída do Chega",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-aponta-divergncias-ideolgicas-e-guerras-internas-para-sada-do-chega",
+          "data": "2026-12-13",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": "2026-12-13#f1"
+    },
+    {
+      "id": "f3",
+      "texto": "Noutros partidos também existem estas cartas de renúncia.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-13",
+      "contexto": "Declarações aos jornalistas na sede do partido; Ventura desafiou os outros partidos a clarificarem se têm um entendimento diferente.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3098825/ventura-defende-renuncia-de-bruno-nunes-considerando-que-os-mandatos-sao-do-partido",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Ventura não disse que partidos teriam estas cartas e nenhuma das fontes consultadas identifica outro partido com cartas de renúncia assinadas pelos deputados. Também não há dados públicos que permitam excluí-lo.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Há aqui um certo aventureirismo e um certo experimentalismo com a área da educação",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-13",
+      "contexto": "Conferência de imprensa na sede do partido sobre a reforma da escolaridade obrigatória.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao_n1785196",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O Chega vai pedir ao ministro da Educação que envie o plano detalhado ao Parlamento e esclarecimentos sobre as obras necessárias, o projeto-piloto de integração do 1.º e 2.º ciclos e o acesso ao ensino superior.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-13",
+      "contexto": "Conferência de imprensa na sede do partido sobre a reforma da escolaridade obrigatória.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao_n1785196",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "promessa",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "É uma mera provocação da extrema-esquerda mais radical",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-13",
+      "contexto": "Conferência de imprensa na sede do partido, sobre a acampada pela habitação na Praça do Município, em Lisboa.",
+      "origem": {
+        "meio": "RTP (Lusa)",
+        "url": "https://www.rtp.pt/noticias/politica/chega-acusa-governo-de-experimentalismo-e-aventureirismo-na-educacao_n1785196",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Há questões ideológicas importantes",
+      "literal": true,
+      "autor": "Bruno Nunes",
+      "cargo": "Deputado não inscrito, eleito pelo Chega",
+      "data": "2026-12-13",
+      "contexto": "Vídeo nas redes sociais, citado pelo DN, a explicar a saída do grupo parlamentar do Chega.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-aponta-divergncias-ideolgicas-e-guerras-internas-para-sada-do-chega",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Diário de Notícias",
+      "Observador",
+      "CNN Portugal",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, Correio da Manhã e Diário de Notícias.",
+      "Domingo, 13 de dezembro, sem atividade parlamentar; a janela vai das 00:00 de 13 de dezembro às 06:50 de 14 de dezembro (hora de Lisboa).",
+      "O portal do Governo (portugal.gov.pt) estava em manutenção (erro 503) e dinheirovivo.dn.pt e feeds.feedburner.com foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "O vídeo de Bruno Nunes não foi visto; as citações vêm do DN. Bruno Nunes já não pertence ao Chega: entra por ser o protagonista de um acontecimento sobre o partido.",
+      "Não foi consultada a página do grupo parlamentar no parlamento.pt para confirmar a composição atual; o número de deputados vem da imprensa.",
+      "Ficaram de fora textos de opinião publicados no Observador sobre o Chega e o chumbo do orçamento municipal de Lisboa (votado a 10 de dezembro, fora da janela)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 4
+    }
+  }
+}

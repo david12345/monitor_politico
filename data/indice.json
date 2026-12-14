@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-13T06:55:56+00:00",
+  "atualizado_em": "2026-12-14T06:52:04+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-14",
+        "ficheiro": "data/relatorios/chega/2026-12-14.json",
+        "resumo": "Numa conferência de imprensa na sede do partido, André Ventura defendeu que Bruno Nunes deve renunciar ao mandato porque os mandatos \"são do partido\", confirmou que também assinou a carta de renúncia e disse que a reforma do ensino do Governo tem \"aventureirismo e experimentalismo\", embora o Chega esteja aberto a trabalhá-la. Bruno Nunes, agora não inscrito, atribuiu a saída a divergências ideológicas e guerras internas.",
+        "n_acontecimentos": 5,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-13",
         "ficheiro": "data/relatorios/chega/2026-12-13.json",
@@ -357,6 +373,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-14",
+        "ficheiro": "data/relatorios/ps/2026-12-14.json",
+        "resumo": "Domingo sem declarações de dirigentes do PS encontradas na imprensa consultada. O único facto da janela sobre o partido é uma nova parte do barómetro DN/Aximage: metade dos inquiridos avalia positivamente as alterações ao OE2027 impostas por PS e Chega, e 74% dos eleitores do PS aprovam essa iniciativa.",
+        "n_acontecimentos": 1,
+        "n_afirmacoes": 0,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 0
+        }
+      },
+      {
         "data": "2026-12-13",
         "ficheiro": "data/relatorios/ps/2026-12-13.json",
         "resumo": "José Luís Carneiro disse que o PS está disponível para mudar a Educação, mas exigiu ao Governo um amplo consenso, porque a reforma obriga a alterar a Lei de Bases. No dia das manifestações pela habitação, voltou a pedir que o Governo deixe cair a lei do arrendamento e acusou-o de \"indiferença\". No PS/Açores, Francisco César questionou o socorro nos aeroportos e Marco Martins falou em agravamento da pobreza.",
@@ -694,6 +726,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-14",
+        "ficheiro": "data/relatorios/psd/2026-12-14.json",
+        "resumo": "Na Guarda, na abertura das comemorações dos 50 anos do Poder Local Democrático, Luís Montenegro disse que o país tem \"uma dívida de gratidão\" com as autarquias, pediu ao próprio Governo menos burocracia e avisou que os estrangeiros que não cumpram as regras \"têm que ir embora\", anunciando o Plano Nacional de Imigração para as próximas semanas. Em Lisboa, a distrital do PSD anunciou um debate sobre o futuro das pensões.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-13",
         "ficheiro": "data/relatorios/psd/2026-12-13.json",

@@ -1,0 +1,299 @@
+{
+  "partido": "psd",
+  "data": "2026-12-14",
+  "gerado_em": "2026-12-14T06:50:00+00:00",
+  "janela": {
+    "de": "2026-12-13",
+    "ate": "2026-12-14"
+  },
+  "resumo": "Na Guarda, na abertura das comemorações dos 50 anos do Poder Local Democrático, Luís Montenegro disse que o país tem \"uma dívida de gratidão\" com as autarquias, pediu ao próprio Governo menos burocracia e avisou que os estrangeiros que não cumpram as regras \"têm que ir embora\", anunciando o Plano Nacional de Imigração para as próximas semanas. Em Lisboa, a distrital do PSD anunciou um debate sobre o futuro das pensões.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro abre as comemorações dos 50 anos do poder local e pede ao Governo menos burocracia para as autarquias",
+      "resumo": "Na Guarda, a 13 de dezembro, na cerimónia que abre um ano de comemorações dos 50 anos do Poder Local Democrático, com cerca de 300 autarcas, o primeiro-ministro disse que o país tem \"uma dívida de gratidão com as autarquias\" e deixou um \"recado\" aos membros do Governo para que a administração central torne as autarquias mais ágeis e menos burocráticas. Disse prever uma nova lei de finanças locais até ao fim das comemorações e mostrou-se de acordo com uma maior conciliação entre representação demográfica e territorial na Assembleia da República. É um desenvolvimento da mensagem sobre o aniversário publicada a 12 de dezembro.",
+      "data": "2026-12-13",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro deixa \"recado\" ao Governo sobre poder local",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/13/primeiro-ministro-deixa-recado-ao-governo-administracao-central-tem-de-contribuir-para-agilidade-autarquica/",
+          "data_publicacao": "2026-12-13"
+        },
+        {
+          "titulo": "Montenegro diz que \"o País tem uma dívida de gratidão com as autarquias\"",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro diz que estrangeiros que não cumpram as regras \"têm que ir embora\" e anuncia Plano Nacional de Imigração",
+      "resumo": "No mesmo discurso, na Guarda, Luís Montenegro disse que o Governo quer \"uma imigração legal, regulada e humanista\" e que quem estiver fora das regras, incluindo redes de tráfico de pessoas, \"tem que ir embora\". Anunciou que o Plano Nacional de Imigração será concretizado \"nas próximas semanas\" e agradeceu às autarquias o papel no acolhimento, defendendo uma política \"que não é hostil para os imigrantes\". No mesmo dia, o Presidente da República promulgou o diploma que regulamenta a Lei da Nacionalidade.",
+      "data": "2026-12-13",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Têm que ir embora\". Montenegro avisa que estrangeiros que não cumpram regras serão expulsos",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/tem-que-ir-embora-montenegro-avisa-que-estrangeiros-que-nao-cumpram-regras-serao-expulsos_n1785192",
+          "data_publicacao": "2026-12-13"
+        },
+        {
+          "titulo": "\"Queremos uma imigração regulada e humanista\". Montenegro avisa que quem não cumprir as regras será expulso",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/queremos-uma-imigrao-regulada-e-humanista-montenegro-avisa-que-quem-no-cumprir-as-regras-ser-expulso",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PSD/Lisboa promove debate sobre o futuro do sistema de pensões",
+      "resumo": "A distrital de Lisboa do PSD anunciou para segunda-feira, 14 de dezembro, um debate sobre o futuro das pensões entre o presidente da Sedes, Álvaro Beleza, e o economista Pedro Santa Clara, o primeiro do fórum \"Democracia e Sociedade\". O presidente da distrital, o deputado Bruno Ventura, disse à Lusa que o tema não é tabu para o PSD, defendeu um diálogo interpartidário e afirmou que o PSD não fará mudanças na Segurança Social nesta legislatura.",
+      "data": "2026-12-13",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD/Lisboa promove debate sobre futuro das pensões e quer \"diálogo\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3098795/psdlisboa-promove-debate-sobre-futuro-das-pensoes-e-quer-dialogo-interpartidario-sobre-o-tema",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Barómetro DN/Aximage: 60% dos eleitores da AD avaliam mal as alterações ao OE2027 impostas por PS e Chega",
+      "resumo": "Numa nova parte do barómetro DN/Aximage de dezembro (510 entrevistas), publicada a 13 de dezembro, 50% dos inquiridos avaliam positivamente a aprovação de propostas de PS e Chega no Orçamento do Estado para 2027, depois de o primeiro-ministro ter dito que não tenciona aplicar algumas, e 52% consideram que o confronto institucional prejudica o país. Entre os eleitores da AD, 60% fazem uma avaliação negativa, mas 53% consideram importante o IVA zero num cabaz de alimentos.",
+      "data": "2026-12-13",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "OE2027. Maioria apoia medidas impostas por PS e Chega, mas receia conflito institucional",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-maioria-apoia-medidas-impostas-por-ps-e-chega-mas-receia-conflito-institucional",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Estão em execução 96 reformas previstas e um conjunto de investimentos na ordem dos 22,6 mil milhões de euros, decorrentes do PTRR.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-13",
+      "contexto": "Discurso na Guarda, nas comemorações dos 50 anos do Poder Local Democrático (paráfrase a partir do DN, que cita só parte entre aspas).",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O PTRR, apresentado a 28 de abril de 2026, tem um envelope global de 22,6 mil milhões de euros, mas para um horizonte até 2034 e com 34% de financiamento privado: é o valor previsto, não o que já está em execução. O número de 96 reformas ou medidas não foi confirmado nas fontes abertas (o portal do Governo estava em manutenção).",
+      "evidencias": [
+        {
+          "titulo": "Luís Montenegro anuncia 22,6 mil milhões de euros para PTRR e regime de seguro obrigatório para risco sísmico",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/lus-montenegro-anuncia-226-mil-milhes-de-euros-para-o-ptrr",
+          "data": "2026-04-28",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "As 20 principais medidas do PTRR",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/04/28/as-20-principais-medidas-do-ptrr/",
+          "data": "2026-04-28",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "PTRR prevê investimentos de 22,6 mil milhões de euros até 2034",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/ptrr-preve-investimentos-de-226-mil-milhoes-de-euros-ate-2034_e1737513",
+          "data": "2026-04-28",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Temos projetado 10 mil milhões de euros em investimentos público, direto na habitação pública, até ao final da década.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-13",
+      "contexto": "Discurso na Guarda, nas comemorações dos 50 anos do Poder Local Democrático.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi possível abrir uma fonte atual com o total projetado (o portal do Governo estava em manutenção). O valor mais recente confirmado é de setembro de 2024: 58.993 casas até 2030, com um reforço de 2,8 mil milhões do Orçamento do Estado, valor muito inferior, mas que não inclui necessariamente todos os programas que o Governo possa somar agora.",
+      "evidencias": [
+        {
+          "titulo": "58 993 casas. Governo prevê duplicar habitação pública até 2030",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/33374532/58-993-casas-governo-preve-duplicar-habitacao-publica-ate-2030/",
+          "data": "2024-09-13",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O País tem uma dívida de gratidão com as autarquias",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-13",
+      "contexto": "Discurso na Guarda, nas comemorações dos 50 anos do Poder Local Democrático.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O extremismo e o populismo, fenómenos de afirmação de posicionamento político, nunca tiveram sucesso nas autarquias locais. Porquê? São parceiros, normalmente, do imobilismo e da estagnação",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-13",
+      "contexto": "Discurso na Guarda, nas comemorações dos 50 anos do Poder Local Democrático; não nomeou partidos.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Vamos, nas próximas semanas, concretizar o Plano Nacional de Imigração",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-13",
+      "contexto": "Discurso na Guarda, nas comemorações dos 50 anos do Poder Local Democrático.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/tem-que-ir-embora-montenegro-avisa-que-estrangeiros-que-nao-cumpram-regras-serao-expulsos_n1785192",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "promessa",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Aqueles que estiverem fora destas franjas, redes de tráficos de pessoas, de interesses obscuros, pessoas que vêm sem estarem dentro das regras, têm que ir embora.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-13",
+      "contexto": "Discurso na Guarda; antes disse que o Governo quer \"uma imigração legal, regulada e humanista\".",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/tem-que-ir-embora-montenegro-avisa-que-estrangeiros-que-nao-cumpram-regras-serao-expulsos_n1785192",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "promessa",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O PSD não vai é produzir nenhuma mudança na Segurança Social nesta legislatura porque tal não foi sufragado pelos portugueses",
+      "literal": true,
+      "autor": "Bruno Ventura",
+      "cargo": "Presidente da distrital de Lisboa do PSD e vice-presidente do grupo parlamentar",
+      "data": "2026-12-13",
+      "contexto": "Declarações à Lusa sobre o debate do PSD/Lisboa acerca das pensões.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3098795/psdlisboa-promove-debate-sobre-futuro-das-pensoes-e-quer-dialogo-interpartidario-sobre-o-tema",
+        "data_publicacao": "2026-12-13"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Diário de Notícias",
+      "Observador",
+      "RTP",
+      "CNN Portugal",
+      "Notícias ao Minuto",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, Correio da Manhã e Diário de Notícias.",
+      "Domingo, 13 de dezembro, sem atividade parlamentar; a janela vai das 00:00 de 13 de dezembro às 06:50 de 14 de dezembro (hora de Lisboa).",
+      "O portal do Governo (portugal.gov.pt) estava em manutenção (erro 503) e dinheirovivo.dn.pt e feeds.feedburner.com foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Os vídeos da RTP sobre o discurso de Montenegro só têm um parágrafo de texto; as citações vêm sobretudo do DN, RTP e Observador (Lusa).",
+      "Ficou de fora, por ser governação sem protagonista do PSD identificado, a entrevista do ministro da Educação sobre os 4.417 alunos sem aulas a pelo menos uma disciplina (a filiação do ministro no PSD não foi confirmada).",
+      "Ficou de fora a frase de Montenegro de que \"90%\" do Governo foram ou são autarcas: não houve tempo para a verificar membro a membro."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

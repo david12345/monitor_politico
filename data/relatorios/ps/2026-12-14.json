@@ -1,0 +1,60 @@
+{
+  "partido": "ps",
+  "data": "2026-12-14",
+  "gerado_em": "2026-12-14T06:50:00+00:00",
+  "janela": {
+    "de": "2026-12-13",
+    "ate": "2026-12-14"
+  },
+  "resumo": "Domingo sem declarações de dirigentes do PS encontradas na imprensa consultada. O único facto da janela sobre o partido é uma nova parte do barómetro DN/Aximage: metade dos inquiridos avalia positivamente as alterações ao OE2027 impostas por PS e Chega, e 74% dos eleitores do PS aprovam essa iniciativa.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Barómetro DN/Aximage: metade dos inquiridos avalia bem as alterações ao OE2027 impostas por PS e Chega",
+      "resumo": "Numa nova parte do barómetro DN/Aximage de dezembro (510 entrevistas), publicada a 13 de dezembro, 50% dos inquiridos avaliam positivamente a aprovação de propostas de PS e Chega não previstas no Orçamento do Estado para 2027 e 37% negativamente; 52% consideram que o confronto institucional que daí resultou prejudica o país. Entre os eleitores do PS, 74% avaliam positivamente a iniciativa e 81% consideram importante o IVA zero num cabaz de alimentos.",
+      "data": "2026-12-13",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "OE2027. Maioria apoia medidas impostas por PS e Chega, mas receia conflito institucional",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-maioria-apoia-medidas-impostas-por-ps-e-chega-mas-receia-conflito-institucional",
+          "data_publicacao": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Diário de Notícias",
+      "Observador",
+      "RTP",
+      "CNN Portugal",
+      "Notícias ao Minuto",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, Correio da Manhã e Diário de Notícias.",
+      "Domingo, 13 de dezembro, sem atividade parlamentar; a janela vai das 00:00 de 13 de dezembro às 06:50 de 14 de dezembro (hora de Lisboa).",
+      "O portal do Governo (portugal.gov.pt) estava em manutenção (erro 503) e dinheirovivo.dn.pt e feeds.feedburner.com foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Pesquisas por José Luís Carneiro, Eurico Brilhante Dias e \"PS\" na janela, nos feeds, nas páginas de Política e no WebSearch, não devolveram declarações de 13 de dezembro; não se exclui que tenham existido em meios recusados pela rede (sapo.pt, publico.pt, expresso.pt, rr.pt) ou só nas redes sociais.",
+      "A questão de Francisco César sobre os aeroportos dos Açores, que o Notícias ao Minuto ainda listava, já foi registada no relatório de 13 de dezembro."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 1,
+    "n_afirmacoes": 0,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 0
+    }
+  }
+}
