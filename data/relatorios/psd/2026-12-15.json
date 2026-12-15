@@ -1,0 +1,416 @@
+{
+  "partido": "psd",
+  "data": "2026-12-15",
+  "gerado_em": "2026-12-15T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-14",
+    "ate": "2026-12-15"
+  },
+  "resumo": "Depois do protesto pela habitação na Praça do Município, Aguiar-Branco remeteu a queixa do deputado do BE à comissão parlamentar competente e pediu esclarecimentos a Carlos Moedas, que chamou ao protesto \"um ataque às instituições\". O ministro das Finanças, Miranda Sarmento, atribuiu a estabilidade da carga fiscal ao aumento das contribuições sociais e disse que o país continua a precisar de rever o Código do Trabalho. Na Madeira, o PSD/CDS-PP aprovou o Orçamento regional para 2027 e, na tracking poll da Pitagórica, a AD subiu para 26%.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Aguiar-Branco remete queixa do BE ao Parlamento e pede esclarecimentos a Moedas, que chama ao protesto \"ataque às instituições\"",
+      "resumo": "A 14 de dezembro, o presidente da Assembleia da República, José Pedro Aguiar-Branco, enviou à Comissão de Transparência e Estatuto dos Deputados o protesto do deputado único do BE, Fabian Figueiredo, impedido pela Polícia Municipal de entrar na Praça do Município no domingo, e pediu a \"colaboração institucional\" do presidente da Câmara de Lisboa, Carlos Moedas (PSD). Moedas disse que o que se viu no domingo foi \"uma desordem\" e \"um ataque às instituições\" e que em Lisboa ninguém está proibido de se manifestar. O coordenador do BE, José Manuel Pureza, disse esperar mais do presidente do Parlamento do que a \"tramitação normal\", e a eurodeputada Catarina Martins apresentou queixa à Provedora de Justiça contra as \"ordens ilegais\" de Moedas.",
+      "data": "2026-12-14",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Após protesto de BE, Aguiar-Branco pede esclarecimentos a Moedas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099166/habitacao-aguiar-branco-pede-a-moedas-esclarecimentos-e-colaboracao-institucional-apos-protesto-de-be",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Acampada: Aguiar-Branco quer esclarecimentos de Moedas",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/14/acampada-aguiar-branco-pede-esclarecimentos-a-moedas-depois-de-deputado-do-bloco-ter-sido-impedido-de-aceder-a-praca-do-municipio/",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Catarina Martins queixa-se à Provedora contra \"ordens ilegais\" de Moedas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099508/habitacao-eurodeputada-do-be-queixa-se-a-provedora-de-justica-contra-ordens-ilegais-de-moedas",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Pureza exige que PAR seja \"voz de protesto\" e defenda mandato",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099405/pureza-exige-que-par-seja-voz-de-protesto-e-defenda-mandato",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Miranda Sarmento atribui estabilidade da carga fiscal às contribuições sociais e insiste na revisão do Código do Trabalho",
+      "resumo": "No encerramento da conferência Encontro Fora da Caixa, da CGD, em Lisboa, a 14 de dezembro, o ministro de Estado e das Finanças disse que a carga fiscal e contributiva se tem mantido estável por causa do aumento das contribuições para a Segurança Social e estimou uma redução da carga de impostos de cerca de um ponto do PIB entre 2023 e 2027. Disse também que o país continua a precisar de rever o Código do Trabalho, sem esclarecer se haverá nova proposta depois do chumbo da reforma laboral em junho. Saiu sem prestar declarações aos jornalistas.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Ministro das Finanças justifica carga fiscal estável com aumento do volume de contribuições sociais",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/ministro-das-financas-justifica-carga-fiscal-estavel-com-aumento-do-volume-de-contribuicoes-sociais/",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Ministro das Finanças afirma que país continua a precisar de rever Código do Trabalho",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/ministro-das-financas-afirma-que-pais-continua-a-precisar-de-rever-codigo-do-trabalho/",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Rangel critica ausência de Zelensky no G20 e vê \"momentum\" nas relações com o novo Governo israelita",
+      "resumo": "À margem do Conselho de Negócios Estrangeiros da UE, em Bruxelas, a 14 de dezembro, o ministro Paulo Rangel criticou o facto de o Presidente ucraniano não ter sido convidado para a cimeira do G20 e disse que a participação de Vladimir Putin por videoconferência \"não é necessariamente problemática\". Sublinhou a aprovação do 22.º pacote de sanções à Rússia e saudou as \"declarações encorajadoras\" do novo Governo israelita sobre os colonos violentos e a ajuda humanitária a Gaza, defendendo diálogo com o novo executivo.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Rangel critica ausência de Zelensky no G20, mas aceita Putin",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/rangel-critica-ausencia-de-zelensky-no-g20-mas-nao-ve-problema-em-participacao-de-putin/",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Rangel vê nova dinâmica e elogia sinais de Governo israelita",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/rangel-ve-nova-dinamica-e-elogia-sinais-de-governo-israelita/",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Maioria PSD/CDS-PP aprova o Orçamento da Madeira para 2027 com a abstenção de toda a oposição",
+      "resumo": "A Assembleia Legislativa da Madeira aprovou a 14 de dezembro o Orçamento regional para 2027, de 2.414 milhões de euros, e o Plano de Investimentos (PIDDAR), de 821,6 milhões, com os votos do PSD e do CDS-PP e a abstenção de JPP, PS, Chega, IL e de um deputado não inscrito. O presidente do Governo Regional e líder do PSD/Madeira, Miguel Albuquerque, disse que o Orçamento \"não tem nada a ver\" com as políticas da oposição; o JPP e o PS apontaram o abrandamento da economia, o corte no investimento e o risco de pobreza.",
+      "data": "2026-12-14",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Aprovados Orçamento e Plano de Investimentos da Madeira para 2027",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099522/orcamento-e-plano-de-investimentos-da-madeira-para-2027-aprovados-pela-maioria-psdcds-pp",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Ministro da Agricultura diz que a prioridade é conter a gripe das aves, com 12 focos ativos",
+      "resumo": "Na Régua, a 14 de dezembro, o ministro da Agricultura e Mar, José Manuel Fernandes, disse à Lusa que a prioridade do Governo é conter a gripe das aves, proteger as explorações não afetadas e preservar a capacidade produtiva, referindo o confinamento obrigatório das aves no continente e possíveis efeitos na oferta de ovos. A DGAV contabiliza 12 focos; no mesmo dia, a Câmara de Ferreira do Zêzere pediu uma reunião com o ministro e apoios para o setor avícola do concelho.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Ministro da Agricultura diz que prioridade é conter gripe das aves",
+          "meio": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/14/ministro-da-agricultura-diz-que-prioridade-e-conter-gripe-das-aves/",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Gripe das aves: Governo quer conter doença e evitar impacto no fornecimento de ovos com 12 focos ativos em Portugal",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/15/gripe-das-aves-governo-quer-conter-doenca-e-evitar-impacto-no-fornecimento-de-ovos-com-12-focos-ativos-em-portugal/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Gripe Aviária: Ferreira do Zêzere pede apoios ao Governo",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/gripe-aviaria-ferreira-do-zezere-pede-apoios-ao-governo_a1785410",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Leitão Amaro diz que o novo Código da Comunicação Social vai aliviar as regras de publicidade nos media tradicionais",
+      "resumo": "Na apresentação do estudo anual da APECOM, a 14 de dezembro, o ministro da Presidência, António Leitão Amaro, disse que o novo Código da Comunicação Social, a apresentar nos próximos meses, vai igualar as regras de publicidade entre meios tradicionais e digitais, aliviando as dos primeiros, e não limitar o digital aos parâmetros atuais dos tradicionais. Rejeitou criar carteiras de influenciadores e pediu ao setor autorregulação e cumprimento do novo registo de lóbi.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo quer \"libertar as asas\" da publicidade nos media tradicionais",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/14/governo-quer-libertar-as-asas-da-publicidade-nos-media-tradicionais/",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Tracking poll: AD sobe para 26%, em empate técnico com PS e Chega",
+      "resumo": "Na tracking poll da Pitagórica para CNN Portugal, TVI e Nascer do Sol divulgada a 14 de dezembro, a AD passa de 25,8% para 26%, atrás do PS (28,7%) e do Chega (26,7%), em empate técnico. Luís Montenegro é o segundo preferido para primeiro-ministro (30%) e tem 63,3% de desaprovação e 33,6% de aprovação; 58,8% desaprovam a atuação do Governo. É a atualização semanal da sondagem registada a 8 de dezembro.",
+      "data": "2026-12-14",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Tracking Poll: PS cai pela terceira semana consecutiva e vê Chega e AD aproximarem-se da liderança",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/chega/tracking-poll-ps-cai-pela-terceira-semana-consecutiva-e-ve-chega-e-ad-aproximarem-se-da-lideranca/20261214/6b2005800cf2c0fc744b9b3b",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "PS continua a cair enquanto Chega e AD aproximam-se. O que diz sondagem?",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3099592/ps-continua-a-cair-enquanto-chega-e-ad-aproximam-se-o-que-diz-sondagem",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Aquilo que nós vimos ontem [domingo] aqui foi uma desordem, foi um ataque às instituições […] foi a criação de caos e de confusão.",
+      "literal": true,
+      "autor": "Carlos Moedas",
+      "cargo": "Presidente da Câmara Municipal de Lisboa",
+      "data": "2026-12-14",
+      "contexto": "Nos Paços do Concelho, na assinatura do protocolo do Metrobus com Amadora e Oeiras, sobre o protesto da Acampada pela Habitação na Praça do Município.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099508/habitacao-eurodeputada-do-be-queixa-se-a-provedora-de-justica-contra-ordens-ilegais-de-moedas",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A carga fiscal e contributiva tem-se mantido relativamente estável porque temos tido um aumento muito significativo das contribuições para a Segurança Social no Produto Interno Bruto (PIB)",
+      "literal": true,
+      "autor": "Joaquim Miranda Sarmento",
+      "cargo": "Ministro de Estado e das Finanças",
+      "data": "2026-12-14",
+      "contexto": "Discurso de encerramento da conferência Encontro Fora da Caixa, da CGD, em Lisboa.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/14/ministro-das-financas-justifica-carga-fiscal-estavel-com-aumento-do-volume-de-contribuicoes-sociais/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o INE, a carga fiscal ficou entre 35,0% e 35,3% do PIB de 2023 a 2025 (35,3% em 2025, depois de 35,0% em 2024, valor revisto), o que confirma a relativa estabilidade. Em 2024 as contribuições sociais cresceram 9,3%, acima do PIB nominal (7,1%), enquanto os impostos sobre o rendimento subiram 3,1%, o que apoia a explicação do ministro. Para 2025 as fontes consultadas não separam impostos e contribuições, e os valores que o ministro projetou (34,9% em 2024 e 35,1% em 2025) são ligeiramente inferiores aos atuais do INE.",
+      "evidencias": [
+        {
+          "titulo": "Carga fiscal baixa ligeiramente para 35,2% do PIB em 2024 (dados do INE, notificação de setembro de 2025)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/09/23/carga-fiscal-baixa-ligeiramente-para-352-do-pib-em-2024/",
+          "data": "2025-09-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Carga fiscal aumentou para 35,3% do PIB em 2025 (dados do INE)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/09/23/carga-fiscal-aumentou-para-353-do-pib-em-2025/",
+          "data": "2026-09-23",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "INE: Carga fiscal aumenta para 35,3% em 2025",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3056075/carga-fiscal-aumenta-para-35-3-em-2025-ine",
+          "data": "2026-09-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Procurámos fazer a revisão do Código do Trabalho, continuamos a achar que é algo de que o país precisa. Temos um mercado de trabalho dual e rígido",
+      "literal": true,
+      "autor": "Joaquim Miranda Sarmento",
+      "cargo": "Ministro de Estado e das Finanças",
+      "data": "2026-12-14",
+      "contexto": "Discurso de encerramento da conferência Encontro Fora da Caixa, da CGD; a reforma laboral do Governo foi chumbada na generalidade a 19 de junho.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/14/ministro-das-financas-afirma-que-pais-continua-a-precisar-de-rever-codigo-do-trabalho/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "A participação do Presidente da Rússia através de meios telemáticos no G20, isso, em si, não é necessariamente problemático",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas à margem do Conselho de Negócios Estrangeiros da UE, em Bruxelas; acrescentou que o problemático é não dar à Ucrânia oportunidade de falar no G20.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/14/rangel-critica-ausencia-de-zelensky-no-g20-mas-nao-ve-problema-em-participacao-de-putin/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Se há um Governo que quer estender a mão, nós devemos estar disponíveis para o ouvir e para ver com ele quais são os passos que podemos dar para melhorar a situação para todos",
+      "literal": true,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-14",
+      "contexto": "Em Bruxelas, questionado sobre se a UE deve abandonar os planos de sanções a Israel depois da posse do novo Governo israelita.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/14/rangel-ve-nova-dinamica-e-elogia-sinais-de-governo-israelita/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O PIB regional da Madeira duplicou na última década e deverá atingir 8.462 milhões de euros no final deste ano.",
+      "literal": false,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e líder do PSD/Madeira",
+      "data": "2026-12-14",
+      "contexto": "Encerramento do debate do Orçamento regional para 2027 na Assembleia Legislativa da Madeira (paráfrase a partir da Lusa).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099522/orcamento-e-plano-de-investimentos-da-madeira-para-2027-aprovados-pela-maioria-psdcds-pp",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "As contas regionais estão publicadas pela Direção Regional de Estatística da Madeira (DREM) e pelo INE, mas não foi possível abri-las neste ambiente (o sítio da DREM e o do Diário de Notícias da Madeira foram recusados pela rede). O valor para 2026 é uma estimativa ainda sem dados oficiais, e a comparação com uma década antes, em termos nominais, não pôde ser confirmada nas fontes abertas.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Este não é o Orçamento da oposição, é o Orçamento de um Governo que tem rumo e sabe o que está a fazer",
+      "literal": true,
+      "autor": "Miguel Albuquerque",
+      "cargo": "Presidente do Governo Regional da Madeira e líder do PSD/Madeira",
+      "data": "2026-12-14",
+      "contexto": "Encerramento do debate do Orçamento regional para 2027 na Assembleia Legislativa da Madeira.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099522/orcamento-e-plano-de-investimentos-da-madeira-para-2027-aprovados-pela-maioria-psdcds-pp",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "A nossa prioridade é conter a doença, proteger as explorações ainda não afetadas e preservar a capacidade produtiva do setor avícola nacional",
+      "literal": true,
+      "autor": "José Manuel Fernandes",
+      "cargo": "Ministro da Agricultura e Mar",
+      "data": "2026-12-14",
+      "contexto": "Declarações à Lusa à margem de uma cerimónia na Régua, sobre a gripe das aves.",
+      "origem": {
+        "meio": "ECO (Lusa)",
+        "url": "https://eco.sapo.pt/2026/12/14/ministro-da-agricultura-diz-que-prioridade-e-conter-gripe-das-aves/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O objetivo não é limitar a publicidade nos meios digitais aos parâmetros atuais da publicidade nos media tradicionais. Tem de ser o contrário",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-14",
+      "contexto": "Apresentação do estudo anual do setor da comunicação da APECOM, sobre o novo Código da Comunicação Social, a apresentar nos próximos meses.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/14/governo-quer-libertar-as-asas-da-publicidade-nos-media-tradicionais/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso ou intenção para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "ECO",
+      "RTP",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos ou de outros países (\"Montenegro\"); a recolha fez-se pelos feeds RSS e páginas de Política do Notícias ao Minuto, Observador, RTP, CNN Portugal, ECO e Correio da Manhã.",
+      "A janela vai das 00:00 de 14 de dezembro às 06:50 de 15 de dezembro (hora de Lisboa). Não foram encontradas declarações públicas de Luís Montenegro nem de Hugo Soares nesse período na imprensa consultada.",
+      "estatistica.madeira.gov.pt (DREM) e dnoticias.pt foram recusados pela rede deste ambiente, o que impediu verificar a afirmação de Miguel Albuquerque sobre o PIB regional; lusa.pt e feedburner estão bloqueados e poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. Não foi consultada a fonte primária do INE sobre a carga fiscal: os dados vêm da imprensa que a cita.",
+      "A página da RTP sobre Aguiar-Branco e Moedas só devolveu o título; usaram-se o Notícias ao Minuto e o Observador. O artigo do ECO sobre o destino do OE2027 nas mãos do Presidente está atrás de paywall (contexto, sem protagonista do PSD).",
+      "Ficaram de fora por limite de espaço: o prolongamento por três anos do apoio aos antigos trabalhadores da Central do Pego, anunciado pela ministra do Ambiente e Energia, Maria da Graça Carvalho; e uma nota do vereador do PSD de Salvaterra de Magos sobre contentores junto ao Tejo.",
+      "Ficaram de fora por não haver protagonista do PSD confirmado: as declarações do ministro da Educação, Fernando Alexandre, sobre a reforma do ensino e a necessidade de professores (filiação no PSD não confirmada), e a reunião desta terça-feira da ministra da Justiça e do ministro dos Assuntos Parlamentares com os partidos sobre o Código de Processo Penal, que ainda não tinha ocorrido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 7
+    }
+  }
+}

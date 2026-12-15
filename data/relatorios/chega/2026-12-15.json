@@ -1,0 +1,348 @@
+{
+  "partido": "chega",
+  "data": "2026-12-15",
+  "gerado_em": "2026-12-15T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-14",
+    "ate": "2026-12-15"
+  },
+  "resumo": "André Ventura voltou a defender que os mandatos dos deputados são dos partidos e remeteu para o Conselho de Jurisdição as explicações sobre a expulsão de Bruno Nunes, no mesmo dia em que dois constitucionalistas ouvidos pela Lusa disseram que, à luz da Constituição, os mandatos são dos deputados. Ventura acusou ainda os manifestantes pela habitação e o deputado do BE de provocarem a polícia, e a tracking poll da Pitagórica pôs o Chega nos 26,7%, em empate técnico com PS e AD.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura reitera que os mandatos são dos partidos e remete a expulsão de Bruno Nunes para o Conselho de Jurisdição",
+      "resumo": "A 14 de dezembro, em Lisboa, André Ventura voltou a defender que os deputados que deixam a bancada devem renunciar ao mandato e chamou às cartas de renúncia \"um compromisso prévio dos deputados com o partido\". O desenvolvimento novo face aos dias anteriores: recusou explicar a rapidez da expulsão de Bruno Nunes e se o deputado foi ouvido, remetendo para o Conselho de Jurisdição do partido; admitiu que houve \"aprendizagem\" com o caso de Miguel Arruda; e respondeu aos constitucionalistas que o contrariaram dizendo que os eleitores \"não votam nesses constitucionalistas\". Com a saída de Bruno Nunes, a bancada do Chega tem 59 deputados, mais um do que a do PS.",
+      "data": "2026-12-14",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura remete explicações sobre expulsão de Bruno Nunes para Jurisdição",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099452/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Ventura remete expulsão de Bruno Nunes para a Jurisdição",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/15/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao/",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Constitucionalistas ouvidos pela Lusa contrariam a posição de Ventura sobre a titularidade dos mandatos",
+      "resumo": "Os constitucionalistas Teresa Violante e Pedro Bacelar de Vasconcelos disseram à Lusa, a 14 de dezembro, que, à luz da Constituição, os mandatos pertencem aos deputados e não aos partidos. Teresa Violante considerou que as cartas de renúncia sem data assinadas pelos deputados do Chega não teriam validade para efetivar a renúncia e que a aposição posterior de uma data poderia constituir falsificação de documento; Bacelar de Vasconcelos disse que só são válidas se o deputado as quiser cumprir voluntariamente. A Constituição prevê que os deputados exercem livremente o mandato e que a renúncia se faz por declaração escrita do próprio.",
+      "data": "2026-12-14",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Constitucionalistas contrariam Ventura e defendem que mandatos são dos deputados",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/constitucionalistas-contrariam-ventura-e-defendem-que-mandatos-sao-dos-deputados_n1785422",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Constitucionalistas contrariam Ventura: \"Mandatos são dos deputados\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099334/constitucionalistas-contrariam-ventura-e-defendem-que-mandatos-sao-dos-deputados",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura acusa manifestantes pela habitação de provocarem a polícia e o deputado do BE de usar o estatuto para \"desrespeitar a ordem\"",
+      "resumo": "Na Praça do Município, em Lisboa, a 14 de dezembro, André Ventura disse que um grupo \"muito reduzido\" de manifestantes procurou provocar as autoridades, elogiou a atuação da PSP e atribuiu \"a maior parte da crise de habitação\" às políticas do PS e do PSD. Acusou o deputado único do BE, Fabian Figueiredo, a quem foi impedida a passagem para a praça, de usar o estatuto de deputado para \"provocar as autoridades\". O BE apresentou protesto ao presidente da Assembleia da República, que pediu esclarecimentos a Carlos Moedas. É um desenvolvimento do tema abordado por Ventura a 13 de dezembro: agora com a crítica ao deputado do BE.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Habitação. Ventura acusa deputado do BE de \"desrespeitar a ordem\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099422/habitacao-ventura-acusa-manifestantes-e-deputado-do-be-de-provocarem-a-policia",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Ventura critica BE e elogia PSP nos protestos pela habitação",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/acampada-pela-habitacao-ventura-acusa-manifestantes-e-deputado-do-be-de-ofender-a-policia/",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Tracking poll Pitagórica: Chega sobe para 26,7%, em empate técnico com PS e AD",
+      "resumo": "Na tracking poll da Pitagórica para a CNN Portugal, TVI e Nascer do SOL publicada a 14 de dezembro (804 entrevistas), o Chega sobe oito décimas para 26,7%, atrás do PS (28,7%) e à frente da AD (26%), com os três em empate técnico. 56,8% dos inquiridos apontam André Ventura como principal líder da oposição; como preferido para primeiro-ministro, Ventura tem 17,2%, atrás de José Luís Carneiro (34,8%) e Luís Montenegro (30%).",
+      "data": "2026-12-14",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Tracking Poll: PS cai pela terceira semana consecutiva e vê Chega e AD aproximarem-se da liderança",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/chega/tracking-poll-ps-cai-pela-terceira-semana-consecutiva-e-ve-chega-e-ad-aproximarem-se-da-lideranca/20261214/6b2005800cf2c0fc744b9b3b",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "PS continua a cair enquanto Chega e AD aproximam-se. O que diz sondagem?",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3099592/ps-continua-a-cair-enquanto-chega-e-ad-aproximam-se-o-que-diz-sondagem",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "A minha interpretação é que os mandatos dos deputados são dos partidos que os elegeram",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas em Lisboa, antes de uma reunião com o vereador do Chega na Câmara Municipal de Lisboa, sobre a saída de Bruno Nunes e as cartas de renúncia.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099452/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Os eleitores não votam em candidatos concretos, mas sim nos partidos.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas em Lisboa, antes de uma reunião com o vereador do Chega na Câmara Municipal de Lisboa, sobre a saída de Bruno Nunes e as cartas de renúncia. Resposta aos constitucionalistas que o contrariaram (paráfrase da Lusa; só \"não votam nesses constitucionalistas\" vem entre aspas).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099452/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No essencial está certo: nas legislativas o eleitor tem um único voto numa lista, o boletim mostra apenas as denominações, siglas e símbolos dos partidos e coligações, e os mandatos são atribuídos pela ordem fixada na lista, sem escolha de candidatos (Lei Eleitoral da Assembleia da República, artigos 14.º, 17.º e 95.º). Mas as listas são de candidatos nominais, apresentadas pelos partidos e que podem incluir independentes (Constituição, artigo 151.º). A conclusão que Ventura tira não decorre deste facto: a Constituição diz que os deputados exercem livremente o mandato e que a renúncia se faz por declaração escrita do próprio (artigos 155.º e 160.º), embora preveja a perda do mandato de quem se inscreva noutro partido.",
+      "evidencias": [
+        {
+          "titulo": "Lei Eleitoral da Assembleia da República (Lei n.º 14/79, versão anotada), artigos 14.º, 17.º e 95.º",
+          "entidade": "Assembleia da República",
+          "url": "https://www.parlamento.pt/Legislacao/Documents/Legislacao_Anotada/LeiEleitoralAR_Simples.pdf",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Constituição da República Portuguesa, artigos 151.º, 155.º e 160.º",
+          "entidade": "Assembleia da República",
+          "url": "https://www.parlamento.pt/Legislacao/Documents/constpt2005.pdf",
+          "data": null,
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Constitucionalistas contrariam Ventura e defendem que mandatos são dos deputados",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/constitucionalistas-contrariam-ventura-e-defendem-que-mandatos-sao-dos-deputados_n1785422",
+          "data": "2026-12-14",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O entendimento de que os deputados que deixam a bancada devem renunciar ao mandato existe também noutros partidos, como o PSD ou o CDS.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas em Lisboa, antes de uma reunião com o vereador do Chega na Câmara Municipal de Lisboa, sobre a saída de Bruno Nunes e as cartas de renúncia. Paráfrase da Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099452/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Afirmação próxima da avaliada a 14 de dezembro (outros partidos também teriam cartas de renúncia), agora com nomes. Nenhuma das fontes consultadas mostra uma posição formal do PSD ou do CDS nesse sentido, e o PSD e o CDS não foram ouvidos nas notícias. Em sentido contrário, a Lusa lembra que António Maló de Abreu e Rui Cristina, eleitos pelo PSD, continuaram no Parlamento como não inscritos antes de se juntarem ao Chega — o que mostra a prática desses deputados, não necessariamente a posição do partido.",
+      "evidencias": [
+        {
+          "titulo": "O que muda para Bruno Nunes como deputado independente",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/bruno-nunes-passa-a-nao-inscrito-no-chega-perde-palco-no-parlamento-e-fica-limitado-a-duas-declaracoes-por-ano/",
+          "data": "2026-12-14",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": "2026-12-14#f3"
+    },
+    {
+      "id": "f4",
+      "texto": "Francamente, nós temos que perder o apego aos lugares. Os lugares não são para nós nos mantermos indefinidamente",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas em Lisboa, antes de uma reunião com o vereador do Chega na Câmara Municipal de Lisboa, sobre a saída de Bruno Nunes e as cartas de renúncia.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099452/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "mais do que no Parlamento, é líder da oposição no país, que é isso que é mesmo importante",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas em Lisboa, antes de uma reunião com o vereador do Chega na Câmara Municipal de Lisboa, sobre a saída de Bruno Nunes e as cartas de renúncia. Sobre o risco de o Chega igualar o número de deputados do PS se perder mais um deputado; o sujeito da frase é o Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099452/ventura-remete-esclarecimentos-sobre-expulsao-de-bruno-nunes-para-a-jurisdicao",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Os deputados têm, por força do seu estatuto, uma regra de circulação livre para garantir que os poderes não impedem a sua fiscalização, isso é uma coisa.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas na Praça do Município, em Lisboa, onde se reuniu com o vereador do Chega, sobre o protesto pelo direito à habitação e o impedimento de passagem ao deputado do BE. Ventura acrescentou que outra coisa é um deputado usar essa regra para \"pôr mais lenha na fogueira\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099422/habitacao-ventura-acusa-manifestantes-e-deputado-do-be-de-provocarem-a-policia",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "O Estatuto dos Deputados (Lei n.º 7/93, artigo 15.º, n.º 3, alínea b) dá aos deputados \"livre trânsito, considerado como livre circulação em locais públicos de acesso condicionado, mediante exibição do cartão de Deputado\". A finalidade de fiscalização que Ventura indica é a sua leitura; a lei não a enuncia nesse artigo. Se o direito se aplicava ao perímetro interdito na Praça do Município é a questão que o BE levou ao presidente da Assembleia da República e não está decidida nas fontes.",
+      "evidencias": [
+        {
+          "titulo": "Estatuto dos Deputados (Lei n.º 7/93, versão anotada), artigo 15.º, n.º 3, alínea b)",
+          "entidade": "Assembleia da República",
+          "url": "https://www.parlamento.pt/Legislacao/Documents/Legislacao_Anotada/EstatutoDeputados_Simples.pdf",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Ventura critica BE e elogia PSP nos protestos pela habitação",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/14/acampada-pela-habitacao-ventura-acusa-manifestantes-e-deputado-do-be-de-ofender-a-policia/",
+          "data": "2026-12-14",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "que a maior parte da crise de habitação derivou das políticas do PS e agora do PSD",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas na Praça do Município, em Lisboa, onde se reuniu com o vereador do Chega, sobre o protesto pelo direito à habitação e o impedimento de passagem ao deputado do BE. Atribuição de causas, sem números; registada como juízo político.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099422/habitacao-ventura-acusa-manifestantes-e-deputado-do-be-de-provocarem-a-policia",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O que voltámos a ter foi uma tentativa de provocação permanente das autoridades. Um grupo muito reduzido de pessoas que, sabendo que isto dá visibilidade mediática, veio novamente procurar ocupar o espaço público com tendas, insultar a polícia, ofender as forças de segurança e da autoridade",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas na Praça do Município, em Lisboa, onde se reuniu com o vereador do Chega, sobre o protesto pelo direito à habitação e o impedimento de passagem ao deputado do BE.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099422/habitacao-ventura-acusa-manifestantes-e-deputado-do-be-de-provocarem-a-policia",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "seguranca",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "Assembleia da República (parlamento.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS de Notícias ao Minuto, RTP, CNN Portugal, ECO, Observador e Correio da Manhã e pela secção do Chega no Observador.",
+      "Na imprensa lida não surgiram votações ou iniciativas parlamentares do Chega na janela (a agenda do parlamento.pt não foi consultada); a janela vai das 00:00 de 14 de dezembro às 06:50 de 15 de dezembro (hora de Lisboa).",
+      "O vídeo de Bruno Nunes noticiado a 14 de dezembro (\"Ninguém me apontou uma arma\") foi publicado a 13 e já está no relatório de 14 de dezembro; não entra de novo.",
+      "Vídeos de comentário da CNN Portugal sobre o caso Bruno Nunes não foram usados: os comentadores não falam pelo Chega.",
+      "A página da Constituição em parlamento.pt devolveu erro 503; usou-se o PDF da Constituição (VII revisão, 2005, a vigente) e as versões anotadas da Lei Eleitoral e do Estatuto dos Deputados no mesmo sítio. cne.pt e pgdlisboa.pt foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "O artigo do Correio da Manhã sobre o barómetro Intercampus (IVA zero e défice) só mostrava o início; não foi usado.",
+      "chega.pt e a página do grupo parlamentar no parlamento.pt não foram consultados."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "partido": "ps",
+  "data": "2026-12-15",
+  "gerado_em": "2026-12-15T07:20:00+00:00",
+  "janela": {
+    "de": "2026-12-14",
+    "ate": "2026-12-15"
+  },
+  "resumo": "No arranque da Semana do Setor Social e Solidário, José Luís Carneiro visitou instituições em Braga e Vila do Conde e pediu ao Governo mais financiamento para as instituições sociais, comprometendo o PS com o reforço da comparticipação do Estado. A tracking poll da Pitagórica para a CNN Portugal mostra o PS em descida pela terceira semana (28,7%), em empate técnico com Chega e AD. A concelhia de Lisboa acusou Carlos Moedas de pressionar as juntas de freguesia depois do chumbo do orçamento municipal, e o PS/Madeira e o PS/Açores criticaram os respetivos governos regionais.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro pede ao Governo mais financiamento para as instituições do setor social",
+      "resumo": "A 14 de dezembro, no arranque da Semana do Setor Social e Solidário, o secretário-geral do PS visitou a Santa Casa da Misericórdia de Braga e a de Vila do Conde; segundo o PS, o roteiro incluía ainda a CERCI de Braga e uma reunião com representantes do setor no Porto. Defendeu o reforço da comparticipação do Estado nos protocolos com as instituições, disse que há valências a encerrar por falta de financiamento e pediu ao Governo que ponha em prática o programa Voltar a Casa, proposto pelo PS. Questionado sobre os dados de 1,1 milhões de estrangeiros inscritos nos centros de saúde, disse que \"são números que têm de ser verificados\" e acusou o Governo de \"distrair as atenções\".",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS acusa Governo de falta de ambição para responder ao setor social",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099438/ps-acusa-governo-de-ser-habil-a-desviar-atencoes-e-a-esconder-as-suas-fragilidades",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "Carneiro quer reforço do apoio do Estado ao setor social",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/carneiro-quer-reforco-do-apoio-do-estado-ao-setor-social_v1785481",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "José Luís Carneiro exige ao Governo mais financiamento para garantir respostas sociais",
+          "meio": "Partido Socialista (ps.pt)",
+          "url": "https://ps.pt/jose-luis-carneiro-exige-ao-governo-mais-financiamento-para-garantir-respostas-sociais/",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Tracking poll: PS desce pela terceira semana e fica a 2 pontos do Chega e a 2,7 da AD",
+      "resumo": "Na tracking poll semanal da Pitagórica para CNN Portugal, TVI e Nascer do SOL, divulgada a 14 de dezembro, o PS tem 28,7% das intenções de voto (29% na semana anterior), o Chega 26,7% e a AD 26%, diferenças dentro dos intervalos de confiança (empate técnico). Carneiro continua a ser o preferido para primeiro-ministro (34,8%), mas 56,8% apontam André Ventura como principal líder da oposição, contra 32,3% para Carneiro. A amostra é de 804 entrevistas, renovada em 201 por semana; a edição anterior desta sondagem constou do relatório de 8 de dezembro.",
+      "data": "2026-12-14",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Tracking Poll: PS cai pela terceira semana consecutiva e vê Chega e AD aproximarem-se da liderança",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/chega/tracking-poll-ps-cai-pela-terceira-semana-consecutiva-e-ve-chega-e-ad-aproximarem-se-da-lideranca/20261214/6b2005800cf2c0fc744b9b3b",
+          "data_publicacao": "2026-12-14"
+        },
+        {
+          "titulo": "PS continua a cair enquanto Chega e AD aproximam-se. O que diz sondagem?",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3099592/ps-continua-a-cair-enquanto-chega-e-ad-aproximam-se-o-que-diz-sondagem",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PS/Lisboa acusa Moedas de envolver as juntas de freguesia na disputa sobre o orçamento municipal",
+      "resumo": "Desenvolvimento do chumbo do orçamento municipal de Lisboa para 2027 na Assembleia Municipal, a 10 de dezembro (relatório de 11 de dezembro): numa carta aos militantes divulgada a 14 de dezembro, o presidente da concelhia do PS Lisboa, Davide Amado, acusou Carlos Moedas de usar a vulnerabilidade financeira das freguesias para pressionar os presidentes de junta. Defendeu que a rejeição do orçamento não impede, por si só, os investimentos previstos nem o apoio às freguesias. Antes da votação, Moedas tinha apelado aos presidentes de junta para viabilizarem a proposta, que prevê 10,9 milhões de euros para as 24 freguesias.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS/Lisboa acusa Moedas de envolver freguesias em disputa sobre orçamento",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099342/ps-lisboa-acusa-moedas-de-envolver-freguesias-em-disputa-politica-sobre-orcamento",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS/Madeira lança atlas digital dos projetos de investimento regional adiados",
+      "resumo": "A 14 de dezembro, dia do início do debate do Orçamento da Madeira para 2027, o grupo parlamentar do PS na Assembleia Legislativa da Madeira lançou o Atlas Interativo dos Projetos Adiados (PIDDAR 2016–2027). Segundo o partido, dos 592 projetos comuns analisados, 381 estão adiados ou com execução zero, num total de 189,57 milhões de euros por executar. Os números são do apuramento do próprio PS/Madeira e não foram verificados de forma independente.",
+      "data": "2026-12-14",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS/Madeira lança atlas interativo das obras adiadas na região autónoma",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099246/psmadeira-lanca-atlas-interativo-das-obras-adiadas-na-regiao-autonoma",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Francisco César defende mais habitação pública com rendas comportáveis",
+      "resumo": "À margem de uma sessão do Parlamento dos Jovens em Ponta Delgada, a 14 de dezembro, o deputado do PS e presidente do PS/Açores Francisco César defendeu mais construção de habitação pública, para os mais desfavorecidos e para a classe média, a regulação do mercado imobiliário e o aproveitamento de imóveis devolutos do Estado. Disse que o custo do alojamento estudantil está a pôr em causa as expectativas de uma geração.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS/Açores defende reforço de habitação pública com rendas comportáveis",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099435/lider-psacores-defende-reforco-de-habitacao-publica-com-rendas-comportaveis",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PS/Açores critica o Governo Regional por não ter dados consolidados sobre vagas nos CATL de São Miguel",
+      "resumo": "Numa nota de imprensa a 14 de dezembro, o PS/Açores citou a resposta do Governo Regional a um requerimento seu: a 18 de novembro estavam em lista de espera para Centros de Atividades de Tempos Livres em São Miguel 526 crianças e jovens, sobretudo na Ribeira Grande (234) e em Ponta Delgada (152). Segundo o PS, o próprio executivo admite não ter informação consolidada e que algumas destas crianças podem já ter vaga noutras respostas. A deputada Marlene Damião pediu um levantamento das necessidades e medidas com prazos e financiamento.",
+      "data": "2026-12-14",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PS/Açores critica desconhecimento do Governo sobre vagas nos CATL",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099417/psacores-critica-desconhecimento-do-governo-sobre-vagas-nos-catl-de-sao-miguel",
+          "data_publicacao": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "A comparticipação do Estado nas respostas sociais das instituições está nos 37%, longe da meta de 55% traçada por António Guterres na década de 1990.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-14",
+      "contexto": "Visita à Santa Casa da Misericórdia de Braga, no arranque da Semana do Setor Social e Solidário; a afirmação vem em discurso indireto na nota do PS.",
+      "origem": {
+        "meio": "Partido Socialista (ps.pt)",
+        "url": "https://ps.pt/jose-luis-carneiro-exige-ao-governo-mais-financiamento-para-garantir-respostas-sociais/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O essencial confirma-se: os acordos de cooperação cobrem bem menos do que a meta. Em outubro de 2026, o presidente da CNIS, Lino Maia, disse que representam em média 38% a 40% dos custos das instituições, um pouco acima dos 37% citados. A meta documentada nas fontes consultadas é de 50% (uma \"repartição equitativa\" dos custos médios por utente), inscrita no Pacto de Cooperação renovado em 2021, que atualizou o de 1996 do Governo Guterres; não foi encontrada referência a 55%. O texto do pacto de 1996 não pôde ser aberto. O Governo atual diz ter aumentado as comparticipações em 440 milhões de euros no biénio 2025-2026.",
+      "evidencias": [
+        {
+          "titulo": "Greve nas IPSS está \"em cima da mesa\". Trabalhadores exigem aumentos",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3067354/greve-nas-ipss-esta-em-cima-da-mesa-trabalhadores-exigem-aumentos",
+          "data": "2026-10-15",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Comparticipação do Estado nos lares sobe para 50%",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2021/12/23/criancas-e-idosos-em-destaque-no-pacto-entre-governo-e-setor-social-a-ser-assinado-esta-quinta-feira/",
+          "data": "2021-12-23",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Governo aumenta comparticipações para o Setor Social e Solidário",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/governo-aumenta-comparticipacoes-para-o-setor-social-e-solidario",
+          "data": null,
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Ficaram cerca de oito mil equipamentos sociais em todo o país em fase de inauguração ou preparados para entrar em funcionamento, investimentos deixados em curso pelos governos do PS.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-14",
+      "contexto": "Visita à Santa Casa da Misericórdia de Braga; a afirmação vem em discurso indireto na nota do PS e na peça da RTP.",
+      "origem": {
+        "meio": "Partido Socialista (ps.pt)",
+        "url": "https://ps.pt/jose-luis-carneiro-exige-ao-governo-mais-financiamento-para-garantir-respostas-sociais/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma contagem pública de equipamentos sociais concluídos ou por inaugurar. Os números oficiais do PRR estão expressos em lugares e não em equipamentos: o Governo atual diz que a reprogramação do PRR deu mais 184 milhões de euros aos equipamentos sociais, incluindo 100 milhões para 11 405 novos lugares. Parte destes investimentos foi lançada pelo Governo do PS e parte reforçada ou concluída depois.",
+      "evidencias": [
+        {
+          "titulo": "Ministro da Economia e Coesão territorial: \u201cPRR está totalmente executado\u201d",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/ministro-da-economia-e-coesao-territorial-prr-esta-totalmente-executado",
+          "data": null,
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Carneiro quer reforço do apoio do Estado ao setor social",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/carneiro-quer-reforco-do-apoio-do-estado-ao-setor-social_v1785481",
+          "data": "2026-12-14",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "reforçar os meios financeiros de comparticipação do Estado nas respostas sociais das instituições",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-14",
+      "contexto": "Compromisso do PS para o setor social, apresentado em Braga (\"A nossa palavra é de compromisso para o futuro\").",
+      "origem": {
+        "meio": "Partido Socialista (ps.pt)",
+        "url": "https://ps.pt/jose-luis-carneiro-exige-ao-governo-mais-financiamento-para-garantir-respostas-sociais/",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Compromisso político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Eu não vejo o Governo com a ambição nem com a motivação para corresponder a estas necessidades que estamos a sentir no terreno",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-14",
+      "contexto": "Declarações aos jornalistas em Vila do Conde, à margem da visita à Santa Casa da Misericórdia.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099438/ps-acusa-governo-de-ser-habil-a-desviar-atencoes-e-a-esconder-as-suas-fragilidades",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Há uma coisa que este Governo tem muita habilidade, é em distrair as atenções daquilo que é o essencial, para esconder as suas próprias fragilidades",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-14",
+      "contexto": "Resposta em Vila do Conde, quando questionado sobre os dados de 1,1 milhões de estrangeiros inscritos nos centros de saúde publicados no portal da Transparência do SNS.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099438/ps-acusa-governo-de-ser-habil-a-desviar-atencoes-e-a-esconder-as-suas-fragilidades",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O último orçamento municipal de Lisboa foi aprovado com o apoio do Chega e, um ano depois, Carlos Moedas já não pôde contar com esse apoio.",
+      "literal": false,
+      "autor": "Davide Amado",
+      "cargo": "Presidente da concelhia do PS Lisboa",
+      "data": "2026-12-14",
+      "contexto": "Carta aos militantes do PS Lisboa sobre o chumbo do orçamento municipal para 2027, citada pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099342/ps-lisboa-acusa-moedas-de-envolver-freguesias-em-disputa-politica-sobre-orcamento",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "O orçamento municipal de Lisboa para 2026 foi aprovado na Câmara a 17 de dezembro de 2025 com o voto a favor do Chega e na Assembleia Municipal a 13 de janeiro de 2026 com os votos da coligação PSD/CDS-PP/IL e do Chega. O orçamento para 2027 foi chumbado na Assembleia Municipal a 10 de dezembro de 2026 com os votos contra de toda a oposição, Chega incluído.",
+      "evidencias": [
+        {
+          "titulo": "Lisboa. Assembleia Municipal aprova orçamento para 2026",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/01/13/assembleia-municipal-de-lisboa-aprova-orcamento-de-1-345-milhoes-de-euros-para-este-ano/",
+          "data": "2026-01-13",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Chega justifica voto a favor do orçamento municipal de Lisboa com inclusão de medidas no plano 2026-2030",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/chega-justifica-voto-a-favor-do-orcamento-municipal-de-lisboa-com-inclusao-de-medidas-no-plano-2026-2030_n1705033",
+          "data": "2025-12-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Chega vota contra e Orçamento Municipal de Lisboa é reprovado",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-vota-contra-e-oramento-municipal-de-lisboa-reprovado",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "É particularmente grave que o presidente da Câmara procure fazer uso desta situação de vulnerabilidade financeira para condicionar politicamente os seus presidentes",
+      "literal": true,
+      "autor": "Davide Amado",
+      "cargo": "Presidente da concelhia do PS Lisboa",
+      "data": "2026-12-14",
+      "contexto": "Carta aos militantes do PS Lisboa, a propósito da relação da Câmara com as juntas de freguesia depois do chumbo do orçamento.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099342/ps-lisboa-acusa-moedas-de-envolver-freguesias-em-disputa-politica-sobre-orcamento",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O caminho tem que ser mais construção pública, mais habitação pública, para aqueles que são mais desfavorecidos, mas também para a classe média",
+      "literal": true,
+      "autor": "Francisco César",
+      "cargo": "Deputado do PS e presidente do PS/Açores",
+      "data": "2026-12-14",
+      "contexto": "Declarações à margem de uma sessão do Parlamento dos Jovens em Ponta Delgada, citadas numa nota do PS/Açores.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099435/lider-psacores-defende-reforco-de-habitacao-publica-com-rendas-comportaveis",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Posição política; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O Governo não sabe a quantas anda neste tema e isso é muito inquietante quando se trata de uma resposta que é fundamental para as nossas famílias e crianças",
+      "literal": true,
+      "autor": "Marlene Damião",
+      "cargo": "Deputada do PS/Açores",
+      "data": "2026-12-14",
+      "contexto": "Nota de imprensa do PS/Açores sobre a resposta do Governo Regional a um requerimento relativo às vagas nos CATL de São Miguel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3099417/psacores-critica-desconhecimento-do-governo-sobre-vagas-nos-catl-de-sao-miguel",
+        "data_publicacao": "2026-12-14"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "CNN Portugal",
+      "Observador",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "ECO",
+      "Partido Socialista (ps.pt)",
+      "Portal do Governo (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e diretos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS de Notícias ao Minuto, RTP, CNN Portugal, ECO, Observador e Correio da Manhã e pelo feed de ps.pt. A janela vai das 00:00 de 14 de dezembro às cerca de 07:00 de 15 de dezembro (hora de Lisboa).",
+      "As peças da RTP sobre Carneiro e o setor social são vídeos com dois ou três parágrafos de texto; as citações vêm da Lusa (Notícias ao Minuto) e da nota do PS em ps.pt, que é fonte partidária.",
+      "Recusados pela rede deste ambiente: sisscontent.seg-social.pt (texto do Pacto de Cooperação), cnis.pt, solidariedade.pt e executivedigest.sapo.pt. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "A meta de comparticipação do Pacto de Cooperação de 1996 e a percentagem atual de comparticipação do Estado não foram confirmadas em fonte primária; a verificação apoia-se em imprensa e em declarações da CNIS e da União das Misericórdias.",
+      "Os números do Atlas do PS/Madeira e da lista de espera dos CATL (resposta do Governo Regional dos Açores a requerimento) não foram verificados nas fontes originais."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 6
+    }
+  }
+}

@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T06:52:04+00:00",
+  "atualizado_em": "2026-12-15T06:53:35+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-15",
+        "ficheiro": "data/relatorios/chega/2026-12-15.json",
+        "resumo": "André Ventura voltou a defender que os mandatos dos deputados são dos partidos e remeteu para o Conselho de Jurisdição as explicações sobre a expulsão de Bruno Nunes, no mesmo dia em que dois constitucionalistas ouvidos pela Lusa disseram que, à luz da Constituição, os mandatos são dos deputados. Ventura acusou ainda os manifestantes pela habitação e o deputado do BE de provocarem a polícia, e a tracking poll da Pitagórica pôs o Chega nos 26,7%, em empate técnico com PS e AD.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-14",
         "ficheiro": "data/relatorios/chega/2026-12-14.json",
@@ -373,6 +389,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-15",
+        "ficheiro": "data/relatorios/ps/2026-12-15.json",
+        "resumo": "No arranque da Semana do Setor Social e Solidário, José Luís Carneiro visitou instituições em Braga e Vila do Conde e pediu ao Governo mais financiamento para as instituições sociais, comprometendo o PS com o reforço da comparticipação do Estado. A tracking poll da Pitagórica para a CNN Portugal mostra o PS em descida pela terceira semana (28,7%), em empate técnico com Chega e AD. A concelhia de Lisboa acusou Carlos Moedas de pressionar as juntas de freguesia depois do chumbo do orçamento municipal, e o PS/Madeira e o PS/Açores criticaram os respetivos governos regionais.",
+        "n_acontecimentos": 6,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 6
+        }
+      },
+      {
         "data": "2026-12-14",
         "ficheiro": "data/relatorios/ps/2026-12-14.json",
         "resumo": "Domingo sem declarações de dirigentes do PS encontradas na imprensa consultada. O único facto da janela sobre o partido é uma nova parte do barómetro DN/Aximage: metade dos inquiridos avalia positivamente as alterações ao OE2027 impostas por PS e Chega, e 74% dos eleitores do PS aprovam essa iniciativa.",
@@ -726,6 +758,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-15",
+        "ficheiro": "data/relatorios/psd/2026-12-15.json",
+        "resumo": "Depois do protesto pela habitação na Praça do Município, Aguiar-Branco remeteu a queixa do deputado do BE à comissão parlamentar competente e pediu esclarecimentos a Carlos Moedas, que chamou ao protesto \"um ataque às instituições\". O ministro das Finanças, Miranda Sarmento, atribuiu a estabilidade da carga fiscal ao aumento das contribuições sociais e disse que o país continua a precisar de rever o Código do Trabalho. Na Madeira, o PSD/CDS-PP aprovou o Orçamento regional para 2027 e, na tracking poll da Pitagórica, a AD subiu para 26%.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 7
+        }
+      },
       {
         "data": "2026-12-14",
         "ficheiro": "data/relatorios/psd/2026-12-14.json",
