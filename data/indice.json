@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-15T06:53:35+00:00",
+  "atualizado_em": "2026-12-16T06:55:28+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-16",
+        "ficheiro": "data/relatorios/chega/2026-12-16.json",
+        "resumo": "O Chega foi o primeiro partido recebido pelo Governo na preparação da reforma do processo penal: disse-se disponível para negociar, defendeu menos penas suspensas e avisou que não aprovará alterações que afetem processos de corrupção em curso. Na mesma intervenção, André Ventura afirmou que a nova lei do Tribunal de Contas isentou o ministro Luís Neves de responsabilidade, o que o monitor classifica como enganador, porque o efeito depende do grau de culpa que o tribunal vier a apurar. À noite, Luís Montenegro criticou indiretamente Ventura no jantar de Natal do PSD.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-15",
         "ficheiro": "data/relatorios/chega/2026-12-15.json",
@@ -389,6 +405,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-16",
+        "ficheiro": "data/relatorios/ps/2026-12-16.json",
+        "resumo": "No Entroncamento, José Luís Carneiro pediu ao Governo que abra os equipamentos sociais já construídos e criticou a falta de auscultação de diretores, autarcas e pais na reforma do ensino. A direção da bancada do PS foi a primeira da oposição a reunir-se com a Lufthansa sobre a TAP, e a eurodeputada Marta Temido chamou \"nuvem de fumo\" à reforma da Saúde, o que a ministra considerou \"um atrevimento\". Das cinco afirmações factuais, duas são verdadeiras e três não puderam ser verificadas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 3,
+          "sem_veredicto": 5
+        }
+      },
+      {
         "data": "2026-12-15",
         "ficheiro": "data/relatorios/ps/2026-12-15.json",
         "resumo": "No arranque da Semana do Setor Social e Solidário, José Luís Carneiro visitou instituições em Braga e Vila do Conde e pediu ao Governo mais financiamento para as instituições sociais, comprometendo o PS com o reforço da comparticipação do Estado. A tracking poll da Pitagórica para a CNN Portugal mostra o PS em descida pela terceira semana (28,7%), em empate técnico com Chega e AD. A concelhia de Lisboa acusou Carlos Moedas de pressionar as juntas de freguesia depois do chumbo do orçamento municipal, e o PS/Madeira e o PS/Açores criticaram os respetivos governos regionais.",
@@ -758,6 +790,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-16",
+        "ficheiro": "data/relatorios/psd/2026-12-16.json",
+        "resumo": "No jantar de Natal do grupo parlamentar, Luís Montenegro disse que o Governo vai \"golear as previsões dos velhos do Restelo\", destacou o excedente orçamental e a dívida abaixo de 90% do PIB e ofereceu aos deputados a Constituição para sublinhar a separação de poderes, no dia em que o Orçamento chegou a Belém; Hugo Soares ofereceu-lhe um taco de golfe e criticou quem deu o PSD como irrelevante. O Governo, com o ministro Abreu Amorim, ouviu os partidos sobre a reforma do processo penal, e o ministro Castro Almeida apresentou a Estratégia Turismo 2035. Das três afirmações factuais verificadas do primeiro-ministro, duas estão certas no essencial com imprecisões e uma é verdadeira.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 6
+        }
+      },
       {
         "data": "2026-12-15",
         "ficheiro": "data/relatorios/psd/2026-12-15.json",

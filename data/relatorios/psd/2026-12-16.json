@@ -1,0 +1,499 @@
+{
+  "partido": "psd",
+  "data": "2026-12-16",
+  "gerado_em": "2026-12-16T07:10:00+00:00",
+  "janela": {
+    "de": "2026-12-15",
+    "ate": "2026-12-16"
+  },
+  "resumo": "No jantar de Natal do grupo parlamentar, Luís Montenegro disse que o Governo vai \"golear as previsões dos velhos do Restelo\", destacou o excedente orçamental e a dívida abaixo de 90% do PIB e ofereceu aos deputados a Constituição para sublinhar a separação de poderes, no dia em que o Orçamento chegou a Belém; Hugo Soares ofereceu-lhe um taco de golfe e criticou quem deu o PSD como irrelevante. O Governo, com o ministro Abreu Amorim, ouviu os partidos sobre a reforma do processo penal, e o ministro Castro Almeida apresentou a Estratégia Turismo 2035. Das três afirmações factuais verificadas do primeiro-ministro, duas estão certas no essencial com imprecisões e uma é verdadeira.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No jantar de Natal do grupo parlamentar, Montenegro diz que o Governo vai \"golear as previsões dos velhos do Restelo\" e Hugo Soares oferece-lhe um taco de golfe",
+      "resumo": "A 15 de dezembro, no jantar de Natal do Grupo Parlamentar do PSD, o primeiro-ministro e presidente do PSD, Luís Montenegro, discursou cerca de meia hora, destacou o crescimento, o \"quarto superávit consecutivo\" e a dívida abaixo de 90% do PIB, e disse que as previsões \"catastrofistas\" da oposição foram vencidas. Admitiu que há pessoas em dificuldades com a subida dos preços dos combustíveis e dos alimentos e defendeu o \"equilíbrio\". Antes, o líder parlamentar e secretário-geral do PSD, Hugo Soares, criticou o \"comentariado político\" e a oposição por terem dado o PSD como \"condenado à irrelevância\" com base em \"sondagens passageiras\" e ofereceu a Montenegro um taco de golfe, numa alusão às críticas por o primeiro-ministro jogar golfe ao fim de semana. O Observador lembra que o golfe foi associado nas últimas semanas às polémicas sobre a relação de Montenegro com o dono dos casinos Solverde.",
+      "data": "2026-12-15",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro: \"Vamos outra vez golear as previsões dos velhos do Restelo\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "PSD oferece prenda de Natal a Montenegro: \"Gente preocupada com tacadas\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100246/montenegro-recebe-do-psd-taco-de-golfe-para-continuar-a-por-as-bolas-no-buraco-e-marcar-golos",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "PM dá Constituição e ataca oposição: \"Velhos do Restelo\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/15/contra-oposicao-de-velhos-do-restelo-montenegro-provoca-e-oferece-constituicao-como-presente-de-natal/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Luís Montenegro confiante em \"goleada\" económica no final de 2026",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/luis-montenegro-confiante-em-goleada-economica-no-final-de-2026_n1785731",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro oferece a Constituição à bancada do PSD e invoca a separação de poderes no dia em que o Orçamento chega a Belém",
+      "resumo": "No mesmo jantar, a 15 de dezembro, Luís Montenegro ofereceu aos deputados do PSD um exemplar da Constituição anotada por Jorge Miranda e Rui Medeiros e disse que \"não há órgãos de soberania que tutelam outros\", numa referência implícita ao diferendo com o Parlamento sobre normas do Orçamento do Estado para 2027 (como o IVA zero) que o Governo diz não aplicar, sem nunca o referir diretamente. Disse também que o extremismo, o populismo e a demagogia barata são, \"por assim dizer, inconstitucionais\", numa altura em que se aguarda o processo de revisão constitucional do Chega, com calendário acordado com o PSD. O Orçamento deu entrada em Belém nesse dia; o Presidente da República tem 20 dias para promulgar ou vetar e oito para pedir a fiscalização preventiva ao Tribunal Constitucional.",
+      "data": "2026-12-15",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Luís Montenegro oferece exemplar da Constituição de 1976 à bancada do PSD",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100253/montenegro-oferece-constituicao-ao-psd-para-frisar-principio-da-separacao-de-poderes-e-criticar-extremismos-c-audio",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "PM dá Constituição e ataca oposição: \"Velhos do Restelo\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/15/contra-oposicao-de-velhos-do-restelo-montenegro-provoca-e-oferece-constituicao-como-presente-de-natal/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "OE em Belém: Seguro tem 20 dias para promulgar e 8 para recorrer ao TC",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099842/orcamento-2027-chega-a-belem-presidente-tem-20-dias-para-promulgar",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Governo ouve os partidos sobre a reforma do processo penal e anuncia proposta de lei para janeiro",
+      "resumo": "A 15 de dezembro, o ministro dos Assuntos Parlamentares, Carlos Abreu Amorim (PSD), e a ministra da Justiça, Rita Alarcão Júdice, reuniram-se na Assembleia da República com os grupos parlamentares para apresentar as conclusões do grupo de trabalho sobre o processo penal; o PS e o JPP serão ouvidos na quinta-feira. A ministra anunciou que a proposta de lei dará entrada no Parlamento em janeiro, com reforço dos poderes hierárquicos no Ministério Público e um prazo limite para os inquéritos. O Chega e o PCP mostraram disponibilidade para colaborar, com reservas; à noite, Montenegro criticou indiretamente André Ventura por reivindicar a reforma (\"o suspeito do costume\").",
+      "data": "2026-12-15",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ministra espera o \"maior consenso possível\" na reforma do processo penal",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100211/ministra-da-justica-espera-o-maior-consenso-possivel-na-reforma-do-processo-penal",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Governo prepara reforma da justiça. Partidos mostram disponibilidade para colaborar",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/governo-prepara-reforma-da-justica-partidos-mostram-disponibilidade-para-colaborar_n1785678",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Montenegro: \"Vamos outra vez golear as previsões dos velhos do Restelo\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Castro Almeida apresenta a Estratégia Turismo 2035 e anuncia 500 milhões do Banco de Fomento para o setor",
+      "resumo": "A 15 de dezembro, em Lisboa, o ministro da Economia e da Coesão Territorial, Manuel Castro Almeida, encerrou a apresentação da Estratégia Turismo 2035 e anunciou que o Banco Português de Fomento vai mobilizar 500 milhões de euros para o turismo, 251 milhões dos quais para territórios de baixa densidade. O ministro disse que o desafio é \"reduzir a sazonalidade\" e rejeitou que haja turismo a mais no país. O plano tem um horizonte de nove anos, ciclos de avaliação de três anos e 50 medidas a avaliar em 2029.",
+      "data": "2026-12-15",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Banco de Fomento mobiliza 500 milhões de euros para o Turismo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3100199/banco-de-fomento-mobiliza-500-milhoes-de-euros-para-o-turismo-ministro",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Desafio é \"reduzir a sazonalidade\", diz ministro da Economia. Mas rejeita que haja turismo a mais",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/15/desafio-e-reduzir-a-saturacao-diz-ministro-da-economia-mas-rejeita-que-haja-turismo-a-mais/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Portugal quer aumentar receitas turísticas em 8% e produtividade em 5%",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3100222/estrategia-para-o-turismo-vai-ter-novo-conselho-estrategico-e-foruns-de-cidadaos",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Projeto do JPP sobre aguardente do Douro aprovado na especialidade com os votos contra do PSD",
+      "resumo": "A 15 de dezembro, na Comissão de Agricultura, o projeto de lei do JPP que reserva para a aguardente vínica produzida na Região Demarcada do Douro a beneficiação do vinho do Porto e do Moscatel do Douro foi aprovado na especialidade com os votos do JPP, PS e Chega; o PSD e a IL votaram contra. As propostas de alteração do grupo parlamentar do PSD foram reprovadas. A votação final global está prevista para sexta-feira.",
+      "data": "2026-12-15",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Aprovado na especialidade uso exclusivo de aguardente vínica do Douro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100206/aprovado-na-especialidade-uso-exclusivo-de-aguardente-vinica-do-douro",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Câmara de Lisboa, liderada por Carlos Moedas, renova projetos Housing First; oposição critica atrasos nos pagamentos",
+      "resumo": "A 15 de dezembro, a Câmara Municipal de Lisboa, presidida por Carlos Moedas (PSD), aprovou a continuidade de oito projetos Housing First, num total de cerca de 1,7 milhões de euros e 260 habitações para pessoas em situação de sem-abrigo. PS, BE e PCP votaram a favor, mas criticaram os atrasos de meses nas transferências para as associações e a distância face às 400 vagas previstas no plano municipal; segundo o BE, a vereadora responsável, do CDS-PP, atribuiu os atrasos à falta de verba orçamental.",
+      "data": "2026-12-15",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Moedas criticado por atrasos no Housing First em Lisboa",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/16/lisboa-aprova-17-milhoes-para-housing-first-mas-oposicao-critica-atrasos-e-260-vagas-aquem-das-400-prometidas/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Assembleia Municipal do Porto aprova o orçamento de 510 milhões do executivo de Pedro Duarte",
+      "resumo": "Na madrugada de 16 de dezembro, a Assembleia Municipal do Porto aprovou por maioria o orçamento para 2027, de 510 milhões de euros, apresentado pelo presidente da Câmara, Pedro Duarte (PSD/CDS/IL), com 53,1 milhões para habitação. O PS (exceto dois presidentes de junta, que votaram a favor), o Chega e o movimento de Filipe Araújo abstiveram-se; CDU, Livre e BE votaram contra. Pedro Duarte chamou-lhe um documento \"profundamente social\" e de \"contas certas\".",
+      "data": "2026-12-16",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "AM do Porto aprova orçamento de 510 milhões de euros para 2027",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/am-do-porto-aprova-orcamento-de-510-milhoes-de-euros-para-2027_n1785751",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Nós vamos para o quarto superávit consecutivo",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-15",
+      "contexto": "Discurso no jantar de Natal do Grupo Parlamentar do PSD, a responder a quem previa que o país voltaria ao défice.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o INE, as administrações públicas tiveram excedentes de 1,1% do PIB em 2023, 0,6% em 2024 e 0,7% em 2025, o que confirma três anos seguidos (o primeiro ainda com o Governo do PS). O quarto, em 2026, ainda é uma previsão: em setembro o Governo notificou um saldo nulo e o ministro das Finanças falou num excedente \"próximo de zero\", o CFP projeta 0,2% sem contar com a descida intercalar do IRS e a Comissão Europeia previa em maio um défice de 0,1%. O essencial é certo, mas o resultado de 2026 só será conhecido em março.",
+      "evidencias": [
+        {
+          "titulo": "Ano termina com excedente de 0,7% (dados do INE, 1.ª notificação de 2026)",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/economia/ano-termina-com-excedente-de-07-acima-dos-03-previstos-pelo-governo",
+          "data": "2026-03-26",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo estima que Portugal continuará a ter \"excedente reduzido\" no próximo ano",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/governo-estima-que-portugal-continuara-a-ter-excedente-reduzido-no-proximo-ano_n1766585",
+          "data": "2026-09-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "CFP prevê excedente orçamental de 0,2% em 2026 que passa a défice em 2027",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/economia/amp/cfp-preve-excedente-orcamental-de-0-2-em-2026-que-passa-a-defice-em-2027",
+          "data": "2026-09-24",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A dívida pública já está abaixo de 90% do PIB, o que poucos imaginavam.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-15",
+      "contexto": "Jantar de Natal do Grupo Parlamentar do PSD; a frase foi dita em forma de pergunta (\"Quem é que imaginava que já estaríamos abaixo de 90% do PIB em termos de dívida pública?\").",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o INE, a dívida bruta das administrações públicas desceu de 93,5% do PIB no fim de 2024 para 89,7% no fim de 2025, a primeira vez em 16 anos abaixo de 90%. O Governo prevê 87,5% no fim de 2026 e 84,5% em 2027 na proposta de Orçamento. Não foi consultado o valor trimestral mais recente do Banco de Portugal.",
+      "evidencias": [
+        {
+          "titulo": "\"Resultado histórico\". Contas públicas completaram 2025 com excedente de 0,7% do PIB (dados do INE)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/contas-publicas-completaram-2025-com-excedente-de-07-do-pib_n1729384",
+          "data": "2026-03-26",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Ano termina com excedente de 0,7% (dados do INE, 1.ª notificação de 2026)",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/economia/ano-termina-com-excedente-de-07-acima-dos-03-previstos-pelo-governo",
+          "data": "2026-03-26",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Orçamento do Estado 2027: redução da dívida pública reforça confiança e acompanha descida dos impostos",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/orcamento-do-estado-2027-reducao-da-divida-publica-reforca-confianca-e-acompanha-descida-dos-impostos",
+          "data": "2026-10-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Somos na Europa dos poucos que podem dizer em simultâneo que crescemos acima da média, que temos superávit e que estamos numa trajetória de diminuição rápida do nosso endividamento",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-15",
+      "contexto": "Jantar de Natal do Grupo Parlamentar do PSD. Acrescentou: \"tirando a Irlanda, a Dinamarca e Chipre, não me lembro de mais ninguém que possa dizer isto\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o Eurostat (outubro de 2026), em 2025 só cinco países da UE tiveram excedente: Chipre (3,6%), Dinamarca (2,9%), Grécia (2,0%), Irlanda (1,8%) e Portugal (0,7%); todos os outros tiveram défice, e a dívida média da UE subiu de 80,3% para 81,5% do PIB. Portugal reduziu a dívida de 93,5% para 89,7% do PIB, segundo o INE. A lista do primeiro-ministro omite a Grécia, que também teve excedente; a comparação do crescimento com a média europeia não foi confirmada nas fontes consultadas.",
+      "evidencias": [
+        {
+          "titulo": "Provision of deficit and debt data for 2025 - second notification (Eurostat, 21/10/2026)",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-21102026-ap",
+          "data": "2026-10-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "\"Resultado histórico\". Contas públicas completaram 2025 com excedente de 0,7% do PIB (dados do INE)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/contas-publicas-completaram-2025-com-excedente-de-07-do-pib_n1729384",
+          "data": "2026-03-26",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Na Constituição da República Portuguesa de 1976, o extremismo, o populismo, a demagogia barata são, por assim dizer, inconstitucionais.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-15",
+      "contexto": "Ao oferecer à bancada do PSD um exemplar da Constituição anotada, no jantar de Natal do grupo parlamentar, no dia em que o Orçamento chegou a Belém e numa altura em que se aguarda o processo de revisão constitucional do Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100253/montenegro-oferece-constituicao-ao-psd-para-frisar-principio-da-separacao-de-poderes-e-criticar-extremismos-c-audio",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor sobre o espírito da Constituição; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O suspeito do costume veio dizer 'é só por minha causa, é só porque eu também disse que ia fazer'. De facto, isto é mesmo viver no outro mundo, no dele",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-15",
+      "contexto": "Jantar de Natal do Grupo Parlamentar do PSD, ao saudar as conversas desse dia entre o Governo e os partidos sobre o processo penal, numa crítica indireta a André Ventura.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Crítica política a um adversário; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O PSD governa nas regiões autónomas dos Açores e da Madeira e na maioria das freguesias e câmaras municipais, e venceu duas eleições legislativas consecutivas.",
+      "literal": false,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-15",
+      "contexto": "Discurso no jantar de Natal do Grupo Parlamentar do PSD, para contrariar quem dava o partido como \"condenado à irrelevância\". Paráfrase da Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100246/montenegro-recebe-do-psd-taco-de-golfe-para-continuar-a-por-as-bolas-no-buraco-e-marcar-golos",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Nas autárquicas de outubro de 2025, segundo os dados do Ministério da Administração Interna, o PSD, sozinho ou em coligação, ganhou 136 das 308 câmaras (44%), mais do que qualquer outro partido (PS: 128), e voltou a liderar a Associação Nacional de Municípios e a Associação Nacional de Freguesias. É o maior número, mas não a maioria absoluta das câmaras; o número de freguesias não foi confirmado nas fontes consultadas. Não se sabe se a palavra \"maioria\" é do deputado ou da paráfrase da Lusa. As outras partes (regiões autónomas e legislativas) não foram verificadas nesta pesquisa.",
+      "evidencias": [
+        {
+          "titulo": "PSD passa a liderar poder local e Montenegro equipara-se a Cavaco Silva",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/psd-passa-a-liderar-poder-local-e-montenegro-equipara-se-a-cavaco-silva_n1690747",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Setenta das 308 câmaras municipais mudaram de cor",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/2870568/setenta-das-308-camaras-municipais-mudaram-de-cor",
+          "data": "2025-10-14",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Muitos olhando até para as sondagens passageiras, que se revelaram mais passageiras do que aquilo que eles achavam, vaticinaram que o PSD está condenado à irrelevância.",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-15",
+      "contexto": "Discurso no jantar de Natal do Grupo Parlamentar do PSD, antes de oferecer um taco de golfe ao primeiro-ministro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100246/montenegro-recebe-do-psd-taco-de-golfe-para-continuar-a-por-as-bolas-no-buraco-e-marcar-golos",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo sobre os críticos do partido; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O objetivo é que as receitas cresçam cerca de quatro vezes mais depressa do que o número de dormidas e que a produtividade aumente 5% ao ano",
+      "literal": false,
+      "autor": "Manuel Castro Almeida",
+      "cargo": "Ministro da Economia e da Coesão Territorial",
+      "data": "2026-12-15",
+      "contexto": "Encerramento da apresentação da Estratégia Turismo 2035, em Lisboa; metas até 2035. A Lusa cita entre aspas apenas a parte a partir de \"as receitas cresçam\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3100199/banco-de-fomento-mobiliza-500-milhoes-de-euros-para-o-turismo-ministro",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Meta para o futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Nenhum de nós hoje vive sem os telemóveis, mas há coisas que não se aprendem, nem se vivem com o telemóvel, com as aplicações e com as plataformas",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-15",
+      "contexto": "Cerimónia dos 100 anos do Corpo Nacional de Escutas da região de Lisboa, na Igreja do Santo Condestável, onde recebeu a Luz da Paz de Belém.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/15/montenegro-nos-100-anos-do-cne-de-lisboa-ha-coisas-que-nao-se-aprendem-nem-se-vivem-com-o-telemovel/",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "É importante encontrarmos um mecanismo europeu que tenha em conta este efeito cumulativo num determinado período, reconhecendo também o esforço financeiro que os governos regionais têm assumido para responder a estas situações",
+      "literal": true,
+      "autor": "Paulo do Nascimento Cabral",
+      "cargo": "Eurodeputado do PSD",
+      "data": "2026-12-15",
+      "contexto": "Nota da delegação do PSD no Parlamento Europeu sobre a reunião, em Estrasburgo, com o vice-presidente executivo da Comissão Raffaele Fitto, após o mau tempo de 5 de dezembro em São Miguel (Açores); segundo a nota, o Fundo de Solidariedade da UE não pode ser acionado neste caso.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100021/mau-tempo-eurodeputado-paulo-do-nascimento-cabral-defende-mecanismo-europeu-para-apoiar-catastrofes-sucessivas",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Proposta e juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "ECO",
+      "CNN Portugal",
+      "Diário de Notícias",
+      "Correio da Manhã",
+      "Eurostat",
+      "portugal.gov.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos ou sobre o Montenegro (país); a recolha fez-se pelos feeds RSS do Notícias ao Minuto (Política, País, Economia), Observador, RTP, ECO e CNN Portugal. O feed do Observador só cobria a partir das 22h37 de 15 de dezembro e a paginação não funcionou; o feed de Política do DN veio vazio e os do Público (feedburner) e Expresso não responderam.",
+      "A janela vai das 00:00 de 15 de dezembro às 06:55 de 16 de dezembro (hora de Lisboa). Não houve plenário com protagonismo do PSD nesse período; o dia foi dominado pelo jantar de Natal do grupo parlamentar.",
+      "Fontes primárias do INE e do Banco de Portugal não consultadas diretamente: os dados do saldo e da dívida vêm da imprensa que cita o INE; o Eurostat foi lido na fonte. forbespt.com, idealista.pt, record.pt, barlavento.pt, econews.pt, cyprus-mail.com e executivedigest.sapo.pt foram recusados pela rede deste ambiente; a página do ECO sobre o turismo só foi lida pelo WebFetch.",
+      "Ficou de fora a afirmação de Montenegro de que o impacto do golfe na economia supera os quatro mil milhões de euros: os estudos do setor (CNIG) só apareceram em excertos de pesquisa, em sítios bloqueados, e não puderam ser abertos.",
+      "Ficaram de fora por não haver protagonista do PSD confirmado: as declarações da ministra do Trabalho sobre a reforma da Segurança Social e as pensões (independente), da ministra da Saúde sobre as críticas de Marta Temido (filiação não confirmada) e do ministro da Educação sobre a eleição direta dos diretores escolares (filiação não confirmada). Também não entrou a manchete do Correio da Manhã sobre um negócio do vice-presidente da Câmara de Lisboa, Gonçalo Reis (PSD), porque só foi vista no resumo das primeiras páginas e o artigo não foi lido.",
+      "Ficaram de fora por limite de espaço ou menor relevância: o debate do orçamento regional da Saúde na Madeira (deputada do PSD/Madeira Joana Silva) e a aprovação do orçamento do Governo Regional da Madeira para 2027."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 6
+    }
+  }
+}

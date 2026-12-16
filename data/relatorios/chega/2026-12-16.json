@@ -1,0 +1,298 @@
+{
+  "partido": "chega",
+  "data": "2026-12-16",
+  "gerado_em": "2026-12-16T06:53:00+00:00",
+  "janela": {
+    "de": "2026-12-15",
+    "ate": "2026-12-16"
+  },
+  "resumo": "O Chega foi o primeiro partido recebido pelo Governo na preparação da reforma do processo penal: disse-se disponível para negociar, defendeu menos penas suspensas e avisou que não aprovará alterações que afetem processos de corrupção em curso. Na mesma intervenção, André Ventura afirmou que a nova lei do Tribunal de Contas isentou o ministro Luís Neves de responsabilidade, o que o monitor classifica como enganador, porque o efeito depende do grau de culpa que o tribunal vier a apurar. À noite, Luís Montenegro criticou indiretamente Ventura no jantar de Natal do PSD.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega diz-se disponível para negociar a reforma do processo penal, mas recusa alterações que afetem processos em curso",
+      "resumo": "A 15 de dezembro, o Chega foi o primeiro partido recebido pela ministra da Justiça, Rita Alarcão Júdice, e pelo ministro dos Assuntos Parlamentares na preparação da reforma do processo penal. A deputada Vanessa Barata disse que o partido está disponível para negociar, defendeu a restrição das penas suspensas e considerou que se pode \"ir muito mais longe\" do que alterações pontuais. Depois, no Parlamento, André Ventura disse que o Governo \"não tem nada de novo\" para apresentar, que o Chega não deixará passar alterações de prazos que se apliquem a processos em curso de corrupção, crime violento ou crime organizado, deu como exemplo a Operação Influencer e criticou a promulgação da nova lei do Tribunal de Contas; disse ter transmitido a posição por escrito ao primeiro-ministro. A ministra falou num \"largo consenso sobre a decisão de mudar\"; Ventura recusou responder sobre a situação interna do partido.",
+      "data": "2026-12-15",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Reforma da Justiça? Ventura disponível para cooperar, mas deixa aviso",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100143/ventura-avisa-que-chega-nao-aceitara-reforma-da-justica-que-dificulte-combate-a-corrupcao",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "\"Influencer não pode acabar devido à reforma da Justiça\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/15/ventura-reforma-da-justica-nao-pode-colocar-em-causa-investigacao-em-curso-como-a-operacao-influencer/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Governo prepara reforma da justiça. Partidos mostram disponibilidade para colaborar",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/governo-prepara-reforma-da-justica-partidos-mostram-disponibilidade-para-colaborar_n1785678",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Chega disponível para negociar com o Governo reforma do processo penal",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-disponvel-para-negociar-com-o-governo-reforma-do-processo-penal",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Montenegro critica Ventura, sem o nomear, no jantar de Natal do PSD",
+      "resumo": "No jantar de Natal do grupo parlamentar do PSD, em Lisboa, na noite de 15 de dezembro, o primeiro-ministro, Luís Montenegro, respondeu à alegação de que o Governo só avança com a reforma do processo penal por pressão do Chega: \"O suspeito do costume veio dizer 'é só por minha causa' (...) isto é mesmo viver no outro mundo, no dele\", numa crítica que o Notícias ao Minuto descreve como dirigida, de forma indireta, a André Ventura. Ofereceu à bancada um exemplar da Constituição e disse que \"o extremismo, o populismo, a demagogia barata são, por assim dizer, inconstitucionais\", numa altura em que se aguarda que o Chega desencadeie um processo de revisão constitucional. Elogiou ainda os deputados do PSD que \"representam a vontade política do povo português\", o que o mesmo meio lê como recado sobre a polémica dos mandatos no Chega.",
+      "data": "2026-12-15",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Montenegro: \"Vamos outra vez golear as previsões dos velhos do Restelo\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3100250/vamos-outra-vez-golear-as-previsoes-dos-velhos-do-restelo",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Luís Montenegro oferece exemplar da Constituição de 1976 à bancada do PSD",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100253/montenegro-oferece-constituicao-ao-psd-para-frisar-principio-da-separacao-de-poderes-e-criticar-extremismos-c-audio",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Contra oposição de \"velhos do Restelo\", Montenegro provoca e oferece Constituição como presente de Natal",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/15/contra-oposicao-de-velhos-do-restelo-montenegro-provoca-e-oferece-constituicao-como-presente-de-natal/",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Sabemos que houve uma alteração à lei dos vistos do Tribunal de Contas e que isso isentou o ministro Luís Neves de responsabilidade",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da reunião do Chega com a ministra da Justiça e o ministro dos Assuntos Parlamentares sobre a preparação da reforma do processo penal. Ventura disse que o Governo não deve fazer com a reforma criminal \"o mesmo que fez com o Tribunal de Contas\".",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/15/ventura-reforma-da-justica-nao-pode-colocar-em-causa-investigacao-em-curso-como-a-operacao-influencer/",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "enganador",
+      "explicacao": "A nova lei de organização e processo do Tribunal de Contas foi promulgada a 13 de dezembro e, além de reduzir o visto prévio, passa a limitar as sanções financeiras a casos de dolo ou culpa grave, deixando de punir a negligência leve. Isso pode beneficiar Luís Neves, a quem o Ministério Público imputou infrações financeiras por conduta negligente (viagens de 14.300 euros pagas em 2023, quando dirigia a PJ), e o Público noticiou em outubro que a lei obrigaria o tribunal a ilibá-lo. Mas não há decisão judicial: o Governo diz que a lei \"não iliba ninguém\" e que cabe ao tribunal apurar o grau de culpa, e a culpa grave continua punível. Apresentar a isenção como facto consumado, e como efeito da \"lei dos vistos\", omite este contexto decisivo.",
+      "evidencias": [
+        {
+          "titulo": "Governo contesta que reforma do Tribunal de Contas obrigue a ilibar ministro Luís Neves",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/10/16/governo-contesta-que-reforma-do-tribunal-de-contas-obrigue-a-ilibar-ministro-luis-neves/",
+          "data": "2026-10-16",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Nova lei obriga Tribunal de Contas a ilibar Luís Neves no caso de despesas ilegais na PJ",
+          "entidade": "ECO (a partir do Público)",
+          "url": "https://eco.sapo.pt/2026/10/16/nova-lei-obriga-tribunal-de-contas-a-ilibar-luis-neves-no-caso-de-despesas-ilegais-na-pj/",
+          "data": "2026-10-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Presidente da República promulga diploma que regulamenta Lei da Nacionalidade (inclui a promulgação da lei do Tribunal de Contas)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/presidente-da-republica-promulga-diploma-que-regulamenta-lei-da-nacionalidade_n1785165",
+          "data": "2026-12-13",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Visto prévio do Tribunal de Contas tem novas regras",
+          "entidade": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/13/visto-previo-do-tribunal-de-contas-tem-novas-regras/",
+          "data": "2026-12-13",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "na Operação Influencer, os prazos estão parados há anos porque houve recursos nas várias instâncias criminais devido ao conteúdo de emails apreendidos no gabinete de António Costa",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da reunião do Chega com a ministra da Justiça e o ministro dos Assuntos Parlamentares sobre a preparação da reforma do processo penal. Exemplo dado para defender que os atrasos nas investigações nem sempre dependem do Ministério Público.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/15/ventura-reforma-da-justica-nao-pode-colocar-em-causa-investigacao-em-curso-como-a-operacao-influencer/",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No essencial está certo: segundo a Procuradoria-Geral da República (balanço de 5 de novembro de 2026), cerca de 30 dos 150 dispositivos apreendidos continuam inacessíveis sobretudo por recursos de arguidos e visados, há divergência entre o Ministério Público e o juiz de instrução sobre a seleção de emails, pendente no Supremo Tribunal de Justiça, e um recurso no Tribunal Constitucional desde janeiro de 2026; a própria PGR fala em \"atrasos de anos\". Há duas imprecisões: a PGR diz que a investigação \"nunca esteve parada\" e prossegue, e as fontes consultadas não ligam os recursos especificamente a emails apreendidos no gabinete de António Costa (o diretor do DCIAP referiu, em 2025, correspondência apreendida em escritórios de advogados).",
+      "evidencias": [
+        {
+          "titulo": "Operação Influencer. PGR diz que 30 dispositivos apreendidos permanecem inacessíveis",
+          "entidade": "Diário de Notícias (comunicado da PGR)",
+          "url": "https://www.dn.pt/sociedade/operao-influencer-pgr-diz-que-30-dispositivos-apreendidos-permanecem-inacessveis",
+          "data": "2026-11-05",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Operação Influencer. Investigação não está parada mas aguarda acesso a provas, diz diretor do DCIAP",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/sociedade/operao-influencer-investigao-no-est-parada-mas-aguarda-acesso-a-provas-diz-diretor-dciap",
+          "data": "2025-12-18",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Chega não permitirá que nenhuma reforma passe no Parlamento, que dependa do Chega, que meta em causa os atuais processos de combate à corrupção que existem em Portugal, de combate ao tráfico de influências e de combate à criminalidade grave que neste momento estão em curso",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da reunião do Chega com a ministra da Justiça e o ministro dos Assuntos Parlamentares sobre a preparação da reforma do processo penal.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100143/ventura-avisa-que-chega-nao-aceitara-reforma-da-justica-que-dificulte-combate-a-corrupcao",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "promessa",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo não tem nada de novo nem nada de concreto para apresentar aos partidos do ponto de vista normativo e só avança nesta área por pressão do Chega.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da reunião do Chega com a ministra da Justiça e o ministro dos Assuntos Parlamentares sobre a preparação da reforma do processo penal. Paráfrase da Lusa; só \"não tem nada de novo, nem nada de concreto para apresentar aos partidos do ponto de vista normativo\" e \"apenas por pressão\" vêm entre aspas. O Observador descreve o que foi apresentado como as conclusões de um grupo de peritos, ainda sem proposta legislativa fechada; Montenegro respondeu à noite (ver a2).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100143/ventura-avisa-que-chega-nao-aceitara-reforma-da-justica-que-dificulte-combate-a-corrupcao",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "As penas suspensas devem acabar para a maior parte dos crimes, nomeadamente os casos de violência doméstica grave, de criminalidade organizada ou relacionados com droga.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da reunião do Chega com a ministra da Justiça e o ministro dos Assuntos Parlamentares sobre a preparação da reforma do processo penal. Paráfrase da Lusa com citação parcial (\"devem acabar para a maior parte dos crimes\"); posição de política criminal, sem afirmação de facto.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100143/ventura-avisa-que-chega-nao-aceitara-reforma-da-justica-que-dificulte-combate-a-corrupcao",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "tudo o que tem a ver com a celeridade processual e tudo o que promova uma justiça mais rápida, uma justiça mais eficaz e uma justiça mais justa […] o Chega vai certamente aprovar",
+      "literal": true,
+      "autor": "Vanessa Barata",
+      "cargo": "Deputada do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas no Parlamento, no final da reunião do Chega com o Governo sobre a reforma do processo penal; a deputada não quis adiantar a posição do partido sobre os prazos vinculativos para as investigações.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099891/chega-disponivel-para-negociar-com-o-governo-reforma-do-processo-penal",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "promessa",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Não podemos chamar uma verdadeira reforma a uma reforma que tenha meras alterações pontuais. Se é para ser uma reforma, se é para ser a sério, temos que considerar um prisma muito mais alargado",
+      "literal": true,
+      "autor": "Vanessa Barata",
+      "cargo": "Deputada do Chega",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas no Parlamento, no final da reunião do Chega com o Governo sobre a reforma do processo penal.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099891/chega-disponivel-para-negociar-com-o-governo-reforma-do-processo-penal",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "Diário de Notícias",
+      "ECO",
+      "CNN Portugal",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "A recolha fez-se pelos feeds RSS de Notícias ao Minuto, RTP, CNN Portugal, ECO, Observador e Correio da Manhã e por WebSearch; a janela vai das 00:00 de 15 de dezembro às 06:50 de 16 de dezembro (hora de Lisboa). Na imprensa lida não surgiram votações do Chega na janela; a agenda do parlamento.pt e chega.pt não foram consultados.",
+      "A rede deste ambiente recusou folhanacional.pt (jornal do Chega), sapo.pt, jornaldenegocios.pt, pressnet.pt, presidencia.pt, euronews.com, sol.iol.pt e executivedigest.sapo.pt; tsf.pt, jn.pt e publico.pt devolveram erro. A nota da Presidência sobre a promulgação foi lida através da RTP e do ECO; os artigos do Público e do JN sobre Luís Neves e a Operação Influencer só pelo que outros meios reproduzem. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Ventura disse ter anunciado na última Convenção a intenção de restringir as penas suspensas; não foi possível abrir uma reportagem da Convenção que o confirme, pelo que essa parte não foi verificada.",
+      "Os artigos do ECO são em parte de acesso pago; usou-se apenas o texto visível."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 5
+    }
+  }
+}

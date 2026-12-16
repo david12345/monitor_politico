@@ -1,0 +1,484 @@
+{
+  "partido": "ps",
+  "data": "2026-12-16",
+  "gerado_em": "2026-12-16T06:53:00+00:00",
+  "janela": {
+    "de": "2026-12-15",
+    "ate": "2026-12-16"
+  },
+  "resumo": "No Entroncamento, José Luís Carneiro pediu ao Governo que abra os equipamentos sociais já construídos e criticou a falta de auscultação de diretores, autarcas e pais na reforma do ensino. A direção da bancada do PS foi a primeira da oposição a reunir-se com a Lufthansa sobre a TAP, e a eurodeputada Marta Temido chamou \"nuvem de fumo\" à reforma da Saúde, o que a ministra considerou \"um atrevimento\". Das cinco afirmações factuais, duas são verdadeiras e três não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No Entroncamento, Carneiro pede ao Governo a abertura dos equipamentos sociais já construídos",
+      "resumo": "A 15 de dezembro, no segundo dia da Semana do Setor Social e Solidário promovida pelo PS, José Luís Carneiro visitou o Centro de Educação e Reabilitação do Entroncamento (CERE) e a unidade de cuidados continuados da Misericórdia local. Pediu ao primeiro-ministro que abra os equipamentos sociais já construídos, muitos financiados pelo PRR e pelo programa PARES, e que crie um modelo de financiamento plurianual para as instituições. Segundo a Lusa, o CERE tem por abrir uma creche para 42 crianças e duas residências para 10 pessoas, à espera dos arranjos exteriores e da ligação à rede pública. Em relação ao dia anterior, o novo é o pedido de abertura imediata dos equipamentos concluídos.",
+      "data": "2026-12-15",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro pede ao Governo abertura de equipamentos sociais já construídos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099907/carneiro-pede-ao-governo-abertura-de-equipamentos-sociais-ja-construidos",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Carneiro acusa Governo de deixar ao abandono instituições prontas a funcionar",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/carneiro-acusa-governo-de-deixar-ao-abandono-instituicoes-prontas-a-funcionar_v1785741",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Líder do PS quer reforço do apoio no setor social",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/lider-do-ps-quer-reforco-do-apoio-no-setor-social_v1785635",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro critica a falta de auscultação de diretores, autarcas e pais na reforma da escolaridade obrigatória",
+      "resumo": "À margem da visita ao Entroncamento, a 15 de dezembro, o secretário-geral do PS disse que os diretores de escolas, os autarcas e as associações de pais não foram ouvidos antes de o Governo apresentar a proposta de reforma do sistema educativo. Afirmou que o PS aguarda a proposta e pediu ao ministro da Educação e ao primeiro-ministro diálogo e concertação, lembrando que a alteração da Lei de Bases terá de passar pela Assembleia da República. No mesmo dia, os diretores de todos os agrupamentos reuniram-se em Lisboa com o Ministério da Educação, e o presidente do Conselho de Escolas disse que a primeira impressão das propostas é positiva.",
+      "data": "2026-12-15",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Reforma do ensino. Carneiro critica falta de diálogo com escolas e pais",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099909/ps-critica-falta-de-auscultacao-na-reforma-educativa-e-pede-dialogo-ao-governo",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "OE2027: decreto saiu para Belém (artigo em direto)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/oe2027-decreto-saiu-para-belem-pr-tem-20-dias-para-promulgar-e-oito-para-eventual-pedido-ao-tc/",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Direção do grupo parlamentar do PS reúne-se com a Lufthansa sobre a parceria com a TAP",
+      "resumo": "Representantes da Lufthansa reuniram-se a 15 de dezembro, na Assembleia da República e a pedido da companhia alemã, com o líder parlamentar do PS, Eurico Brilhante Dias, o vice-presidente da bancada Luís Testa e o deputado Frederico Francisco, sobre a \"futura parceria\" com a TAP, segundo fonte socialista citada pela Lusa. O PS foi o primeiro partido da oposição a ser recebido. A reunião surge depois de o secretário de Estado das Infraestruturas ter desafiado a oposição, a 6 de dezembro, a explicar por que não avançar já com a venda de 100% da TAP; segundo o Expresso, citado pela Lusa, o PS não se oporia, para já, ao negócio, mas esperava mais informação.",
+      "data": "2026-12-15",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "TAP: Lufthansa e PS reuniram-se sobre \"parceria\" entre companhias aéreas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3100014/tap-lufthansa-e-ps-reuniram-se-hoje-sobre-futura-parceria-entre-companhias-aereas",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Lufthansa e PS reuniram-se sobre parceria com a TAP",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/15/tap-lufthansa-e-partido-socialista-reuniram-se-esta-terca-feira-sobre-futura-parceria-entre-companhias-aereas/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Lufthansa e PS reuniram-se sobre \"futura parceria\" entre companhias aéreas",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/lufthansa-e-ps-reuniram-se-sobre-futura-parceria-entre-companhias-aereas_n1785655",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS pede à ministra da Saúde uma avaliação independente dos hospitais de Vila Real, Chaves e Lamego",
+      "resumo": "Deputados do PS, com Rui Santos (eleito por Vila Real) como primeiro subscritor, entregaram a 15 de dezembro uma pergunta à ministra da Saúde sobre os três hospitais da ULS de Trás-os-Montes e Alto Douro, depois de o Sindicato dos Médicos do Norte ter alertado para falta de médicos e risco de colapso. A administração da ULS rejeita esse cenário e diz que não há escalas descobertas. O PS pede uma avaliação independente, o número de declarações de escusa de responsabilidade entregues e se foi pedida uma inspeção à IGAS.",
+      "data": "2026-12-15",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS exige avaliação independente a três hospitais",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/15/ps-exige-avaliacao-independente-aos-hospitais-de-vila-real-chaves-e-lamego-apos-alerta-de-colapso-do-sindicato/",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "PS exige intervenção do Governo nos hospitais de Trás-os-Montes",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ps-exige-intervencao-do-governo-nos-hospitais-de-tras-os-montes",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Eurodeputada Marta Temido critica a reforma da Saúde do Governo; ministra fala em \"atrevimento\"",
+      "resumo": "Em entrevista à Antena 1 em Estrasburgo, publicada a 15 de dezembro, a eurodeputada socialista e ex-ministra da Saúde Marta Temido disse estar cética quanto à reforma da Saúde que o Governo está a ultimar, chamou-lhe \"biombo\" e \"nuvem de fumo\" e discordou da extinção da Direção Executiva do SNS. Sobre o Pacto para a Saúde do Presidente, questionou se um compromisso com uma agenda executiva cabe nas competências presidenciais. A ministra Ana Paula Martins respondeu que Temido não conhece a reforma, ainda não apresentada, e que as críticas são \"um atrevimento bastante grande\".",
+      "data": "2026-12-15",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Marta Temido critica Reforma da Saúde: \"É uma nuvem de fumo para tapar incapacidade\" de resolver problemas",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/marta-temido-critica-reforma-da-saude-e-uma-nuvem-de-fumo-para-tapar-incapacidade-de-resolver-problemas_n1785489",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "\"É um atrevimento bastante grande\". Ministra da Saúde estranha críticas de antecessora a reforma do setor",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/e-um-atrevimento-bastante-grande-ministra-da-saude-estranha-criticas-de-antecessora-a-reforma-do-setor_v1785694",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PS vota a favor da continuidade dos projetos Housing First em Lisboa, mas critica atrasos nos pagamentos",
+      "resumo": "A Câmara de Lisboa aprovou a 15 de dezembro a continuidade de oito projetos Housing First, cerca de 1,7 milhões de euros para 260 habitações destinadas a pessoas em situação de sem-abrigo. O PS votou a favor, mas, em comunicado, pediu pagamentos atempados às organizações e um calendário para chegar às 400 vagas do plano municipal, dizendo que as verbas aprovadas se referem a vagas já existentes. A governação camarária disse à Lusa que a tramitação das renovações não significa recuo no compromisso com as entidades parceiras.",
+      "data": "2026-12-15",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Moedas criticado por atrasos no Housing First em Lisboa",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/16/lisboa-aprova-17-milhoes-para-housing-first-mas-oposicao-critica-atrasos-e-260-vagas-aquem-das-400-prometidas/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Governo ouve o PS na quinta-feira sobre a reforma do processo penal e a reforma do ensino",
+      "resumo": "A 15 de dezembro, a ministra da Justiça e o ministro dos Assuntos Parlamentares reuniram-se com os partidos para preparar a reforma do processo penal; a RTP diz que só o PS ficou por ouvir e a Lusa indica reuniões com o PS e o JPP na quinta-feira, 17 de dezembro. O ministro da Educação disse no mesmo dia que há reuniões marcadas para quinta-feira com os grupos parlamentares do PS e do Chega sobre a reforma do ensino, considerando os dois partidos \"essenciais\" porque a mudança vai ultrapassar a legislatura.",
+      "data": "2026-12-15",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo prepara reforma da justiça. Partidos mostram disponibilidade para colaborar",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/governo-prepara-reforma-da-justica-partidos-mostram-disponibilidade-para-colaborar_n1785678",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "Ministra espera o \"maior consenso possível\" na reforma do processo penal",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100211/ministra-da-justica-espera-o-maior-consenso-possivel-na-reforma-do-processo-penal",
+          "data_publicacao": "2026-12-15"
+        },
+        {
+          "titulo": "OE2027: decreto saiu para Belém (artigo em direto)",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/oe2027-decreto-saiu-para-belem-pr-tem-20-dias-para-promulgar-e-oito-para-eventual-pedido-ao-tc/",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Esses equipamentos estão, muitos deles, prontos para inaugurar",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas durante a visita ao Centro de Educação e Reabilitação do Entroncamento, na Semana do Setor Social e Solidário promovida pelo PS. Segundo a Lusa, disse também que há milhares de respostas sociais planeadas e financiadas pelos anteriores governos do PS à espera de entrar em funcionamento; a afirmação equivale à dos oito mil equipamentos, já avaliada a 15 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099907/carneiro-pede-ao-governo-abertura-de-equipamentos-sociais-ja-construidos",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma contagem pública de equipamentos sociais concluídos e por abrir; os números oficiais do PRR estão em lugares e não em equipamentos. O caso visitado, segundo a Lusa, confirma-se em parte: o edifício da creche e residências do CERE está construído, mas aguarda arranjos exteriores e a ligação à rede pública. Mantém-se a avaliação feita no relatório de 15 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Ministro da Economia e Coesão territorial: “PRR está totalmente executado”",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/ministro-da-economia-e-coesao-territorial-prr-esta-totalmente-executado",
+          "data": null,
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Carneiro pede ao Governo abertura de equipamentos sociais já construídos",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3099907/carneiro-pede-ao-governo-abertura-de-equipamentos-sociais-ja-construidos",
+          "data": "2026-12-15",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": "2026-12-15#f2"
+    },
+    {
+      "id": "f2",
+      "texto": "O compromisso assumido pelo anterior Governo do PS com os representantes do setor social e solidário previa que o Estado assegurasse 50% dos custos de financiamento das diferentes valências sociais das instituições.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas durante a visita ao Centro de Educação e Reabilitação do Entroncamento, na Semana do Setor Social e Solidário promovida pelo PS. A frase vem em discurso indireto na peça da Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099907/carneiro-pede-ao-governo-abertura-de-equipamentos-sociais-ja-construidos",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. O Pacto de Cooperação para a Solidariedade Social, assinado em dezembro de 2021 pelo Governo de António Costa, compromete o Estado a reforçar progressivamente as comparticipações até uma \"repartição equitativa dos custos médios por utente\", que a então ministra Ana Mendes Godinho traduziu em 50% em lares, centros de dia e apoio domiciliário. A meta não foi atingida: em outubro de 2026 a CNIS dizia que os acordos cobrem em média 38% a 40% dos custos. Na véspera, uma nota do PS atribuíra a Carneiro uma meta de 55%, que as fontes não confirmam; o valor agora referido coincide com as fontes.",
+      "evidencias": [
+        {
+          "titulo": "Comparticipação do Estado nos lares sobe para 50%",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2021/12/23/criancas-e-idosos-em-destaque-no-pacto-entre-governo-e-setor-social-a-ser-assinado-esta-quinta-feira/",
+          "data": "2021-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Greve nas IPSS está \"em cima da mesa\". Trabalhadores exigem aumentos",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3067354/greve-nas-ipss-esta-em-cima-da-mesa-trabalhadores-exigem-aumentos",
+          "data": "2026-10-15",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "É necessário que o Governo não deixe ao abandono estes milhares de instituições que por todo o país clamam por um Governo com sensibilidade",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas durante a visita ao Centro de Educação e Reabilitação do Entroncamento, na Semana do Setor Social e Solidário promovida pelo PS.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099907/carneiro-pede-ao-governo-abertura-de-equipamentos-sociais-ja-construidos",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Sabemos hoje que nenhum [dos diretores das escolas] foi ouvido antes de o Governo apresentar esta proposta. Também sabemos que os autarcas estão a lamentar o facto de não terem sido ouvidos",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas à margem da visita ao Entroncamento, sobre a proposta do Governo de reforma da escolaridade obrigatória.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099909/ps-critica-falta-de-auscultacao-na-reforma-educativa-e-pede-dialogo-ao-governo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foram encontrados dados públicos sobre se o Ministério da Educação consultou os diretores antes de apresentar a proposta. O que está documentado é que os diretores de todos os agrupamentos foram reunidos em Lisboa a 15 de dezembro, depois do anúncio, para a apresentação formal das propostas, e que o presidente do Conselho de Escolas disse que a primeira impressão é positiva. As declarações das associações de diretores e dos autarcas não puderam ser lidas (Renascença bloqueada neste ambiente).",
+      "evidencias": [
+        {
+          "titulo": "Diretores escolares acreditam que reformas anunciadas são consensuais, mas vão exigir tempo (artigo em direto)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/liveblogs/oe2027-decreto-saiu-para-belem-pr-tem-20-dias-para-promulgar-e-oito-para-eventual-pedido-ao-tc/",
+          "data": "2026-12-15",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Uma alteração à Lei de Bases do Sistema Educativo, de 1986, terá de passar pela Assembleia da República.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas à margem da visita ao Entroncamento, sobre a proposta do Governo de reforma da escolaridade obrigatória. Paráfrase da Lusa; Carneiro já tinha feito a mesma afirmação a 12 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099909/ps-critica-falta-de-auscultacao-na-reforma-educativa-e-pede-dialogo-ao-governo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "verdadeiro",
+      "explicacao": "O próprio Governo anunciou que, depois da consulta pública, apresentará à Assembleia da República uma proposta de alteração da Lei de Bases do Sistema Educativo (Lei n.º 46/86). Mantém-se a verificação do relatório de 13 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Governo aprova proposta de Reforma da Escolaridade Obrigatória para discussão pública",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-aprova-proposta-de-reforma-da-escolaridade-obrigatoria-para-discussao-publica",
+          "data": "2026-12-11",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Fim dos cursos científico-humanísticos e ensino primário de seis anos: as mudanças aprovadas pelo Governo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/11/fim-dos-cursos-cientifico-humanisticos-e-ensino-primario-de-seis-anos-as-mudancas-aprovadas-pelo-governo/",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": "2026-12-13#f1"
+    },
+    {
+      "id": "f6",
+      "texto": "O método do diálogo, da concertação, é essencial para que qualquer mudança política substantiva possa produzir os seus resultados",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas à margem da visita ao Entroncamento, sobre a proposta do Governo de reforma da escolaridade obrigatória.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099909/ps-critica-falta-de-auscultacao-na-reforma-educativa-e-pede-dialogo-ao-governo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Em dezembro, há milhares de alunos sem professores, mais um sintoma do falhanço das políticas do Governo também na educação.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-15",
+      "contexto": "Declarações aos jornalistas à margem da visita ao Entroncamento, sobre a proposta do Governo de reforma da escolaridade obrigatória. A Lusa relata a afirmação em discurso indireto; só \"falhanço das políticas de Governo, também no setor da educação\" vem entre aspas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3099909/ps-critica-falta-de-auscultacao-na-reforma-educativa-e-pede-dialogo-ao-governo",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A parte verificável é o número de alunos sem professor em dezembro. Em novembro, o ministro da Educação indicou 265 horários por preencher, a maioria no 1.º ciclo em Lisboa e Setúbal, e prometeu dados sobre alunos sem aulas a partir de 14 de dezembro; esses dados não foram encontrados. Um horário por preencher não equivale a uma turma sem aulas, e as estimativas da Fenprof (sítio bloqueado neste ambiente) não puderam ser confirmadas, pelo que não é possível dizer se são milhares.",
+      "evidencias": [
+        {
+          "titulo": "Ministério vai ter dados sobre alunos sem aulas a 14 de dezembro",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3078718/ministerio-vai-ter-dados-sobre-alunos-sem-aulas-a-14-de-dezembro",
+          "data": "2026-11-04",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Viver no interior não pode significar ter acesso a cuidados de saúde menos seguros ou de pior qualidade.",
+      "literal": true,
+      "autor": "Rui Santos",
+      "cargo": "Deputado do PS eleito por Vila Real",
+      "data": "2026-12-15",
+      "contexto": "Justificação da pergunta à ministra da Saúde sobre os hospitais de Vila Real, Chaves e Lamego, entregue na Assembleia da República.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/15/ps-exige-avaliacao-independente-aos-hospitais-de-vila-real-chaves-e-lamego-apos-alerta-de-colapso-do-sindicato/",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Há um certo desespero decorrente do que são os problemas na Saúde e acha-se que se resolve tudo com uma reforma e depois vamos acumulando medidas sem nunca ir à causa dos problemas e sem testar soluções",
+      "literal": true,
+      "autor": "Marta Temido",
+      "cargo": "Eurodeputada do PS e ex-ministra da Saúde",
+      "data": "2026-12-15",
+      "contexto": "Entrevista à Antena 1, em Estrasburgo, sobre a reforma da Saúde que o Governo está a ultimar.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/marta-temido-critica-reforma-da-saude-e-uma-nuvem-de-fumo-para-tapar-incapacidade-de-resolver-problemas_n1785489",
+        "data_publicacao": "2026-12-15"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "Não basta abrir vagas ou assinar protocolos, é preciso garantir que as respostas protocoladas têm condições financeiras para funcionar com dignidade, com equipas técnicas estáveis e com qualidade no acompanhamento das pessoas",
+      "literal": true,
+      "autor": "Sérgio Cintra",
+      "cargo": "Vereador do PS na Câmara Municipal de Lisboa",
+      "data": "2026-12-15",
+      "contexto": "Reunião da Câmara de Lisboa que aprovou a continuidade de oito projetos Housing First; a frase vem do comunicado do PS citado pela Lusa.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/16/lisboa-aprova-17-milhoes-para-housing-first-mas-oposicao-critica-atrasos-e-260-vagas-aquem-das-400-prometidas/",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "ECO",
+      "Público (lista de Política)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "O WebSearch devolveu sobretudo resultados antigos; a recolha fez-se pelos feeds RSS do Notícias ao Minuto, Observador, RTP e ECO e pelas páginas de Política do Observador, CNN Portugal e Correio da Manhã. A janela vai das 00:00 de 15 de dezembro às cerca de 07:15 de 16 de dezembro (hora de Lisboa).",
+      "ps.pt devolveu uma página de verificação anti-robô (Cloudflare) e não foi lido. As páginas do DN (RSS e Política) devolveram erro 404; Expresso, SIC Notícias, JN e TSF responderam 403. O Público só foi lido na lista de títulos: a peça de 16 de dezembro sobre o adiamento da eleição do conselho de fiscalização das secretas (que envolve o PS) não pôde ser aberta e não entra no relatório.",
+      "Recusados pela rede deste ambiente: fenprof.pt, presidencia.pt e pressnet.pt; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido (a peça da Renascença sobre a reação dos diretores à reforma educativa não foi lida). Nenhum fact-check publicado na janela foi encontrado.",
+      "As peças da RTP sobre Carneiro e o setor social são vídeos com um parágrafo de texto; as citações vêm da Lusa (Notícias ao Minuto).",
+      "O texto do Pacto de Cooperação de 2021 não foi aberto na fonte primária; a verificação apoia-se em imprensa. Os dados do Ministério da Educação sobre alunos sem aulas, prometidos para 14 de dezembro, não foram encontrados.",
+      "Notas locais da janela não registadas como acontecimentos por menor relevância: intervenção do PS na sessão solene dos 50 anos do poder local na Assembleia Municipal de Lisboa, crítica do PS de São João da Madeira a um ajuste direto e abstenção do PS que viabilizou o orçamento da Murtosa."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 3,
+      "sem_veredicto": 5
+    }
+  }
+}
