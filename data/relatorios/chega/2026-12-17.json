@@ -1,0 +1,319 @@
+{
+  "partido": "chega",
+  "data": "2026-12-17",
+  "gerado_em": "2026-12-17T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-16",
+    "ate": "2026-12-17"
+  },
+  "resumo": "O dia do Chega voltou a ser marcado pela saída de Bruno Nunes: o ex-deputado do partido recorreu ao Tribunal Constitucional contra a expulsão e, em entrevista, falou num \"PREC\" no Chega; o PS pediu à comissão de Transparência que avalie as cartas de renúncia sem data assinadas pelos deputados do partido; e a conferência de líderes sentou Nunes na última fila, contra a proposta do Chega. No Parlamento, André Ventura disse que a oferta da Lufthansa pela TAP fica 650 milhões de euros abaixo do que o Estado lá pôs, o que o monitor classifica como maioritariamente verdadeiro. O Chega viabilizou ainda, com o PSD, a redução da lista de paraísos fiscais e aprovou com o PS a audição de Mário Centeno e Álvaro Santos Pereira sobre a sede do Banco de Portugal.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Bruno Nunes recorre ao Tribunal Constitucional contra a expulsão do Chega e fala num \"PREC\" no partido",
+      "resumo": "Desenvolvimento novo do caso relatado desde 12 de dezembro: a 16 de dezembro, o deputado não inscrito Bruno Nunes, eleito pelo Chega, disse à Lusa que apresentava nesse dia uma participação no Tribunal Constitucional contra a expulsão decidida pelo Conselho de Jurisdição Nacional do partido, alegando: \"Não fui notificado, não sei do que fui acusado, nem existiram mecanismos de direito à defesa\". Admitiu avançar com uma queixa contra os membros desse órgão, entre os quais a deputada Cristina Rodrigues, se o tribunal lhe der razão. À noite, em entrevista à SIC Notícias, disse que o Chega atravessa uma \"crise ideológica\", que o Conselho de Jurisdição \"tem sido um órgão de saneamento político\" e que foi alvo de \"um PREC no Chega\"; elogiou André Ventura (\"um parlamentar brilhante\") e garantiu que não volta ao partido. O Chega não reagiu publicamente nas fontes consultadas; a decisão de expulsão publicada pelo partido invoca o Regulamento Disciplinar sem indicar o motivo.",
+      "data": "2026-12-16",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Bruno Nunes recorre ao Tribunal Constitucional para contestar expulsão do Chega",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/bruno-nunes-recorre-ao-tribunal-constitucional-para-contestar-expulsao-do-chega_n1785848",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Bruno Nunes contesta expulsão do Chega no Tribunal Constitucional e não descarta queixa-crime",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/16/bruno-nunes-contesta-expulsao-do-chega-no-tribunal-constitucional-e-nao-descarta-queixa-crime/",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Bruno Nunes considera que Chega atravessa \"crise ideológica\" e acusa Cristina Rodrigues de \"prejudicar o partido\"",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/bruno-nunes/chega/agencia-lusa-bruno-nunes-considera-que-chega-atravessa-crise-ideologica-e-acusa-cristina-rodrigues-de-prejudicar-o-partido/20261216/6b23247c0cf22114c912b5d5",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Bruno Nunes fala em \"PREC no Chega\", com críticas a Rodrigues. E Ventura?",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3100974/bruno-nunes-fala-em-prec-no-chega-com-criticas-a-rodrigues-e-ventura",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "\"Fui vítima de um PREC.\" Bruno Nunes deixa garantia de que não volta ao Chega",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/17/fui-vitima-de-um-prec-bruno-nunes-deixa-garantia-que-nao-volta-ao-chega/",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "PS pede à comissão de Transparência que avalie as cartas de renúncia sem data dos deputados do Chega",
+      "resumo": "No arranque do plenário de 16 de dezembro, o deputado do PS Pedro Delgado Alves anunciou um requerimento à Comissão de Transparência e Estatuto dos Deputados para que avalie a conformidade com a Constituição e com o Código de Conduta da \"prática de existência de cartas de renúncia antecipada ao mandato, sem data\", e que proceda a inquérito sobre eventual violação de deveres dos deputados. Em causa estão as cartas que, segundo André Ventura, todos os deputados do Chega (incluindo ele) assinaram no início da legislatura e que o líder do Chega tem defendido como \"um compromisso prévio dos deputados com o partido\". Nas fontes consultadas não houve reação do Chega ao requerimento.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS pede inquérito às cartas de renúncia sem data dos deputados do Chega",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100754/ps-pede-a-comissao-de-transparencia-que-avalie-cartas-de-renuncia-sem-data-do-chega",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "PS pede à Comissão de Transparência que avalie cartas de renúncia sem data assinadas pelos deputados do Chega",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/16/ps-pede-a-comissao-de-transparencia-que-avalie-cartas-de-renuncia-sem-data-assinadas-pelos-deputados-do-chega/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Conferência de líderes senta Bruno Nunes na última fila; Chega vota contra o recurso do deputado",
+      "resumo": "A 16 de dezembro, a conferência de líderes decidiu, \"por amplo consenso\", que Bruno Nunes se sentará na última fila do plenário, entre as bancadas do PSD e do Chega, no lugar ocupado na anterior legislatura por Miguel Arruda. A decisão contrariou o pedido de Nunes (terceira fila, atrás do deputado do CDS João Almeida) e a proposta do Chega, que o queria entre as bancadas do PSD e do PS. No plenário, o presidente da AR não admitiu o recurso de Nunes, e o recurso dessa não admissão foi rejeitado com os votos contra do Chega, PSD, PS, Livre, BE e PCP e a abstenção de CDS, IL e JPP; Aguiar-Branco admitiu que o tema volte à próxima conferência de líderes.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Bruno Nunes vai ocupar antigo lugar de Miguel Arruda no Parlamento",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100559/bruno-nunes-vai-sentar-se-na-ultima-fila-do-plenario-entre-as-bancadas-do-psd-e-chega",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Bruno Nunes recorre de lugar que lhe foi atribuído no plenário e conferência de líderes pode voltar ao tema",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/bruno-nunes/lugar-no-plenario/agencia-lusa-bruno-nunes-recorre-de-lugar-que-lhe-foi-atribuido-no-plenario-e-conferencia-de-lideres-pode-voltar-ao-tema/20261216/6b22ba490cf22114c912b543",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ventura questiona Pinto Luz sobre a diferença entre a oferta da Lufthansa e o dinheiro público posto na TAP",
+      "resumo": "No debate setorial com o ministro das Infraestruturas, Miguel Pinto Luz, na Assembleia da República, a 16 de dezembro, André Ventura repetiu que os contribuintes têm de receber de volta o que puseram na TAP e apontou uma diferença de cerca de 650 milhões de euros entre os 3,2 mil milhões injetados e os 2.552 milhões oferecidos pela Lufthansa pela totalidade da empresa; defendeu ainda a garantia das rotas da diáspora e da centralidade do hub de Lisboa. O ministro respondeu que os 3,2 mil milhões têm de ser atualizados e que a proposta deve ser somada a outros investimentos prometidos pela Lufthansa (Tancos, Aveiro, frota) e aos dividendos futuros da participação de 5% no grupo alemão. O Governo tem pedido aos partidos que clarifiquem a posição sobre a venda total.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Pinto Luz pede aos partidos que clarifiquem posição sobre venda de 100% da TAP. \"Há um caminho que tem de ser decidido\"",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Pinto Luz diz que caderno de encargos \"apontava\" para a venda da TAP a 100%",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-diz-que-caderno-de-encargos-apontava-para-a-venda-da-tap-a-100",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Reaver ajuda, contrapartidas e garantias. O que exigem PS e Chega para não travarem venda total da TAP",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/16/reaver-ajuda-contrapartidas-e-garantias-o-que-exigem-ps-e-chega-para-nao-travarem-venda-total-da-tap/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Chega vota com o PSD a redução da lista nacional de paraísos fiscais de 77 para oito",
+      "resumo": "A 16 de dezembro, na Comissão de Orçamento, Finanças e Administração Pública, foi aprovada na especialidade, com os votos favoráveis do PSD e do Chega e a abstenção do PS, a proposta do Governo, com alterações do PSD e do CDS-PP, que faz a lista portuguesa de paraísos fiscais corresponder à lista da UE de jurisdições não cooperantes, passando de 77 para oito territórios (o deputado do PS António Mendonça Mendes votou a favor, a título individual). Uma proposta de alteração do Chega foi chumbada com o voto contra do PSD; a fonte não detalha o seu conteúdo.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Parlamento aprova reduzir lista de paraísos fiscais de 77 para oito",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100677/parlamento-aprova-reduzir-lista-de-paraisos-fiscais-de-77-para-oito",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PS e Chega aprovam audições de Álvaro Santos Pereira e Mário Centeno sobre a nova sede do Banco de Portugal",
+      "resumo": "Na Comissão de Orçamento e Finanças, a 16 de dezembro, PS e Chega aprovaram, com o voto contra do PSD, um requerimento do PS para ouvir o governador do Banco de Portugal, Álvaro Santos Pereira, e o antecessor, Mário Centeno, sobre a alteração do contrato-promessa da futura sede em Entrecampos (um edifício em vez de dois, com investimento estimado de 225 milhões de euros, menos 35 milhões). O PS aceitou a proposta do Chega para ouvir também Centeno; o deputado do Chega Eduardo Teixeira defendeu uma audição conjunta, mas a versão aprovada prevê audições separadas.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Nova sede do BdP. PS e Chega chamam Centeno e Santos Pereira à AR",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100563/santos-pereira-e-centeno-chamados-de-novo-a-ar-sobre-nova-sede-do-banco-de-portugal",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Eleito do Chega numa assembleia de freguesia de Almada deixa o partido",
+      "resumo": "Bruno de Brito, eleito pelo Chega para a Assembleia de Freguesia da União das Freguesias de Caparica e Trafaria, em Almada, anunciou a 16 de dezembro, num comunicado no Facebook citado pelo Notícias ao Minuto, que deixa o partido, \"profundamente desiludido com o partido que encontrei por dentro\", e que continuará no cargo como independente. Diz continuar a acreditar em André Ventura e ter sido alvo de \"ataques e de afirmações\" que considera difamatórias por parte de membros do partido. Nas fontes consultadas não houve reação do Chega.",
+      "data": "2026-12-16",
+      "categoria": "interno",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Autarca em Almada sai do Chega. Diz-se \"desiludido\" e alvo de ataques",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3100900/autarca-em-almada-sai-do-chega-diz-se-desiludido-e-alvo-de-ataques",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É um valor mais baixo em 650 milhões de euros do que aquele que lá pusemos só na pandemia",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-16",
+      "contexto": "Debate setorial com o ministro das Infraestruturas, Miguel Pinto Luz, na Assembleia da República. Ventura referia-se aos 2,55 mil milhões de euros que a Lufthansa propõe pagar pela totalidade da TAP, comparados com os 3,2 mil milhões de euros de apoio público à companhia.",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-diz-que-caderno-de-encargos-apontava-para-a-venda-da-tap-a-100",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A conta está certa no essencial: a Lufthansa ofereceu 1.201 milhões por 49,9% e 1.351 milhões (863 milhões em dinheiro e 488 milhões em ações do grupo alemão) pelos restantes 50,1%, ou seja 2.552 milhões, e o auxílio de Estado autorizado pela Comissão Europeia em 2021 \"aproxima-se dos 3,2 mil milhões\", o que dá cerca de 650 milhões de diferença. Há imprecisões: os 3,2 mil milhões são um teto autorizado e incluem um empréstimo de privados de 360 milhões com garantia do Estado, não apenas dinheiro posto pelo Estado; e a comparação deixa de fora os dividendos futuros e os investimentos que o Governo associa à proposta, enquanto o ministro alegou, em sentido contrário, que o valor dos apoios atualizado pela inflação seria maior.",
+      "evidencias": [
+        {
+          "titulo": "Comissão Europeia aprova plano de reestruturação da TAP",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/pt/gc22/comunicacao/noticias/comissao-europeia-aprova-plano-de-reestruturacao-da-tap",
+          "data": "2021-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Apoios à TAP chegam aos 3.200 ME, refere o ministro das Infraestruturas",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/apoios-a-tap-chegam-aos-3200-me-refere-o-ministro-das-infraestruturas_n1371955",
+          "data": "2021-12-21",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Pinto Luz pede aos partidos que clarifiquem posição sobre venda de 100% da TAP",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Reaver ajuda, contrapartidas e garantias. O que exigem PS e Chega para não travarem venda total da TAP",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/16/reaver-ajuda-contrapartidas-e-garantias-o-que-exigem-ps-e-chega-para-nao-travarem-venda-total-da-tap/",
+          "data": "2026-12-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "os contribuintes têm de receber de volta o que colocaram na TAP. Os contribuintes estão fartos de salvar as empresas públicas para depois as darmos a outras empresas internacionais",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-16",
+      "contexto": "Debate setorial com o ministro das Infraestruturas, Miguel Pinto Luz, na Assembleia da República, a propósito da possível venda total da TAP à Lufthansa.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "É preciso garantir que temos uma companhia de bandeira em Portugal.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-16",
+      "contexto": "Debate setorial com o ministro das Infraestruturas na Assembleia da República, sobre a venda total da TAP. Ventura acrescentou que \"todos os grandes países têm uma companhia de bandeira\" e rejeitou \"novos novobancos em Portugal\"; essa generalização não foi verificada por depender da definição de \"companhia de bandeira\".",
+      "origem": {
+        "meio": "Correio da Manhã (Lusa)",
+        "url": "https://www.cmjornal.pt/politica/detalhe/pinto-luz-diz-que-caderno-de-encargos-apontava-para-a-venda-da-tap-a-100",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O protesto pela habitação na Praça do Município foi uma manifestação sobretudo de ativistas do BE para provocar distúrbios; só lamenta que a polícia tenha tido tanta paciência.",
+      "literal": false,
+      "autor": "Bruno Mascarenhas",
+      "cargo": "Vereador do Chega na Câmara Municipal de Lisboa",
+      "data": "2026-12-16",
+      "contexto": "Reunião pública da Câmara Municipal de Lisboa, depois de Carlos Moedas negar ter impedido o protesto pela habitação na Praça do Município. Paráfrase da Lusa; só \"sobretudo de ativistas do BE\" e \"tanta paciência\" vêm entre aspas. Caracterização de natureza política sobre um protesto, na linha do que André Ventura disse a 14 e 15 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100783/habitacao-moedas-nega-ter-impedido-protesto-oposicao-critica-dualidade-de-criterios",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Juízo político; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "CNN Portugal",
+      "ECO",
+      "Correio da Manhã",
+      "Governo de Portugal (portugal.gov.pt)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa (o comunicado do eleito de Almada foi lido através do Notícias ao Minuto).",
+      "A recolha fez-se pelos feeds RSS de Notícias ao Minuto, Observador, RTP, CNN Portugal, ECO e Correio da Manhã e por WebSearch; a janela vai das 00:00 de 16 de dezembro às cerca de 07:00 de 17 de dezembro (hora de Lisboa). chega.pt e a agenda do parlamento.pt não foram consultados.",
+      "Não foram encontradas na imprensa reações do Chega ao suplemento extraordinário do abono de família anunciado pelo Governo a 16 de dezembro, ao requerimento do PS sobre as cartas de renúncia, à queixa de Bruno Nunes no Tribunal Constitucional nem à carta de renúncia do deputado do PS Pedro Vaz. A interpelação do Livre sobre jogo online decorre a 17 de dezembro, fora da janela.",
+      "As declarações de Bruno Nunes ficaram como acontecimento e não como afirmações: foi expulso do Chega e é deputado não inscrito, pelo que já não fala em nome do partido.",
+      "Ficou de fora, por limite de acontecimentos e menor relevância, o requerimento do grupo parlamentar do Chega ao ministro da Educação sobre uma alegada tentativa de agressão a uma aluna numa escola de Santiago do Cacém (Notícias ao Minuto, 16/12); não se identifica a aluna, por ser menor e cidadã privada.",
+      "tsf.pt devolveu erro e executivedigest.sapo.pt foi recusado pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. Os artigos do ECO e do Observador são em parte de acesso pago; usou-se apenas o texto visível."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}

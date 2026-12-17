@@ -1,0 +1,548 @@
+{
+  "partido": "psd",
+  "data": "2026-12-17",
+  "gerado_em": "2026-12-17T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-16",
+    "ate": "2026-12-17"
+  },
+  "resumo": "Luís Montenegro anunciou um suplemento extraordinário igual a um mês de abono de família, pago numa prestação única até 31 de dezembro a cerca de 700 mil famílias (120 milhões de euros); o Governo apresentou-o como mais justo do que o IVA zero e Hugo Soares acusou a oposição de estar \"perdida\". No mesmo Conselho de Ministros foi aprovado o salário mínimo de 970 euros para 2027 e o Plano Nacional de Integração de Imigrantes; Pinto Luz defendeu no Parlamento a lei das rendas e a venda da TAP, Montenegro esteve no Conselho Europeu e, em Lisboa, Moedas e Gonçalo Reis responderam a críticas da oposição. Das seis afirmações factuais, uma é verdadeira (a subida de 18% do salário mínimo), três estão certas no essencial com ressalvas e duas não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro anuncia suplemento extraordinário de 100% do abono de família, pago até 31 de dezembro",
+      "resumo": "A 16 de dezembro, à margem do Conselho de Ministros, o primeiro-ministro e presidente do PSD, Luís Montenegro, anunciou um suplemento extraordinário igual a 100% do abono de família (crianças e jovens, pré-natal e majorações para famílias monoparentais), pago numa prestação única até 31 de dezembro a cerca de 700 mil famílias e 1,045 milhões de crianças e jovens, com um custo de 120 milhões de euros. Justificou-o com a subida do custo de vida e com a execução orçamental de 2026. O ministro da Presidência, António Leitão Amaro, disse que a medida é \"mais justa, mais eficaz e mais respeitadora da liberdade\" do que o IVA zero aprovado no Orçamento para 2027, que o Governo não pretende aplicar. No Parlamento, o líder parlamentar do PSD, Hugo Soares, atribuiu a medida à \"excelente execução orçamental\"; a líder parlamentar do PCP, Paula Santos, disse que prova que \"a realidade se impôs\" ao \"país ficcionado\" do Governo.",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Governo anuncia \"suplemento extraordinário\" de 100% do abono de família",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3100580/governo-anuncia-suplemento-extraordinario-de-100-do-abono-de-familia",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "\"Prestação única\". Montenegro anuncia suplemento extraordinário ao abono de família",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/prestacao-unica-montenegro-anuncia-suplemento-extraordinario-ao-abono-de-familia_n1785866",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Abono a dobrar? Medida mais \"justa e eficaz\" que IVA zero, diz Governo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100811/governo-defende-que-duplicacao-do-abono-e-medida-mais-justa-e-eficaz-do-que-iva-zero",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "PSD defende suplemento de 100% do abono de família e critica oposição",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100742/psd-defende-suplemento-de-100-do-abono-de-familia-e-critica-oposicao",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "PCP diz que suplemento contraria \"país ficcionado\" do Governo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100698/pcp-diz-que-suplemento-extraordinario-sobre-abono-contraria-pais-ficcionado-do-governo",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Governo aprova salário mínimo de 970 euros em 2027; Montenegro alerta contra \"aventuras\" orçamentais",
+      "resumo": "O Conselho de Ministros de 16 de dezembro aprovou a subida do salário mínimo nacional de 920 para 970 euros em 2027, em linha com o acordo tripartido de Concertação Social, anunciou António Leitão Amaro, que referiu também a atualização da base remuneratória da Função Pública para 995,51 euros. Na declaração em São Bento, Luís Montenegro disse que o salário mínimo \"já subiu 18%\" desde que o Governo tomou posse e que o país precisa de \"não entrar em aventuras que podem ser muito apelativas hoje, mas muito prejudiciais amanhã\". Questionado sobre a hipótese de o Orçamento para 2027 não entrar em vigor a 1 de janeiro, Leitão Amaro disse que o Governo está preparado para \"todos os cenários\" e que não vai \"fazer uma birra\".",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Governo aprova aumento do salário mínimo nacional para 970 euros em 2027",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/salario-minimo/salario-minimo-nacional/governo-aprova-aumento-do-salario-minimo-nacional-para-970-euros-em-2027/20261216/6b22beaf0cf294b9345ee247",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Montenegro defende equilíbrio orçamental e alerta contra \"aventuras\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100632/montenegro-avisa-que-pais-tem-de-manter-pes-na-terra-sem-entrar-em-aventuras",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "OE2027. Governo admite todos os cenários: \"Não vamos fazer uma birra\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100779/oe2027-governo-preparado-para-todos-os-cenarios-sem-birras-nem-atirar-toalha-ao-chao",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Governo aprova Plano Nacional de Integração de Imigrantes; Leitão Amaro diz que as expulsões estão a aumentar",
+      "resumo": "O Conselho de Ministros de 16 de dezembro aprovou o Plano Nacional de Integração de Imigrantes, que será apresentado publicamente na sexta-feira, 18 de dezembro, Dia Internacional dos Migrantes, como \"segunda fase\" da política migratória. O ministro da Presidência, António Leitão Amaro, disse que é \"cedo\" para um balanço da lei do retorno e asilo, em vigor desde 26 de setembro, mas afirmou que já há um crescimento das ordens de abandono e dos retornos voluntários e coercivos. Foi questionado sobre os dados da PSP segundo os quais mais de 2.000 estrangeiros foram detidos nos primeiros 11 meses do ano por permanência ilegal e outros crimes.",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Expulsões de imigrantes estão a aumentar, diz Leitão Amaro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100830/governo-fala-em-crescimento-das-expulsoes-de-imigrantes-com-nova-lei",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Governo fala em crescimento das expulsões de imigrantes com nova lei",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/lei-de-retorno-e-asilo/expulsoes-de-imigrantes/governo-fala-em-crescimento-das-expulsoes-de-imigrantes-com-nova-lei/20261216/6b22da9f0cf2c0fc744ba054",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Governo aprova Plano Nacional de Integração de Imigrantes",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/governo-aprova-plano-nacional-de-integracao-de-imigrantes_n1785939",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Pinto Luz no debate setorial: lei das rendas \"não é para cair\", 70 mil casas contratadas até ao fim de 2027 e caderno de encargos da TAP",
+      "resumo": "No debate setorial de 16 de dezembro na Assembleia da República, o ministro das Infraestruturas e Habitação, Miguel Pinto Luz (vogal da Comissão Política Nacional do PSD), disse que \"a lei das rendas não é para cair\" e que não haverá \"despejos selvagens\", anunciou para janeiro a reestruturação do IHRU, cujo parque habitacional passará para os municípios, e disse que haverá 70 mil casas contratadas até ao final de 2027. Afirmou que o caderno de encargos da privatização da TAP já \"apontava\" para a venda de 100% e convidou os partidos a um consenso; garantiu ainda que as primeiras três de 22 novas automotoras irão para a linha de Beja, no dia em que o Presidente da República fez essa viagem de comboio. A oposição contrapôs a subida de 16,5% no preço das casas num ano.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Habitação: Ministro Pinto Luz diz que lei das rendas \"não é para cair\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100833/habitacao-ministro-pinto-luz-diz-que-lei-das-rendas-nao-e-para-cair",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Governo apresenta reestruturação do IHRU em janeiro",
+          "meio": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/reestruturacao-do-ihru/ihru-em-janeiro/governo-apresenta-reestruturacao-do-ihru-em-janeiro/20261216/6b22e0f00cf22114c912b589",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Pinto Luz: Caderno de encargos da TAP \"apontava\" para venda a 100%",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3100801/pinto-luz-caderno-de-encargos-da-tap-apontava-para-venda-a-100",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Pinto Luz promete três novas automotoras para ligação a Beja",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/16/pinto-luz-promete-tres-novas-automotoras-para-ligacao-a-beja/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "No Conselho Europeu, Montenegro pede acordo rápido sobre o orçamento da UE e lamenta ausência de Zelensky no G20",
+      "resumo": "À chegada à reunião do Conselho Europeu de 16 de dezembro, em Bruxelas, Luís Montenegro disse esperar um acordo \"tão rápido quanto possível\" sobre o Quadro Financeiro Plurianual 2028-2034, cuja discussão foi adiada para janeiro, e sobre a previsibilidade do apoio financeiro à Ucrânia. Disse que Portugal não se opõe a que se explore o uso dos ativos russos congelados, atendendo à estabilidade financeira. Lamentou \"profundamente\" que Zelensky não tenha sido convidado para a cimeira do G20 em Miami e disse rever-se na posição dos líderes europeus que lá estiveram.",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Primeiro-ministro espera acordo orçamental da UE \"tão rápido quanto possível\"",
+          "meio": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/16/primeiro-ministro-espera-acordo-orcamental-da-ue-tao-rapido-quanto-possivel/",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Montenegro lamenta ausência de Zelensky no G20 e saúda posição europeia",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100895/montenegro-lamenta-ausencia-de-zelensky-no-g20-e-sauda-posicao-europeia",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Em reunião de Câmara, Moedas nega ter impedido protestos e Gonçalo Reis recusa conflito de interesses",
+      "resumo": "Na reunião pública da Câmara de Lisboa de 16 de dezembro, o presidente, Carlos Moedas (vice-presidente do PSD), disse que a autarquia \"não impediu a realização de nenhuma iniciativa\" na Praça do Município, que seguiu uma avaliação de segurança desfavorável da PSP e propôs três locais alternativos; PS, BE, Livre e PCP acusaram-no de dualidade de critérios. O vice-presidente Gonçalo Reis (PSD) recusou qualquer conflito de interesses depois de a Sábado ter noticiado que não declarou ligações a duas empresas após a tomada de posse. O PS acusou ainda Moedas de \"mentir\" ao classificar como intermédios os relatórios do CATIM sobre os cabos dos elevadores, que a Carris diz serem finais; Gonçalo Reis respondeu que é \"desadequado dizer que o presidente mente\". O desenvolvimento novo face ao relatório de 15 de dezembro é a resposta de Moedas na reunião de Câmara.",
+      "data": "2026-12-16",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Moedas nega ter impedido protestos. Bloco fala em comportamento de xerife",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100783/habitacao-moedas-nega-ter-impedido-protesto-oposicao-critica-dualidade-de-criterios",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Gonçalo Reis recusa conflito de interesses após tomar posse em Lisboa",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100890/goncalo-reis-psd-recusa-conflito-de-interesses-apos-tomar-posse-na-camara-de-lisboa",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "PS acusa Moedas de voltar a mentir sobre relatórios do Elevador da Glória",
+          "meio": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/16/ps-acusa-moedas-de-voltar-a-mentir-sobre-relatorios-do-elevador-da-gloria/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Comissão de Orçamento aprova, com alterações do PSD e CDS-PP, lista de paraísos fiscais igual à da UE",
+      "resumo": "A 16 de dezembro, a Comissão de Orçamento, Finanças e Administração Pública aprovou na especialidade a proposta de lei do Governo sobre a lista de paraísos fiscais, com uma alteração do PSD e do CDS-PP que faz a lista nacional corresponder à lista da UE de jurisdições não cooperantes, o que a reduz de 77 para as atuais oito. Votaram a favor o PSD e o Chega; o PS absteve-se, com o voto favorável do deputado António Mendonça Mendes. Uma proposta do Chega foi chumbada com o voto contra do PSD. O texto ainda vai a votação final global em plenário.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Parlamento aprova redução da lista de paraísos fiscais que passa a ser igual à da UE",
+          "meio": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/politica/parlamento-aprova-reducao-da-lista-de-paraisos-fiscais-que-passa-a-ser-igual-a-da-ue_n1785901",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Parlamento aprova reduzir lista de paraísos fiscais de 77 para oito",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100677/parlamento-aprova-reduzir-lista-de-paraisos-fiscais-de-77-para-oito",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Ainda hoje decidimos também, não é nenhuma novidade, mas foi a decisão formal, aumentar para 970 euros o salário mínimo nacional, que já subiu 18% desde que nós fomos investidos nestas funções",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-16",
+      "contexto": "Declaração na residência oficial, em São Bento, depois de anunciar o suplemento extraordinário do abono de família.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100632/montenegro-avisa-que-pais-tem-de-manter-pes-na-terra-sem-entrar-em-aventuras",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Quando o Governo de Montenegro tomou posse, em abril de 2024, o salário mínimo era de 820 euros; subiu para 870 euros em 2025 e para 920 euros em 2026, segundo os comunicados do Governo sobre os decretos-leis respetivos, e foi agora aprovado em 970 euros para 2027. De 820 para 970 euros são mais 150 euros, uma subida nominal de 18,3%. O valor de 820 euros tinha sido fixado pelo Governo anterior, do PS, e a percentagem é nominal, sem descontar a inflação.",
+      "evidencias": [
+        {
+          "titulo": "Salário mínimo nacional aumenta de 820 para 870 euros a 1 de janeiro de 2025",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc24/comunicacao/noticias/salario-minimo-nacional-aumenta-de-820-para-870-euros-a-1-de-janeiro-de-2025",
+          "data": "2024-11-28",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo aumenta salário mínimo para 920 euros em 2026",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026",
+          "data": "2025-12-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo aprova aumento do salário mínimo nacional para 970 euros em 2027",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/salario-minimo/salario-minimo-nacional/governo-aprova-aumento-do-salario-minimo-nacional-para-970-euros-em-2027/20261216/6b22beaf0cf294b9345ee247",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O país precisa de credibilidade, previsibilidade, solidariedade - solidariedade no momento e solidariedade intergeracional - precisa de equilíbrio, precisa de conciliação, precisa de não entrar em aventuras que podem ser muito apelativas hoje, mas muito prejudiciais amanhã",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro",
+      "data": "2026-12-16",
+      "contexto": "Declaração na residência oficial, em São Bento, sobre o equilíbrio orçamental, depois de anunciar o suplemento do abono de família.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100632/montenegro-avisa-que-pais-tem-de-manter-pes-na-terra-sem-entrar-em-aventuras",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor sobre a política orçamental; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Nas contas do PS, o IVA zero significava 90 milhões de euros - portanto menos que os 120 -, cerca de 9 cêntimos por pessoa por dia",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-16",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, ao comparar o suplemento do abono de família (120 milhões de euros) com o IVA zero no cabaz alimentar aprovado no Orçamento para 2027 por proposta do PS.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100811/governo-defende-que-duplicacao-do-abono-e-medida-mais-justa-e-eficaz-do-que-iva-zero",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O secretário-geral do PS, José Luís Carneiro, estimou o custo do IVA zero (aplicado no primeiro trimestre de 2027) em 98 milhões de euros, não 90. Dividido por toda a população ao longo de 90 dias, isso dá cerca de 9 a 10 cêntimos por pessoa e por dia, o que confirma a ordem de grandeza. Falta, porém, um contexto relevante: o próprio Governo estimou o custo em 200 milhões por trimestre (800 milhões por ano, segundo o ministro das Finanças), acima dos 120 milhões do suplemento, pelo que a comparação usa o número mais baixo, o do PS.",
+      "evidencias": [
+        {
+          "titulo": "Carneiro defende que PS delegou lista de produtos do IVA zero no Governo \"de forma consciente\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/",
+          "data": "2026-12-01",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Miranda Sarmento ecoa aviso. Baixar IVA em combustíveis e cabaz implica que \"haja défice\" (800 milhões anuais para o cabaz)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/miranda-sarmento-ecoa-aviso-baixar-iva-em-combustiveis-e-cabaz-implica-que-haja-defice_n1766586",
+          "data": null,
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Demonstra bem que os partidos da oposição em Portugal estão perdidos. Dizem tudo e o seu contrário. Não têm, manifestamente, capacidade de ter a responsabilidade necessária para governar.",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Secretário-geral e presidente do Grupo Parlamentar do PSD",
+      "data": "2026-12-16",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, em reação ao suplemento extraordinário do abono de família.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100742/psd-defende-suplemento-de-100-do-abono-de-familia-e-critica-oposicao",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor sobre a oposição; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Já há um crescimento do número das ordens de abandono. Há um crescimento dos retornos voluntários e também dos retornos coercivos, mas que tenderá a crescer com a estabilização do novo regime legal",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-16",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, questionado sobre os resultados da lei do retorno e asilo, em vigor desde 26 de setembro.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/lei-de-retorno-e-asilo/expulsoes-de-imigrantes/governo-fala-em-crescimento-das-expulsoes-de-imigrantes-com-nova-lei/20261216/6b22da9f0cf2c0fc744ba054",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "imigracao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O ministro não apresentou números nem o período de comparação, e não foram encontrados dados públicos recentes da PSP, da AIMA ou do RASI sobre ordens de abandono e retornos depois da entrada em vigor da lei. O único dado citado pela imprensa, mais de 2.000 estrangeiros detidos pela PSP nos primeiros 11 meses do ano por permanência ilegal e outros crimes, refere-se a detenções e não a afastamentos.",
+      "evidencias": [
+        {
+          "titulo": "Governo fala em crescimento das expulsões de imigrantes com nova lei",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/lei-de-retorno-e-asilo/expulsoes-de-imigrantes/governo-fala-em-crescimento-das-expulsoes-de-imigrantes-com-nova-lei/20261216/6b22da9f0cf2c0fc744ba054",
+          "data": "2026-12-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Sobre todos os cenários responderemos, agiremos, não atiraremos a toalha ao chão, não vamos fazer uma birra",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-16",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, questionado sobre a hipótese de o Orçamento para 2027 não estar em vigor a 1 de janeiro, caso o Presidente da República peça a fiscalização preventiva.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100779/oe2027-governo-preparado-para-todos-os-cenarios-sem-birras-nem-atirar-toalha-ao-chao",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "promessa",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Compromisso sobre a atuação futura do Governo; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O caderno de encargos da privatização da TAP já apontava para a venda de 100%: convidava quem concorresse a apresentar um caminho para os 100%, e os dois concorrentes apresentaram-no.",
+      "literal": false,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-16",
+      "contexto": "Debate setorial na Assembleia da República, em resposta a deputados do PS e do Livre que acusaram o Governo de ter acelerado a venda total da TAP.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3100801/pinto-luz-caderno-de-encargos-da-tap-apontava-para-venda-a-100",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O caderno de encargos aprovado em setembro de 2025 previa a venda de até 49,9% do capital, mas incluía entre os critérios de avaliação das propostas \"a perspetiva quanto a um eventual reforço da posição acionista na TAP\", e o ECO noticiou na altura que o Governo queria saber o que os candidatos proporiam numa nova fase de privatização. A ideia de um caminho para lá dos 49,9% estava, portanto, no caderno de encargos; nas passagens consultadas não aparece a referência expressa aos 100%, e a venda total depende de uma nova decisão.",
+      "evidencias": [
+        {
+          "titulo": "Caderno de Encargos da venda da TAP aprovado em Conselho de Ministros",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/caderno-de-encargos-da-venda-da-tap-aprovado-em-conselho-de-ministros",
+          "data": "2025-09-05",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Há 11 critérios que vão decidir o comprador da TAP. Saiba quais são",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/09/24/ha-11-criterios-que-vao-decidir-o-comprador-da-tap-saiba-quais-sao/",
+          "data": "2025-09-24",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O PRR foi concluído com sucesso: a meta dos 26 mil fogos foi ultrapassada e foram disponibilizados cerca de 11 mil milhões de euros para a habitação pública.",
+      "literal": false,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-16",
+      "contexto": "Intervenção inicial no debate setorial da Habitação e Infraestruturas, na Assembleia da República.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/reestruturacao-do-ihru/ihru-em-janeiro/governo-apresenta-reestruturacao-do-ihru-em-janeiro/20261216/6b22e0f00cf22114c912b589",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o IHRU, citado pelo ECO, em agosto de 2026 estavam concluídas 31.792 habitações no âmbito do PRR, acima da meta de 26 mil, e o presidente do IHRU somou mais de 11 mil milhões de euros investidos com PRR, Orçamento do Estado, BEI e Banco de Fomento. Mas só cerca de 12 mil são casas novas (o resto são sobretudo reabilitações), e a meta passou a contar casas \"concluídas\" e não \"entregues\": no fim de 2025, só 12% das casas concluídas do 1.º Direito tinham sido entregues a famílias. Os números certos são da tutela e do IHRU; a Comissão Nacional de Acompanhamento do PRR disse aguardar dados do IHRU para os confirmar.",
+      "evidencias": [
+        {
+          "titulo": "Construir Portugal: Meta do PRR superada com 31.700 casas e maioria das medidas concluídas",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/construir-portugal-meta-do-prr-superada-com-31700-casas-e-maioria-das-medidas-concluidas",
+          "data": "2026-09-01",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Há 31.792 casas concluídas no PRR. Só 12 mil são novas",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/10/23/ha-31-792-casas-concluidas-no-prr-so-12-mil-sao-novas/",
+          "data": "2026-10-23",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Apenas 12% das casas do 1.º Direito concluídas foram entregues após mudança nas metas do PRR",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/05/21/apenas-12-das-casas-do-1-o-direito-concluidas-foram-entregues-apos-mudanca-nas-metas-do-prr/",
+          "data": "2026-05-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Até ao primeiro trimestre de 2027 teremos 50 mil casas contratadas e até ao final de 2027 teremos 70 mil casas contratadas",
+      "literal": true,
+      "autor": "Miguel Pinto Luz",
+      "cargo": "Ministro das Infraestruturas e Habitação",
+      "data": "2026-12-16",
+      "contexto": "Debate setorial da Habitação e Infraestruturas na Assembleia da República, sobre a habitação pública.",
+      "origem": {
+        "meio": "CNN Portugal (Lusa)",
+        "url": "https://cnnportugal.iol.pt/reestruturacao-do-ihru/ihru-em-janeiro/governo-apresenta-reestruturacao-do-ihru-em-janeiro/20261216/6b22e0f00cf22114c912b589",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "promessa",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "Cessei toda a remuneração, cessei tudo, portanto não tenho um único conflito de interesses, não tenho uma única acumulação, e tudo isso está no portal da transparência",
+      "literal": true,
+      "autor": "Gonçalo Reis",
+      "cargo": "Vice-presidente da Câmara Municipal de Lisboa (PSD)",
+      "data": "2026-12-16",
+      "contexto": "Reunião pública da Câmara de Lisboa, em resposta ao PS, que exigiu esclarecimentos depois de a revista Sábado noticiar que não declarou ligações a duas empresas após a tomada de posse.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3100890/goncalo-reis-psd-recusa-conflito-de-interesses-apos-tomar-posse-na-camara-de-lisboa",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "corrupcao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A afirmação contraria a notícia da Sábado, segundo a qual o autarca mantém ligação a duas empresas e não o declarou ao Tribunal Constitucional nem à Assembleia Municipal; Gonçalo Reis diz ter as cartas de renúncia anteriores à tomada de posse. As declarações no portal da transparência e as cartas de renúncia não foram consultadas, e o artigo da Sábado não foi lido, pelo que não é possível decidir.",
+      "evidencias": [
+        {
+          "titulo": "Gonçalo Reis recusa conflito de interesses após tomar posse em Lisboa",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100890/goncalo-reis-psd-recusa-conflito-de-interesses-apos-tomar-posse-na-camara-de-lisboa",
+          "data": "2026-12-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "CNN Portugal",
+      "ECO",
+      "Observador",
+      "Correio da Manhã",
+      "portugal.gov.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "A janela vai das 00:00 de 16 de dezembro às cerca de 07:00 de 17 de dezembro (hora de Lisboa). A recolha fez-se sobretudo pelos feeds RSS do Notícias ao Minuto, Observador, RTP, CNN Portugal, ECO e Correio da Manhã; o feed do psd.pt veio malformado e o WebSearch devolveu sobretudo resultados antigos. A interpelação do Livre ao Governo sobre o jogo online realiza-se a 17 de dezembro, fora da janela, e fica para o próximo relatório.",
+      "A notícia da RTP sobre o caderno de encargos da TAP só tem vídeo; foi usada a versão escrita da Lusa no Notícias ao Minuto. A análise do ECO sobre a Spinumviva e o jogo online está atrás de paywall (só se leu a entrada) e não entrou. dgert.gov.pt e montepio.org foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt bloqueiam leitura automática.",
+      "Fontes primárias do IHRU, da PSP, da AIMA e da Segurança Social não consultadas diretamente: os números das casas do PRR vêm do Governo e do IHRU citado pelo ECO, e os do abono de família (700 mil famílias, 1,045 milhões de beneficiários, 107 euros em média) só foram vistos como declarações do Governo e não foram verificados.",
+      "Ficou de fora a afirmação de Hugo Soares de que o IVA zero \"tinha um efeito de 0,19 cêntimos por cidadão\": a notícia não diz a que período se refere o valor (por dia ou no trimestre), e com as estimativas conhecidas nenhum dos dois casos dá 0,19 cêntimos; sem o cálculo, preferiu-se não a publicar. Ficou também de fora, por não haver dados públicos, a afirmação de Montenegro de que o rendimento efetivo dos trabalhadores aumentou cerca de 15%.",
+      "Filiação confirmada no ECO (20/06/2026, 43.º Congresso): Leitão Amaro e Pinto Luz são vogais da Comissão Política Nacional do PSD; Carlos Moedas é vice-presidente do PSD; Hugo Soares é secretário-geral. Castro Almeida, que deu o custo do suplemento, não tem afirmação própria no relatório. Ficaram de fora as declarações da ministra da Justiça (guardas prisionais, Vale de Judeus) por filiação não confirmada."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 4
+    }
+  }
+}

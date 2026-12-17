@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-16T06:55:28+00:00",
+  "atualizado_em": "2026-12-17T06:55:24+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-17",
+        "ficheiro": "data/relatorios/chega/2026-12-17.json",
+        "resumo": "O dia do Chega voltou a ser marcado pela saída de Bruno Nunes: o ex-deputado do partido recorreu ao Tribunal Constitucional contra a expulsão e, em entrevista, falou num \"PREC\" no Chega; o PS pediu à comissão de Transparência que avalie as cartas de renúncia sem data assinadas pelos deputados do partido; e a conferência de líderes sentou Nunes na última fila, contra a proposta do Chega. No Parlamento, André Ventura disse que a oferta da Lufthansa pela TAP fica 650 milhões de euros abaixo do que o Estado lá pôs, o que o monitor classifica como maioritariamente verdadeiro. O Chega viabilizou ainda, com o PSD, a redução da lista de paraísos fiscais e aprovou com o PS a audição de Mário Centeno e Álvaro Santos Pereira sobre a sede do Banco de Portugal.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-16",
         "ficheiro": "data/relatorios/chega/2026-12-16.json",
@@ -405,6 +421,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-17",
+        "ficheiro": "data/relatorios/ps/2026-12-17.json",
+        "resumo": "José Luís Carneiro acusou Montenegro de \"brincar com a vida das pessoas\" depois do discurso no jantar de Natal do PSD e disse que o suplemento extraordinário do abono de família é \"dar com uma mão aquilo que o Governo tirou com as duas\". O deputado Pedro Vaz renunciou ao mandato com críticas a Aguiar-Branco, e a bancada pediu à Comissão de Transparência que avalie as cartas de renúncia sem data do Chega. Das sete afirmações factuais, duas são verdadeiras, duas maioritariamente verdadeiras e três não puderam ser verificadas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 3,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-16",
         "ficheiro": "data/relatorios/ps/2026-12-16.json",
         "resumo": "No Entroncamento, José Luís Carneiro pediu ao Governo que abra os equipamentos sociais já construídos e criticou a falta de auscultação de diretores, autarcas e pais na reforma do ensino. A direção da bancada do PS foi a primeira da oposição a reunir-se com a Lufthansa sobre a TAP, e a eurodeputada Marta Temido chamou \"nuvem de fumo\" à reforma da Saúde, o que a ministra considerou \"um atrevimento\". Das cinco afirmações factuais, duas são verdadeiras e três não puderam ser verificadas.",
@@ -790,6 +822,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-17",
+        "ficheiro": "data/relatorios/psd/2026-12-17.json",
+        "resumo": "Luís Montenegro anunciou um suplemento extraordinário igual a um mês de abono de família, pago numa prestação única até 31 de dezembro a cerca de 700 mil famílias (120 milhões de euros); o Governo apresentou-o como mais justo do que o IVA zero e Hugo Soares acusou a oposição de estar \"perdida\". No mesmo Conselho de Ministros foi aprovado o salário mínimo de 970 euros para 2027 e o Plano Nacional de Integração de Imigrantes; Pinto Luz defendeu no Parlamento a lei das rendas e a venda da TAP, Montenegro esteve no Conselho Europeu e, em Lisboa, Moedas e Gonçalo Reis responderam a críticas da oposição. Das seis afirmações factuais, uma é verdadeira (a subida de 18% do salário mínimo), três estão certas no essencial com ressalvas e duas não puderam ser verificadas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-16",
         "ficheiro": "data/relatorios/psd/2026-12-16.json",

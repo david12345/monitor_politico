@@ -1,0 +1,512 @@
+{
+  "partido": "ps",
+  "data": "2026-12-17",
+  "gerado_em": "2026-12-17T06:55:00+00:00",
+  "janela": {
+    "de": "2026-12-16",
+    "ate": "2026-12-17"
+  },
+  "resumo": "José Luís Carneiro acusou Montenegro de \"brincar com a vida das pessoas\" depois do discurso no jantar de Natal do PSD e disse que o suplemento extraordinário do abono de família é \"dar com uma mão aquilo que o Governo tirou com as duas\". O deputado Pedro Vaz renunciou ao mandato com críticas a Aguiar-Branco, e a bancada pediu à Comissão de Transparência que avalie as cartas de renúncia sem data do Chega. Das sete afirmações factuais, duas são verdadeiras, duas maioritariamente verdadeiras e três não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro critica o discurso de Montenegro no jantar de Natal do PSD e acusa-o de \"brincar com a vida das pessoas\"",
+      "resumo": "A 16 de dezembro, no fim de uma visita à Quinta de São Miguel, na Amadora, no âmbito da semana que o PS dedica ao setor social e solidário, José Luís Carneiro criticou \"todo o tom, todo o estilo, toda a substância\" do discurso de Luís Montenegro no jantar de Natal do grupo parlamentar do PSD, na véspera. Disse que o primeiro-ministro devia visitar as instituições em vez de \"brincar com a vida das pessoas\". Na mesma visita, o presidente da Câmara da Amadora, Vítor Ferreira, disse que a creche da instituição está pronta mas não abriu porque o PRR ainda não libertou 75 mil euros em falta. No jantar, Montenegro disse que o Governo \"vai novamente golear\" as previsões dos \"velhos do Restelo\" e o líder parlamentar do PSD, Hugo Soares, aludiu com humor às corridas de Carneiro ao fim de semana.",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro critica Montenegro e acusa-o de \"brincar com vida das pessoas\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100479/carneiro-critica-tom-de-montenegro-e-acusa-o-de-brincar-com-a-vida-das-pessoas",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "\"São palavras que brincam com coisas sérias\". Carneiro critica discurso de Montenegro em jantar de Natal",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/sao-palavras-que-brincam-com-coisas-serias-carneiro-critica-discurso-de-montenegro-em-jantar-de-natal_n1785834",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro diz que o suplemento extraordinário do abono de família é \"dar com uma mão aquilo que o Governo tirou com as duas\"",
+      "resumo": "O Governo aprovou a 16 de dezembro um suplemento extraordinário igual a 100% do abono de família, pago numa prestação única até 31 de dezembro, com um custo de 120 milhões de euros, segundo o ministro da Economia. Numa entrevista à CMTV na noite de 16 de dezembro, citada pela Rádio Observador, Carneiro lembrou que o reforço do abono era uma medida defendida pelo PS, disse que o gesto mostra que é possível responder ao custo de vida e contrapôs-lhe o aumento da receita do IVA. Afastou também o cenário de eleições antecipadas. Antes, o ministro Leitão Amaro tinha dito que seria \"muito interessante\" ouvir Carneiro e comparou o suplemento com o IVA zero proposto pelo PS.",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "6h. Bruno Nunes garante que não vai voltar ao Chega (noticiário)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2584/",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Governo defende que duplicação do abono é medida \"mais justa e eficaz\" do que IVA zero",
+          "meio": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/governo-defende-que-duplicacao-do-abono-e-medida-mais-justa-e-eficaz-do-que-iva-zero",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Deputado do PS Pedro Vaz renuncia ao mandato com críticas a Aguiar-Branco e ao ambiente no Parlamento",
+      "resumo": "Pedro Vaz, deputado do PS eleito por Lisboa desde 2024, anunciou numa carta enviada a 15 de dezembro aos colegas de bancada, noticiada a 16 de dezembro, que renuncia ao mandato para voltar à vida profissional, sem deixar o partido. Na carta critica os insultos no Parlamento, acusa o presidente da Assembleia da República, José Pedro Aguiar-Branco, de critérios \"duais\" e, sem nomear o Chega, refere que deputados do PS são chamados \"corruptos, assassinos, ladrões\". Critica também a política feita para as redes sociais. Segundo o DN, a vaga será ocupada por Maria Begonha, ex-secretária da Juventude Socialista.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Deputado do PS Pedro Vaz deixa Parlamento com críticas a Aguiar-Branco e indiretas ao Chega",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/deputado-do-ps-pedro-vaz-deixa-parlamento-com-criticas-a-aguiar-branco-e-indiretas-ao-chega_n1785823",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Dos \"insultos\" à \"novela de polémicas\": Pedro Vaz sai da AR \"desiludido\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3100432/pedro-vaz-abandona-ar-desiludido-e-acusa-aguiar-branco-de-ser-cumplice",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "Deputado socialista abandona Parlamento com críticas a Aguiar-Branco por permitir \"insultos e má educação\"",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/deputado-socialista-abandona-parlamento-com-crticas-a-aguiar-branco-por-permitir-insultos-e-m-educao",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "PS pede à Comissão de Transparência um inquérito às cartas de renúncia sem data dos deputados do Chega",
+      "resumo": "No arranque do plenário de 16 de dezembro, o vice-presidente da bancada do PS, Pedro Delgado Alves, anunciou um requerimento à Comissão de Transparência e Estatuto dos Deputados para que avalie a conformidade com a Constituição e com o Código de Conduta das cartas de renúncia antecipada, sem data, assinadas pelos deputados do Chega. O caso surgiu depois de Bruno Nunes, que deixou a bancada do Chega e foi expulso do partido, dizer que assinou uma carta dessas por exigência de André Ventura. Ventura defende que se trata de um compromisso prévio com o partido e diz que ele próprio também a assinou.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "PS pede inquérito às cartas de renúncia sem data dos deputados do Chega",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100754/ps-pede-a-comissao-de-transparencia-que-avalie-cartas-de-renuncia-sem-data-do-chega",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PS e Chega aprovam a audição de Santos Pereira e de Centeno sobre a nova sede do Banco de Portugal",
+      "resumo": "A 16 de dezembro, na Comissão de Orçamento e Finanças, foi aprovado um requerimento do PS para ouvir o governador do Banco de Portugal, Álvaro Santos Pereira, sobre a mudança do projeto da futura sede em Entrecampos, com os votos a favor de PS e Chega e contra do PSD. O PS aceitou uma proposta do Chega para ouvir também o antecessor, Mário Centeno, em audições separadas. Em outubro, o banco passou a comprar um só edifício, com um investimento estimado de 225 milhões de euros, menos 35 milhões do que no projeto inicial.",
+      "data": "2026-12-16",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Nova sede do BdP. PS e Chega chamam Centeno e Santos Pereira à AR",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100563/santos-pereira-e-centeno-chamados-de-novo-a-ar-sobre-nova-sede-do-banco-de-portugal",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Vereador do PS acusa Moedas de mentir sobre o caráter dos relatórios do CATIM ao elevador da Glória",
+      "resumo": "Na reunião pública da Câmara de Lisboa de 16 de dezembro, o vereador do PS Pedro Anastácio disse que a documentação divulgada pela Carris na véspera mostra que os relatórios do CATIM sobre os elevadores históricos são finais, e não intermédios como afirmou Carlos Moedas, e que o CATIM tinha alertado a Carris em 2011 para as características do cabo. O vice-presidente Gonçalo Reis (PSD) disse ser \"completamente desadequado\" dizer que o presidente mente. O vereador do Chega atribuiu culpas também ao PS, o que Anastácio classificou de \"inaceitável e falso\".",
+      "data": "2026-12-16",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS acusa Moedas de mentir sobre relatórios finais do elevador da Glória",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100847/ps-acusa-moedas-de-mentir-sobre-relatorios-finais-do-elevador-da-gloria",
+          "data_publicacao": "2026-12-16"
+        },
+        {
+          "titulo": "PS acusa Moedas de voltar a mentir sobre relatórios do Elevador da Glória",
+          "meio": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/16/ps-acusa-moedas-de-voltar-a-mentir-sobre-relatorios-do-elevador-da-gloria/",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "PS/Açores pede audição das secretárias regionais da Saúde e das Infraestruturas sobre o hospital modular de Ponta Delgada",
+      "resumo": "A 16 de dezembro, na Horta, Carlos Silva, do Secretariado Regional do PS/Açores, anunciou que o partido vai requerer no parlamento regional a audição das secretárias regionais da Saúde e das Infraestruturas e de administradores do Hospital do Divino Espírito Santo, depois de uma auditoria do Tribunal de Contas ao hospital modular. A secretária regional da Saúde, Mónica Seidi, disse estar de \"consciência tranquila\" e que o Governo Regional entendia que o estado de calamidade dispensava o visto prévio.",
+      "data": "2026-12-16",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS/Açores quer ouvir Governo Regional sobre hospital modular",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100820/psacores-quer-ouvir-governo-regional-no-parlamento-sobre-hospital-modular",
+          "data_publicacao": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Fazia bem o doutor Luís Montenegro, em vez de brincar com a vida das pessoas, vir visitar as instituições e dar orientações ao seu Governo para cumprir os seus deveres para com as pessoas que esperam por uma resposta política capaz",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-16",
+      "contexto": "Declarações aos jornalistas no fim de uma visita à Quinta de São Miguel, na Amadora, em reação ao discurso de Montenegro no jantar de Natal do grupo parlamentar do PSD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100479/carneiro-critica-tom-de-montenegro-e-acusa-o-de-brincar-com-a-vida-das-pessoas",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Há equipamentos que foram financiados, foram concebidos para servir as pessoas, que estão de portas fechadas por inação, por incompetência, por insensibilidade ou por indiferença do próprio e do Governo",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-16",
+      "contexto": "Na visita à Quinta de São Miguel, na Amadora, cuja creche, segundo o presidente da Câmara, está pronta mas fechada à espera de 75 mil euros do PRR. Equivale à afirmação sobre equipamentos sociais prontos e por abrir, avaliada a 15 e 16 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100479/carneiro-critica-tom-de-montenegro-e-acusa-o-de-brincar-com-a-vida-das-pessoas",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma contagem pública dos equipamentos sociais financiados que estão concluídos e fechados. O caso da Amadora é descrito pelo presidente da Câmara, sem confirmação da Segurança Social ou da estrutura do PRR. As causas apontadas (inação, incompetência) são juízo político. Mantém-se a avaliação de 16 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Carneiro critica Montenegro e acusa-o de \"brincar com vida das pessoas\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100479/carneiro-critica-tom-de-montenegro-e-acusa-o-de-brincar-com-a-vida-das-pessoas",
+          "data": "2026-12-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": "2026-12-16#f1"
+    },
+    {
+      "id": "f3",
+      "texto": "O suplemento extraordinário ao abono de família significa dar com uma mão aquilo que o Governo tirou com as duas; mostra que é possível responder ao custo de vida.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-16",
+      "contexto": "Entrevista à CMTV na noite de 16 de dezembro, citada no noticiário da Rádio Observador das 6h de 17 de dezembro (transcrição automática), sobre o suplemento anunciado pelo Governo nesse dia.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2584/",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Só em aumento de receita com o IVA, em resultado da inflação, o Estado encaixou 1020 milhões de euros.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-16",
+      "contexto": "Entrevista à CMTV, citada pela Rádio Observador (transcrição automática), para contrapor ao custo do suplemento do abono de família.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2584/",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há uma estatística oficial que separe a parte da receita do IVA devida à inflação: o aumento da receita depende também do crescimento do consumo e da economia. As sínteses de execução orçamental de 2026 não puderam ser consultadas e não foi encontrado o cálculo do PS que dá os 1020 milhões. Em abril, o PS estimava cerca de 500 milhões de euros adicionais de IVA se a inflação chegasse a 3,6%.",
+      "evidencias": [
+        {
+          "titulo": "PS estima que Estado vai encaixar mais 500 milhões de euros se inflação chegar a 3,6%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/04/07/ps-estima-que-estado-vai-encaixar-mais-500-milhoes-de-euros-se-inflacao-chegar-a-36/",
+          "data": "2026-04-07",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Este gesto representa cerca de 115 milhões de euros.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-16",
+      "contexto": "Entrevista à CMTV, citada pela Rádio Observador (transcrição automática), sobre o custo do suplemento extraordinário do abono de família.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2584/",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o ministro da Economia, Castro Almeida, no anúncio de 16 de dezembro, a medida custa 120 milhões de euros, valor repetido por Leitão Amaro. O número de Carneiro está certo na ordem de grandeza, mas fica cerca de 5 milhões abaixo do valor oficial.",
+      "evidencias": [
+        {
+          "titulo": "Governo anuncia \"suplemento extraordinário\" de 100% do abono de família",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3100580/governo-anuncia-suplemento-extraordinario-de-100-do-abono-de-familia",
+          "data": "2026-12-16",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "\"Prestação única\". Montenegro anuncia suplemento extraordinário ao abono de família",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/prestacao-unica-montenegro-anuncia-suplemento-extraordinario-ao-abono-de-familia_n1785866",
+          "data": "2026-12-16",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Governo defende que duplicação do abono é medida \"mais justa e eficaz\" do que IVA zero",
+          "entidade": "Correio da Manhã (Lusa)",
+          "url": "https://www.cmjornal.pt/politica/detalhe/governo-defende-que-duplicacao-do-abono-e-medida-mais-justa-e-eficaz-do-que-iva-zero",
+          "data": "2026-12-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Admoestou o secretário-geral do PS ao chamar fanfarrão ao líder da extrema-direita, mas permite a esse mesmo deputado chamar de corruptos os deputados do PS três vezes seguidas sem o interromper",
+      "literal": true,
+      "autor": "Pedro Vaz",
+      "cargo": "Deputado do PS (renunciante)",
+      "data": "2026-12-15",
+      "contexto": "Carta enviada a 15 de dezembro aos colegas da bancada socialista e tornada pública a 16 de dezembro, em que anuncia a renúncia ao mandato; refere-se ao presidente da Assembleia da República, José Pedro Aguiar-Branco.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/16/deputado-do-ps-abandona-parlamento-a-criticar-aguiar-branco-dual-nos-criterios-e-favoravel-ao-chega/",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A primeira parte confirma-se: no debate do estado da nação de 17 de julho de 2025, Aguiar-Branco advertiu Carneiro por chamar \"fanfarrão\" a André Ventura. A segunda parte não se conseguiu confirmar: a carta não diz quando aconteceu e não foi encontrado o episódio das três acusações seguidas sem interrupção. No episódio documentado de 8 de outubro de 2026, em que Ventura disse \"não vale a pena responder a corruptos\" para a bancada do PS, Aguiar-Branco interrompeu.",
+      "evidencias": [
+        {
+          "titulo": "Pedro Delgado Alves acusa Aguiar-Branco de \"dualidade de critérios\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/2823861/pedro-delgado-alves-acusa-aguiar-branco-de-dualidade-de-criterios",
+          "data": "2025-07-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "\"Tenho vergonha da sua intervenção\": deputado do PS aplaudido de pé depois de dizer isto ao presidente do Parlamento",
+          "entidade": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/assembleia-da-republica/ps/tenho-vergonha-da-sua-intervencao-deputado-do-ps-aplaudido-de-pe-depois-de-dizer-isto-ao-presidente-do-parlamento/20250717/68792c12d34ef72ee4487083",
+          "data": "2025-07-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PS acusa Ventura de \"fugir da PJ\", líder do Chega associa socialistas à corrupção",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/10/08/ps-acusa-ventura-de-fugir-da-pj-lider-do-chega-associa-socialistas-a-corrupcao/",
+          "data": "2026-10-08",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Esta prática pode pôr em causa o princípio da liberdade individual do mandato, pelo que é relevante que a comissão se pronuncie.",
+      "literal": false,
+      "autor": "Pedro Delgado Alves",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-16",
+      "contexto": "Anúncio em plenário do requerimento do PS à Comissão de Transparência sobre as cartas de renúncia sem data dos deputados do Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100754/ps-pede-a-comissao-de-transparencia-que-avalie-cartas-de-renuncia-sem-data-do-chega",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Um dos pilares da representação parlamentar é a liberdade de exercício do mandato dos deputados, consagrada na Constituição, no Estatuto dos Deputados e no Código de Conduta.",
+      "literal": false,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": null,
+      "data": "2026-12-16",
+      "contexto": "Requerimento do PS à Comissão de Transparência e Estatuto dos Deputados sobre as cartas de renúncia sem data do Chega, citado pela Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100754/ps-pede-a-comissao-de-transparencia-que-avalie-cartas-de-renuncia-sem-data-do-chega",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "verdadeiro",
+      "explicacao": "O artigo 155.º da Constituição diz que \"os Deputados exercem livremente o seu mandato\" e o artigo 160.º, n.º 2, que podem renunciar \"mediante declaração escrita\", sem referir partidos. A Lusa cita também o Código de Conduta (\"os deputados exercem livremente o seu mandato\") e o Estatuto dos Deputados, que exige que a renúncia seja apresentada pessoalmente ou com assinatura reconhecida. Se as cartas sem data violam esse princípio é uma questão jurídica em aberto, que a comissão terá de avaliar.",
+      "evidencias": [
+        {
+          "titulo": "Constituição da República Portuguesa (artigos 155.º e 160.º)",
+          "entidade": "Assembleia da República",
+          "url": "https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PS pede inquérito às cartas de renúncia sem data dos deputados do Chega",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100754/ps-pede-a-comissao-de-transparencia-que-avalie-cartas-de-renuncia-sem-data-do-chega",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O senhor presidente disse que os relatórios do CATIM eram intermédios. Entretanto, é a própria documentação que a Carris divulgou ontem [...] cujos relatórios não são intermédios, cujos relatórios são finais",
+      "literal": true,
+      "autor": "Pedro Anastácio",
+      "cargo": "Vereador do PS na Câmara Municipal de Lisboa",
+      "data": "2026-12-16",
+      "contexto": "Intervenção na reunião pública da Câmara de Lisboa, depois de a Carris divulgar documentação sobre a auditoria do CATIM aos elevadores históricos.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100847/ps-acusa-moedas-de-mentir-sobre-relatorios-finais-do-elevador-da-gloria",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A 19 de novembro, Moedas disse que \"estes relatórios são intermédios para o relatório final\". Segundo a Lusa, a plataforma da Carris diz que o CATIM confirmou em março que os relatórios \"correspondem às versões finais\". O essencial está certo, mas falta um contexto: Moedas apresentou-os como peças de uma auditoria externa ainda não concluída, leitura que o vice-presidente Gonçalo Reis repetiu ao falar de relatórios \"finais e globais\". A plataforma da Carris não pôde ser aberta diretamente.",
+      "evidencias": [
+        {
+          "titulo": "Carlos Moedas nega ter \"escondido\" relatórios \"intermédios\" e \"técnicos\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/11/19/carlos-moedas-nega-ter-escondido-relatorios-intermedios-e-tecnicos-documentos-mostram-que-tomei-a-decisao-certa-no-momento-certo/",
+          "data": "2026-11-19",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PS acusa Moedas de mentir sobre relatórios finais do elevador da Glória",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100847/ps-acusa-moedas-de-mentir-sobre-relatorios-finais-do-elevador-da-gloria",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Elevador da Glória. PS acusa presidente da Câmara de Lisboa de voltar a mentir sobre relatórios",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/16/elevador-da-gloria-ps-acusa-presidente-da-camara-de-lisboa-de-voltar-a-mentir-sobre-relatorios/",
+          "data": "2026-12-16",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "Em cinco contratos, o HDES não adotou qualquer procedimento legal para a contratação pública, enquanto seis contratos foram executados sem o visto prévio do Tribunal de Contas, exigido por lei.",
+      "literal": false,
+      "autor": "Carlos Silva",
+      "cargo": "Membro do Secretariado Regional do PS/Açores",
+      "data": "2026-12-16",
+      "contexto": "Conferência de imprensa na Horta, em que o PS/Açores anunciou o pedido de audição do Governo Regional sobre a auditoria do Tribunal de Contas ao hospital modular de Ponta Delgada.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3100820/psacores-quer-ouvir-governo-regional-no-parlamento-sobre-hospital-modular",
+        "data_publicacao": "2026-12-16"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo a auditoria do Tribunal de Contas, citada pela Lusa, cinco dos 18 contratos analisados não foram precedidos de qualquer procedimento de contratação pública e seis foram executados sem fiscalização prévia do tribunal. O Governo Regional não contesta os factos, mas defende que o estado de calamidade dispensava o visto prévio, interpretação que o tribunal não aceita. O relatório do Tribunal de Contas não foi aberto diretamente.",
+      "evidencias": [
+        {
+          "titulo": "Tribunal de Contas revela despesas de 58 milhões com incêndio no HDES",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099409/tribunal-de-contas-revela-despesas-de-58-milhoes-com-incendio-no-hdes",
+          "data": "2026-12-14",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Mónica Seidi diz estar de \"consciência tranquila\" sobre hospital modular",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099527/monica-seidi-diz-estar-de-consciencia-tranquila-sobre-hospital-modular",
+          "data": "2026-12-14",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "Correio da Manhã",
+      "Diário de Notícias",
+      "CNN Portugal",
+      "Assembleia da República (parlamento.pt)",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações e vídeos só entram citados pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, Observador, RTP, CNN Portugal, ECO, CM e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 16 de dezembro às cerca de 07:00 de 17 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o PS.",
+      "As declarações de Carneiro sobre o abono de família (entrevista à CMTV) só foram encontradas no noticiário da Rádio Observador, numa transcrição automática; por isso são registadas como paráfrase. A peça da CMTV não foi lida.",
+      "Recusados pela rede deste ambiente: eo.gov.pt (sínteses de execução orçamental), tcontas.pt (relatório da auditoria ao hospital modular), equipamentos-historicos.carris.pt, tvi.iol.pt, executivedigest.sapo.pt, acorianooriental.pt, jornalacores9.pt, healthnews.pt e lisboaparapessoas.pt. Também diariodarepublica.pt não devolveu texto legível (o Estatuto dos Deputados foi citado a partir da Lusa). poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "A peça do ECO sobre a Lufthansa e o diálogo com os partidos sobre a TAP (17 de dezembro) está atrás de paywall; a reunião do PS com a Lufthansa já tinha sido registada a 16 de dezembro e não houve na janela uma posição nova do PS.",
+      "Notas não registadas como acontecimentos por menor relevância ou por não serem iniciativa do PS: crítica da CDU à gestão do PS na Câmara de Évora (protocolo para uma obra de Joana Vasconcelos), acusação da Câmara do Seixal (CDU) de \"coligação negativa\" de PS, Chega e PSD que chumbou na Assembleia Municipal a compra das instalações da Plátano Editora, e a resposta da Câmara de Lisboa às críticas do PS sobre o Housing First (360 vagas)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 3,
+      "sem_veredicto": 3
+    }
+  }
+}
