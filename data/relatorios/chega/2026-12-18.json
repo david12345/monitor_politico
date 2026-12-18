@@ -1,0 +1,325 @@
+{
+  "partido": "chega",
+  "data": "2026-12-18",
+  "gerado_em": "2026-12-18T06:55:20+00:00",
+  "janela": {
+    "de": "2026-12-17",
+    "ate": "2026-12-18"
+  },
+  "resumo": "André Ventura rejeitou que o Chega esteja numa \"deriva ideológica\", em resposta às críticas do ex-deputado do partido Bruno Nunes, e associou a tentativa de assalto a um banco em Lisboa à imigração, dizendo que os autores eram brasileiros, o que a PSP não confirmou (só falou em \"nacionalidade estrangeira\"). No Parlamento, Rita Matias insistiu nas dúvidas sobre o recuo do PSD no jogo online, o Chega aprovou com o PSD a queixa de Paulo Núncio contra Isabel Moreira e, na Madeira, votou contra o Orçamento regional. A única afirmação factual do dia ficou como não verificável.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura recusa \"deriva ideológica\" no Chega e responde às críticas de Bruno Nunes",
+      "resumo": "A 17 de dezembro, na Assembleia da República, o presidente do Chega, André Ventura, rejeitou que o partido esteja numa \"deriva ideológica\", como afirmou o deputado Bruno Nunes, que deixou a bancada, passou a não inscrito e foi expulso do partido. Ventura disse que o Chega não tem de ter vergonha de defender aumentos de pensões ou de bloquear alterações laborais e que o partido foi buscar eleitores \"onde havia pobreza\". Recusou comentar a expulsão, desvalorizou o recurso de Bruno Nunes ao Tribunal Constitucional e disse que a falta de reuniões do grupo parlamentar \"não é da conta\" dos jornalistas. O desenvolvimento novo face aos dias anteriores é a resposta às críticas ideológicas de Bruno Nunes, que comparou a deputada Cristina Rodrigues a Otelo Saraiva de Carvalho.",
+      "data": "2026-12-17",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura responde a Bruno Nunes e rejeita \"deriva ideológica\" no Chega",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101333/ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "André Ventura recusa que Chega esteja em \"deriva ideológica\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101343/andre-ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura associa tentativa de assalto a um banco em Lisboa à imigração e pede penas mais duras",
+      "resumo": "Nas mesmas declarações, Ventura comentou a tentativa de assalto, nessa manhã, a uma agência do Novo Banco na Praça de Londres, em Lisboa, em que a PSP deteve um suspeito e outro fugiu. Saudou a atuação das autoridades, disse que os autores seriam \"um grupo organizado de criminosos, neste caso brasileiros\", anunciou que o Chega vai querer saber como entraram em Portugal e se tinham cadastro, e defendeu o endurecimento das penas. A PSP disse que o detido, de 22 anos, tem \"nacionalidade estrangeira\" e antecedentes por criminalidade violenta, e que ambos os suspeitos são conhecidos das autoridades.",
+      "data": "2026-12-17",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Ventura responde a Bruno Nunes e rejeita \"deriva ideológica\" no Chega",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101333/ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Assalto a banco. Ambos os suspeitos são conhecidos das autoridades",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3101340/assalto-a-banco-ambos-os-suspeitos-sao-conhecidos-das-autoridades",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Assalto ao Novo Banco na Praça de Londres, em Lisboa. Um suspeito detido e outro está em fuga",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/assalto-ao-novo-banco-na-praa-de-londres-em-lisboa-um-suspeito-detido-e-outro-est-em-fuga",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "No debate sobre jogo online, Rita Matias insiste em perguntar porque mudou o PSD o sentido de voto",
+      "resumo": "Na interpelação ao Governo marcada pelo Livre sobre casinos e jogo online, a 17 de dezembro, a deputada do Chega Rita Matias disse que se mantém a dúvida sobre o motivo de o PSD ter recuado, a 4 de dezembro, no apoio a iniciativas de regulação. Criticou a esquerda por \"empurrar o jogo para a clandestinidade\" com excesso de regulação e aludiu a quem está \"preocupado com as suas avenças\", numa crítica ao primeiro-ministro. O deputado do PSD João Pedro Louro acusou PS e Chega de \"política do lamaçal\" por terem sugerido pressões externas e conflitos de interesses de Luís Montenegro ligados à Spinumviva.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PSD defende recuo na votação sobre jogo, mas oposição mantém críticas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "AR volta a debater jogo online após recuo do PSD e anúncio do Governo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101044/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Chega e PSD aprovam na Comissão de Transparência a queixa de Paulo Núncio contra Isabel Moreira",
+      "resumo": "A 17 de dezembro, a Comissão de Transparência aprovou, com os votos do PSD e do Chega, um parecer que dá razão à queixa do líder parlamentar do CDS-PP, Paulo Núncio, contra a deputada do PS Isabel Moreira, por um vídeo publicado no Instagram em setembro. O parecer conclui que a deputada \"ultrapassou os limites da crítica política\"; o PS opôs-se e a IL não o apoiou. A 10 de dezembro, a mesma comissão tinha dado razão à queixa recíproca de Isabel Moreira contra Paulo Núncio.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD e Chega dão razão a Paulo Núncio em queixa contra Isabel Moreira",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101536/psd-e-chega-aprovam-queixa-do-lider-parlamentar-do-cds-contra-a-socialista-isabel-moreira",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Chega vota contra o Orçamento da Madeira para 2027, aprovado pela maioria PSD/CDS-PP",
+      "resumo": "Na votação final global de 17 de dezembro, na Assembleia Legislativa da Madeira, o Chega votou contra o Orçamento regional para 2027 (2.414 milhões de euros), tal como JPP e PS; o documento foi aprovado com os votos do PSD e do CDS-PP. O Chega foi o único partido a votar contra o Plano de Investimentos (821,6 milhões). Na generalidade, a 14 de dezembro, toda a oposição se tinha abstido.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Orçamento da Madeira aprovado em votação final global por maioria PSD/CDS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101544/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp-atualizada",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Orçamento da Madeira para 2027 aprovado em votação final global pela maioria PSD/CDS-PP",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp_n1786217",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Chega reúne-se com o ministro da Educação sobre a reforma do ensino obrigatório",
+      "resumo": "A 17 de dezembro, o Chega foi um dos grupos parlamentares recebidos pelos ministros da Educação e dos Assuntos Parlamentares sobre a reforma da escolaridade obrigatória (fusão dos 1.º e 2.º ciclos e fim dos cursos científico-humanísticos). Segundo a RTP, o Chega mostrou-se disponível para trabalhar com o Governo mas disse não querer \"apenas experiências\" nem a repetição de problemas como os dos exames nacionais do último ano letivo. O ministro Fernando Alexandre disse estar disponível para rever \"aspetos mais específicos\" e remeteu mais informação para janeiro.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chega e PS disponíveis para trabalhar com Governo em reforma educativa",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/chega-e-ps-disponiveis-para-trabalhar-com-governo-em-reforma-educativa_v1786147",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Reforma do Ensino: Ministro disponível para discutir aspetos específicos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101329/reforma-do-ensino-ministro-disponivel-para-discutir-aspetos-especificos",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Ministro da Agricultura acusa \"aliança entre PS e Chega\" de viabilizar a lei da aguardente do Douro",
+      "resumo": "A 17 de dezembro, o ministro da Agricultura e Mar, José Manuel Fernandes (PSD), classificou como \"irresponsável\" a aprovação na especialidade, a 15 de dezembro, do projeto do JPP que impõe o uso exclusivo de aguardente da Região Demarcada do Douro no vinho do Porto e no moscatel, e atribuiu-a à \"aliança entre PS e Chega\", que votaram a favor com o JPP. A votação final global está marcada para sexta-feira, 18 de dezembro.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo contra uso exclusivo de aguardente do Douro aprovado na AR",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101206/governo-contra-uso-exclusivo-de-aguardente-do-douro-aprovado-no-parlamento",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Aprovado na especialidade uso exclusivo de aguardente vínica do Douro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100206/aprovado-na-especialidade-uso-exclusivo-de-aguardente-vinica-do-douro",
+          "data_publicacao": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Eu não acho nada que o Chega tenha que ter vergonha de defender aumentos de pensões, eu não creio que o Chega tenha que ter vergonha de bloquear alterações laborais que vão permitir mais despedimentos",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-17",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, a 17 de dezembro, em resposta às críticas de Bruno Nunes e sobre a tentativa de assalto ao Novo Banco na Praça de Londres.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101333/ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Os responsáveis pela tentativa de assalto ao Novo Banco serão um grupo organizado de criminosos, \"neste caso brasileiros\".",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-17",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, a 17 de dezembro, em resposta às críticas de Bruno Nunes e sobre a tentativa de assalto ao Novo Banco na Praça de Londres.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101333/ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "nao_verificavel",
+      "explicacao": "No dia, a PSP disse apenas que o detido, de 22 anos, tem \"nacionalidade estrangeira\" e antecedentes por criminalidade violenta, e que o segundo suspeito, em fuga, também é conhecido das autoridades. A imprensa portuguesa lida (Lusa, DN, RTP) não indica a nacionalidade, e só um site brasileiro, que não é fonte de referência, fala em brasileiros. A PSP disse também que só a investigação confirmará se o assalto foi premeditado, por isso a ideia de um \"grupo organizado\" também não está confirmada.",
+      "evidencias": [
+        {
+          "titulo": "Assalto a banco. Ambos os suspeitos são conhecidos das autoridades",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3101340/assalto-a-banco-ambos-os-suspeitos-sao-conhecidos-das-autoridades",
+          "data": "2026-12-17",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Assalto ao Novo Banco na Praça de Londres, em Lisboa. Um suspeito detido e outro está em fuga",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/assalto-ao-novo-banco-na-praa-de-londres-em-lisboa-um-suspeito-detido-e-outro-est-em-fuga",
+          "data": "2026-12-17",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Detido um dos dois suspeitos do assalto a agência do Novo Banco em Lisboa",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/detido-um-dos-dois-suspeitos-do-assalto-a-agencia-do-novo-banco-em-lisboa_n1786114",
+          "data": "2026-12-17",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Importamos o terceiro mundo, tornamos o terceiro mundo. Isto é triste dizer assim, mas à medida que deixarmos entrar cá toda a gente, sem sabermos o que fizeram ou o que fazem, se têm cadastro ou se não têm, nós vamos continuar a ter e vamos ter cada vez mais crimes violentos deste tipo",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-17",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, a 17 de dezembro, em resposta às críticas de Bruno Nunes e sobre a tentativa de assalto ao Novo Banco na Praça de Londres.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101333/ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Chega tem mostrado que está a crescer, e muito, e conseguiu ir ter com pessoas que nunca votariam num partido deste espetro político, porque tinha uma alternativa, não se preocupou com os antigos freios ideológicos",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-17",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, a 17 de dezembro, em resposta às críticas de Bruno Nunes e sobre a tentativa de assalto ao Novo Banco na Praça de Londres.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101333/ventura-recusa-que-chega-esteja-em-deriva-ideologica",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Mantém-se a dúvida sobre o porquê de o PSD ter mudado o seu sentido de voto nas iniciativas sobre o jogo online; a esquerda só sabe regular e não percebe que está a empurrar o jogo para a clandestinidade.",
+      "literal": false,
+      "autor": "Rita Matias",
+      "cargo": "Deputada do Chega",
+      "data": "2026-12-17",
+      "contexto": "Interpelação ao Governo sobre casinos e jogo online, marcada pelo Livre, a 17 de dezembro (paráfrase da Lusa).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Diário de Notícias",
+      "Observador",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política), Observador (política) e ECO, mais pesquisas na web. A janela vai das 00:00 de 17 de dezembro às cerca de 07:00 de 18 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Os feeds da CNN Portugal e do DN não devolveram itens legíveis; o feed do Público (feedburner) foi recusado pela rede deste ambiente. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Várias peças do Notícias ao Minuto só devolvem o texto completo pelo URL exato do RSS; foram lidas por esse URL.",
+      "chega.pt não foi consultado diretamente; as posições do partido foram lidas na imprensa.",
+      "Sobre a nacionalidade dos suspeitos do assalto, a única fonte encontrada que fala em brasileiros é um site brasileiro (brasilemfolhas.com.br) que não foi aberto nem usado como evidência; a JN não devolveu texto legível."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 5,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 4
+    }
+  }
+}

@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T06:55:24+00:00",
+  "atualizado_em": "2026-12-18T06:55:20+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-18",
+        "ficheiro": "data/relatorios/chega/2026-12-18.json",
+        "resumo": "André Ventura rejeitou que o Chega esteja numa \"deriva ideológica\", em resposta às críticas do ex-deputado do partido Bruno Nunes, e associou a tentativa de assalto a um banco em Lisboa à imigração, dizendo que os autores eram brasileiros, o que a PSP não confirmou (só falou em \"nacionalidade estrangeira\"). No Parlamento, Rita Matias insistiu nas dúvidas sobre o recuo do PSD no jogo online, o Chega aprovou com o PSD a queixa de Paulo Núncio contra Isabel Moreira e, na Madeira, votou contra o Orçamento regional. A única afirmação factual do dia ficou como não verificável.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 5,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-17",
         "ficheiro": "data/relatorios/chega/2026-12-17.json",
@@ -421,6 +437,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-18",
+        "ficheiro": "data/relatorios/ps/2026-12-18.json",
+        "resumo": "No jantar de Natal da bancada, José Luís Carneiro acusou o Governo de querer \"degolar\" a oposição, admitiu que uma remodelação pode chegar no Ano Novo e adiou a posição do PS sobre a venda de 100% da TAP; Eurico Brilhante Dias ofereceu a Montenegro quase 300 propostas orçamentais do PSD do tempo em que estava na oposição. No Parlamento, foi aprovada a suspensão do mandato de Pedro Vaz, o PS perdeu na Comissão de Transparência a votação sobre a queixa contra Isabel Moreira e criticou o recuo do PSD no jogo online. Das quatro afirmações factuais, duas são verdadeiras e duas não puderam ser verificadas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 2,
+          "sem_veredicto": 6
+        }
+      },
+      {
         "data": "2026-12-17",
         "ficheiro": "data/relatorios/ps/2026-12-17.json",
         "resumo": "José Luís Carneiro acusou Montenegro de \"brincar com a vida das pessoas\" depois do discurso no jantar de Natal do PSD e disse que o suplemento extraordinário do abono de família é \"dar com uma mão aquilo que o Governo tirou com as duas\". O deputado Pedro Vaz renunciou ao mandato com críticas a Aguiar-Branco, e a bancada pediu à Comissão de Transparência que avalie as cartas de renúncia sem data do Chega. Das sete afirmações factuais, duas são verdadeiras, duas maioritariamente verdadeiras e três não puderam ser verificadas.",
@@ -822,6 +854,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-18",
+        "ficheiro": "data/relatorios/psd/2026-12-18.json",
+        "resumo": "No Parlamento, Hugo Soares assumiu o recuo do PSD na votação sobre o jogo online e defendeu que cabe ao Governo legislar; o Governo anunciou para a próxima semana restrições à publicidade do jogo online e para janeiro a revisão da lei, e a oposição manteve as críticas. A vice-presidente Inês Palma Ramalho rejeitou um parceiro preferencial, o ministro da Agricultura culpou PS e Chega pela lei da aguardente do Douro e, na Madeira, a maioria PSD/CDS-PP aprovou o Orçamento regional. Das três afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não pôde ser verificada.",
+        "n_acontecimentos": 6,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-17",
         "ficheiro": "data/relatorios/psd/2026-12-17.json",

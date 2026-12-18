@@ -1,0 +1,369 @@
+{
+  "partido": "psd",
+  "data": "2026-12-18",
+  "gerado_em": "2026-12-18T06:55:20+00:00",
+  "janela": {
+    "de": "2026-12-17",
+    "ate": "2026-12-18"
+  },
+  "resumo": "No Parlamento, Hugo Soares assumiu o recuo do PSD na votação sobre o jogo online e defendeu que cabe ao Governo legislar; o Governo anunciou para a próxima semana restrições à publicidade do jogo online e para janeiro a revisão da lei, e a oposição manteve as críticas. A vice-presidente Inês Palma Ramalho rejeitou um parceiro preferencial, o ministro da Agricultura culpou PS e Chega pela lei da aguardente do Douro e, na Madeira, a maioria PSD/CDS-PP aprovou o Orçamento regional. Das três afirmações factuais, uma é verdadeira, uma está certa no essencial e uma não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Hugo Soares assume o recuo do PSD na votação sobre jogo online; Governo anuncia restrições à publicidade",
+      "resumo": "Na interpelação do Livre ao Governo sobre casinos e jogo online, a 17 de dezembro, o líder parlamentar do PSD, Hugo Soares, assumiu \"toda a responsabilidade\" pelo recuo de 4 de dezembro, quando a bancada chumbou iniciativas que tinha anunciado viabilizar, e disse que o PSD \"andou bem\" por querer que o Governo legisle. O deputado João Pedro Louro, que fizera esse anúncio, lamentou o sucedido mas acusou PS e Chega de \"política do lamaçal\". O ministro dos Assuntos Parlamentares, Carlos Abreu Amorim, acusou o PS de nada ter feito em oito anos e o Livre de lembrar a \"Santa Casa [...] da Inquisição\"; o secretário de Estado do Turismo anunciou para a próxima semana a revisão do Código da Publicidade (incluindo a proibição de publicidade com figuras públicas e em transportes públicos) e para janeiro a revisão do regime do jogo online. PS, Chega, PCP, BE e Livre mantiveram as críticas e voltaram a referir a Spinumviva e a Solverde.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "PSD defende recuo na votação sobre jogo, mas oposição mantém críticas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Governo quer proibir publicidade ao jogo online com figuras públicas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101492/governo-anuncia-restricoes-a-publicidade-do-jogo-online",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Governo apresenta na próxima semana restrições à publicidade do jogo online",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/governo-apresenta-na-proxima-semana-restricoes-a-publicidade-do-jogo-online_n1786193",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Vice-presidente do PSD rejeita parceiro preferencial e diz que o Orçamento resulta de o PS \"olhar para o Chega\"",
+      "resumo": "Em declarações no programa Entre Políticos, da Antena 1, divulgadas a 17 de dezembro, a vice-presidente do PSD Inês Palma Ramalho disse que a composição do Parlamento obriga o Governo a procurar entendimentos com várias forças e rejeitou escolher entre Chega e PS. Acusou o PS de ter quebrado um acordo sobre o processo orçamental e de também \"olhar bastante para o Chega\", dizendo que o Orçamento do Estado \"é o resultado disso mesmo\". O deputado do PS Paulo Lopes Silva respondeu que \"o padrão deste Governo é negociar com o Chega\".",
+      "data": "2026-12-17",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS pede diálogo, PSD rejeita parceiro preferencial: \"Temos de falar com todos\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ps-pede-dialogo-psd-rejeita-parceiro-preferencial-temos-de-falar-com-todos_a1786118",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Orçamento da Madeira para 2027 aprovado em votação final global pela maioria PSD/CDS-PP",
+      "resumo": "A Assembleia Legislativa da Madeira aprovou a 17 de dezembro, em votação final global, o Orçamento regional para 2027, de 2.414 milhões de euros, com os votos do PSD e do CDS-PP e os votos contra de JPP, PS e Chega; a IL e o deputado não inscrito Miguel Castro abstiveram-se. O Plano de Investimentos, de 821,6 milhões, teve o voto contra do Chega. O desenvolvimento face à votação na generalidade (14 de dezembro, abstenção de toda a oposição) é a passagem de JPP, PS e Chega ao voto contra. O secretário regional das Finanças, Duarte Freitas, disse que o Governo regional fechou 2023, 2024 e 2025 com excedente e que o investimento sem PRR sobe 140 milhões.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Orçamento da Madeira aprovado em votação final global por maioria PSD/CDS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101544/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp-atualizada",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Orçamento da Madeira para 2027 aprovado em votação final global pela maioria PSD/CDS-PP",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp_n1786217",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ministro da Agricultura considera \"irresponsável\" a lei da aguardente do Douro e culpa PS e Chega",
+      "resumo": "A 17 de dezembro, o ministro da Agricultura e Mar, José Manuel Fernandes, considerou \"profundamente preocupante\" e \"irresponsável\" a aprovação na especialidade do projeto do JPP que impõe o uso exclusivo de aguardente do Douro no vinho do Porto e no moscatel, viabilizado, disse, pela \"aliança entre PS e Chega\". Citou simulações do Instituto dos Vinhos do Douro e do Porto que apontam para quebras da produção de vinhos licorosos entre 12,7% e 40,8%. A votação final global está marcada para 18 de dezembro.",
+      "data": "2026-12-17",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo contra uso exclusivo de aguardente do Douro aprovado na AR",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101206/governo-contra-uso-exclusivo-de-aguardente-do-douro-aprovado-no-parlamento",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PSD e Chega aprovam na Comissão de Transparência a queixa de Paulo Núncio contra Isabel Moreira",
+      "resumo": "A 17 de dezembro, os deputados do PSD e do Chega aprovaram na Comissão de Transparência um parecer que dá razão à queixa do líder parlamentar do CDS-PP, Paulo Núncio, contra a deputada do PS Isabel Moreira, concluindo que esta \"ultrapassou os limites da crítica política\" num vídeo no Instagram. O PS opôs-se e a IL não apoiou. Na mesma comissão, deputados do PSD e do Chega disseram à Lusa ser \"incompreensível\" que Pedro Vaz (PS) invoque motivos profissionais para suspender o mandato depois de ter apresentado razões políticas.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD e Chega dão razão a Paulo Núncio em queixa contra Isabel Moreira",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101536/psd-e-chega-aprovam-queixa-do-lider-parlamentar-do-cds-contra-a-socialista-isabel-moreira",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Saída de Pedro Vaz do Parlamento suscita reservas dentro do próprio PS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101506/pedro-vaz-ps-invoca-motivos-profissionais-e-pessoais-para-formalizar-suspensao-de-mandato-de-deputado",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "PSD de Coimbra propõe reduzir a participação municipal no IRS em 2027",
+      "resumo": "O grupo municipal do PSD em Coimbra anunciou a 17 de dezembro que apresenta na Assembleia Municipal de sexta-feira uma moção para reduzir a participação variável da Câmara no IRS em 2027, hoje no máximo de 5%. Justifica-a com a subida da receita prevista do IMI (de 28,44 para 31,31 milhões) e da derrama (de 5,26 para 6,57 milhões) em 2026. Em outubro, o PSD tinha-se abstido na manutenção da taxa máxima.",
+      "data": "2026-12-17",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "PSD de Coimbra quer redução de IRS face a aumento de receitas fiscais",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101257/psd-de-coimbra-quer-reducao-de-irs-face-a-aumento-de-receitas-fiscais-da-camara",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Andou bem o PSD quando inviabilizou as propostas, queremos que o Governo faça o seu trabalho e é isso que está a apresentar",
+      "literal": true,
+      "autor": "Hugo Soares",
+      "cargo": "Líder parlamentar e secretário-geral do PSD",
+      "data": "2026-12-17",
+      "contexto": "Abertura da interpelação ao Governo sobre casinos e jogo online, marcada pelo Livre, a 17 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Este episódio não justifica a política do lamaçal, da má-fé, das falsas suspeitas a que temos assistido nas últimas semanas",
+      "literal": true,
+      "autor": "João Pedro Louro",
+      "cargo": "Deputado do PSD",
+      "data": "2026-12-17",
+      "contexto": "Intervenção na interpelação sobre jogo online, a 17 de dezembro, depois de lamentar o recuo da bancada a 4 de dezembro; crítica dirigida a PS e Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Deviam ter aprendido com o debate orçamental: o Governo não está disponível para aceitar que legislação atamancada, apressada, mal cozinhada",
+      "literal": true,
+      "autor": "Carlos Abreu Amorim",
+      "cargo": "Ministro dos Assuntos Parlamentares",
+      "data": "2026-12-17",
+      "contexto": "Encerramento da interpelação sobre jogo online, a 17 de dezembro, referindo-se às iniciativas da oposição chumbadas pela AD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Não vamos ser hipócritas e dizer que só o PSD é que olha para o Chega. O PS olha bastante para o Chega e o Orçamento do Estado, aliás, é o resultado disso mesmo",
+      "literal": true,
+      "autor": "Inês Palma Ramalho",
+      "cargo": "Vice-presidente do PSD",
+      "data": "2026-12-17",
+      "contexto": "Programa Entre Políticos, da RTP Antena 1, divulgado a 17 de dezembro, sobre a relação do Governo com a oposição.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ps-pede-dialogo-psd-rejeita-parceiro-preferencial-temos-de-falar-com-todos_a1786118",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A aprovação na especialidade do projeto do JPP sobre a aguardente do Douro foi viabilizada pela aliança entre PS e Chega.",
+      "literal": false,
+      "autor": "José Manuel Fernandes",
+      "cargo": "Ministro da Agricultura e Mar",
+      "data": "2026-12-17",
+      "contexto": "Comunicado do Ministério da Agricultura, a 17 de dezembro, sobre o projeto de lei n.º 236/XVII que impõe o uso exclusivo de aguardente do Douro no vinho do Porto e no moscatel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101206/governo-contra-uso-exclusivo-de-aguardente-do-douro-aprovado-no-parlamento",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Na votação na especialidade, a 15 de dezembro, o projeto foi aprovado com os votos do JPP, PS e Chega, e o PSD e a IL votaram contra, segundo a Lusa. Os votos do PS e do Chega foram, por isso, decisivos. Falar em \"aliança\" é uma leitura política: o projeto é do JPP e não há notícia de um acordo entre PS e Chega.",
+      "evidencias": [
+        {
+          "titulo": "Aprovado na especialidade uso exclusivo de aguardente vínica do Douro",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3100206/aprovado-na-especialidade-uso-exclusivo-de-aguardente-vinica-do-douro",
+          "data": "2026-12-15",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo contra uso exclusivo de aguardente do Douro aprovado na AR",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101206/governo-contra-uso-exclusivo-de-aguardente-do-douro-aprovado-no-parlamento",
+          "data": "2026-12-17",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Na segunda-feira, depois de um dia inteiro de críticas, nenhum deputado votou contra este Orçamento",
+      "literal": true,
+      "autor": "Duarte Freitas",
+      "cargo": "Secretário regional das Finanças da Madeira",
+      "data": "2026-12-17",
+      "contexto": "Encerramento do debate do Orçamento da Madeira para 2027 na Assembleia Legislativa regional, a 17 de dezembro, referindo-se à votação na generalidade de 14 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101544/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp-atualizada",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Na votação na generalidade, na segunda-feira, 14 de dezembro, o Orçamento regional e o Plano de Investimentos foram aprovados com os votos do PSD e do CDS-PP e a abstenção de toda a oposição (JPP, PS, Chega, IL e um deputado não inscrito). Na votação final global de 17 de dezembro, JPP, PS e Chega já votaram contra.",
+      "evidencias": [
+        {
+          "titulo": "Aprovados Orçamento e Plano de Investimentos da Madeira para 2027",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3099522/orcamento-e-plano-de-investimentos-da-madeira-para-2027-aprovados-pela-maioria-psdcds-pp",
+          "data": "2026-12-14",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Orçamento da Madeira aprovado em votação final global por maioria PSD/CDS",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101544/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp-atualizada",
+          "data": "2026-12-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Orçamento da Madeira para 2027 aprovado em votação final global pela maioria PSD/CDS-PP",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp_n1786217",
+          "data": "2026-12-17",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Só nestes dois impostos [IMI e derrama], estamos perante um reforço superior a quatro milhões de euros face às previsões anteriormente estabelecidas",
+      "literal": true,
+      "autor": "Grupo municipal do PSD de Coimbra",
+      "cargo": "Grupo municipal do PSD na Assembleia Municipal de Coimbra",
+      "data": "2026-12-17",
+      "contexto": "Comunicado enviado à Lusa a 17 de dezembro, a apresentar uma moção para reduzir a participação municipal no IRS em 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101257/psd-de-coimbra-quer-reducao-de-irs-face-a-aumento-de-receitas-fiscais-da-camara",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "nao_verificavel",
+      "explicacao": "As contas batem certo com os valores que o próprio PSD indica (IMI de 28,44 para 31,31 milhões e derrama de 5,26 para 6,57 milhões, mais 4,18 milhões no total), mas não foram encontrados publicamente os documentos da Câmara de Coimbra com essas previsões revistas para confirmar os valores de partida.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Não confundimos abstenção com apoio. Guardamos o sinal",
+      "literal": true,
+      "autor": "Duarte Freitas",
+      "cargo": "Secretário regional das Finanças da Madeira",
+      "data": "2026-12-17",
+      "contexto": "Encerramento do debate do Orçamento da Madeira para 2027, a 17 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101544/orcamento-da-madeira-para-2027-aprovado-em-votacao-final-global-pela-maioria-psdcds-pp-atualizada",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "Diário de Notícias"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política), Observador (política) e ECO, mais pesquisas na web. A janela vai das 00:00 de 17 de dezembro às cerca de 07:00 de 18 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Os feeds da CNN Portugal e do DN não devolveram itens legíveis; o feed do Público (feedburner) foi recusado pela rede deste ambiente. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Várias peças do Notícias ao Minuto só devolvem o texto completo pelo URL exato do RSS; foram lidas por esse URL.",
+      "psd.pt e portugal.gov.pt não foram consultados diretamente; os anúncios do Governo foram lidos na imprensa.",
+      "Notas não registadas como acontecimentos por serem governação geral ou de menor relevância partidária: homenagens de Luís Montenegro e de Aguiar-Branco à jornalista Judite Sousa, discurso de Natal de Aguiar-Branco aos funcionários do Parlamento, publicação em Diário da República da resolução que garante 50% do financiamento do novo hospital da Madeira, e a reunião do ministro da Educação com os grupos parlamentares sobre a reforma do ensino."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 6,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

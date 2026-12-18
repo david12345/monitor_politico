@@ -1,0 +1,410 @@
+{
+  "partido": "ps",
+  "data": "2026-12-18",
+  "gerado_em": "2026-12-18T06:55:20+00:00",
+  "janela": {
+    "de": "2026-12-17",
+    "ate": "2026-12-18"
+  },
+  "resumo": "No jantar de Natal da bancada, José Luís Carneiro acusou o Governo de querer \"degolar\" a oposição, admitiu que uma remodelação pode chegar no Ano Novo e adiou a posição do PS sobre a venda de 100% da TAP; Eurico Brilhante Dias ofereceu a Montenegro quase 300 propostas orçamentais do PSD do tempo em que estava na oposição. No Parlamento, foi aprovada a suspensão do mandato de Pedro Vaz, o PS perdeu na Comissão de Transparência a votação sobre a queixa contra Isabel Moreira e criticou o recuo do PSD no jogo online. Das quatro afirmações factuais, duas são verdadeiras e duas não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No jantar de Natal da bancada, Carneiro acusa o Governo de querer \"degolar\" a oposição e admite remodelação",
+      "resumo": "No jantar de Natal do grupo parlamentar do PS, a 17 de dezembro, na Assembleia da República, o secretário-geral, José Luís Carneiro, aludiu ao taco de golfe oferecido por Hugo Soares a Luís Montenegro e disse que o Governo quer \"correr com a oposição à tacada\" e \"degolar\" a oposição. Disse que não exige uma remodelação do Governo, que admitiu poder ser \"uma das novidades do Ano Novo\", mas que nenhuma remodelação salva um Governo sem \"liderança, coordenação e comando político\" do primeiro-ministro. Voltou a criticar a recusa de aplicar o IVA zero aprovado no Orçamento para 2027 e pediu que a reforma do ensino seja votada no Parlamento.",
+      "data": "2026-12-17",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS acusa Governo de querer \"correr com a oposição à tacada\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101653/ps-acusa-governo-de-querer-correr-com-a-oposicao-a-tacada",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Carneiro acusa Governo de querer \"correr com a oposição à tacada\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/carneiro-acusa-governo-de-querer-correr-com-a-oposicao-a-tacada_v1786295",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Brilhante Dias oferece a Montenegro quase 300 propostas orçamentais do PSD entre 2017 e 2025",
+      "resumo": "No mesmo jantar, o líder parlamentar do PS, Eurico Brilhante Dias, mostrou um dossiê com \"quase 300\" propostas de alteração orçamental apresentadas pelo PSD entre 2017 e 2025 que, disse, começavam por \"o Governo define\" ou \"o Governo promove\", e que destinou ao primeiro-ministro como \"oferta natalícia\". Criticou quem veja o Parlamento \"como uma força de bloqueio\", a propósito da recusa do Governo em aplicar propostas da oposição aprovadas no Orçamento para 2027. Destacou como momentos do ano o contributo do PS para \"derrubar a reforma laboral\" e a oposição à lei das rendas.",
+      "data": "2026-12-17",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Brilhante Dias oferece a Montenegro propostas antigas do PSD",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101686/brilhante-dias-oferece-a-montenegro-propostas-antigas-do-psd-para-comandar-governo-do-ps",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Carneiro adia a posição do PS sobre a privatização da TAP a 100%",
+      "resumo": "Também a 17 de dezembro, Carneiro disse que o PS definirá \"no tempo oportuno\" e \"com o cuidado devido\" a sua posição sobre a venda de 100% da TAP, depois de ouvir os órgãos do partido e personalidades do setor. Disse que o PS \"foi, é e continuará a ser leal ao interesse estratégico do país\". A direção da bancada socialista tinha-se reunido a 15 de dezembro com representantes da Lufthansa, a pedido desta.",
+      "data": "2026-12-17",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Carneiro vai ouvir PS e setor para formar posição sobre privatização a 100%",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3101627/tap-carneiro-vai-ouvir-orgaos-do-ps-e-setor-para-formar-posicao-sobre-privatizacao-a-100",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Suspensão do mandato de Pedro Vaz aprovada; saída suscita reservas no PS, PSD e Chega",
+      "resumo": "A Comissão de Transparência aprovou a 17 de dezembro o pedido de suspensão do mandato do deputado do PS Pedro Vaz por 180 dias, com fundamento em motivos \"profissionais e pessoais\"; será substituído por Maria Begonha, antiga líder da JS, de 4 de janeiro a 2 de julho. Pedro Vaz, que na véspera anunciara a saída com críticas a Aguiar-Branco, disse à Lusa que depois renunciará. Deputados do PSD e do Chega disseram ser \"incompreensível\" a diferença entre as razões políticas invocadas em público e as do requerimento, e fontes parlamentares do PS entendem que deveria ter renunciado logo. Foi também aprovada a suspensão de Miguel Costa Matos, por licença de parentalidade, substituído por Hugo Santos Mendes.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Saída de Pedro Vaz do Parlamento suscita reservas dentro do próprio PS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101506/pedro-vaz-ps-invoca-motivos-profissionais-e-pessoais-para-formalizar-suspensao-de-mandato-de-deputado",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PS vota contra parecer que dá razão a Paulo Núncio numa queixa contra Isabel Moreira",
+      "resumo": "A 17 de dezembro, a Comissão de Transparência aprovou, com os votos do PSD e do Chega e a oposição do PS, um parecer que conclui que a deputada socialista Isabel Moreira \"ultrapassou os limites da crítica política\" num vídeo publicado no Instagram em setembro sobre uma intervenção do líder parlamentar do CDS-PP, Paulo Núncio. O parecer recomenda-lhe que respeite o \"dever de urbanidade\" nas redes sociais. A 10 de dezembro, a comissão tinha dado razão a Isabel Moreira na queixa recíproca contra Núncio.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD e Chega dão razão a Paulo Núncio em queixa contra Isabel Moreira",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101536/psd-e-chega-aprovam-queixa-do-lider-parlamentar-do-cds-contra-a-socialista-isabel-moreira",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "No debate sobre jogo online, PS acusa PSD de \"cambalhota\" e admite colaborar com o Governo",
+      "resumo": "Na interpelação do Livre ao Governo sobre casinos e jogo online, a 17 de dezembro, o deputado do PS Hugo Costa acusou o PSD de ter dado \"a maior cambalhota parlamentar dos últimos tempos\" ao chumbar a 4 de dezembro iniciativas que anunciara viabilizar, entre elas um projeto do PS. Nuno Fazenda acusou o Governo de fazer \"copy paste\" das propostas dos partidos e disse que, se for isso que apresentar em janeiro, o Governo pode contar com o PS. O ministro Carlos Abreu Amorim acusou o PS de nada ter feito em oito anos de governação.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PSD defende recuo na votação sobre jogo, mas oposição mantém críticas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "PS reúne-se com o ministro da Educação e pede os estudos que fundamentam a reforma do ensino",
+      "resumo": "A 17 de dezembro, o PS foi um dos grupos parlamentares recebidos pelos ministros da Educação e dos Assuntos Parlamentares sobre a reforma da escolaridade obrigatória. Segundo a RTP, o PS mostrou-se disponível para trabalhar com o Governo, mas quer conhecer os estudos que motivaram a reforma e não quer ver repetidos problemas como os dos exames nacionais. O ministro Fernando Alexandre disse estar disponível para rever \"aspetos mais específicos\" e prometeu informação mais técnica em janeiro.",
+      "data": "2026-12-17",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chega e PS disponíveis para trabalhar com Governo em reforma educativa",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/chega-e-ps-disponiveis-para-trabalhar-com-governo-em-reforma-educativa_v1786147",
+          "data_publicacao": "2026-12-17"
+        },
+        {
+          "titulo": "Reforma do Ensino: Ministro disponível para discutir aspetos específicos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101329/reforma-do-ensino-ministro-disponivel-para-discutir-aspetos-especificos",
+          "data_publicacao": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Governo dá a ideia que quer correr com a oposição à tacada [...] Dá a ideia que eles querem é degolar a oposição",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101653/ps-acusa-governo-de-querer-correr-com-a-oposicao-a-tacada",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Uma remodelação do Governo não salva um Governo em que o primeiro-ministro não tenha liderança, coordenação e comando político",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101653/ps-acusa-governo-de-querer-correr-com-a-oposicao-a-tacada",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "A oferta que foi dada ao nosso primeiro-ministro, Luís Montenegro, por parte do líder parlamentar do PSD",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro. Carneiro refere-se ao taco de golfe oferecido por Hugo Soares a Montenegro no jantar de Natal do PSD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101653/ps-acusa-governo-de-querer-correr-com-a-oposicao-a-tacada",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "No jantar de Natal do grupo parlamentar do PSD, a 15 de dezembro, o líder parlamentar e secretário-geral do PSD, Hugo Soares, ofereceu um taco de golfe a Luís Montenegro, segundo a Lusa e o Observador. A interpretação de Carneiro (querer \"degolar\" a oposição) é opinião.",
+      "evidencias": [
+        {
+          "titulo": "PSD oferece prenda de Natal a Montenegro: \"Gente preocupada com tacadas\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3100246/montenegro-recebe-do-psd-taco-de-golfe-para-continuar-a-por-as-bolas-no-buraco-e-marcar-golos",
+          "data": "2026-12-15",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PM dá Constituição e ataca oposição: \"Velhos do Restelo\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/15/contra-oposicao-de-velhos-do-restelo-montenegro-provoca-e-oferece-constituicao-como-presente-de-natal/",
+          "data": "2026-12-15",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Qualquer alteração à Lei de Bases do Sistema Educativo é matéria reservada e exige uma votação na Assembleia da República.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro. Sobre a reforma do ensino anunciada pelo Governo.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101653/ps-acusa-governo-de-querer-correr-com-a-oposicao-a-tacada",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "educacao",
+      "veredicto": "verdadeiro",
+      "explicacao": "O próprio Governo anunciou que, depois da consulta pública, apresentará à Assembleia da República uma proposta de alteração da Lei de Bases do Sistema Educativo (Lei n.º 46/86). Mantém-se a verificação de 16 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Governo aprova proposta de Reforma da Escolaridade Obrigatória para discussão pública",
+          "entidade": "Governo de Portugal (portugal.gov.pt)",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-aprova-proposta-de-reforma-da-escolaridade-obrigatoria-para-discussao-publica",
+          "data": "2026-12-11",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Fim dos cursos científico-humanísticos e ensino primário de seis anos: as mudanças aprovadas pelo Governo",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/11/fim-dos-cursos-cientifico-humanisticos-e-ensino-primario-de-seis-anos-as-mudancas-aprovadas-pelo-governo/",
+          "data": "2026-12-11",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": "2026-12-16#f5"
+    },
+    {
+      "id": "f5",
+      "texto": "São quase 300 propostas, um pouco menos de 300 propostas, em que o então líder parlamentar, o atual líder parlamentar, o atual ministro de Estado e das Finanças, começam as suas propostas orçamentais por coisas como o 'Governo define', 'o Governo promove', 'o Governo fará'",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro. Mostrou um dossiê com propostas de alteração orçamental do PSD de 2017 a 2025.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101686/brilhante-dias-oferece-a-montenegro-propostas-antigas-do-psd-para-comandar-governo-do-ps",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O PS não divulgou a lista e não foi encontrada uma contagem pública das propostas de alteração do PSD aos Orçamentos de 2017 a 2025 com esse tipo de redação. O número de \"quase 300\" e a redação descrita não puderam ser confirmados de forma independente.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Não derrubámos apenas uma lei, nós derrubámos uma ideia de país",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro. Sobre o chumbo da reforma laboral do Governo.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101686/brilhante-dias-oferece-a-montenegro-propostas-antigas-do-psd-para-comandar-governo-do-ps",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "No tempo oportuno, com o cuidado devido, o PS ouvirá os seus órgãos. Eu ouvirei personalidades desta área e deste setor",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-17",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do PS, na Assembleia da República, a 17 de dezembro. Sobre a privatização de 100% da TAP.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3101627/tap-carneiro-vai-ouvir-orgaos-do-ps-e-setor-para-formar-posicao-sobre-privatizacao-a-100",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "promessa",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Promessa: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Se este 'copy paste' corresponder ao que apresentar em janeiro, pode o Governo contar com o PS para colaborar nas soluções consensuais de apoio ao combate ao jogo ilegal",
+      "literal": true,
+      "autor": "Nuno Fazenda",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-17",
+      "contexto": "Interpelação ao Governo sobre casinos e jogo online, marcada pelo Livre, a 17 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101558/psd-defende-recuo-na-votacao-sobre-jogo-e-critica-lamacal-mas-oposicao-mantem-criticas",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Promessa: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Tivemos, ao longo do início deste mandato, um conjunto de iniciativas do secretário-geral do PS e da direção nacional que procuraram o Governo, e a grande maioria dessas propostas ficou sem resposta.",
+      "literal": false,
+      "autor": "Paulo Lopes Silva",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-17",
+      "contexto": "Programa Entre Políticos, da RTP Antena 1, divulgado a 17 de dezembro, sobre a disponibilidade do Governo para negociar com o PS.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ps-pede-dialogo-psd-rejeita-parceiro-preferencial-temos-de-falar-com-todos_a1786118",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não há registo público completo das propostas enviadas pelo PS ao Governo nem das respostas recebidas, pelo que não é possível confirmar que a \"grande maioria\" ficou sem resposta.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "O padrão deste Governo é negociar com o Chega. É esse o padrão inicial. Depois, quando precisa de responsabilidade, conta que o Partido Socialista seja responsável",
+      "literal": true,
+      "autor": "Paulo Lopes Silva",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-17",
+      "contexto": "Programa Entre Políticos, da RTP Antena 1, divulgado a 17 de dezembro.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/politica/ps-pede-dialogo-psd-rejeita-parceiro-preferencial-temos-de-falar-com-todos_a1786118",
+        "data_publicacao": "2026-12-17"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "Diário de Notícias",
+      "portugal.gov.pt (verificação reaproveitada)"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política), Observador (política) e ECO, mais pesquisas na web. A janela vai das 00:00 de 17 de dezembro às cerca de 07:00 de 18 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Os feeds da CNN Portugal e do DN não devolveram itens legíveis; o feed do Público (feedburner) foi recusado pela rede deste ambiente. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Várias peças do Notícias ao Minuto só devolvem o texto completo pelo URL exato do RSS; foram lidas por esse URL.",
+      "ps.pt não foi consultado diretamente nesta recolha.",
+      "Notas não registadas como afirmações: Carneiro disse que, quando se esperava a decisão do Tribunal Constitucional sobre as \"acampadas\", Montenegro estava num torneio de golfe; não foi possível confirmar a que decisão e a que data se refere (o Observador regista cinco provas de golfe de Montenegro desde o início das manifestações pela habitação), e na dúvida não se publicou.",
+      "Homenagem de Carneiro à jornalista Judite Sousa não registada como acontecimento por não ter conteúdo político."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 2,
+      "sem_veredicto": 6
+    }
+  }
+}
