@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T06:55:20+00:00",
+  "atualizado_em": "2026-12-19T06:57:16+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-19",
+        "ficheiro": "data/relatorios/chega/2026-12-19.json",
+        "resumo": "André Ventura foi operado de urgência na noite de 18 de dezembro (apendicite aguda, segundo a SIC Notícias e o Observador) e faltou ao jantar de Natal do grupo parlamentar, onde o líder parlamentar Pedro Pinto respondeu às críticas de Bruno Nunes, dizendo que o partido não perdeu o \"ADN\" e que na bancada \"não há estrelas\". No Parlamento, o Chega viu chumbados os seus projetos sobre a Palestina e os cuidadores informais e votou a favor da lei da aguardente do Douro, aprovada. Das cinco afirmações factuais, duas são maioritariamente verdadeiras (números das notificações de saída de imigrantes e voto do PSD sobre a perda de nacionalidade) e três ficaram como não verificáveis, entre elas a de que o assalto ao Novo Banco foi feito por elementos do PCC.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 3,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-18",
         "ficheiro": "data/relatorios/chega/2026-12-18.json",
@@ -437,6 +453,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-19",
+        "ficheiro": "data/relatorios/ps/2026-12-19.json",
+        "resumo": "Em Coimbra, José Luís Carneiro respondeu a Montenegro, que pediu uma oposição que não se limite a criticar, dizendo haver uma contradição por o PS ter sido criticado pelas suas propostas ao Orçamento; o grupo parlamentar perguntou ao Governo por que razão os emigrantes regressados em 2026 ficaram fora dos apoios do Programa Regressar. No Parlamento, foram aprovadas alterações à lei orgânica do INEM pedidas também pelo PS, foi rejeitada a recomendação do PS sobre a Palestina e o PS votou a favor da aguardente exclusiva do Douro; a JS abre hoje o congresso em Coimbra. Das sete afirmações factuais, duas são verdadeiras, quatro maioritariamente verdadeiras e uma não pôde ser verificada.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 4,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 1
+        }
+      },
+      {
         "data": "2026-12-18",
         "ficheiro": "data/relatorios/ps/2026-12-18.json",
         "resumo": "No jantar de Natal da bancada, José Luís Carneiro acusou o Governo de querer \"degolar\" a oposição, admitiu que uma remodelação pode chegar no Ano Novo e adiou a posição do PS sobre a venda de 100% da TAP; Eurico Brilhante Dias ofereceu a Montenegro quase 300 propostas orçamentais do PSD do tempo em que estava na oposição. No Parlamento, foi aprovada a suspensão do mandato de Pedro Vaz, o PS perdeu na Comissão de Transparência a votação sobre a queixa contra Isabel Moreira e criticou o recuo do PSD no jogo online. Das quatro afirmações factuais, duas são verdadeiras e duas não puderam ser verificadas.",
@@ -854,6 +886,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-19",
+        "ficheiro": "data/relatorios/psd/2026-12-19.json",
+        "resumo": "Em Cabeceiras de Basto, Luís Montenegro pediu para 2027 uma oposição que não se limite a criticar, destacou o crescimento económico e a habitação e defendeu que o bónus do abono de família é mais adequado do que o IVA zero; o Governo apresentou, pela voz de Leitão Amaro, o Plano Nacional de Integração de Imigrantes. No Parlamento, o PSD lamentou o adiamento europeu do seu projeto sobre crianças e redes sociais, votou contra a lei da aguardente do Douro, aprovada, e aprovou com CDS-PP, Chega e IL a nova lista de paraísos fiscais. Das cinco afirmações factuais, uma é verdadeira, duas estão certas no essencial, uma é maioritariamente falsa e uma não pôde ser verificada.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 1,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-18",
         "ficheiro": "data/relatorios/psd/2026-12-18.json",

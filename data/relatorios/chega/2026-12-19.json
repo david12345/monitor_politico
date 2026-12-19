@@ -1,0 +1,434 @@
+{
+  "partido": "chega",
+  "data": "2026-12-19",
+  "gerado_em": "2026-12-19T06:52:50+00:00",
+  "janela": {
+    "de": "2026-12-18",
+    "ate": "2026-12-19"
+  },
+  "resumo": "André Ventura foi operado de urgência na noite de 18 de dezembro (apendicite aguda, segundo a SIC Notícias e o Observador) e faltou ao jantar de Natal do grupo parlamentar, onde o líder parlamentar Pedro Pinto respondeu às críticas de Bruno Nunes, dizendo que o partido não perdeu o \"ADN\" e que na bancada \"não há estrelas\". No Parlamento, o Chega viu chumbados os seus projetos sobre a Palestina e os cuidadores informais e votou a favor da lei da aguardente do Douro, aprovada. Das cinco afirmações factuais, duas são maioritariamente verdadeiras (números das notificações de saída de imigrantes e voto do PSD sobre a perda de nacionalidade) e três ficaram como não verificáveis, entre elas a de que o assalto ao Novo Banco foi feito por elementos do PCC.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura é operado de urgência e falta ao jantar de Natal do grupo parlamentar",
+      "resumo": "A 18 de dezembro, cerca das 19:30, a direção nacional do Chega anunciou que André Ventura seria submetido nessa noite a uma \"intervenção cirúrgica urgente\" e que não estaria no jantar de Natal do grupo parlamentar, na Assembleia da República, onde ia discursar. O comunicado não indicou a causa; segundo a SIC Notícias, confirmada pelo Observador, tratou-se de uma apendicite aguda, na CUF Descobertas, em Lisboa. Ventura publicou no Instagram um vídeo gravado no hospital em que disse ir ser operado nessa noite e que \"é só um percalço\". O Presidente da República, António José Seguro, e o primeiro-ministro falaram com ele ao telefone, e o ex-deputado do partido Bruno Nunes desejou-lhe as melhoras.",
+      "data": "2026-12-18",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Intervenção cirúrgica urgente\": Ventura não vai ao jantar de Natal",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102230/intervencao-cirurgica-urgente-ventura-nao-vai-ao-jantar-de-natal",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Ventura vai ser submetido a \"intervenção cirúrgica urgente\"",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/18/presidente-do-chega-vai-ser-submetido-a-intervencao-cirurgica-urgente/",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "André Ventura vai ser submetido a operação urgente",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/andr-ventura-vai-ser-submetido-a-operao-urgente",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "André Ventura publica vídeo a partir da cama do hospital antes de ser operado: \"Obrigado pelas orações\"",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/andr-ventura-publica-vdeo-a-partir-da-cama-do-hospital-antes-de-ser-operado-obrigado-pelas-oraes",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "André Ventura operado de urgência após apendicite aguda",
+          "meio": "Observador",
+          "url": "https://observador.pt/liveblogs/greve-na-cp-afeta-circulacao-ferroviaria-em-todo-o-pais/",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Pedro Pinto substitui Ventura no jantar de Natal e responde às críticas de Bruno Nunes",
+      "resumo": "No jantar de Natal do grupo parlamentar, a 18 de dezembro, o líder parlamentar do Chega, Pedro Pinto, discursou no lugar de Ventura, disse que a cirurgia \"não é nada de muita gravidade\" e que o presidente do partido vai \"voltar muito em breve\". Sem nomear Bruno Nunes, rejeitou que o partido esteja a perder o seu \"ADN\" e disse que na bancada \"não há estrelas\". Criticou o Governo (justiça, saúde, impostos e imigração), defendeu os votos do Chega ao lado do PS no Orçamento do Estado para 2027 e associou o assalto ao Novo Banco de 17 de dezembro ao grupo criminoso brasileiro PCC.",
+      "data": "2026-12-18",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Não há estrelas\" na bancada. Pedro Pinto recusa perda de ADN do Chega",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102257/pedro-pinto-recusa-perda-de-adn-do-chega-e-afirma-que-nao-ha-estrelas-na-bancada-atualizada",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Ventura operado, Pinto respondeu a Nunes: \"Não há estrelas\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/especiais/apendicite-afastou-ventura-do-jantar-de-natal-e-teve-de-ser-pedro-pinto-a-responder-a-bruno-nunes-neste-grupo-parlamentar-nao-ha-estrelas/",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Aguiar-Branco recusa pedido de Bruno Nunes para retirar a assinatura de um projeto do Chega",
+      "resumo": "A 18 de dezembro, o presidente da Assembleia da República, José Pedro Aguiar-Branco, rejeitou o pedido do deputado não inscrito Bruno Nunes, ex-Chega, para retirar a sua subscrição de um projeto de lei do Chega sobre um programa de captura, esterilização e devolução de cães assilvestrados, por o regimento não prever a retirada individual. O projeto foi rejeitado em plenário, também com o voto contra de Bruno Nunes. O desenvolvimento novo face aos dias anteriores é este pedido, depois de Bruno Nunes ter criticado o que chamou de viés \"animalista\" no partido.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Bruno Nunes tenta retirar assinatura de projeto do Chega, mas sem sucesso",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102031/aguiar-branco-rejeita-pedido-de-bruno-nunes-para-retirar-subscricao",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Parlamento chumba projeto do Chega sobre a Palestina; Chega vota contra as outras cinco recomendações",
+      "resumo": "A 18 de dezembro, após um debate sobre o reconhecimento do Estado da Palestina a partir de uma petição, o plenário chumbou seis projetos de resolução. O do Chega, que recomendava suspender novos compromissos diplomáticos sobre a independência palestiniana até haver \"genuínas condições\" para dois Estados, teve votos a favor do Chega, de Bruno Nunes, do CDS-PP e do JPP, abstenção da IL e votos contra dos restantes. O Chega votou contra os projetos do BE, PCP, PS, PAN e Livre. No debate, Rodrigo Taxa criticou o reconhecimento de um território \"comandado por terroristas\" e Pedro Pessanha defendeu sanções a Israel enquanto durar a política de colonatos.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Partidos chumbam seis recomendações ao Governo sobre Estado da Palestina",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/mundo/3102049/partidos-chumbam-seis-recomendacoes-ao-governo-sobre-estado-da-palestina",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Das sanções a Israel ao desarmamento do Hamas: O debate no Parlamento",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/mundo/3101955/partidos-ainda-se-dividem-sobre-reconhecimento-da-palestina",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Chega vota a favor do uso exclusivo de aguardente do Douro, aprovado em votação final global",
+      "resumo": "A 18 de dezembro, a Assembleia da República aprovou em votação final global o projeto de lei do JPP que impõe o uso exclusivo de aguardente vínica da Região Demarcada do Douro no vinho do Porto e no moscatel do Douro, com votos a favor do Chega, PS, PCP, BE, PAN e JPP, contra do PSD, IL, CDS-PP e de um deputado não inscrito, e abstenção do Livre. É o desenvolvimento da votação na especialidade de 15 de dezembro, que o ministro da Agricultura atribuíra a uma \"aliança entre PS e Chega\". O Ministério da Agricultura, a Casa do Douro, a AEVP e a CAP opõem-se à medida; a Associação Lutar Pelo Douro apoia-a.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "'Ok' a uso exclusivo de aguardente do Douro no vinho do Porto e moscatel",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102072/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Projeto de resolução do Chega sobre cuidadores informais é chumbado",
+      "resumo": "A 18 de dezembro, o plenário aprovou apenas duas de oito iniciativas sobre o Estatuto do Cuidador Informal: a do PSD e CDS-PP, com votos a favor de todos os partidos e abstenção do PCP, e a do PS. Foi rejeitado, entre outros, o projeto de resolução do Chega que recomendava ao Governo \"medidas urgentes de dignificação, proteção social e justiça contributiva dos cuidadores informais\". A fonte não detalha o sentido de voto de cada partido nas iniciativas rejeitadas.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Parlamento recomenda a Governo reforço dos apoios aos cuidadores informais",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102041/parlamento-recomenda-ao-governo-reforco-dos-apoios-aos-cuidadores-informais",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Vereador do Chega acusa executivo de Moedas de deixar propostas da oposição \"na gaveta\"",
+      "resumo": "Em declarações ao DN publicadas a 18 de dezembro, o vereador do Chega na Câmara Municipal de Lisboa, Bruno Mascarenhas, acusou o executivo de Carlos Moedas de violar o regimento ao deixar propostas da oposição por discutir durante mais de seis meses e ao dar pouco tempo para analisar as propostas do executivo. Disse que o caso envolve três propostas do Chega e também propostas do PS, Livre, BE e PCP, e acusou o executivo de apresentar ideias da oposição como suas. O DN pediu uma reação à Câmara, que não respondeu em tempo útil.",
+      "data": "2026-12-18",
+      "categoria": "declaracao",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Chega acusa executivo da Câmara de Lisboa de colocar projetos da oposição \"na gaveta\"",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/chega-acusa-executivo-da-cmara-de-lisboa-de-colocar-projetos-da-oposio-na-gaveta",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Dizem por aí que estamos a perder o nosso ADN. Pois eu não acho. Eu acho que o nosso ADN está cada vez mais vincado.",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente. Resposta às críticas de Bruno Nunes.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102257/pedro-pinto-recusa-perda-de-adn-do-chega-e-afirma-que-nao-ha-estrelas-na-bancada-atualizada",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Neste Grupo Parlamentar, ao contrário do que acontece nos outros grandes grupos parlamentares, todos os deputados falam em plenário. É que neste Grupo Parlamentar não há estrelas",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102257/pedro-pinto-recusa-perda-de-adn-do-chega-e-afirma-que-nao-ha-estrelas-na-bancada-atualizada",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A parte verificável é que todos os deputados do Chega intervêm em plenário e que isso não acontece nos outros grandes grupos parlamentares. O Parlamento regista as intervenções de cada deputado, mas não foi encontrado nenhum balanço público, por bancada e para esta sessão legislativa, que permita confirmar ou refutar a comparação. A afirmação de que \"não há estrelas\" é um juízo e não se verifica.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "eram elementos do PCC que fizeram esse assalto",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente. Referência à tentativa de assalto a uma agência do Novo Banco na Praça de Londres, em Lisboa, a 17 de dezembro.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/especiais/apendicite-afastou-ventura-do-jantar-de-natal-e-teve-de-ser-pedro-pinto-a-responder-a-bruno-nunes-neste-grupo-parlamentar-nao-ha-estrelas/",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A RTP noticiou que os dois suspeitos \"poderão integrar\" o Primeiro Comando da Capital (PCC), grupo criminoso brasileiro, e que essa é uma das linhas de investigação; o Expresso, citado pelo Notícias ao Minuto, escreveu que têm ligações ao PCC. As autoridades não confirmaram publicamente essa ligação até ao fecho deste relatório, e Pedro Pinto apresentou-a como facto. A RTP indica ainda que o detido é brasileiro e que o outro suspeito, em fuga, não é português.",
+      "evidencias": [
+        {
+          "titulo": "Suspeitos de assalto ao Novo Banco serão membros da rede criminosa brasileira PCC",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/suspeitos-de-assalto-ao-novo-banco-serao-membros-da-rede-criminosa-brasileira-pcc_n1786390",
+          "data": "2026-12-18",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "De Campolide à Figueira: Os assaltos a bancos mais mediáticos do país",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3101956/de-campolide-a-figueira-os-assaltos-a-bancos-mais-mediaticos-do-pais",
+          "data": "2026-12-18",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Já foram notificadas 27 mil pessoas para saírem do país. Sabem quantas é que já foram expulsas? Oitocentas.",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente. Críticas ao Plano Nacional de Integração de imigrantes apresentado pelo Governo.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/especiais/apendicite-afastou-ventura-do-jantar-de-natal-e-teve-de-ser-pedro-pinto-a-responder-a-bruno-nunes-neste-grupo-parlamentar-nao-ha-estrelas/",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "imigracao",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Os números coincidem com os divulgados a 7 de outubro de 2026: o ministro da Presidência, Leitão Amaro, disse no Parlamento que havia cerca de 27 mil notificações de abandono voluntário emitidas este ano, e o DN escreveu que só cerca de 800 se tinham concretizado (cerca de 3%). Há duas imprecisões: os dados são de outubro e podem ter mudado desde então, e as cerca de 800 saídas não são todas expulsões, porque incluem saídas voluntárias, que em 2025 foram cerca de 70% das saídas executadas pela PSP. O responsável da UNEF falou, em setembro, em mais de 80 mil notificações emitidas no conjunto do processo da AIMA e da estrutura de missão, um total que abrange mais do que este ano.",
+      "evidencias": [
+        {
+          "titulo": "Emitidas 27 mil notificações de abandono voluntário este ano",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/emitidas-27-mil-notificaes-de-abandono-voluntrio-este-ano",
+          "data": "2026-10-07",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Responsável pela unidade de estrangeiros e fronteiras da PSP rejeita caça ao imigrante",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/09/13/responsavel-pela-unidade-de-estrangeiros-e-fronteiras-da-psp-rejeita-caca-ao-imigrante/",
+          "data": "2026-09-13",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "PSP executou mais de 380 afastamentos forçados de imigrantes este ano. Brasil lidera casos",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/psp-executou-mais-de-380-afastamentos-forados-de-imigrantes-este-ano-brasil-lidera-casos",
+          "data": "2025-12-05",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O PSD inviabilizou a proposta do Chega de determinar a perda de nacionalidade para quem comete crimes, \"como o tráfico de droga ou a pedofilia\".",
+      "literal": false,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102257/pedro-pinto-recusa-perda-de-adn-do-chega-e-afirma-que-nao-ha-estrelas-na-bancada-atualizada",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A 3 de julho de 2026, o PSD votou contra a confirmação, pedida pelo Chega, do decreto que criava a pena acessória de perda de nacionalidade para naturalizados condenados a prisão efetiva de cinco ou mais anos; sem os votos do PSD, a confirmação só teve 56 votos (Chega e CDS-PP) e não atingiu os dois terços exigidos. Falta contexto: o decreto tinha sido aprovado antes pelo PSD, Chega, IL e CDS-PP, foi declarado inconstitucional por unanimidade pelo Tribunal Constitucional e o PSD propôs restringi-lo a crimes contra o Estado e terrorismo. Pedro Pinto não disse a que votação se referia; esta é a mais recente encontrada.",
+      "evidencias": [
+        {
+          "titulo": "Confirmação do decreto de perda de nacionalidade reprovada por ampla maioria",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/amp/confirmacao-do-decreto-de-perda-de-nacionalidade-reprovada-por-ampla-maioria",
+          "data": "2026-07-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Deputados voltam a votar pena acessória de perda de nacionalidade chumbada pelo Tribunal Constitucional",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/deputados-voltam-a-votar-pena-acessria-de-perda-de-nacionalidade-chumbada-pelo-tribunal-constitucional",
+          "data": "2026-05-31",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Não percebem que o que nós fizemos foi votar ao lado dos portugueses",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente. Resposta às críticas por o Chega ter votado ao lado do PS em propostas do Orçamento do Estado para 2027, como o IVA zero no cabaz alimentar.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102257/pedro-pinto-recusa-perda-de-adn-do-chega-e-afirma-que-nao-ha-estrelas-na-bancada-atualizada",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A reboque do Chega dizem agora que em janeiro vão fazer uma reforma na Justiça, mas não apresentam nada para o combate à corrupção",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-18",
+      "contexto": "Discurso no jantar de Natal do grupo parlamentar do Chega, na Assembleia da República, a 18 de dezembro, em substituição de André Ventura, ausente por cirurgia urgente. Críticas ao Governo da AD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102257/pedro-pinto-recusa-perda-de-adn-do-chega-e-afirma-que-nao-ha-estrelas-na-bancada-atualizada",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O executivo da Câmara Municipal de Lisboa deixa propostas da oposição \"na gaveta\" durante mais de seis meses, em violação do regimento, que prevê que sejam avaliadas e agendadas em 15 dias.",
+      "literal": false,
+      "autor": "Bruno Mascarenhas",
+      "cargo": "Vereador do Chega na Câmara Municipal de Lisboa",
+      "data": "2026-12-18",
+      "contexto": "Declarações ao Diário de Notícias, publicadas a 18 de dezembro, sobre a última reunião de Câmara.",
+      "origem": {
+        "meio": "Diário de Notícias",
+        "url": "https://www.dn.pt/pol%C3%ADtica/chega-acusa-executivo-da-cmara-de-lisboa-de-colocar-projetos-da-oposio-na-gaveta",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Segundo o DN, o artigo 8.º do regimento da Câmara de Lisboa fixa uma antecedência de 15 dias para as reuniões ordinárias (oito para as extraordinárias). Não foi possível confirmar quantas propostas da oposição estão por agendar nem há quanto tempo, e a Câmara não respondeu ao DN. A acusação de que o executivo apresenta ideias da oposição como suas é um juízo e não se verifica.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O PSD reconheceu como Estado um território \"comandado por terroristas\" e avançou sem condições prévias, como a libertação dos reféns sequestrados pelo Hamas.",
+      "literal": false,
+      "autor": "Rodrigo Taxa",
+      "cargo": "Deputado do Chega",
+      "data": "2026-12-18",
+      "contexto": "Debate em plenário sobre o reconhecimento do Estado da Palestina, a 18 de dezembro, a partir de uma petição (paráfrase da Lusa).",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/mundo/3101955/partidos-ainda-se-dividem-sobre-reconhecimento-da-palestina",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "Diário de Notícias",
+      "RTP",
+      "ECO",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; o vídeo de Ventura no Instagram só entra citado pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política), Observador (política) e ECO, mais pesquisas na web. A janela vai das 00:00 de 18 de dezembro às cerca de 07:00 de 19 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "sapo.pt, 24noticias.sapo.pt, sol.iol.pt e portugalresident.com foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido (a Renascença e o Público sobre a ligação dos suspeitos ao PCC só foram vistos em resultados de pesquisa e não foram usados).",
+      "chega.pt e parlamento.pt não foram consultados diretamente; as votações e posições do partido foram lidas na imprensa. Não foi possível confirmar no site do Parlamento as votações de cada partido nas iniciativas sobre cuidadores informais rejeitadas.",
+      "Sobre a saúde de André Ventura, o relatório limita-se ao que o partido e a imprensa publicaram até à noite de 18 de dezembro; não foi encontrada informação posterior sobre o resultado da cirurgia.",
+      "Outras votações de 18 de dezembro com voto do Chega (votação final global da nova lista de paraísos fiscais, já coberta na especialidade a 17 de dezembro, e chumbo da reposição das delegações regionais do INEM) e a reportagem do DN sobre o governo-sombra do partido não entraram por limite de espaço e menor relevância."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 3,
+      "sem_veredicto": 4
+    }
+  }
+}

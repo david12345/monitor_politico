@@ -1,0 +1,460 @@
+{
+  "partido": "ps",
+  "data": "2026-12-19",
+  "gerado_em": "2026-12-19T07:05:00+00:00",
+  "janela": {
+    "de": "2026-12-18",
+    "ate": "2026-12-19"
+  },
+  "resumo": "Em Coimbra, José Luís Carneiro respondeu a Montenegro, que pediu uma oposição que não se limite a criticar, dizendo haver uma contradição por o PS ter sido criticado pelas suas propostas ao Orçamento; o grupo parlamentar perguntou ao Governo por que razão os emigrantes regressados em 2026 ficaram fora dos apoios do Programa Regressar. No Parlamento, foram aprovadas alterações à lei orgânica do INEM pedidas também pelo PS, foi rejeitada a recomendação do PS sobre a Palestina e o PS votou a favor da aguardente exclusiva do Douro; a JS abre hoje o congresso em Coimbra. Das sete afirmações factuais, duas são verdadeiras, quatro maioritariamente verdadeiras e uma não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Em Coimbra, Carneiro diz haver uma contradição na afirmação de Montenegro sobre o papel da oposição",
+      "resumo": "A 18 de dezembro, em Coimbra, à margem de uma homenagem a António Almeida Santos, o secretário-geral do PS, José Luís Carneiro, respondeu ao primeiro-ministro, que nesse dia, em Cabeceiras de Basto, disse esperar que 2027 traga uma oposição que não se limite a criticar e ajude a \"convergir, aproximar e construir\". Carneiro disse ver uma \"contradição\", por o PS ter sido criticado por apresentar \"demasiadas propostas\", nomeadamente para o Orçamento do Estado, e defendeu que o Governo deixe cair a lei das rendas aprovada com o Chega. É um desenvolvimento do discurso de 17 de dezembro: questionado sobre a remodelação admitida por Carneiro no jantar de Natal da bancada, Montenegro respondeu que o seu foco é trabalhar com os membros do Governo.",
+      "data": "2026-12-18",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "José Luís Carneiro diz haver contradição na afirmação de Montenegro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102248/jose-luis-carneiro-diz-haver-contradicao-na-afirmacao-de-montenegro",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Carneiro aponta contradição de Montenegro sobre oposição",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/18/carneiro-diz-haver-contradicao-na-afirmacao-de-montenegro-sobre-oposicao/",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Montenegro atira: \"A oposição não serve apenas para criticar\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101912/montenegro-diz-esperar-que-2027-traga-oposicao-que-nao-se-limite-a-criticar",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "PS pergunta ao Governo por que razão os emigrantes regressados em 2026 ficaram fora do Programa Regressar",
+      "resumo": "Numa pergunta dirigida à ministra do Trabalho, Solidariedade e Segurança Social, divulgada a 18 de dezembro, o grupo parlamentar do PS acusou o Governo de excluir dos apoios do Programa Regressar os emigrantes que voltaram em 2026, por a Portaria n.º 333/2025/1 só admitir quem iniciou atividade até 31 de dezembro de 2025, embora o programa vigore até ao fim de 2026. O PS relata atrasos na análise de processos e pedidos repetidos de documentos, pergunta se as candidaturas serão reabertas ou se haverá um regime de transição, e quer saber quando entra em vigor o programa Voltar, que substitui o Regressar.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "PS acusa Governo de excluir dos apoios emigrantes que regressaram em 2026",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102103/ps-acusa-governo-de-excluir-dos-apoios-emigrantes-que-regressaram-a-portugal-em-2026",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "PS acusa Governo de excluir dos apoios emigrantes que regressaram a Portugal em 2026",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/ps-acusa-governo-de-excluir-dos-apoios-emigrantes-que-regressaram-a-portugal-em-2026_n1786517",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Parlamento altera a lei orgânica do INEM após apreciação pedida pelo PS e por outros partidos; reposição das delegações regionais chumbada",
+      "resumo": "A 18 de dezembro, a Assembleia da República aprovou em votação final global o texto da Comissão de Saúde que altera a lei orgânica do INEM, na sequência das apreciações parlamentares pedidas pelo PS e, em conjunto, por Livre, PCP e BE. O presidente do INEM volta a ser escolhido após concurso da CReSAP e a percentagem dos prémios de seguros que financia o instituto sobe de 2,5% para 4%, medida que já tinha sido aprovada por proposta do PS no Orçamento para 2027. A reposição das delegações regionais, levada a plenário por avocação do PS e do PCP, foi rejeitada com os votos contra de PSD, CDS-PP, Chega e IL.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chumbada reposição das delegações do INEM. Presidente por concurso",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102047/chumbada-reposicao-das-delegacoes-do-inem-e-presidente-volta-a-ser-escolhido-por-concurso",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Alterações à lei orgânica do INEM são \"derrota política\" do ministério",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102201/alteracoes-a-lei-organica-do-inem-sao-derrota-politica-do-ministerio-trabalhadores",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Recomendação do PS de apoio ao povo palestiniano rejeitada no debate sobre o reconhecimento da Palestina",
+      "resumo": "No debate de 18 de dezembro sobre uma petição relativa ao reconhecimento do Estado da Palestina, a deputada do PS Marina Gonçalves pediu coerência no apoio às famílias palestinianas. O projeto de resolução do PS, que recomendava medidas de apoio ao povo palestiniano e a garantia do reconhecimento do Estado da Palestina, foi rejeitado com os votos contra de PSD, Chega, CDS-PP e do deputado não inscrito Bruno Nunes e as abstenções de IL e PCP. As seis recomendações em votação foram chumbadas; o deputado socialista Pedro Delgado Alves absteve-se nas do BE e do PCP.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Partidos chumbam seis recomendações ao Governo sobre Estado da Palestina",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/mundo/3102049/partidos-chumbam-seis-recomendacoes-ao-governo-sobre-estado-da-palestina",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Das sanções a Israel ao desarmamento do Hamas: O debate no Parlamento",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/mundo/3101955/partidos-ainda-se-dividem-sobre-reconhecimento-da-palestina",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "PS vota a favor do uso exclusivo de aguardente do Douro no vinho do Porto e no moscatel",
+      "resumo": "A 18 de dezembro, o Parlamento aprovou em votação final global o projeto de lei do JPP que impõe o uso exclusivo de aguardente vínica da Região Demarcada do Douro no vinho do Porto e no moscatel do Douro, com os votos a favor de Chega, PS, PCP, BE, PAN e JPP, contra de PSD, IL, CDS-PP e de um deputado não inscrito, e abstenção do Livre. O ministro da Agricultura, José Manuel Fernandes, tinha criticado PS e Chega por viabilizarem a proposta, a que também se opuseram a Casa do Douro, a AEVP e a CAP; a Associação Lutar Pelo Douro apoiou-a.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "'Ok' a uso exclusivo de aguardente do Douro no vinho do Porto e moscatel",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102072/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Vereação do PS em Lisboa vota contra hotel no Palacete Iglésias e abstém-se no adiamento dos túneis de drenagem",
+      "resumo": "Na reunião da Câmara de Lisboa de 18 de dezembro, os vereadores do PS votaram contra a informação prévia favorável a um hotel de cinco estrelas no Palacete Iglésias, no Chiado, aprovada por PSD/CDS-PP/IL e Chega, e estimaram que a maioria liderada por Carlos Moedas deixou de cobrar mais de 4 milhões de euros em compensações urbanísticas em dez operações. Abstiveram-se na prorrogação até 2029 do prazo dos empréstimos do BEI para os túneis de drenagem, que disseram ser \"a admissão de que a empreitada não terminará antes do final de 2029\". Uma proposta do PS de apoio às famílias e instituições afetadas pelos custos energéticos foi rejeitada.",
+      "data": "2026-12-18",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "CML dá aval a requalificação do Palacete Iglésias para se criar hotel",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3102119/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Câmara de Lisboa admite atrasos significativos nos túneis de drenagem",
+          "meio": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-admite-atrasos-significativos-nos-tuneis-de-drenagem-e-prorroga-conclusao-ate-2029/",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Congresso da JS começa em Coimbra com a reeleição de Sofia Pereira sem oposição",
+      "resumo": "O XXV Congresso Nacional da Juventude Socialista decorre a 19 e 20 de dezembro, em Coimbra, e vai reeleger a deputada Sofia Pereira como secretária-geral, candidata única, com a moção \"Habitar o nosso tempo\", centrada no custo de vida e na habitação. Estão em discussão cerca de 120 moções. Na abertura intervêm o líder parlamentar do PS, Eurico Brilhante Dias, e a presidente da Câmara de Coimbra, Ana Abrunhosa; José Luís Carneiro estará no encerramento.",
+      "data": "2026-12-19",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Sofia Pereira será reeleita como secretária-geral no Congresso da JS",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102320/congresso-da-js-reelege-este-fim-de-semana-sofia-pereira-como-secretaria-geral",
+          "data_publicacao": "2026-12-19"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Senti uma contradição, porque nós fomos precisamente criticados por termos apresentado demasiadas propostas, nomeadamente para o Orçamento do Estado.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-18",
+      "contexto": "Declarações aos jornalistas em Coimbra, a 18 de dezembro, à margem de uma homenagem a António Almeida Santos, em resposta a Luís Montenegro, que nesse dia pediu uma oposição que não se limite a criticar.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102248/jose-luis-carneiro-diz-haver-contradicao-na-afirmacao-de-montenegro",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No encerramento do debate do Orçamento para 2027, a 24 de novembro, Montenegro acusou PS e Chega de aprovarem medidas que seriam um \"flagrante entorse constitucional\", de quererem \"governar a partir do Parlamento\" e chamou \"desgarradas e avulsas\" às decisões aprovadas; disse que o PS foi \"desleal\" e \"irresponsável\". O PS foi, portanto, criticado pelas suas propostas orçamentais. Mas a crítica do primeiro-ministro visou sobretudo o conteúdo e a aprovação de propostas contrárias ao programa do Governo, não o seu número.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro critica PS e Chega, mas tudo fará para \"evitar crise política\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3089585/oe2027-pm-acusa-ps-e-chega-de-flagrante-entorse-constitucional-mas-tudo-fara-para-evitar-crise-politica",
+          "data": "2026-11-24",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo acusa Chega e PS de criarem bloco fatal e de estarem empenhados que país tenha défice",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/governo-acusa-chega-e-ps-de-criarem-bloco-fatal-e-de-estarem-empenhados-que-pas-tenha-dfice",
+          "data": "2026-11-20",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Os portugueses estão a confiar cada vez mais no Partido Socialista e, num ano e meio, nos transformaram mesmo na força política que mais confiança está a gerar na vida das pessoas",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-18",
+      "contexto": "Declarações aos jornalistas em Coimbra, a 18 de dezembro, à margem de uma homenagem a António Almeida Santos, em resposta a Luís Montenegro, que nesse dia pediu uma oposição que não se limite a criticar.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102248/jose-luis-carneiro-diz-haver-contradicao-na-afirmacao-de-montenegro",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Nas legislativas de maio de 2025 o PS teve 22,83% dos votos (segundo partido, atrás da AD). Na tracking poll da Pitagórica divulgada a 14 de dezembro, o PS lidera as intenções de voto com 28,7%, à frente do Chega (26,7%) e da AD (26%), mas em empate técnico, e Carneiro é o preferido para primeiro-ministro (34,8%). A subida em ano e meio confirma-se, mas \"cada vez mais\" não corresponde às últimas semanas: o PS desceu pela terceira semana seguida, de 30,3% a 23 de novembro para 28,7%.",
+      "evidencias": [
+        {
+          "titulo": "Votos do Partido Socialista, Legislativas 2025 (resultados da SGMAI-Administração Eleitoral)",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/eleicoes/legislativas-resultados/2025/partido-PS/deputados-eleitos",
+          "data": "2025-05-18",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Tracking Poll: PS cai pela terceira semana consecutiva e vê Chega e AD aproximarem-se da liderança",
+          "entidade": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/chega/tracking-poll-ps-cai-pela-terceira-semana-consecutiva-e-ve-chega-e-ad-aproximarem-se-da-lideranca/20261214/6b2005800cf2c0fc744b9b3b",
+          "data": "2026-12-14",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Governo devia deixar cair a lei das rendas que aprovou com o Chega, porque ela vai criar maiores desigualdades",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-18",
+      "contexto": "Declarações aos jornalistas em Coimbra, a 18 de dezembro, à margem de uma homenagem a António Almeida Santos, em resposta a Luís Montenegro, que nesse dia pediu uma oposição que não se limite a criticar.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102248/jose-luis-carneiro-diz-haver-contradicao-na-afirmacao-de-montenegro",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "verdadeiro",
+      "explicacao": "A parte verificável é que a lei foi viabilizada com o Chega: a proposta do Governo que revê o regime do arrendamento foi aprovada na generalidade a 30 de setembro com a abstenção do Chega, após um acordo entre PSD e Chega para alterações na especialidade. Mantém-se a verificação de 13 de dezembro. Que a lei \"vai criar maiores desigualdades\" é opinião.",
+      "evidencias": [
+        {
+          "titulo": "Proposta do Governo que altera regime do arrendamento aprovada na generalidade após abstenção do Chega",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/regime-de-arrendamento/nova-lei-de-arrendamento/proposta-do-governo-para-rever-regime-do-arrendamento-aprovada-na-generalidade/20260930/6abd7546d34e9a786e75a612",
+          "data": "2026-09-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "PSD e Chega chegaram a acordo para alterar na especialidade proposta do Governo sobre arrendamento",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/pais/psd-e-chega-chegaram-a-acordo-para-alterar-na-especialidade-proposta-do-governo-sobre-arrendamento_n1768795",
+          "data": "2026-09-30",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": "2026-12-13#f3"
+    },
+    {
+      "id": "f4",
+      "texto": "Os emigrantes que regressaram em 2026 ficaram excluídos, apesar de o programa se manter formalmente em vigor durante todo o ano",
+      "literal": true,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": "Pergunta ao Governo",
+      "data": "2026-12-18",
+      "contexto": "Texto que acompanha uma pergunta do grupo parlamentar do PS à ministra do Trabalho, Solidariedade e Segurança Social sobre o Programa Regressar, divulgada a 18 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3102103/ps-acusa-governo-de-excluir-dos-apoios-emigrantes-que-regressaram-a-portugal-em-2026",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "A Portaria n.º 333/2025/1, de 7 de outubro de 2025, limitou a medida de apoio ao regresso de emigrantes a quem iniciou atividade em Portugal continental entre 1 de janeiro de 2019 e 31 de dezembro de 2025, com candidaturas até 31 de março de 2026, segundo o ECO e a RTP/Lusa; o ECO indica que a vigência do programa termina a 31 de dezembro de 2026. Quem regressou e começou a trabalhar em 2026 não é elegível. A portaria não pôde ser lida diretamente no Diário da República.",
+      "evidencias": [
+        {
+          "titulo": "Governo estende candidaturas ao programa Regressar até março de 2026",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/10/07/governo-estende-candidaturas-ao-programa-regressar-ate-marco-de-2026/",
+          "data": "2025-10-07",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Programa Regressar. Emigrantes portugueses podem candidatar-se a partir desta terça-feira",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/emigrantes-portugueses-podem-a-partir-de-hoje-candidatar-se-ao-programa-regressar_n1694235",
+          "data": "2025-10-28",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Na prática, o Governo antecipou em um ano o fim dos apoios ao regresso e não previu qualquer alternativa nem período de transição",
+      "literal": true,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": "Pergunta ao Governo",
+      "data": "2026-12-18",
+      "contexto": "Texto que acompanha uma pergunta do grupo parlamentar do PS à ministra do Trabalho, Solidariedade e Segurança Social sobre o Programa Regressar, divulgada a 18 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3102103/ps-acusa-governo-de-excluir-dos-apoios-emigrantes-que-regressaram-a-portugal-em-2026",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "É certo que os apoios financeiros deixaram de abranger quem iniciou atividade em 2026, um ano antes do fim da vigência do programa. Mas a portaria de outubro de 2025 apresentou-se como um \"período transitório\" entre os apoios então existentes e os que seriam aprovados para 2026, e o Governo anunciou na proposta de Orçamento para 2026 o programa Voltar como substituto. As fontes consultadas não indicam se o Voltar já está em vigor; o próprio PS pergunta ao Governo quando entra em vigor.",
+      "evidencias": [
+        {
+          "titulo": "Governo estende candidaturas ao programa Regressar até março de 2026",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/10/07/governo-estende-candidaturas-ao-programa-regressar-ate-marco-de-2026/",
+          "data": "2025-10-07",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Novo programa de incentivo ao regresso de emigrantes arranca em 2026",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/novo-programa-de-incentivo-ao-regresso-de-emigrantes-arranca-em-2026_n1689687",
+          "data": "2025-10-09",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Programa Regressar. Emigrantes portugueses podem candidatar-se a partir desta terça-feira",
+          "entidade": "RTP (Lusa)",
+          "url": "https://www.rtp.pt/noticias/economia/emigrantes-portugueses-podem-a-partir-de-hoje-candidatar-se-ao-programa-regressar_n1694235",
+          "data": "2025-10-28",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Orçamento do Estado para 2027 prorroga este regime até ao final do próximo ano, mas ficam de fora os apoios financeiros ao regresso e à instalação, o apoio à contratação de emigrantes regressados e o apoio à criação do próprio emprego.",
+      "literal": true,
+      "autor": "Grupo parlamentar do PS",
+      "cargo": "Pergunta ao Governo",
+      "data": "2026-12-18",
+      "contexto": "Texto que acompanha uma pergunta do grupo parlamentar do PS à ministra do Trabalho, Solidariedade e Segurança Social sobre o Programa Regressar, divulgada a 18 de dezembro. O \"regime\" é a exclusão de IRS de 50% dos rendimentos do trabalho durante cinco anos.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3102103/ps-acusa-governo-de-excluir-dos-apoios-emigrantes-que-regressaram-a-portugal-em-2026",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A proposta de Orçamento para 2027 prolonga o benefício fiscal do Regressar a quem se torne residente fiscal até 2027, segundo o Observador (8 de outubro); não foram encontrados nas fontes consultadas novos apoios financeiros do IEFP para 2027. Fica por mencionar que o mesmo Orçamento alargou o regime fiscal aos emigrantes pensionistas, por proposta do próprio PS aprovada a 23 de novembro, segundo o ECO. As fontes descrevem a proposta e as votações na especialidade; o texto final da lei não foi consultado.",
+      "evidencias": [
+        {
+          "titulo": "Impostos, habitação e propinas. Como vai o Orçamento para 2027 mexer com o bolso das famílias",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/impostos-habitacao-e-propinas-como-vai-o-orcamento-para-2027-mexer-com-o-bolso-das-familias/",
+          "data": "2026-10-08",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Emigrantes pensionistas que regressem a Portugal vão passar a ter \"bónus\" fiscal",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/23/emigrantes-pensionistas-que-regressem-a-portugal-vao-passar-a-ter-bonus-fiscal/",
+          "data": "2026-11-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A governação PSD/CDS-PP/IL tem deixado de cobrar mais de quatro milhões de euros em compensações urbanísticas nas últimas dez operações urbanísticas discutidas pelo executivo municipal.",
+      "literal": false,
+      "autor": "Vereação do PS na Câmara Municipal de Lisboa",
+      "cargo": "Vereadores do PS na Câmara de Lisboa",
+      "data": "2026-12-18",
+      "contexto": "Justificação do voto contra a informação prévia favorável a um hotel no Palacete Iglésias, na reunião da Câmara de Lisboa de 18 de dezembro. O PS refere ainda um \"perdão de cerca de 400 mil euros\" no caso do hotel.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3102119/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "É uma estimativa do PS sobre a diferença entre as compensações cobradas e as que entende serem devidas pela Portaria n.º 75/2024. Não foram encontradas as propostas camarárias nem um apuramento independente que permita confirmar o valor.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Citou princípios defendidos pelo Chega e pelo CDS-PP sobre a dignidade humana e a proteção da família para pedir coerência no apoio às famílias palestinianas, desejando que vivam em paz e segurança.",
+      "literal": false,
+      "autor": "Marina Gonçalves",
+      "cargo": "Deputada do PS",
+      "data": "2026-12-18",
+      "contexto": "Debate em plenário, a 18 de dezembro, sobre uma petição relativa ao reconhecimento do Estado da Palestina.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/mundo/3101955/partidos-ainda-se-dividem-sobre-reconhecimento-da-palestina",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "Diário de Notícias",
+      "CNN Portugal",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política), Observador (política) e ECO, do feed de ps.pt e de pesquisas na web. A janela vai das 00:00 de 18 de dezembro às cerca de 07:00 de 19 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "O Diário da República (página da Portaria n.º 333/2025/1) só carrega com JavaScript e não devolveu texto; o PDF no Portal das Finanças, iefp.pt, programaregressar.gov.pt, e-konomista, DECO e simula.pt foram recusados pela rede deste ambiente. A portaria foi verificada pelo que o ECO e a RTP/Lusa dela reproduzem.",
+      "publico.pt, expresso.pt, sicnoticias.pt, jn.pt e tsf.pt devolveram 403; parlamento.pt não foi acessível. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "O discurso de Carneiro e de Brilhante Dias no jantar de Natal de 17 de dezembro, publicado em ps.pt a 18 de dezembro, já constava do relatório de 18 de dezembro e não foi repetido; só entra a resposta de 18 de dezembro a Montenegro.",
+      "Notas não registadas como acontecimentos por limite e menor relevância: aprovação da recomendação do PS sobre critérios de reconhecimento dos cuidadores informais (votos contra de PSD e CDS-PP); abstenção do PS na nova lista de paraísos fiscais, com voto a favor de António Mendonça Mendes; aprovação do orçamento para 2027 da Câmara de Castelo Branco, presidida pelo socialista Leopoldo Rodrigues, com abstenção de PSD e IL; revisão orçamental de Alcácer do Sal, presidida pela socialista Clarisse Campos.",
+      "Não registada como afirmação a moção de estratégia de Sofia Pereira à JS, por não ser possível confirmar se foi divulgada dentro da janela."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 4,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 1
+    }
+  }
+}

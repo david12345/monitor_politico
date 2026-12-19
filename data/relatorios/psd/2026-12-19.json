@@ -1,0 +1,455 @@
+{
+  "partido": "psd",
+  "data": "2026-12-19",
+  "gerado_em": "2026-12-19T06:58:00+00:00",
+  "janela": {
+    "de": "2026-12-18",
+    "ate": "2026-12-19"
+  },
+  "resumo": "Em Cabeceiras de Basto, Luís Montenegro pediu para 2027 uma oposição que não se limite a criticar, destacou o crescimento económico e a habitação e defendeu que o bónus do abono de família é mais adequado do que o IVA zero; o Governo apresentou, pela voz de Leitão Amaro, o Plano Nacional de Integração de Imigrantes. No Parlamento, o PSD lamentou o adiamento europeu do seu projeto sobre crianças e redes sociais, votou contra a lei da aguardente do Douro, aprovada, e aprovou com CDS-PP, Chega e IL a nova lista de paraísos fiscais. Das cinco afirmações factuais, uma é verdadeira, duas estão certas no essencial, uma é maioritariamente falsa e uma não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Em Cabeceiras de Basto, Montenegro diz esperar em 2027 uma oposição que \"não se limite a criticar\"; Carneiro aponta contradição",
+      "resumo": "A 18 de dezembro, à margem da inauguração de 10 habitações para arrendamento acessível em Cabeceiras de Basto (Braga), o primeiro-ministro e presidente do PSD, Luís Montenegro, disse esperar que 2027 traga uma oposição que também ajude a \"convergir\" e \"construir\", e, questionado sobre uma remodelação do Governo sugerida pelo PS, respondeu que o foco é trabalhar. Na mesma deslocação disse que Portugal cresce mais do que outros países da UE, que os licenciamentos de habitação em 2025 não têm paralelo desde 2008 e defendeu que o suplemento extraordinário do abono de família é mais adequado do que o IVA zero nos alimentos. À noite, em Coimbra, o secretário-geral do PS, José Luís Carneiro, disse haver uma \"contradição\", porque o PS foi criticado por apresentar demasiadas propostas ao Orçamento.",
+      "data": "2026-12-18",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro atira: \"A oposição não serve apenas para criticar\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101912/montenegro-diz-esperar-que-2027-traga-oposicao-que-nao-se-limite-a-criticar",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Montenegro destaca desempenho económico: \"Portugal é um país notável\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101952/pm-diz-que-resultados-em-ano-de-tempestades-e-guerras-provam-que-portugal-e-um-pais-notavel",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Montenegro promete ser \"implacável\" com redes de tráfico",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/18/luis-montenegro-quer-receber-imigrantes-com-humanismo-mas-promete-ser-implacavel-com-redes-criminosas/",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "José Luís Carneiro diz haver contradição na afirmação de Montenegro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102248/jose-luis-carneiro-diz-haver-contradicao-na-afirmacao-de-montenegro",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Leitão Amaro apresenta o Plano Nacional de Integração de Imigrantes, com 43 medidas",
+      "resumo": "A 18 de dezembro, dois dias depois da aprovação em Conselho de Ministros (registada no relatório de 17 de dezembro), o Governo apresentou publicamente o Plano Nacional de Integração. O ministro da Presidência, António Leitão Amaro, chamou-lhe \"a última etapa da reforma da imigração\" e um caminho \"do meio\" face a outros países europeus; o plano tem 43 medidas, entre elas juízos de imigração nos tribunais administrativos e fiscais, o título de residência na aplicação gov.pt (disponível desde esse dia) e incentivos ao retorno voluntário pagos com receitas da AIMA. Em Cabeceiras de Basto, Luís Montenegro disse que os imigrantes são \"bem-vindos\" se vierem pelas vias legais. Associações de imigrantes saudaram o plano mas pediram verbas concretas, e o Sindicato dos Técnicos de Migração disse faltarem recursos humanos.",
+      "data": "2026-12-18",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo: Plano de Integração de Imigrantes em contraciclo com a Europa",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101920/governo-plano-de-integracao-de-imigrantes-em-contraciclo-com-a-europa",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Juízos de imigração e documentos em aplicação: O Plano de Integração",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101950/juizos-de-imigracao-e-documentos-em-aplicacao-sao-novidades-de-plano-de-integracao",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Imigrantes são \"bem-vindos\", mas \"que venham pelas vias legais\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3101873/imigrantes-sao-bem-vindos-mas-que-venham-pelas-vias-legais",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Associações saúdam Plano de Integração, mas querem saber verbas",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102165/associacoes-saudam-plano-nacional-de-integracao-de-imigrantes-mas-querem-saber-verbas-caudio",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Técnicos de Migração dizem que faltam recursos e formação no plano do Governo",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102179/tecnicos-de-migracao-dizem-que-faltam-recursos-humanos-e-formacao-no-novo-plano-do-governo",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "PSD lamenta o adiamento por 12 meses do seu projeto sobre o acesso de crianças às redes sociais",
+      "resumo": "Em comunicado a 18 de dezembro, o grupo parlamentar do PSD disse ter sido informado, através da Representação Permanente junto da UE, de que a Comissão Europeia vai aplicar um bloqueio de 12 meses ao seu projeto de lei de proteção das crianças em ambientes digitais, por causa da proposta europeia EU Kids Act. O projeto, aprovado na generalidade com votos a favor de PSD, PS, PAN e JPP e contra de Chega e IL, fixa nos 16 anos a idade mínima para o acesso autónomo às redes sociais; o PSD contava com a votação final no início de 2027. O partido disse respeitar a decisão, mas pediu às instituições europeias que deem prioridade à aprovação da proposta europeia.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Crianças e redes? PSD lamenta adiamento da regulação por decisão europeia",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3101993/psd-lamenta-adiamento-da-regulacao-do-acesso-de-criancas-as-redes-sociais-por-decisao-europeia",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Uso exclusivo de aguardente do Douro aprovado em votação final global com os votos contra do PSD",
+      "resumo": "A 18 de dezembro, o Parlamento aprovou em votação final global o projeto de lei do JPP que impõe o uso exclusivo de aguardente vínica do Douro no vinho do Porto e no moscatel, com os votos a favor de Chega, PS, PCP, BE, PAN e JPP, contra de PSD, IL, CDS-PP e um deputado não inscrito e a abstenção do Livre. É o desenvolvimento da votação na especialidade de 15 de dezembro e das críticas do ministro da Agricultura, José Manuel Fernandes, registadas nos relatórios de 16 e 18 de dezembro.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "'Ok' a uso exclusivo de aguardente do Douro no vinho do Porto e moscatel",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102072/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Lista de paraísos fiscais igual à da UE aprovada em votação final global por PSD, CDS-PP, Chega e IL",
+      "resumo": "A 18 de dezembro, a proposta de lei do Governo que alinha a lista nacional de paraísos fiscais com a lista da UE de jurisdições não cooperantes (que passa de 77 para, atualmente, oito) foi aprovada em votação final global com os votos de PSD, CDS-PP, Chega e IL, contra do PCP e abstenção de PS, Livre, BE, PAN e JPP; o deputado do PS António Mendonça Mendes votou a favor. O texto inclui alterações das bancadas do PSD e do CDS-PP aprovadas na comissão a 17 de dezembro, e, por proposta do PSD, foi dispensada a redação final.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Aprovada em votação final nova lista de paraísos fiscais igual à da UE",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102105/aprovada-em-votacao-final-nova-lista-de-paraisos-fiscais-igual-a-da-ue",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Parlamento altera a lei orgânica do INEM aprovada pelo Governo; PSD vota contra a reposição das delegações regionais",
+      "resumo": "Na apreciação parlamentar da lei orgânica do INEM pedida por PS, Livre, PCP e BE, o plenário rejeitou a 18 de dezembro, com os votos contra de PSD, CDS-PP, Chega e IL, a reposição das delegações regionais extintas pelo Governo. O texto final aprovado no mesmo dia muda o diploma do Governo: o presidente do INEM volta a ser escolhido após concurso da CReSAP e a parte dos prémios de seguros que financia o instituto sobe de 2,5% para 4%. A Comissão de Trabalhadores do INEM chamou-lhe uma \"derrota política\" do Ministério da Saúde; as notícias não indicam o voto do PSD no texto final.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chumbada reposição das delegações do INEM. Presidente por concurso",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102047/chumbada-reposicao-das-delegacoes-do-inem-e-presidente-volta-a-ser-escolhido-por-concurso",
+          "data_publicacao": "2026-12-18"
+        },
+        {
+          "titulo": "Alterações à lei orgânica do INEM são \"derrota política\" do ministério",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102201/alteracoes-a-lei-organica-do-inem-sao-derrota-politica-do-ministerio-trabalhadores",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Aprovada resolução do PSD e CDS-PP sobre apoios aos cuidadores informais",
+      "resumo": "A 18 de dezembro, o Parlamento aprovou o projeto de resolução conjunto do PSD e do CDS-PP que recomenda ao Governo o reforço dos apoios aos cuidadores informais e a avaliação do projeto-piloto da Bolsa de Cuidadores, com os votos a favor de todos os partidos e a abstenção do PCP. O projeto de resolução do PS também foi aprovado, com os votos contra do PSD e do CDS-PP; as outras seis iniciativas foram rejeitadas.",
+      "data": "2026-12-18",
+      "categoria": "parlamento",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Parlamento recomenda a Governo reforço dos apoios aos cuidadores informais",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102041/parlamento-recomenda-ao-governo-reforco-dos-apoios-aos-cuidadores-informais",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "A oposição não serve apenas para criticar, também deve servir para convergir, para aproximar, para construir",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-18",
+      "contexto": "Declarações aos jornalistas em Cabeceiras de Basto, a 18 de dezembro, depois de o secretário-geral do PS ter acusado o Governo de querer \"correr com a oposição à tacada\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101912/montenegro-diz-esperar-que-2027-traga-oposicao-que-nao-se-limite-a-criticar",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Portugal está a crescer mais do que os outros países da União Europeia e tem as finanças públicas equilibradas.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-18",
+      "contexto": "Intervenção na inauguração de habitações em Cabeceiras de Basto, a 18 de dezembro, ao dizer que o país vai acabar o ano \"ainda melhor\" do que o previsto antes das tempestades e das guerras. A frase é a paráfrase da Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101952/pm-diz-que-resultados-em-ano-de-tempestades-e-guerras-provam-que-portugal-e-um-pais-notavel",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o Eurostat, no 3.º trimestre de 2026 o PIB português cresceu 2,4% em termos homólogos, acima da UE (1,5%) e da área do euro (1,3%), e acima de Alemanha, França e Itália. Mas 12 países da UE cresceram mais (entre eles Malta, Irlanda, Polónia e Espanha), por isso Portugal não cresce mais do que todos. O Banco de Portugal projeta 2,3% em 2026, acima da área do euro. Sobre as finanças públicas, ver a verificação do excedente de 16 de dezembro (2026-12-16#f1).",
+      "evidencias": [
+        {
+          "titulo": "Eurostat — PIB trimestral, variação homóloga em volume, 2.º e 3.º trimestres de 2026, por país (namq_10_gdp, atualizado a 18/12/2026)",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&unit=CLV_PCH_SM&s_adj=SCA&na_item=B1GQ&time=2026-Q3&time=2026-Q2",
+          "data": "2026-12-18",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Banco de Portugal revê crescimento da economia em alta para 2,3%",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/banco-de-portugal-reve-crescimento-da-economia-em-alta-para-23_n1770055",
+          "data": "2026-10-07",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O número de licenciamentos de habitação em 2025 não tem paralelo desde 2008.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-18",
+      "contexto": "Intervenção na inauguração de 10 habitações para arrendamento acessível em Cabeceiras de Basto, a 18 de dezembro, sobre o esforço do Governo na habitação. A frase é a paráfrase da Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101952/pm-diz-que-resultados-em-ano-de-tempestades-e-guerras-provam-que-portugal-e-um-pais-notavel",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo as Estatísticas da Construção e Habitação 2025 do INE, citadas pelo Observador, foram licenciados 48.844 fogos em 2025, mais 14,6% do que em 2024 e o valor mais alto desde 2011 (42.066 em construções novas para habitação familiar). A subida forte confirma-se, mas o INE situa a comparação em 2011 e não em 2008. A mesma frase, dita a 25 de novembro, ficou como não verificável no relatório de 26 de novembro por falta dos dados anuais, agora publicados.",
+      "evidencias": [
+        {
+          "titulo": "Preço mediano de alojamentos familiares aumentou 16,8% em 2025 (Estatísticas da Construção e Habitação 2025 do INE)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/07/17/preco-mediano-de-alojamentos-familiares-aumentou-168-em-2025/",
+          "data": "2026-07-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Edifícios licenciados diminuem 10,9% no primeiro trimestre (dados do INE; fogos licenciados em construções novas +16,9% no 4.º trimestre de 2025)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/06/12/edificios-licenciados-diminuem-109-no-primeiro-trimestre/",
+          "data": "2026-06-12",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "baixar o IVA dos alimentos de 6% para 0% pode até provocar, numa primeira semana, alguma oscilação muito pequenina no preço, que depois o funcionamento do mercado acaba por absorver, e é dirigida de uma forma indiscriminada a toda a gente, e nomeadamente favorece quem tem mais poder de compra",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-18",
+      "contexto": "Declarações em Cabeceiras de Basto, a 18 de dezembro, ao comparar o suplemento extraordinário do abono de família com o IVA zero nos alimentos.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/18/luis-montenegro-quer-receber-imigrantes-com-humanismo-mas-promete-ser-implacavel-com-redes-criminosas/",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_falso",
+      "explicacao": "A experiência de 2023 contraria a parte principal: um estudo independente publicado no sítio do Banco de Portugal estimou que a isenção de IVA em 46 alimentos passou quase por inteiro (99%) para os preços enquanto vigorou, de abril de 2023 a janeiro de 2024, embora o anúncio tenha levado a uma subida antecipada de 1,27%. A segunda parte tem base: uma simulação do Banco de Portugal (junho de 2023) estimou que o quinto mais rico da população recebia mais 20% da despesa com a medida do que o quinto mais pobre. Uma nova medida poderia ter efeitos diferentes, mas o primeiro-ministro descreve um efeito sobre os preços que os dados de 2023 não mostram.",
+      "evidencias": [
+        {
+          "titulo": "Anúncio do IVA zero levou a aumento de preços de 1,27% (estudo publicado no sítio do Banco de Portugal)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2024/04/03/anuncio-do-iva-zero-levou-a-aumento-de-precos-de-127",
+          "data": "2024-04-03",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Benefício do IVA zero é 20% maior para os mais ricos do que para os mais pobres (Boletim Económico do Banco de Portugal, junho de 2023)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2023/06/16/beneficio-do-iva-zero-e-20-maior-para-os-mais-ricos-do-que-para-os-mais-pobres/",
+          "data": "2023-06-16",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Precisamos que os imigrantes que venham para Portugal venham por bem, venham pelas vias legais. Eles são bem-vindos, são necessários ao reforço do nosso capital humano, para sermos um país mais competitivo e mais produtivo",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-18",
+      "contexto": "Declarações aos jornalistas em Cabeceiras de Basto, a 18 de dezembro, no dia da apresentação do Plano Nacional de Integração de Imigrantes.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101873/imigrantes-sao-bem-vindos-mas-que-venham-pelas-vias-legais",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Há dois anos, mais de metade da população estrangeira residente ou não tinha um cartão ou os cartões que tinham estavam expirados e não permitiam circular no espaço Schengen",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-18",
+      "contexto": "Apresentação do Plano Nacional de Integração de Imigrantes, a 18 de dezembro; atribuiu a situação à \"falta de resposta do Estado\".",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101920/governo-plano-de-integracao-de-imigrantes-em-contraciclo-com-a-europa",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "imigracao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foram encontrados dados públicos que digam quantos residentes estrangeiros tinham, no fim de 2024, cartão de residência em falta ou caducado (muitos documentos caducados tinham a validade prorrogada por lei), nem que permitam calcular a proporção face ao total de residentes. Os relatórios da AIMA não puderam ser consultados (o sítio corta a ligação).",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "É mais uma peça do nosso caminho de moderação, um caminho que nos distingue da grande maioria dos países europeus neste momento",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-18",
+      "contexto": "Apresentação do Plano Nacional de Integração de Imigrantes, a 18 de dezembro.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3101920/governo-plano-de-integracao-de-imigrantes-em-contraciclo-com-a-europa",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "opiniao",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O Grupo Parlamentar do PSD lamenta o adiamento do projeto de lei de proteção das crianças em ambientes digitais e reafirma o seu compromisso com a urgência de aprovar regras para proteção das crianças portuguesas",
+      "literal": true,
+      "autor": "Grupo Parlamentar do PSD",
+      "cargo": "Grupo parlamentar do PSD",
+      "data": "2026-12-18",
+      "contexto": "Comunicado de 18 de dezembro sobre o bloqueio de 12 meses aplicado pela Comissão Europeia ao projeto de lei do PSD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3101993/psd-lamenta-adiamento-da-regulacao-do-acesso-de-criancas-as-redes-sociais-por-decisao-europeia",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Promessa: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "O aumento da produtividade agrícola em Portugal em 2026 foi em contraciclo com a União Europeia e reflete o trabalho e a competência dos agricultores.",
+      "literal": false,
+      "autor": "José Manuel Fernandes",
+      "cargo": "Ministro da Agricultura e Mar",
+      "data": "2026-12-18",
+      "contexto": "Comunicado do Ministério da Agricultura, a 18 de dezembro, sobre os dados do Eurostat divulgados na véspera.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3101825/aumento-da-produtividade-e-reconhecimento-do-trabalho-dos-agricultores-ministro",
+        "data_publicacao": "2026-12-18"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo a primeira estimativa do Eurostat para 2026, o rendimento agrícola real por unidade de trabalho (indicador A, que a Lusa e o ministro tratam como produtividade do trabalho agrícola) caiu 14,8% na UE e subiu 0,8% em Portugal, a quinta maior subida, depois de Bulgária, Chipre, Suécia e Finlândia. A parte de que o resultado reflete o trabalho dos agricultores é opinião. Trata-se de uma estimativa, que o Eurostat costuma rever.",
+      "evidencias": [
+        {
+          "titulo": "Eurostat — Economic accounts for agriculture: agricultural income indicators, indicador A, 2026 (aact_eaa06, atualizado a 16/12/2026)",
+          "entidade": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aact_eaa06?format=JSON&time=2026&indic_agr=IND_A&unit=I_N_1",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Aumento da produtividade é \"reconhecimento do trabalho\" dos agricultores",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3101825/aumento-da-produtividade-e-reconhecimento-do-trabalho-dos-agricultores-ministro",
+          "data": "2026-12-18",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "Diário de Notícias",
+      "RTP",
+      "ECO",
+      "Eurostat"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política), Observador (política) e ECO, mais pesquisas na web. A janela vai das 00:00 de 18 de dezembro às cerca de 07:00 de 19 de dezembro (hora de Lisboa). A pesquisa na web devolveu pouco material recente; não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "O sítio do INE cortou a ligação e o da AIMA não foi tentado por bloqueio conhecido; os dados do INE sobre licenciamentos foram lidos na imprensa. Os sítios da Comissão Europeia, do Conselho da UE, do EUR-Lex, do idealista, do dados.gov.pt, do ominho.pt e do barlavento.pt foram recusados pela rede deste ambiente; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "psd.pt, portugal.gov.pt e parlamento.pt não foram consultados diretamente; as votações e os anúncios do Governo foram lidos na imprensa.",
+      "Não foi possível confirmar em fonte aberta a filiação partidária do secretário de Estado Adjunto da Presidência e da Imigração, Rui Armindo Freitas, nem da ministra da Justiça, Rita Alarcão Júdice: as suas declarações (\"Nunca houve tanto reagrupamento familiar como ao longo de 2026\"; o acordo com os guardas prisionais e a reunião com o procurador-geral da República) não foram registadas como afirmações do PSD.",
+      "A frase de Montenegro de que a construção concluída \"duplicou\" em 2024 e 2025 face aos anos anteriores não foi verificada por falta da série anual de fogos concluídos (o INE indica 30.425 fogos concluídos em 2025, mais 8,7% do que em 2024).",
+      "Notas não registadas como acontecimentos por serem governação geral ou de menor relevância partidária: rejeição pelo presidente da Assembleia da República, José Pedro Aguiar-Branco, do pedido de Bruno Nunes para retirar a assinatura de um projeto do Chega; voto de pesar por Judite Sousa lido por Aguiar-Branco; chumbo de seis recomendações sobre a Palestina, com votos contra do PSD, e intervenção do deputado Carlos Silva Santiago (\"Somos uma ponte, não uma trincheira\"); novo corte do desconto do ISP publicado em portaria; protocolos de 8,5 milhões da ministra do Ambiente com 24 municípios; anúncio do BE de uma moção de censura ao presidente da Câmara de Lisboa, Carlos Moedas, depois de a Carris ter sido constituída arguida no caso do elevador da Glória; parecer do Tribunal de Contas sobre a Conta da Madeira de 2025."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 1,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 4
+    }
+  }
+}
