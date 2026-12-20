@@ -1,0 +1,74 @@
+{
+  "partido": "ps",
+  "data": "2026-12-20",
+  "gerado_em": "2026-12-20T06:51:21+00:00",
+  "janela": {
+    "de": "2026-12-19",
+    "ate": "2026-12-20"
+  },
+  "resumo": "Sábado sem declarações de dirigentes nacionais do PS encontradas na imprensa consultada; o congresso da JS, em Coimbra, já constava do relatório de ontem e o encerramento com José Luís Carneiro é só hoje. O único facto novo sobre o partido é a acusação de Carlos Moedas, presidente da Câmara de Lisboa, de que o PS de Lisboa e a \"extrema-esquerda\" mentiram sobre o caso do elevador da Glória. Não há afirmações registadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carlos Moedas acusa o PS de Lisboa de mentir sobre o caso do elevador da Glória",
+      "resumo": "A 19 de dezembro, à margem da festa de Natal da Comunidade Vida e Paz, em Lisboa, o presidente da Câmara, Carlos Moedas (PSD), acusou o PS de Lisboa e a \"extrema-esquerda\" de atacarem o seu caráter, de mentirem e de politizarem a tragédia, afirmando que \"esse relatório de investigação não existe\". A declaração surge depois de a Carris ter sido constituída arguida pelo Ministério Público no processo do acidente e de o BE ter anunciado uma moção de censura na Assembleia Municipal. É um desenvolvimento da troca de 16 de dezembro, em que o vereador do PS Pedro Anastácio acusou Moedas de mentir sobre o caráter dos relatórios do CATIM; não foi encontrada resposta do PS na janela.",
+      "data": "2026-12-19",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "18h. Operação Natal/Ano Novo: GNR regista 200 acidentes (noticiário, transcrição automática)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2216/",
+          "data_publicacao": "2026-12-19"
+        },
+        {
+          "titulo": "5h. Carlos Moedas acusa PS e \"extrema esquerda\" de mentirem (noticiário, transcrição automática)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1591/",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "BE apresenta moção de censura a Carlos Moedas pela gestão política do acidente do elevador da Glória",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/18/be-apresenta-mocao-de-censura-a-carlos-moedas-pela-gestao-politica-do-acidente-do-elevador-da-gloria/",
+          "data_publicacao": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "Fim de semana com pouca atividade: a recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política, país, economia), Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt (sem publicações novas desde 18 de dezembro), mais pesquisas na web. A janela vai das 00:00 de 19 de dezembro às cerca de 07:00 de 20 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check sobre o partido na janela.",
+      "As declarações de Carlos Moedas só foram encontradas nos noticiários da Rádio Observador, cuja transcrição é automática; o acontecimento descreve-as em paráfrase, com a frase citada repetida de forma idêntica em vários noticiários.",
+      "Congresso da JS (19 e 20 de dezembro, Coimbra): não foi encontrada cobertura lida das intervenções de sábado (Eurico Brilhante Dias, Sofia Pereira); a peça da TSF sobre Sofia Pereira devolveu 403 e juventudesocialista.pt e campeaoprovincias.pt foram recusados pela rede. O arranque já constava do relatório de 19 de dezembro e o encerramento com Carneiro fica fora da janela.",
+      "PS/Madeira: a crítica de Célia Pessegueiro aos governos regional e da República sobre as ligações ao Porto Santo (19 de dezembro) apareceu só em resultados de pesquisa; psmadeira.pt, dnoticias.pt, jm-madeira.pt, funchalnoticias.net e sapo.pt foram recusados pela rede, pelo que não foi registada. psparlamento.pt, acores.rtp.pt e madeira.rtp.pt também foram recusados.",
+      "publico.pt, expresso.pt e sicnoticias.pt não foram usados (bloqueio conhecido ou indisponíveis para pesquisa); poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido.",
+      "Não registado como acontecimento: estudo académico da Universidade de Colónia, divulgado pela Lusa a 19 de dezembro, sobre o apoio de Willy Brandt e da Fundação Friedrich Ebert aos socialistas portugueses antes de 1974 (tema histórico, não atividade do partido)."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 1,
+    "n_afirmacoes": 0,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 0
+    }
+  }
+}

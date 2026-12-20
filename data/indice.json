@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T06:57:16+00:00",
+  "atualizado_em": "2026-12-20T06:52:27+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-20",
+        "ficheiro": "data/relatorios/chega/2026-12-20.json",
+        "resumo": "Dia de pouca atividade pública do Chega, num sábado. A direção do partido informou que a cirurgia urgente a André Ventura decorreu \"dentro dos parâmetros previstos\", mas que o presidente do partido continuava internado por a situação não estar \"totalmente estabilizada\". Em Bruxelas, o eurodeputado António Tânger Corrêa chamou \"péssima\" à proposta de orçamento da UE até 2034 e disse que Portugal recebe menos 6,9% do que no quadro atual, o que o monitor classifica como maioritariamente verdadeiro, porque esse corte depende da forma de medir.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 3,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 2
+        }
+      },
       {
         "data": "2026-12-19",
         "ficheiro": "data/relatorios/chega/2026-12-19.json",
@@ -453,6 +469,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-20",
+        "ficheiro": "data/relatorios/ps/2026-12-20.json",
+        "resumo": "Sábado sem declarações de dirigentes nacionais do PS encontradas na imprensa consultada; o congresso da JS, em Coimbra, já constava do relatório de ontem e o encerramento com José Luís Carneiro é só hoje. O único facto novo sobre o partido é a acusação de Carlos Moedas, presidente da Câmara de Lisboa, de que o PS de Lisboa e a \"extrema-esquerda\" mentiram sobre o caso do elevador da Glória. Não há afirmações registadas.",
+        "n_acontecimentos": 1,
+        "n_afirmacoes": 0,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 0
+        }
+      },
+      {
         "data": "2026-12-19",
         "ficheiro": "data/relatorios/ps/2026-12-19.json",
         "resumo": "Em Coimbra, José Luís Carneiro respondeu a Montenegro, que pediu uma oposição que não se limite a criticar, dizendo haver uma contradição por o PS ter sido criticado pelas suas propostas ao Orçamento; o grupo parlamentar perguntou ao Governo por que razão os emigrantes regressados em 2026 ficaram fora dos apoios do Programa Regressar. No Parlamento, foram aprovadas alterações à lei orgânica do INEM pedidas também pelo PS, foi rejeitada a recomendação do PS sobre a Palestina e o PS votou a favor da aguardente exclusiva do Douro; a JS abre hoje o congresso em Coimbra. Das sete afirmações factuais, duas são verdadeiras, quatro maioritariamente verdadeiras e uma não pôde ser verificada.",
@@ -886,6 +918,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-20",
+        "ficheiro": "data/relatorios/psd/2026-12-20.json",
+        "resumo": "Sábado com pouca atividade partidária: Luís Montenegro negou nas redes sociais ter estado num almoço de Natal de uma clínica de estética e falou em \"fake news\"; a própria clínica disse que a publicação que o associava ao almoço era falsa e feita \"num registo de brincadeira\". Em Lisboa, Carlos Moedas respondeu à moção de censura anunciada pelo BE acusando o PS e a extrema-esquerda de lhe fazerem um ataque de caráter; no Parlamento Europeu, o eurodeputado Hélder Sousa Silva disse que a proposta de orçamento da UE até 2034 \"não está em condições de ser aceite\".",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 5,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-19",
         "ficheiro": "data/relatorios/psd/2026-12-19.json",

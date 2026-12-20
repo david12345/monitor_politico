@@ -1,0 +1,236 @@
+{
+  "partido": "psd",
+  "data": "2026-12-20",
+  "gerado_em": "2026-12-20T06:51:20+00:00",
+  "janela": {
+    "de": "2026-12-19",
+    "ate": "2026-12-20"
+  },
+  "resumo": "Sábado com pouca atividade partidária: Luís Montenegro negou nas redes sociais ter estado num almoço de Natal de uma clínica de estética e falou em \"fake news\"; a própria clínica disse que a publicação que o associava ao almoço era falsa e feita \"num registo de brincadeira\". Em Lisboa, Carlos Moedas respondeu à moção de censura anunciada pelo BE acusando o PS e a extrema-esquerda de lhe fazerem um ataque de caráter; no Parlamento Europeu, o eurodeputado Hélder Sousa Silva disse que a proposta de orçamento da UE até 2034 \"não está em condições de ser aceite\".",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro nega ter participado num almoço de Natal de uma clínica de estética; a clínica confirma que a publicação era falsa",
+      "resumo": "Na sexta-feira, uma clínica de estética publicou nas redes sociais uma fotografia do primeiro-ministro e presidente do PSD, Luís Montenegro, e da mulher ao lado da proprietária, com a legenda de que tinha sido o almoço de Natal \"com o primeiro-ministro\"; o Correio da Manhã noticiou a presença com base na imagem, numa notícia que deixou depois de estar disponível. No sábado, 19 de dezembro, Montenegro escreveu no X que é \"totalmente falso\" que tenha participado no almoço, que foi fotografado numa esplanada e que as imagens foram \"abusivamente utilizadas\". A clínica emitiu um comunicado a dizer que a informação é falsa, que a publicação foi feita \"num registo de brincadeira\" e que admite recorrer à ERC e aos tribunais se a notícia não for corrigida.",
+      "data": "2026-12-19",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Montenegro nega participação em almoço de clínica estética",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/19/imagens-abusivamente-utilizadas-luis-montenegro-ataca-desinformacao-apos-ter-sido-associado-a-clinica-de-estetica-de-espinho/",
+          "data_publicacao": "2026-12-19"
+        },
+        {
+          "titulo": "Montenegro em almoço de Natal de clínica estética? \"Totalmente falso\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3102394/montenegro-em-almoco-de-natal-de-clinica-estetica-totalmente-falso",
+          "data_publicacao": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Moedas responde à moção de censura anunciada pelo BE e acusa PS e extrema-esquerda de lhe fazerem um ataque de caráter",
+      "resumo": "Desenvolvimento novo do caso do elevador da Glória: depois de a Carris ter sido constituída arguida e de o BE ter anunciado na sexta-feira uma moção de censura ao presidente da Câmara de Lisboa, Carlos Moedas (PSD), o autarca reagiu no sábado, 19 de dezembro, à margem da festa de Natal da Comunidade Vida e Paz. Segundo o noticiário do Observador, Moedas falou num ataque de caráter e na politização de uma tragédia, acusou o PS de Lisboa e a extrema-esquerda de mentirem e sublinhou que a investigação ao acidente ainda está em curso. O BE acusa Moedas de ter dado versões desmentidas pelos documentos, nomeadamente sobre os relatórios do CATIM.",
+      "data": "2026-12-19",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "20h. André Ventura está em recuperação após ter sido submetido a intervenção cirúrgica (noticiário, com bloco sobre Carlos Moedas)",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2113/",
+          "data_publicacao": "2026-12-19"
+        },
+        {
+          "titulo": "5h. Carlos Moedas acusa PS e \"extrema esquerda\" de mentirem",
+          "meio": "Observador (Rádio Observador)",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1591/",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "Elevador da Glória. BE vai apresentar moção de censura ao executivo de Carlos Moedas",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/elevador-da-gloria-be-vai-apresentar-mocao-de-censura-ao-executivo-de-carlos-moedas_n1786624",
+          "data_publicacao": null
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Eurodeputado do PSD diz que a proposta de orçamento da UE até 2034 \"não está em condições de ser aceite\"",
+      "resumo": "Em declarações à Lusa publicadas a 19 de dezembro, os eurodeputados portugueses de todos os partidos rejeitaram a proposta de Quadro Financeiro Plurianual 2028-2034. Pelo PSD, Hélder Sousa Silva disse que há três áreas que \"não cumprem os mínimos\" (coesão, pescas e apoio às regiões ultraperiféricas dos Açores e da Madeira) e criticou os países \"frugais\", cujas posições atribuiu a razões de política interna.",
+      "data": "2026-12-19",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Orçamento da UE até 2034 sob fortes críticas da totalidade dos eurodeputados portugueses",
+          "meio": "ECO (Lusa)",
+          "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/",
+          "data_publicacao": "2026-12-19"
+        },
+        {
+          "titulo": "Eurodeputados portugueses rejeitam proposta de orçamento da UE até 2034",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3102329/eurodeputados-portugueses-rejeitam-proposta-de-orcamento-da-ue-ate-2034",
+          "data_publicacao": "2026-12-19"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "É totalmente falso que tenha participado nesse almoço ou em qualquer evento de uma coisa que nem conheço. Fui fotografado numa esplanada e as imagens foram abusivamente utilizadas.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-19",
+      "contexto": "Publicação na rede social X, citada pela imprensa, em resposta a publicações e a uma notícia do Correio da Manhã que o davam como presente, com a mulher, no almoço de Natal de uma clínica de estética.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/19/imagens-abusivamente-utilizadas-luis-montenegro-ataca-desinformacao-apos-ter-sido-associado-a-clinica-de-estetica-de-espinho/",
+        "data_publicacao": "2026-12-19"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "A clínica que tinha publicado a fotografia, origem da notícia, declarou em comunicado que a informação é falsa, que os visados não estiveram no almoço nem têm qualquer ligação à clínica, e que a publicação foi feita \"num registo de brincadeira\" e já removida. A notícia do Correio da Manhã deixou de estar disponível. O pormenor de ter sido fotografado numa esplanada não foi confirmado de forma independente; as duas fontes reproduzem o mesmo comunicado da clínica.",
+      "evidencias": [
+        {
+          "titulo": "Montenegro nega participação em almoço de clínica estética (inclui o comunicado da clínica)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/19/imagens-abusivamente-utilizadas-luis-montenegro-ataca-desinformacao-apos-ter-sido-associado-a-clinica-de-estetica-de-espinho/",
+          "data": "2026-12-19",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro em almoço de Natal de clínica estética? \"Totalmente falso\" (inclui o comunicado da clínica)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3102394/montenegro-em-almoco-de-natal-de-clinica-estetica-totalmente-falso",
+          "data": "2026-12-19",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Ninguém se preocupa em confirmar e assim nascem fake news nas redes e a desinformação espalha-se mesmo em órgãos de comunicação social",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-19",
+      "contexto": "Na mesma publicação no X em que negou ter estado no almoço de Natal de uma clínica de estética.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/pais/3102394/montenegro-em-almoco-de-natal-de-clinica-estetica-totalmente-falso",
+        "data_publicacao": "2026-12-19"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo sobre a comunicação social e as redes sociais; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Há da parte dos partidos da oposição um ataque de caráter ao presidente da Câmara e sobretudo a politização de uma tragédia, o que é uma vergonha; o PS de Lisboa, juntamente com a extrema-esquerda, resolveu atacar o presidente da Câmara no seu caráter e mentir.",
+      "literal": false,
+      "autor": "Carlos Moedas",
+      "cargo": "Presidente da Câmara Municipal de Lisboa",
+      "data": "2026-12-19",
+      "contexto": "Declarações aos jornalistas na festa de Natal da Comunidade Vida e Paz, em Lisboa, em reação à moção de censura anunciada pelo BE depois de a Carris ter sido constituída arguida no inquérito ao acidente do elevador da Glória. Paráfrase a partir da transcrição automática do noticiário do Observador, que avisa poder conter erros.",
+      "origem": {
+        "meio": "Observador (Rádio Observador)",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2113/",
+        "data_publicacao": "2026-12-19"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo político sobre a atuação da oposição; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Neste momento, a proposta não está em condições de ser aceite.",
+      "literal": true,
+      "autor": "Hélder Sousa Silva",
+      "cargo": "Eurodeputado do PSD",
+      "data": "2026-12-19",
+      "contexto": "Declarações à Lusa sobre a proposta de Quadro Financeiro Plurianual 2028-2034, depois de apontar três áreas que \"não cumprem os mínimos\": coesão, pescas e regiões ultraperiféricas.",
+      "origem": {
+        "meio": "ECO (Lusa)",
+        "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/",
+        "data_publicacao": "2026-12-19"
+      },
+      "tipo": "opiniao",
+      "tema": "europa",
+      "veredicto": null,
+      "explicacao": "Juízo político sobre a proposta de orçamento; não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Segundo dados do Eurobarómetro, para os países \"frugais\" cada euro colocado no orçamento da União Europeia tem um retorno entre quatro e seis euros.",
+      "literal": false,
+      "autor": "Hélder Sousa Silva",
+      "cargo": "Eurodeputado do PSD",
+      "data": "2026-12-19",
+      "contexto": "Declarações à Lusa sobre a proposta de orçamento da UE até 2034, ao criticar a posição dos países \"frugais\" (Alemanha, Países Baixos, Áustria, Suécia, Dinamarca e Finlândia). Paráfrase da Lusa.",
+      "origem": {
+        "meio": "ECO (Lusa)",
+        "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/",
+        "data_publicacao": "2026-12-19"
+      },
+      "tipo": "factual",
+      "tema": "europa",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A notícia não diz que estudo ou indicador sustenta o intervalo de quatro a seis euros, e o Eurobarómetro é um inquérito de opinião, não uma medida de retorno económico. Não foi possível abrir neste dia uma fonte primária com essa estimativa (o sítio da Comissão Europeia esteve inacessível a partir deste ambiente), por isso o número não foi confirmado nem refutado.",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "ECO",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; a publicação de Montenegro no X e o comunicado da clínica só entram citados pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política e geral), Observador (política e geral), ECO e CNN Portugal, da página de política do Observador e de pesquisas na web. A janela vai das 00:00 de 19 de dezembro às cerca de 07:00 de 20 de dezembro (hora de Lisboa), um sábado sem atividade parlamentar; a pesquisa na web devolveu pouco material recente e não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "As declarações de Carlos Moedas só foram encontradas nos noticiários da Rádio Observador, com transcrição automática que o próprio Observador avisa poder conter erros; por isso a afirmação foi registada como paráfrase. A frase de Moedas de que \"esse relatório de investigação não existe\" não foi verificada porque a fonte não diz a que relatório se refere.",
+      "commission.europa.eu, feeds.feedburner.com (Público), dnoticias.pt, jm-madeira.pt e funchalnoticias.net foram recusados pela rede deste ambiente; os feeds do Expresso e da SIC Notícias e o do DN devolveram páginas de bloqueio ou de erro; poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. psd.pt, portugal.gov.pt e parlamento.pt não foram consultados diretamente.",
+      "O ministro da Administração Interna, Luís Neves (declarações sobre a carreira nas forças de segurança e sobre a detenção de um jornalista pela PJ), não foi tratado como membro do PSD por não ter sido possível confirmar filiação partidária em fonte aberta.",
+      "Notas não registadas como acontecimentos por serem governação geral ou de menor relevância partidária: comunicado conjunto dos Ministérios das Finanças e da Economia e Coesão Territorial sobre a transferência da gestão de 115 imóveis do Estado para municípios desde 2024 (21 nos acordos assinados a 18 de dezembro); relato do presidente da Câmara de Abrantes de que o ministro Miguel Pinto Luz vai mandar a Infraestruturas de Portugal estudar uma nova ponte sobre o Tejo e a conclusão do IC9; artigo de opinião no Observador sobre o PSD e a direita, de autor sem cargo identificado no partido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 5,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}
