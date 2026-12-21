@@ -1,0 +1,188 @@
+{
+  "partido": "ps",
+  "data": "2026-12-21",
+  "gerado_em": "2026-12-21T06:50:09+00:00",
+  "janela": {
+    "de": "2026-12-20",
+    "ate": "2026-12-21"
+  },
+  "resumo": "No encerramento do congresso da Juventude Socialista, em Coimbra, José Luís Carneiro anunciou que o PS apresentará este ano parlamentar uma proposta de lei para criar um Serviço Nacional de Habitação Acessível e voltou a criticar as rendas moderadas e a lei das rendas do Governo. Disse que os custos da habitação subiram 34% em dois anos e meio, número que o monitor não conseguiu verificar por não se saber a que indicador se refere. Carneiro considerou ainda \"inaceitável\" a detenção de um jornalista da CMTV pela PJ.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "No encerramento do congresso da JS, Carneiro anuncia proposta de lei para um Serviço Nacional de Habitação Acessível",
+      "resumo": "No domingo, 20 de dezembro, no encerramento do Congresso Nacional da Juventude Socialista, em Coimbra, o secretário-geral do PS, José Luís Carneiro, disse que o partido apresentará durante este ano parlamentar a proposta legislativa para criar um Serviço Nacional de Habitação Acessível. Reiterou a oposição do PS às rendas moderadas e à nova lei das rendas do Governo e criticou a reforma da educação por nada dizer sobre o ensino profissional nem sobre os jovens que não estudam nem trabalham. O congresso tinha começado a 19 de dezembro, com a reeleição de Sofia Pereira.",
+      "data": "2026-12-20",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS apresenta em 2027 proposta para Serviço Nacional de Habitação Acessível",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102709/ps-apresenta-em-2027-proposta-para-servico-nacional-de-habitacao-acessivel",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "PS quer criar o Serviço Nacional de Habitação",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ps-quer-criar-o-servico-nacional-de-habitacao_v1786905",
+          "data_publicacao": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Carneiro considera \"inaceitável\" a detenção de um jornalista da CMTV e pede esclarecimento rápido",
+      "resumo": "No final do congresso da JS, em Coimbra, José Luís Carneiro disse aos jornalistas que a detenção de um repórter de imagem da CMTV pela PJ, na sexta-feira, em Cascais, durante a cobertura de um assalto, é \"inaceitável num Estado de direito democrático\" e que espera \"boas justificações\" e um esclarecimento rápido. Manifestou solidariedade com o jornalista. Chega, BE e Livre também pediram explicações ao Governo.",
+      "data": "2026-12-20",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "José Luís Carneiro considera \"inaceitável\" a detenção do jornalista da CMTV",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/jose-luis-carneiro-considera-inaceitavel-a-detencao-do-jornalista-da-cmtv_n1786919",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "\"Inaceitável\" e \"demasiado grave\": PS e Chega pedem explicações sobre detenção de jornalista da CMTV",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/20/inaceitavel-e-demasiado-grave-ps-e-chega-pedem-explicacoes-sobre-detencao-de-jornalista-da-cmtv/",
+          "data_publicacao": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Apresentaremos no decurso deste ano [parlamentar] a nossa proposta legislativa para criarmos o Serviço Nacional de Habitação Acessível",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-20",
+      "contexto": "Discurso na sessão de encerramento do Congresso Nacional da Juventude Socialista, no Pavilhão Mário Mexia, em Coimbra, a 20 de dezembro. O acrescento entre parênteses retos é da Lusa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102709/ps-apresenta-em-2027-proposta-para-servico-nacional-de-habitacao-acessivel",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "promessa",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Promessa: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Em dois anos e meio de Governo, os custos com a habitação aumentaram 34%.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-20",
+      "contexto": "Discurso na sessão de encerramento do Congresso Nacional da Juventude Socialista, no Pavilhão Mário Mexia, em Coimbra, a 20 de dezembro. Paráfrase da Lusa; só \"aumentaram 34%\" aparece entre aspas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102709/ps-apresenta-em-2027-proposta-para-servico-nacional-de-habitacao-acessivel",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A notícia não diz a que indicador se refere o número (rendas, preços de compra ou outro) nem o período exato. Em setembro, Carneiro atribuiu os 34% aos \"custos com um arrendamento\", mas os dados do INE lidos neste dia mostram subidas homólogas da renda mediana dos novos contratos de 11,7% (1.º trimestre de 2025), 9,1% (1.º trimestre de 2026) e 10,2% (2.º trimestre de 2026, 10,17 euros/m²), sem um valor acumulado desde a posse do Governo que permita confirmar ou refutar os 34%. Sem saber o indicador, não é possível dar veredicto.",
+      "evidencias": [
+        {
+          "titulo": "Novas rendas sobem 10,2% num ano e nenhuma região escapa (dados do INE)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+          "data": "2026-09-29",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "PS acusa Governo de ter agravado \"problema da Habitação\"",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ps-acusa-governo-de-ter-agravado-problema-da-habitacao",
+          "data": "2026-09-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Qual é o jovem português que comece a desenvolver a sua atividade profissional e que em Portugal consiga ter recursos para pagar uma renda moderada de 2.300 euros?",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-20",
+      "contexto": "Discurso na sessão de encerramento do Congresso Nacional da Juventude Socialista, no Pavilhão Mário Mexia, em Coimbra, a 20 de dezembro. Refere-se ao limite de 2.300 euros mensais usado pelo Governo para as rendas moderadas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102709/ps-apresenta-em-2027-proposta-para-servico-nacional-de-habitacao-acessivel",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "opiniao",
+      "tema": "habitacao",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O que eu desejo é que essa questão seja o mais rapidamente esclarecida, porque é inaceitável num Estado de direito democrático.",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-20",
+      "contexto": "Declarações aos jornalistas no final do congresso da JS, em Coimbra, a 20 de dezembro, sobre a detenção de um repórter de imagem da CMTV pela PJ em Cascais.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/pais/jose-luis-carneiro-considera-inaceitavel-a-detencao-do-jornalista-da-cmtv_n1786919",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "Correio da Manhã",
+      "CNN Portugal",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações (incluindo os vídeos de Ventura) só entram citadas pela imprensa.",
+      "Domingo com pouca atividade política. A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política, país), ps.pt, Observador (feed geral e página de política), ECO, CNN Portugal e Correio da Manhã, mais pesquisas na web; ps.pt não tem publicações novas desde 18 de dezembro. A janela vai das 00:00 de 20 de dezembro às cerca de 07:00 de 21 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido; idealista.pt foi recusado pela rede deste ambiente; a página da CNN Portugal sobre as críticas do Chega devolveu erro (página não encontrada). publico.pt, expresso.pt e sicnoticias.pt não foram usados. psparlamento.pt e parlamento.pt não foram consultados.",
+      "Do discurso de encerramento do congresso da JS só foi lida a cobertura da Lusa e da RTP; não foi encontrado o texto integral. Não foram encontradas na imprensa lida as intervenções de outros dirigentes no segundo dia do congresso.",
+      "Na verificação de f2 não foram abertas as publicações do INE diretamente; os dados de rendas vêm do ECO, que cita o INE. O INE publica a atualização seguinte a 8 de janeiro de 2027."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

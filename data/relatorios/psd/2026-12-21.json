@@ -1,0 +1,118 @@
+{
+  "partido": "psd",
+  "data": "2026-12-21",
+  "gerado_em": "2026-12-21T06:50:09+00:00",
+  "janela": {
+    "de": "2026-12-20",
+    "ate": "2026-12-21"
+  },
+  "resumo": "Domingo sem atividade partidária do PSD encontrada na imprensa. O Correio da Manhã noticiou que Luís Montenegro não comunicou ao Fisco a junção de dois apartamentos num T3 duplex em Lisboa; o primeiro-ministro respondeu que a lei não o obrigava e o Ministério das Finanças tem a mesma leitura, o que o monitor regista como não verificável por ser uma questão de interpretação legal. A oposição pediu explicações ao Governo sobre a detenção de um jornalista da CMTV pela PJ, sem reação do primeiro-ministro na janela.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Correio da Manhã noticia que Montenegro não comunicou ao Fisco a junção de dois T1 num T3 duplex; primeiro-ministro diz que não havia essa obrigação",
+      "resumo": "Na edição de 21 de dezembro (online na noite de 20), o Correio da Manhã escreve que o primeiro-ministro não comunicou à Autoridade Tributária a junção dos dois apartamentos T1 contíguos da família, em Lisboa, num T3 duplex, com obras concluídas em 2025, e que os dois T1 continuam inscritos separadamente na propriedade horizontal. O jornal cita um ofício-circulado do Fisco de 2006 sobre junção de frações; Montenegro respondeu ao CM que não se verifica nenhuma das condições legais que obrigariam a entregar a declaração Modelo 1 do IMI, e o Ministério das Finanças defende uma posição semelhante. É um desenvolvimento do caso das obras no apartamento, noticiado em 2025.",
+      "data": "2026-12-20",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro esconde ao fisco T3 duplex em Lisboa",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-esconde-ao-fisco-t3-duplex-em-lisboa",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "Ministério das Finanças em contradição com o fisco sobre junção de frações",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ministerio-das-financas-em-contradicao-com-o-fisco-sobre-juncao-de-fracoes",
+          "data_publicacao": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Oposição pede explicações sobre a detenção de um jornalista da CMTV; do Governo só o ministro da Administração Interna se pronunciou",
+      "resumo": "No domingo, o Chega criticou o silêncio de Luís Montenegro sobre a detenção de um repórter de imagem da CMTV pela PJ, na sexta-feira, em Cascais, e o secretário-geral do PS chamou-lhe \"inaceitável\"; o BE pediu audições urgentes do ministro da Administração Interna, da ministra da Justiça e do diretor nacional da PJ. Segundo o Observador, do Governo só o ministro Luís Neves falou, remetendo para a investigação em curso. Não foi encontrada reação do primeiro-ministro nem de outros membros do PSD na janela.",
+      "data": "2026-12-20",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "\"Inaceitável\" e \"demasiado grave\": PS e Chega pedem explicações sobre detenção de jornalista da CMTV",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/20/inaceitavel-e-demasiado-grave-ps-e-chega-pedem-explicacoes-sobre-detencao-de-jornalista-da-cmtv/",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "BE quer ouvir MAI, ministra da Justiça e PJ sobre jornalista detido",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102840/be-quer-ouvir-ministros-da-administracao-interna-e-da-justica-e-pj-sobre-jornalista-detido",
+          "data_publicacao": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Não se verifica nenhuma das condições legais que fariam nascer a obrigação acessória, declarativa, de apresentar a declaração Modelo 1 do IMI",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-20",
+      "contexto": "Resposta escrita ao Correio da Manhã sobre a junção de dois apartamentos T1 num T3 duplex, em Lisboa, publicada na edição de 21 de dezembro (online a 20). O jornal não indica a data exata da resposta, que diz ter chegado no mesmo dia que a do Ministério das Finanças.",
+      "origem": {
+        "meio": "Correio da Manhã",
+        "url": "https://www.cmjornal.pt/politica/detalhe/montenegro-esconde-ao-fisco-t3-duplex-em-lisboa",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "nao_verificavel",
+      "explicacao": "É uma questão de interpretação legal que as fontes disponíveis não resolvem. O Ministério das Finanças, citado pelo CM, diz que obras que permitam a comunicação interior entre frações não as transformam, por si só, num único prédio, nem obrigam ao Modelo 1 se não alterarem as áreas relevantes para efeitos fiscais; o CM contrapõe um ofício-circulado do Fisco de 2006 (40082/2006) sobre junção de frações e a opinião de um especialista anónimo. Não foi possível ler o ofício nem saber se as obras alteraram áreas ou criaram juridicamente uma nova fração, nem há decisão da Autoridade Tributária ou de tribunal sobre o caso.",
+      "evidencias": [
+        {
+          "titulo": "Ministério das Finanças em contradição com o fisco sobre junção de frações",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ministerio-das-financas-em-contradicao-com-o-fisco-sobre-juncao-de-fracoes",
+          "data": "2026-12-20",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Correio da Manhã",
+      "Observador",
+      "Notícias ao Minuto",
+      "RTP",
+      "ECO",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações (incluindo os vídeos de Ventura) só entram citadas pela imprensa.",
+      "Domingo com pouca atividade política. A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política, país), Observador (feed geral e página de política), ECO, CNN Portugal e Correio da Manhã, mais pesquisas na web. A janela vai das 00:00 de 20 de dezembro às cerca de 07:00 de 21 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido; idealista.pt foi recusado pela rede deste ambiente; a página da CNN Portugal sobre as críticas do Chega devolveu erro (página não encontrada). publico.pt, expresso.pt e sicnoticias.pt não foram usados. psd.pt, portugal.gov.pt e parlamento.pt não foram consultados diretamente.",
+      "Os artigos do Correio da Manhã sobre o duplex foram lidos na versão aberta online; não foi lido o ofício-circulado 40082/2006 nem documentação da Câmara de Lisboa ou da Autoridade Tributária.",
+      "O ministro da Administração Interna, Luís Neves, e o secretário de Estado do Turismo, Pedro Machado (que prevê cerca de 35 milhões de turistas internacionais em 2026), não foram tratados como membros do PSD por não ter sido confirmada filiação partidária em fonte aberta nesta execução.",
+      "Não registados: chumbo do orçamento da Junta de Freguesia das Avenidas Novas com votos de eleitos do PSD (CM, publicado a 19 de dezembro às 21:00, antes da janela); notícia do CM sobre os suplementos extraordinários de pensões e abono de família (governação geral, já coberta em relatórios anteriores); comentário de João Cotrim Figueiredo (IL) sobre a mensagem de Natal de Montenegro; acórdão do processo Vórtex (ex-autarcas de Espinho) marcado para 21 de dezembro, fora da janela."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 1,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 0
+    }
+  }
+}

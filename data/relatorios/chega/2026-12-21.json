@@ -1,0 +1,171 @@
+{
+  "partido": "chega",
+  "data": "2026-12-21",
+  "gerado_em": "2026-12-21T06:50:09+00:00",
+  "janela": {
+    "de": "2026-12-20",
+    "ate": "2026-12-21"
+  },
+  "resumo": "Domingo de pouca atividade do Chega. André Ventura teve alta hospitalar após a cirurgia de urgência e continua a recuperação em casa, sem data para regressar à atividade. O líder parlamentar, Pedro Pinto, criticou o silêncio do primeiro-ministro sobre a detenção de um jornalista da CMTV pela PJ e admitiu chamar o ministro da Administração Interna e a PJ ao Parlamento; a afirmação de que o Governo estava calado foi considerada maioritariamente verdadeira, porque o ministro Luís Neves tinha feito uma breve reação.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura tem alta hospitalar após a cirurgia de urgência e continua a recuperação em casa",
+      "resumo": "Desenvolvimento do acontecimento de 19 e 20 de dezembro (cirurgia urgente e internamento de André Ventura). No domingo, 20 de dezembro, a direção nacional do Chega informou em comunicado que o presidente do partido teve alta do Hospital CUF Descobertas, mantém \"algumas dores e desconforto\" e continuará a recuperação em casa. Antes, num vídeo nas redes sociais, Ventura disse esperar regressar \"rapidamente\" à atividade política, sem data definida. O partido não indicou a causa da cirurgia; a RTP e o Notícias ao Minuto referem uma apendicite aguda.",
+      "data": "2026-12-20",
+      "categoria": "interno",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "André Ventura já teve alta hospitalar após cirurgia de urgência",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/andre-ventura-ja-teve-alta-hospitalar-apos-cirurgia-de-urgencia_n1786952",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "Ventura já teve alta após cirurgia de urgência: \"Continuará recuperação\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3102760/andre-ventura-ja-teve-alta-apos-cirurgia-de-urgencia",
+          "data_publicacao": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Chega critica silêncio de Montenegro sobre a detenção de um jornalista da CMTV e admite chamar o MAI e a PJ ao Parlamento",
+      "resumo": "No domingo, à margem de um almoço de Natal da distrital de Vila Real do Chega, o líder parlamentar Pedro Pinto considerou \"demasiado grave\" a detenção de um repórter de imagem da CMTV pela PJ, na sexta-feira, em Cascais, e criticou o primeiro-ministro por não se ter pronunciado. Disse que o partido pondera chamar ao Parlamento o ministro da Administração Interna, Luís Neves, e alguém da Polícia Judiciária se não houver explicações. PS, BE e Livre também pediram esclarecimentos; o BE entregou requerimentos de audição.",
+      "data": "2026-12-20",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega critica silêncio de Montenegro sobre detenção de jornalista",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102742/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "\"Inaceitável\" e \"demasiado grave\": PS e Chega pedem explicações sobre detenção de jornalista da CMTV",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/20/inaceitavel-e-demasiado-grave-ps-e-chega-pedem-explicacoes-sobre-detencao-de-jornalista-da-cmtv/",
+          "data_publicacao": "2026-12-20"
+        },
+        {
+          "titulo": "Chega critica \"silêncio\" do Governo sobre detenção de jornalista da CMTV",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/chega-critica-silencio-do-governo-sobre-detencao-de-jornalista_n1786937",
+          "data_publicacao": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Governo está em silêncio já há muitas horas",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-20",
+      "contexto": "Declarações aos jornalistas, captadas pela RTP e transmitidas pela Antena 1, à margem de um almoço de Natal da distrital de Vila Real do Chega, a 20 de dezembro, sobre a detenção de um repórter de imagem da CMTV pela PJ em Cascais.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102742/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Até domingo à tarde nem o primeiro-ministro nem a ministra da Justiça, que tutela a PJ, se tinham pronunciado. Segundo o Observador e o BE (citado pela Lusa), o único membro do Governo que falou foi o ministro da Administração Interna, Luís Neves, que se limitou a dizer que \"há uma investigação que decorrerá e irá apurar aquilo que se passou\". A frase está certa no essencial, mas omite essa breve reação do ministro.",
+      "evidencias": [
+        {
+          "titulo": "\"Inaceitável\" e \"demasiado grave\": PS e Chega pedem explicações sobre detenção de jornalista da CMTV",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/20/inaceitavel-e-demasiado-grave-ps-e-chega-pedem-explicacoes-sobre-detencao-de-jornalista-da-cmtv/",
+          "data": "2026-12-20",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "BE quer ouvir MAI, ministra da Justiça e PJ sobre jornalista detido",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3102840/be-quer-ouvir-ministros-da-administracao-interna-e-da-justica-e-pj-sobre-jornalista-detido",
+          "data": "2026-12-20",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Luís Montenegro tem este problema. Fica muitas vezes em silêncio quando existe um problema em Portugal. Quando existe alguma coisa que se passe, Luís Montenegro demora muito tempo a reagir.",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-20",
+      "contexto": "Declarações aos jornalistas, captadas pela RTP e transmitidas pela Antena 1, à margem de um almoço de Natal da distrital de Vila Real do Chega, a 20 de dezembro, sobre a detenção de um repórter de imagem da CMTV pela PJ em Cascais.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102742/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Se não houver essas explicações, nós ponderamos, obviamente, também chamar ao parlamento quer o ministro Luís Neves, quer alguém da Polícia Judiciária, para percebermos o que realmente se passou",
+      "literal": true,
+      "autor": "Pedro Pinto",
+      "cargo": "Líder parlamentar do Chega",
+      "data": "2026-12-20",
+      "contexto": "Declarações aos jornalistas, captadas pela RTP e transmitidas pela Antena 1, à margem de um almoço de Natal da distrital de Vila Real do Chega, a 20 de dezembro, sobre a detenção de um repórter de imagem da CMTV pela PJ em Cascais.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3102742/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista",
+        "data_publicacao": "2026-12-20"
+      },
+      "tipo": "promessa",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Promessa: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "CNN Portugal",
+      "ECO",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações (incluindo os vídeos de Ventura) só entram citadas pela imprensa.",
+      "Domingo com pouca atividade política. A recolha partiu dos feeds RSS do Notícias ao Minuto (política, país, economia, última hora), RTP (política, país), Observador (feed geral e página de política), ECO, CNN Portugal e Correio da Manhã, mais pesquisas na web. A janela vai das 00:00 de 20 de dezembro às cerca de 07:00 de 21 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido; idealista.pt foi recusado pela rede deste ambiente; a página da CNN Portugal sobre as críticas do Chega devolveu erro (página não encontrada). publico.pt, expresso.pt e sicnoticias.pt não foram usados. chega.pt e parlamento.pt não foram consultados.",
+      "Não registados: vídeos de comentário da CNN Portugal (20 de dezembro, noite) sobre a expulsão de Bruno Nunes, por serem análise de comentadores e não atividade nova do partido; artigo de opinião no Observador sobre a saída de Bruno Nunes, de autor sem cargo no partido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 3,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 2
+    }
+  }
+}

@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-20T06:52:27+00:00",
+  "atualizado_em": "2026-12-21T06:51:34+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-21",
+        "ficheiro": "data/relatorios/chega/2026-12-21.json",
+        "resumo": "Domingo de pouca atividade do Chega. André Ventura teve alta hospitalar após a cirurgia de urgência e continua a recuperação em casa, sem data para regressar à atividade. O líder parlamentar, Pedro Pinto, criticou o silêncio do primeiro-ministro sobre a detenção de um jornalista da CMTV pela PJ e admitiu chamar o ministro da Administração Interna e a PJ ao Parlamento; a afirmação de que o Governo estava calado foi considerada maioritariamente verdadeira, porque o ministro Luís Neves tinha feito uma breve reação.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 3,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 2
+        }
+      },
       {
         "data": "2026-12-20",
         "ficheiro": "data/relatorios/chega/2026-12-20.json",
@@ -469,6 +485,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-21",
+        "ficheiro": "data/relatorios/ps/2026-12-21.json",
+        "resumo": "No encerramento do congresso da Juventude Socialista, em Coimbra, José Luís Carneiro anunciou que o PS apresentará este ano parlamentar uma proposta de lei para criar um Serviço Nacional de Habitação Acessível e voltou a criticar as rendas moderadas e a lei das rendas do Governo. Disse que os custos da habitação subiram 34% em dois anos e meio, número que o monitor não conseguiu verificar por não se saber a que indicador se refere. Carneiro considerou ainda \"inaceitável\" a detenção de um jornalista da CMTV pela PJ.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-20",
         "ficheiro": "data/relatorios/ps/2026-12-20.json",
         "resumo": "Sábado sem declarações de dirigentes nacionais do PS encontradas na imprensa consultada; o congresso da JS, em Coimbra, já constava do relatório de ontem e o encerramento com José Luís Carneiro é só hoje. O único facto novo sobre o partido é a acusação de Carlos Moedas, presidente da Câmara de Lisboa, de que o PS de Lisboa e a \"extrema-esquerda\" mentiram sobre o caso do elevador da Glória. Não há afirmações registadas.",
@@ -918,6 +950,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-21",
+        "ficheiro": "data/relatorios/psd/2026-12-21.json",
+        "resumo": "Domingo sem atividade partidária do PSD encontrada na imprensa. O Correio da Manhã noticiou que Luís Montenegro não comunicou ao Fisco a junção de dois apartamentos num T3 duplex em Lisboa; o primeiro-ministro respondeu que a lei não o obrigava e o Ministério das Finanças tem a mesma leitura, o que o monitor regista como não verificável por ser uma questão de interpretação legal. A oposição pediu explicações ao Governo sobre a detenção de um jornalista da CMTV pela PJ, sem reação do primeiro-ministro na janela.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 1,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 0
+        }
+      },
       {
         "data": "2026-12-20",
         "ficheiro": "data/relatorios/psd/2026-12-20.json",
