@@ -1,0 +1,496 @@
+{
+  "partido": "psd",
+  "data": "2026-12-22",
+  "gerado_em": "2026-12-22T06:55:35+00:00",
+  "janela": {
+    "de": "2026-12-21",
+    "ate": "2026-12-22"
+  },
+  "resumo": "O Conselho de Ministros aprovou um plano contra a pobreza com 115 medidas até 2030, um ajuste ao regime dos médicos tarefeiros e 3.320 milhões de euros para a ciência. Luís Montenegro apresentou cumprimentos de Boas Festas ao Presidente da República e chamou \"estímulo\" às novas previsões do Banco de Portugal. Em Espinho, o ex-presidente da Câmara e ex-deputado do PSD Pinto Moreira foi condenado a três anos e meio de prisão efetiva por corrupção e vai recorrer.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ex-autarca e ex-deputado do PSD Pinto Moreira condenado a três anos e meio de prisão efetiva no processo Vórtex",
+      "resumo": "O Tribunal de Espinho condenou a 21 de dezembro Pinto Moreira, ex-presidente da Câmara e ex-deputado do PSD, a três anos e seis meses de prisão efetiva por um crime de corrupção passiva, e absolveu-o dos restantes crimes. Miguel Reis, ex-autarca do PS, foi condenado a três anos com pena suspensa. Pinto Moreira diz-se inocente, considera a sentença \"injusta\" e anunciou recurso, pelo que a decisão não é definitiva.",
+      "data": "2026-12-21",
+      "categoria": "justica",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Vórtex. Ex-autarcas da Câmara de Espinho condenados por corrupção",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103073/vortex-ex-autarcas-da-camara-de-espinho-condenados-por-corrupcao",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Vórtex. Ex-autarca de Espinho condenado a três anos e meio de prisão efetiva",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/vortex-ex-autarca-de-espinho-condenado-a-tres-anos-e-meio-de-prisao-efetiva_n1787082",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Vórtex: Pinto Moreira reafirma inocência e considera condenação injusta",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103189/vortex-pinto-moreira-reafirma-inocencia-e-considera-a-condenacao-injusta",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Conselho de Ministros aprova plano contra a pobreza, ajuste aos tarefeiros, verbas para a ciência e segundo troço da alta velocidade",
+      "resumo": "No final da reunião de 21 de dezembro, o ministro da Presidência, António Leitão Amaro, anunciou o segundo plano de ação da Estratégia Nacional de Combate à Pobreza, com 115 medidas até 2030. Foram também aprovados 3.320 milhões de euros para ciência e inovação entre 2027 e 2031 e um período de três anos para médicos tarefeiros não especialistas poderem concluir a especialidade. O Governo aprovou ainda o relatório final que escolhe o consórcio liderado pela Sacyr para o troço Oiã-Soure da alta velocidade.",
+      "data": "2026-12-21",
+      "categoria": "outro",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Governo aprova plano de ação até 2030 com 115 medidas para combater a pobreza",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103359/governo-aprova-plano-de-acao-ate-2030-com-115-medidas-para-combater-a-pobreza",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Governo aprova ajuste ao regime dos tarefeiros para não perder centenas de médicos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103357/governo-aprova-ajuste-ao-regime-dos-tarefeiros-para-nao-perder-centenas-de-medicos",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Governo aprova 3.320 milhões para ciência e inovação entre 2027 e 2031",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103347/governo-aprova-3320-milhoes-para-ciencia-e-inovacao-entre-2027-e-2031",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Governo aprova relatório final do segundo troço da alta velocidade. \"Obra pode avançar\"",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/21/governo-aprova-relatorio-final-do-segundo-troco-da-alta-velocidade-obra-pode-avancar/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Leitão Amaro diz que a detenção do repórter da CMTV \"não é normal\"",
+      "resumo": "Desenvolvimento do caso noticiado a 21 de dezembro. O ministro da Presidência disse que o Governo subscreve as declarações do Presidente da República e pediu esclarecimentos sobre a detenção de um repórter de imagem da CMTV pela PJ, em Cascais. No mesmo dia, a ministra da Justiça, Rita Alarcão Júdice, disse que a liberdade de imprensa é um direito fundamental, mas \"não é um direito absoluto\", e mostrou-se disponível para ir ao Parlamento. A PJ está a avaliar internamente a atuação.",
+      "data": "2026-12-21",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Não viveremos num país em que a liberdade de imprensa está ameaçada\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103396/nao-viveremos-num-pais-em-que-a-liberdade-de-imprensa-esta-ameacada-leitao-amaro",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "\"Não viveremos num país em que a liberdade de imprensa está ameaçada\", promete Governo",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/liberdade-de-imprensa/antonio-leitao-amaro/nao-viveremos-num-pais-em-que-a-liberdade-de-imprensa-esta-ameacada-promete-governo/20261221/6b29990d0cf22114c912be33",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Detenção de repórter. Ministra diz que liberdade de imprensa é direito \"fundamental\" mas não \"absoluto\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/detencao-de-reporter-ministra-diz-que-liberdade-de-imprensa-e-direito-fundamental-mas-nao-absoluto_n1787064",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Montenegro apresenta Boas Festas a Seguro e chama-lhe \"pilar fundamental da estabilidade\"",
+      "resumo": "O Governo apresentou a 21 de dezembro cumprimentos de Boas Festas ao Presidente da República, no Palácio de Belém. Luís Montenegro elogiou António José Seguro e disse que o primeiro ano de convivência foi \"estimulante e gratificante\". O encontro ocorreu quando se aguarda a decisão do Presidente sobre o Orçamento do Estado para 2027.",
+      "data": "2026-12-21",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro elogia Seguro: \"Pilar fundamental da estabilidade do país\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103301/primeiro-ministro-elogia-seguro-como-pilar-fundamental-da-estabilidade-do-pais",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Montenegro diz que Seguro tem sido \"pilar fundamental de estabilidade\"",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/montenegro-diz-que-seguro-tem-sido-pilar-fundamental-de-estabilidade_n1787147",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Montenegro serve refeições na antiga \"Sopa dos Pobres\" e reage às previsões do Banco de Portugal",
+      "resumo": "O primeiro-ministro visitou a 21 de dezembro o Centro de Apoio Social dos Anjos, em Lisboa, onde ajudou a servir cerca de 150 refeições, e disse estar em \"sintonia absoluta\" com o Presidente sobre o combate à pobreza. Chamou \"estímulo\" às novas previsões do Banco de Portugal, que apontam para um crescimento de 2,4% e um excedente de 0,1% do PIB em 2026, seguido de um défice de 0,1% em 2027. O banco central alertou para o crescimento da despesa pública.",
+      "data": "2026-12-21",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Primeiro-ministro afirma \"sintonia absoluta\" com Presidente sobre pobreza",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103170/primeiro-ministro-afirma-sintonia-absoluta-com-presidente-sobre-pobreza",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Montenegro diz que previsões do BdP são \"um estímulo\" para os portugueses",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103125/montenegro-diz-que-previsoes-do-bdp-sao-um-estimulo-para-os-portugueses",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Banco de Portugal melhora previsões para o crescimento e contas do Estado, mas alerta para aumento da despesa pública",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Tracking poll: AD sobe para 26,3% e passa para segundo lugar, em empate técnico com PS e Chega",
+      "resumo": "Na edição semanal divulgada a 21 de dezembro pela CNN Portugal e pelo Sol, a AD (PSD/CDS-PP) sobe 0,3 pontos percentuais, para 26,3%, atrás do PS (28,7%) e à frente do Chega (25,6%). Luís Montenegro é preferido para primeiro-ministro por 33,3%, contra 33,7% de José Luís Carneiro. A sondagem da Pitagórica tem 804 entrevistas recolhidas ao longo de quatro semanas e margem de erro de cerca de 3,3%; os três partidos estão em empate técnico.",
+      "data": "2026-12-21",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS lidera, AD passa para segundo lugar e Chega cai para 3.ª",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/22/tracking-poll-ad-passa-para-segundo-lugar-e-chega-cai-para-terceiro-ps-mantem-lideranca/",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Diretor de comunicação da Câmara de Braga, liderada pelo PSD, insulta o Presidente da República",
+      "resumo": "O Correio da Manhã noticiou que o diretor de comunicação da Câmara de Braga chamou \"Tózero\" e \"político sem obra nem CV\" a António José Seguro, ao reagir a uma publicação do presidente da autarquia, João Rodrigues (PSD). O autarca tinha manifestado \"profundo desagrado\" por não ter sido convidado para a visita de Seguro ao presépio de Priscos, no domingo. A Casa Civil lamentou o \"lapso\"; o responsável pelo presépio disse à Lusa que tinha avisado pessoalmente o autarca.",
+      "data": "2026-12-21",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Diretor da Câmara de Braga insulta Presidente da República",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/diretor-da-camara-de-braga-insulta-presidente-da-republica",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Visita de Seguro a Braga teve beijos à Marcelo e \"desconforto\": O \"lapso\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3102922/visita-de-seguro-a-braga-teve-beijos-a-marcelo-e-desconforto-o-lapso",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Portugal vai terminar 2026 a superar as previsões que existiam há um ano e a meio do ano.",
+      "literal": false,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-21",
+      "contexto": "Declarações no Centro de Apoio Social dos Anjos, em Lisboa, sobre o boletim económico de dezembro do Banco de Portugal.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103125/montenegro-diz-que-previsoes-do-bdp-sao-um-estimulo-para-os-portugueses",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No crescimento e nas contas públicas confirma-se: o Banco de Portugal previa para 2026, em dezembro de 2025, um crescimento de 2,3% e um défice de 0,4% do PIB, e em junho um défice de 0,2%; agora prevê 2,4% e um excedente de 0,1%. São ainda previsões, não resultados finais, e a margem face às previsões do próprio Governo para 2026 (crescimento de 2,3% e excedente de 0,1%) é mínima ou nula.",
+      "evidencias": [
+        {
+          "titulo": "Banco de Portugal melhora previsões para o crescimento e contas do Estado",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/",
+          "data": "2026-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Banco de Portugal alinha com governo no crescimento, mas confirma regresso aos défices em 2026",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/banco-de-portugal-alinha-com-governo-no-crescimento-mas-confirma-regresso-aos-dfices-em-2026",
+          "data": "2025-12-19",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O Conselho das Finanças Públicas, o Banco de Portugal e as instituições europeias têm corrigido as suas previsões sempre no sentido de contas públicas mais equilibradas do que achavam.",
+      "literal": false,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-21",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros de 21 de dezembro, sobre as novas previsões do Banco de Portugal.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103413/leitao-amaro-destaca-bom-momento-nas-relacoes-entre-pr-e-pm-atualizada",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Para 2026 o padrão confirma-se nas três instituições: o Banco de Portugal passou de um défice de 1,3% para um excedente de 0,1% do PIB; a Comissão Europeia, de -0,3% para -0,1% e depois +0,1%; o CFP, de défice para excedentes de 0,1% e 0,2%. O \"sempre\" é exagerado: em novembro de 2025 a Comissão piorou a previsão para esse ano, de um excedente de 0,1% para saldo nulo. As três continuam a prever défices em 2027.",
+      "evidencias": [
+        {
+          "titulo": "Banco de Portugal alinha com governo no crescimento, mas confirma regresso aos défices em 2026",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/banco-de-portugal-alinha-com-governo-no-crescimento-mas-confirma-regresso-aos-dfices-em-2026",
+          "data": "2025-12-19",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Comissão Europeia prevê excedente e alinha estimativas com Governo",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/comissao-europeia-preve-excedente-e-alinha-estimativas-com-governo",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "CFP prevê excedente orçamental de 0,2% em 2026 que passa a défice em 2027",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3056764/cfp-preve-excedente-orcamental-de-0-2-em-2026-que-passa-a-defice-em-2027",
+          "data": "2026-09-24",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Mais otimista, Conselho das Finanças Públicas prevê excedente de 0,1% este ano (mas há riscos)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/04/15/mais-otimista-conselho-das-financas-publicas-preve-excedente-de-01-este-ano-mas-ha-riscos/",
+          "data": "2026-04-15",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Mais pessimista do que Governo, Bruxelas prevê défice de 0,3% em 2026",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/11/17/mais-pessimista-do-que-governo-bruxelas-preve-defice-de-03-em-2026/",
+          "data": "2025-11-17",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Portugal foi destacado pela revista The Economist como a terceira economia com melhor desempenho do mundo, no segundo ano consecutivo de destaque.",
+      "literal": false,
+      "autor": "Joaquim Miranda Sarmento",
+      "cargo": "Ministro de Estado e das Finanças",
+      "data": "2026-12-21",
+      "contexto": "Comunicado do Ministério das Finanças, a 21 de dezembro, sobre o ranking anual da The Economist.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/economia/3103140/economia-portuguesa-no-podio-da-the-economist-reconhecimento",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Portugal ficou em terceiro lugar, atrás da Eslovénia e da Coreia do Sul, depois do primeiro lugar em 2025. Mas o ranking compara 38 países, na maioria economias ricas, e não o mundo inteiro. A revista assinala também que a confiança dos consumidores portugueses continua negativa.",
+      "evidencias": [
+        {
+          "titulo": "Portugal é a terceira melhor economia de 2026",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/21/portugal-e-a-terceira-melhor-economia-de-2026/",
+          "data": "2026-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Economia portuguesa no pódio da The Economist: \"Reconhecimento\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3103140/economia-portuguesa-no-podio-da-the-economist-reconhecimento",
+          "data": "2026-12-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "A situação de cibersegurança no mundo e também em Portugal agravou-se muito significativamente nos últimos dois meses",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-21",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, a propósito do ciberataque à Caixa Geral de Depósitos.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103364/governo-alerta-para-agravamento-da-ciberseguranca-devido-a-inteligencia-artificial",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Há um aumento confirmado no conjunto do ano: o Centro Nacional de Cibersegurança registou 5.797 incidentes até 14 de dezembro, cerca de 50% mais do que em 2025. Houve também vários ataques conhecidos em novembro e dezembro. Mas não foram encontrados dados públicos mensais que permitam confirmar um agravamento específico nos últimos dois meses.",
+      "evidencias": [
+        {
+          "titulo": "Portugal sofreu 5.797 ciberataques em 2026, mais 50% do que em 2025",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/18/portugal-sofreu-5-797-ciberataques-em-2026-mais-50-do-que-em-2025-ia-facilita-ataques-e-encurta-margem-de-resposta/",
+          "data": "2026-12-18",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Worten, telemóvel de ministro, IMT: Ciberataques \"explodiram\". Recorde-os",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3103310/worten-telemovel-de-ministro-imt-ciberataques-explodiram-recorde-os",
+          "data": "2026-12-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Não é normal a detenção do jornalista. E em segundo, nós não vivemos, nem queremos viver e pelo Governo não viveremos num país em que a liberdade de imprensa está ameaçada",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-21",
+      "contexto": "Resposta aos jornalistas sobre a detenção de um repórter de imagem da CMTV pela PJ.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/liberdade-de-imprensa/antonio-leitao-amaro/nao-viveremos-num-pais-em-que-a-liberdade-de-imprensa-esta-ameacada-promete-governo/20261221/6b29990d0cf22114c912be33",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O que o Chega e o PS fizeram foi juntar-se num casamento ou numa coligação de défice.",
+      "literal": true,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-21",
+      "contexto": "Conferência de imprensa após o Conselho de Ministros, sobre as alterações ao Orçamento do Estado para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103413/leitao-amaro-destaca-bom-momento-nas-relacoes-entre-pr-e-pm-atualizada",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "um pilar fundamental da estabilidade no nosso país é o senhor Presidente da República",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-21",
+      "contexto": "Apresentação de cumprimentos de Boas Festas ao Presidente da República, no Palácio de Belém.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103301/primeiro-ministro-elogia-seguro-como-pilar-fundamental-da-estabilidade-do-pais",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "A nossa alegria não é dar respostas desta natureza, a nossa alegria é que as pessoas encontrem uma habitação, um alojamento, uma atividade profissional, e possam seguir as suas vidas e os seus projetos",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-21",
+      "contexto": "Visita ao Centro de Apoio Social dos Anjos, em Lisboa, em resposta a uma pergunta sobre o combate à pobreza.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103170/primeiro-ministro-afirma-sintonia-absoluta-com-presidente-sobre-pobreza",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "A Linha do Vouga será convertida, em princípio, através de um modelo BRT [vulgo metrobus], que vai cobrir outros concelhos da área sul da área metropolitana",
+      "literal": true,
+      "autor": "Pedro Duarte",
+      "cargo": "Presidente da Câmara do Porto e do Conselho Metropolitano do Porto; vice-presidente do PSD",
+      "data": "2026-12-22",
+      "contexto": "Sessão da Assembleia Municipal do Porto que terminou na madrugada de 22 de dezembro. BRT é o modelo conhecido por metrobus.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103473/pedro-duarte-linha-do-vouga-devera-ser-convertida-em-metrobus",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "promessa",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Promessa: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "RTP",
+      "Observador",
+      "ECO",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "Diário de Notícias",
+      "portugal.gov.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 21 de dezembro às cerca de 07:00 de 22 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. JN, Público, Expresso e SIC Notícias não devolveram páginas legíveis; Nascer do SOL, Jornal Económico, Diário de Notícias da Madeira, Diário de Coimbra, Banco de Portugal e Conselho das Finanças Públicas foram recusados pela rede deste ambiente. parlamento.pt não foi consultado. psd.pt foi tentado, sem publicações novas identificadas.",
+      "As previsões do Banco de Portugal, do CFP e da Comissão Europeia foram lidas na imprensa e no portal do Governo, não nos documentos originais. O artigo da The Economist não foi lido.",
+      "As declarações da ministra da Justiça, Rita Alarcão Júdice, não foram tratadas como afirmações do PSD: as pesquisas indicam que se apresenta como independente. O mesmo critério se aplica ao ministro da Administração Interna, Luís Neves, cuja filiação não foi confirmada.",
+      "Não registados: abertura do Seminário Diplomático por Paulo Rangel; acordo para reduzir sacos de plástico; investimento na base aérea de Beja; saída da oposição (coligação PSD/IL/CDS-PP e outros) da reunião da Câmara de Coimbra, que consta do relatório do PS.",
+      "Não registados: vídeos de comentadores da CNN Portugal sobre a tracking poll (Álvaro Beleza, Miguel Relvas) e sobre Bruno Nunes, por serem comentário televisivo."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 9,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 5
+    }
+  }
+}

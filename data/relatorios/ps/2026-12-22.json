@@ -1,0 +1,286 @@
+{
+  "partido": "ps",
+  "data": "2026-12-22",
+  "gerado_em": "2026-12-22T06:55:35+00:00",
+  "janela": {
+    "de": "2026-12-21",
+    "ate": "2026-12-22"
+  },
+  "resumo": "O PS pediu a audição parlamentar dos ministros da Justiça e da Administração Interna e dos responsáveis da PSP e da PJ sobre a detenção de um repórter da CMTV. José Luís Carneiro escreveu à Presidente interina da Venezuela a pedir a libertação dos luso-venezuelanos ainda detidos. O ex-presidente da Câmara de Espinho Miguel Reis, do PS, foi condenado a três anos de prisão com pena suspensa por corrupção, e o partido manteve o primeiro lugar na tracking poll, em empate técnico.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ex-autarca do PS Miguel Reis condenado a três anos de prisão com pena suspensa no processo Vórtex",
+      "resumo": "O Tribunal de Espinho condenou a 21 de dezembro Miguel Reis, ex-presidente da Câmara eleito pelo PS, a três anos de prisão, com pena suspensa por quatro anos, por um crime de corrupção passiva, e absolveu-o dos restantes crimes. Pinto Moreira, ex-autarca do PSD, foi condenado a três anos e meio de prisão efetiva. Miguel Reis disse estar de \"consciência tranquila\" e que vai avaliar um recurso, pelo que a decisão não é definitiva.",
+      "data": "2026-12-21",
+      "categoria": "justica",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Vórtex. Ex-autarcas da Câmara de Espinho condenados por corrupção",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103073/vortex-ex-autarcas-da-camara-de-espinho-condenados-por-corrupcao",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Vórtex. Ex-autarca de Espinho condenado a três anos e meio de prisão efetiva",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/vortex-ex-autarca-de-espinho-condenado-a-tres-anos-e-meio-de-prisao-efetiva_n1787082",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Vórtex: Miguel Reis diz estar de consciência tranquila e avaliará recurso",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103206/vortex-miguel-reis-diz-estar-de-consciencia-tranquila-e-vai-avaliar-recurso",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "PS quer ouvir ministros da Justiça e da Administração Interna, PSP e PJ sobre a detenção de repórter da CMTV",
+      "resumo": "Desenvolvimento do caso noticiado a 21 de dezembro, quando José Luís Carneiro pediu esclarecimentos. O deputado Pedro Delgado Alves disse à Lusa que o PS quer ouvir no Parlamento Rita Alarcão Júdice, Luís Neves e os responsáveis da PSP e da PJ. A ministra da Justiça já se tinha mostrado disponível para prestar esclarecimentos e a PJ está a avaliar internamente a atuação.",
+      "data": "2026-12-21",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS quer ouvir ministros, PSP e PJ sobre repórter detido",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103408/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "PS quer ouvir ministros da Administração Interna, Justiça, PSP e PJ sobre repórter detido",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/21/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Tracking poll: PS mantém 28,7% e o primeiro lugar, em empate técnico com AD e Chega",
+      "resumo": "Na edição semanal divulgada a 21 de dezembro pela CNN Portugal e pelo Sol, o PS mantém 28,7% das intenções de voto, à frente da AD (26,3%) e do Chega (25,6%). José Luís Carneiro é preferido para primeiro-ministro por 33,7%, contra 33,3% de Luís Montenegro; 55,5% apontam André Ventura como líder da oposição. A sondagem da Pitagórica tem 804 entrevistas recolhidas ao longo de quatro semanas e margem de erro de cerca de 3,3%; os três partidos estão em empate técnico.",
+      "data": "2026-12-21",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS lidera, AD passa para segundo lugar e Chega cai para 3.ª",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/22/tracking-poll-ad-passa-para-segundo-lugar-e-chega-cai-para-terceiro-ps-mantem-lideranca/",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Carneiro pede à Presidente interina da Venezuela a libertação de luso-venezuelanos detidos",
+      "resumo": "Numa carta datada de 21 de dezembro, a que a Lusa teve acesso, o secretário-geral do PS pediu a Delcy Rodríguez a libertação dos luso-venezuelanos ainda detidos, no âmbito do indulto anunciado a 14 de dezembro. Refere Fernando Venâncio, Manuel Menezes e David Pita e considera \"muito importante\" a libertação de Juan Francisco Rodríguez Dos Ramos, na semana anterior.",
+      "data": "2026-12-21",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Carneiro pede a Delcy Rodríguez libertação de luso-venezuelanos detidos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103385/secretario-geral-do-ps-pede-a-presidente-interina-da-venezuela-libertacao-de-luso-venezuelanos-detidos",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Secretário-geral do PS pede à Presidente interina da Venezuela libertação de luso-venezuelanos detidos",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/21/secretario-geral-do-ps-pede-a-presidente-interina-da-venezuela-libertacao-de-luso-venezuelanos-detidos/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Câmara de Coimbra, liderada por coligação PS/Livre/PAN, limita intervenções dos vereadores; oposição abandona a reunião",
+      "resumo": "A Câmara de Coimbra, presidida por Ana Abrunhosa, aprovou a 21 de dezembro um limite de cinco minutos por vereador em cada ponto da ordem do dia e a mudança das reuniões de segunda para sexta-feira. Votaram a favor os cinco eleitos da coligação e a ex-vereadora do Chega Maria Lencastre; os cinco eleitos da coligação que inclui o PSD, a IL e o CDS-PP votaram contra e saíram em protesto. A oposição fala em limitar a sua voz; a presidente defende \"igual tempo para todos\" e recusa que haja restrição ao debate.",
+      "data": "2026-12-21",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Coimbra limita intervenção dos vereadores e oposição abandona reunião",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103291/camara-de-coimbra-limita-duracao-da-intervencao-dos-vereadores-e-oposicao-abandona-reuniao",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Continuam detidos na Venezuela pelo menos três luso-venezuelanos: Fernando Venâncio, Manuel Menezes e David Pita.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-21",
+      "contexto": "Carta à Presidente interina da Venezuela, Delcy Rodríguez, datada de 21 de dezembro; Carneiro atribui a informação à imprensa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103385/secretario-geral-do-ps-pede-a-presidente-interina-da-venezuela-libertacao-de-luso-venezuelanos-detidos",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "O embaixador de Portugal em Caracas, Frederico Silva, falou à Lusa, na semana anterior, em três luso-venezuelanos que permanecem detidos. A 16 de dezembro, um deputado da Assembleia Legislativa da Madeira também referia Fernando Venâncio como ainda detido. Não foi encontrada notícia de libertação de nenhum dos três até 21 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Secretário-geral do PS pede à Presidente interina da Venezuela libertação de luso-venezuelanos detidos (inclui declaração do embaixador)",
+          "entidade": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/21/secretario-geral-do-ps-pede-a-presidente-interina-da-venezuela-libertacao-de-luso-venezuelanos-detidos/",
+          "data": "2026-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Lusodescendente Juan Francisco Ramos libertado após 7 anos",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3100404/lusodescendente-francisco-ramos-libertado-apos-7-anos-detido-na-venezuela",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O repórter de imagem da CMTV estava em espaço público a fazer o seu trabalho quando foi detido; foi algemado e depois presente a tribunal.",
+      "literal": false,
+      "autor": "Pedro Delgado Alves",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-21",
+      "contexto": "Declarações à agência Lusa, a 21 de dezembro, a justificar o pedido de audições parlamentares.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103408/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A Comissão da Carteira Profissional de Jornalista confirma que a equipa filmava na via pública, sem perímetro de segurança delimitado, e que o repórter foi algemado; no sábado foi levado a tribunal e constituído arguido. A frase omite a versão da PJ, que justifica a detenção com a presumível prática de desobediência durante a inspeção a um local de crime. A PJ diz também que a autoridade judiciária validou a detenção, mas não ouviu o repórter nessa fase.",
+      "evidencias": [
+        {
+          "titulo": "Jornalista detido, pedidos para ouvir MAI (e não só): O que se passou?",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3102918/jornalista-detido-pedidos-para-ouvir-mai-e-nao-so-o-que-se-passou",
+          "data": "2026-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Detenção de jornalista? Governo é \"respeitador da liberdade de imprensa\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3103055/pj-avalia-detencao-de-reporter-da-cmtv-e-admite-consequencias-disciplinares",
+          "data": "2026-12-21",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Há evidentes indícios de desproporcionalidade na ordem de proibição de recolha de imagens",
+      "literal": true,
+      "autor": "Pedro Delgado Alves",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-21",
+      "contexto": "Mesmas declarações à agência Lusa sobre a detenção do repórter da CMTV.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103408/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "nenhum direito é absoluto e todos os direitos podem ser objeto de restrição desde que existam fundamentos suficientemente graves, suficientemente necessários para o efeito. Disso não temos indicação até o momento",
+      "literal": true,
+      "autor": "Pedro Delgado Alves",
+      "cargo": "Deputado do PS",
+      "data": "2026-12-21",
+      "contexto": "Resposta à ministra da Justiça, que disse que a liberdade de imprensa não é um direito absoluto.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103408/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A libertação destes nossos compatriotas seria mais um sinal de extraordinária importância para os portugueses e luso-venezuelanos que todos os dias lutam por uma Venezuela melhor e mais próspera",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-21",
+      "contexto": "Carta à Presidente interina da Venezuela, a que a Lusa teve acesso.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103385/secretario-geral-do-ps-pede-a-presidente-interina-da-venezuela-libertacao-de-luso-venezuelanos-detidos",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "ps.pt",
+      "CNN Portugal",
+      "ECO",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 21 de dezembro às cerca de 07:00 de 22 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. JN, Público, Expresso e SIC Notícias não devolveram páginas legíveis; Nascer do SOL, Jornal Económico, Diário de Notícias da Madeira, Diário de Coimbra, Banco de Portugal e Conselho das Finanças Públicas foram recusados pela rede deste ambiente. parlamento.pt não foi consultado. psparlamento.pt não foi consultado.",
+      "A situação individual de Manuel Menezes e David Pita só foi confirmada através da contagem do embaixador; um artigo do JN sobre os detidos surgiu na pesquisa, mas não abriu.",
+      "Não registada como afirmação: a referência de Ana Abrunhosa a limites de tempo nas reuniões de outras câmaras, por não ter sido possível abrir os regimentos municipais (sites recusados pela rede deste ambiente).",
+      "Não repetidas: as notícias publicadas a 21 de dezembro no ps.pt sobre o congresso da JS, a proposta de Serviço Nacional de Habitação Acessível e a homenagem a Almeida Santos, relativas a factos do fim de semana. A saída anunciada do presidente da Câmara de Vizela não foi incluída por não estar confirmada nesta execução a sua ligação atual ao PS.",
+      "Não registados: vídeos de comentadores da CNN Portugal sobre a tracking poll (Álvaro Beleza, Miguel Relvas) e sobre Bruno Nunes, por serem comentário televisivo."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 5,
+    "n_afirmacoes": 5,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}

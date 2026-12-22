@@ -1,0 +1,230 @@
+{
+  "partido": "chega",
+  "data": "2026-12-22",
+  "gerado_em": "2026-12-22T06:55:35+00:00",
+  "janela": {
+    "de": "2026-12-21",
+    "ate": "2026-12-22"
+  },
+  "resumo": "O Chega anunciou que vai pedir audições parlamentares urgentes ao presidente da Caixa Geral de Depósitos e ao secretário-geral dos serviços de informações sobre o ciberataque ao banco público. Na tracking poll da Pitagórica desceu 1,1 pontos, para 25,6%, e passou para terceiro lugar, em empate técnico com PS e AD. O Tribunal da Relação de Lisboa manteve a pena suspensa de um ex-deputado municipal do partido.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Chega pede audições urgentes do presidente da CGD e do secretário-geral do SIRP sobre o ciberataque ao banco público",
+      "resumo": "Em comunicado, a 21 de dezembro, o Chega anunciou que vai requerer audições urgentes no Parlamento de António Farinha Morais, presidente do Conselho de Administração da CGD, e do secretário-geral do SIRP, Vítor Sereno. Quer ouvir também o coordenador do Centro Nacional de Cibersegurança e a diretora de Sistemas de Informação do banco. A CGD foi alvo de um ciberataque no domingo, suspendeu o site e a aplicação e disse não ter indícios de comprometimento de dados ou contas dos clientes.",
+      "data": "2026-12-21",
+      "categoria": "parlamento",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Chega requer audição urgente do presidente da CGD e líder do SIRP",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103334/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque",
+          "data_publicacao": "2026-12-21"
+        },
+        {
+          "titulo": "Chega requer audição urgente do presidente da CGD e líder do SIRP sobre ciberataque",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/21/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Tracking poll: Chega desce para 25,6% e passa para terceiro lugar, em empate técnico com PS e AD",
+      "resumo": "Na edição semanal divulgada a 21 de dezembro pela CNN Portugal e pelo Sol, o Chega perde 1,1 pontos percentuais, para 25,6%, atrás do PS (28,7%) e da AD (26,3%). 55,5% dos inquiridos apontam André Ventura como líder da oposição. A sondagem da Pitagórica tem 804 entrevistas recolhidas ao longo de quatro semanas e margem de erro de cerca de 3,3%; os três partidos estão em empate técnico.",
+      "data": "2026-12-21",
+      "categoria": "media",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS lidera, AD passa para segundo lugar e Chega cai para 3.ª",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/22/tracking-poll-ad-passa-para-segundo-lugar-e-chega-cai-para-terceiro-ps-mantem-lideranca/",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Relação de Lisboa mantém pena suspensa de ex-deputado municipal do Chega condenado por recurso a prostituição de menores",
+      "resumo": "O Tribunal da Relação de Lisboa manteve a condenação de Nuno Pardal Ribeiro, ex-deputado municipal e ex-dirigente do Chega, a um ano e três meses de prisão com pena suspensa, por dois crimes de recurso à prostituição de menores, segundo o Expresso, citado pelo Observador. A decisão não foi unânime: o juiz relator propunha reduzir a pena para seis meses. A condenação em primeira instância é de abril de 2026.",
+      "data": "2026-12-21",
+      "categoria": "justica",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Relação decide que ex-deputado do Chega acusado de prostituição de menores mantém pena suspensa de um ano e três meses",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/21/relacao-decide-que-ex-deputado-do-chega-acusado-de-prostituicao-de-menores-mantem-pena-suspensa-de-um-ano-e-tres-meses/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Queixas sobre a conduta de deputados sobem de cinco para 14; Público diz que abrangem sobretudo o Chega",
+      "resumo": "As queixas sobre a conduta de deputados analisadas pela Comissão de Transparência passaram de cinco em 2025 para 14 em 2026. Segundo o Público, citado pelo Observador, visam sobretudo, mas não só, deputados do Chega. Entre os visados mais recentes estão Bruno Vitorino (PSD), que pediu desculpa, e Paulo Núncio (CDS-PP); Isabel Moreira (PS) foi também repreendida. A comissão só pode repreender e recomendar um pedido de desculpas.",
+      "data": "2026-12-21",
+      "categoria": "parlamento",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Queixas sobre a conduta dos deputados na Assembleia da República disparam de cinco no ano passado para 14 em 2026",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/21/queixas-sobre-a-conduta-dos-deputados-na-assembleia-da-republica-disparam-de-cinco-no-ano-passado-para-14-em-2026/",
+          "data_publicacao": "2026-12-21"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O ciberataque à CGD sucede-se a outros ocorridos nas últimas semanas, por exemplo ao Ministério da Justiça, ao IRN ou à Proteção Civil.",
+      "literal": false,
+      "autor": "Chega",
+      "cargo": "Comunicado do partido",
+      "data": "2026-12-21",
+      "contexto": "Comunicado de 21 de dezembro que justifica o pedido de audições urgentes sobre o ciberataque à CGD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103334/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O essencial confirma-se: a página da Plataforma Digital da Justiça foi alterada por um ataque no início de dezembro e a da Proteção Civil dos Açores também foi atacada; a PJ investiga ambos os casos. Há duas imprecisões: o ministério garantiu que o portal do IRN (registos e notariado) não foi afetado e falou num único site atingido, e a Proteção Civil em causa é o serviço regional dos Açores.",
+      "evidencias": [
+        {
+          "titulo": "PJ preocupada com elevado número de ataques informáticos em Portugal",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103092/pj-preocupada-com-elevado-numero-de-ataques-informaticos-em-portugal",
+          "data": "2026-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Chega quer ouvir no parlamento com urgência ministra da Justiça sobre ciberataque (inclui esclarecimento do ministério sobre o IRN)",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/08/chega-quer-ouvir-no-parlamento-com-urgencia-ministra-da-justica-sobre-ciberataque/",
+          "data": "2026-12-08",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Incidente de Cibersegurança (comunicado do Ministério da Justiça)",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca",
+          "data": "2026-12-08",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "podem estar em causa milhões de dados de utentes, de todas as idades e extratos sociais, e informação relevante para o país",
+      "literal": true,
+      "autor": "Chega",
+      "cargo": "Comunicado do partido",
+      "data": "2026-12-21",
+      "contexto": "Mesmo comunicado, sobre as possíveis consequências do ciberataque à CGD.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103334/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "nao_verificavel",
+      "explicacao": "O próprio comunicado apresenta-o como possibilidade e diz que ainda não há informação total sobre os danos. A CGD afirma que não foram identificados indícios de comprometimento de dados ou contas de clientes, mas a investigação ainda decorre e não há relatório público que permita confirmar ou excluir a exposição de dados.",
+      "evidencias": [
+        {
+          "titulo": "Caixa Geral de Depósitos alvo de ciberataque. Governador do Banco de Portugal fala em \"ataques sem precedentes\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/21/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-site-e-aplicacao/",
+          "data": "2026-12-21",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Portugal está cada vez mais ameaçado e fragilizado perante este tipo de ameaças",
+      "literal": true,
+      "autor": "Chega",
+      "cargo": "Comunicado do partido",
+      "data": "2026-12-21",
+      "contexto": "Mesmo comunicado, sobre a sucessão de ciberataques a entidades públicas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103334/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "seguranca",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Alguma desta informação – mesmo que não possa ser tornada pública de forma total por razões de segurança nacional – deve ser prestada ao Parlamento",
+      "literal": true,
+      "autor": "Chega",
+      "cargo": "Comunicado do partido",
+      "data": "2026-12-21",
+      "contexto": "Mesmo comunicado, a justificar as audições pedidas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103334/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque",
+        "data_publicacao": "2026-12-21"
+      },
+      "tipo": "opiniao",
+      "tema": "seguranca",
+      "veredicto": null,
+      "explicacao": "Opinião: não leva veredicto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "CNN Portugal",
+      "RTP",
+      "Correio da Manhã",
+      "ECO",
+      "portugal.gov.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 21 de dezembro às cerca de 07:00 de 22 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. JN, Público, Expresso e SIC Notícias não devolveram páginas legíveis; Nascer do SOL, Jornal Económico, Diário de Notícias da Madeira, Diário de Coimbra, Banco de Portugal e Conselho das Finanças Públicas foram recusados pela rede deste ambiente. parlamento.pt não foi consultado. chega.pt não respondeu.",
+      "Do comunicado do Chega só foi lida a versão citada pela Lusa. A fonte da decisão da Relação e do levantamento de queixas é o Observador, que cita o Expresso e o Público; os originais não foram lidos.",
+      "Não foram encontradas declarações públicas de André Ventura na janela (está em recuperação após a cirurgia).",
+      "Não registados: vídeos de comentadores da CNN Portugal sobre a tracking poll (Álvaro Beleza, Miguel Relvas) e sobre Bruno Nunes, por serem comentário televisivo."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 2
+    }
+  }
+}

@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T06:51:34+00:00",
+  "atualizado_em": "2026-12-22T06:55:35+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-22",
+        "ficheiro": "data/relatorios/chega/2026-12-22.json",
+        "resumo": "O Chega anunciou que vai pedir audições parlamentares urgentes ao presidente da Caixa Geral de Depósitos e ao secretário-geral dos serviços de informações sobre o ciberataque ao banco público. Na tracking poll da Pitagórica desceu 1,1 pontos, para 25,6%, e passou para terceiro lugar, em empate técnico com PS e AD. O Tribunal da Relação de Lisboa manteve a pena suspensa de um ex-deputado municipal do partido.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 2
+        }
+      },
       {
         "data": "2026-12-21",
         "ficheiro": "data/relatorios/chega/2026-12-21.json",
@@ -485,6 +501,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-22",
+        "ficheiro": "data/relatorios/ps/2026-12-22.json",
+        "resumo": "O PS pediu a audição parlamentar dos ministros da Justiça e da Administração Interna e dos responsáveis da PSP e da PJ sobre a detenção de um repórter da CMTV. José Luís Carneiro escreveu à Presidente interina da Venezuela a pedir a libertação dos luso-venezuelanos ainda detidos. O ex-presidente da Câmara de Espinho Miguel Reis, do PS, foi condenado a três anos de prisão com pena suspensa por corrupção, e o partido manteve o primeiro lugar na tracking poll, em empate técnico.",
+        "n_acontecimentos": 5,
+        "n_afirmacoes": 5,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-21",
         "ficheiro": "data/relatorios/ps/2026-12-21.json",
         "resumo": "No encerramento do congresso da Juventude Socialista, em Coimbra, José Luís Carneiro anunciou que o PS apresentará este ano parlamentar uma proposta de lei para criar um Serviço Nacional de Habitação Acessível e voltou a criticar as rendas moderadas e a lei das rendas do Governo. Disse que os custos da habitação subiram 34% em dois anos e meio, número que o monitor não conseguiu verificar por não se saber a que indicador se refere. Carneiro considerou ainda \"inaceitável\" a detenção de um jornalista da CMTV pela PJ.",
@@ -950,6 +982,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-22",
+        "ficheiro": "data/relatorios/psd/2026-12-22.json",
+        "resumo": "O Conselho de Ministros aprovou um plano contra a pobreza com 115 medidas até 2030, um ajuste ao regime dos médicos tarefeiros e 3.320 milhões de euros para a ciência. Luís Montenegro apresentou cumprimentos de Boas Festas ao Presidente da República e chamou \"estímulo\" às novas previsões do Banco de Portugal. Em Espinho, o ex-presidente da Câmara e ex-deputado do PSD Pinto Moreira foi condenado a três anos e meio de prisão efetiva por corrupção e vai recorrer.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 5
+        }
+      },
       {
         "data": "2026-12-21",
         "ficheiro": "data/relatorios/psd/2026-12-21.json",
