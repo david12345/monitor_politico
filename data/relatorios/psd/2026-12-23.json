@@ -1,0 +1,513 @@
+{
+  "partido": "psd",
+  "data": "2026-12-23",
+  "gerado_em": "2026-12-23T06:53:51+00:00",
+  "janela": {
+    "de": "2026-12-22",
+    "ate": "2026-12-23"
+  },
+  "resumo": "Luís Montenegro disse que aguarda \"serenamente\" a decisão do Presidente sobre o Orçamento, pediu um \"esclarecimento cabal\" sobre a detenção do repórter da CMTV e acompanhou uma missão da Força Aérea. O Governo ativou o gabinete de crise da cibersegurança em modo de alerta e Portugal recebeu os últimos 4,7 mil milhões de euros do PRR. Das seis afirmações factuais, três são verdadeiras e três não puderam ser verificadas.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Montenegro aguarda \"serenamente\" a decisão do Presidente da República sobre o Orçamento",
+      "resumo": "Na Base Aérea do Montijo, a 22 de dezembro, o primeiro-ministro disse que espera a ponderação de António José Seguro sobre o Orçamento para 2027. Repetiu que o Presidente é \"um pilar da estabilidade\", independentemente do que decidir. O Governo já anunciou que não aplicará medidas aprovadas pela oposição, como o IVA zero num cabaz alimentar.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Montenegro aguarda \"serenamente ponderação\" de Seguro sobre OE2027",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103602/oe2027-montenegro-aguarda-serenamente-ponderacao-do-pr-e-reitera-elogios-a-seguro-c-audio",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Orçamento 2027. Montenegro aguarda com \"serenidade\" decisão de Seguro",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/orcamento-2027-montenegro-aguarda-com-serenidade-decisao-de-seguro_v1787281",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Conselho presidido por Leitão Amaro ativa gabinete de crise da cibersegurança em modo de alerta",
+      "resumo": "O Conselho Superior de Segurança do Ciberespaço, presidido pelo ministro da Presidência, reuniu-se a 22 de dezembro e assinalou um \"agravamento significativo\" da situação. O gabinete de crise foi ativado em modo de alerta, previsto para riscos que ainda não se concretizaram num incidente de grande escala. Leitão Amaro disse que não é uma resposta ao ataque à Caixa Geral de Depósitos, mas ao conjunto de incidentes recentes.",
+      "data": "2026-12-22",
+      "categoria": "outro",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Portugal em \"modo pré-crise\". Governo admite aumento de ciberataques",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103962/leitao-amaro-gabinete-de-crise-reage-a-eventos-que-possam-crescer",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "\"Agravamento significativo\". Gabinete de crise para a cibersegurança ativado em modo de alerta",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/agravamento-significativo-gabinete-de-crise-para-a-ciberseguranca-ativado-em-modo-de-alerta_n1787325",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Montenegro pede \"esclarecimento cabal\" sobre a detenção do repórter da CMTV",
+      "resumo": "Desenvolvimento do caso já noticiado, agora com a posição do primeiro-ministro. Montenegro associou-se às dúvidas do Presidente da República e admitiu que se apurem responsabilidades \"se alguma conduta for suscetível\" de censura. Sobre a frase da ministra da Justiça de que a liberdade de imprensa não é um direito absoluto, disse não ter nada a acrescentar.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Montenegro pede esclarecimento sobre detenção de jornalista",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/22/montenegro-defende-esclarecimento-cabal-e-eventuais-responsabilidades-por-detencao-de-jornalista/",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Portugal recebe a última tranche do PRR; Castro Almeida fala em \"país que sabe executar\"",
+      "resumo": "A Comissão Europeia anunciou a 22 de dezembro o pagamento de 4,7 mil milhões de euros, que completa os 21,9 mil milhões do plano português. Destes, 16,3 mil milhões são subvenções e 5,6 mil milhões são empréstimos. O ministro da Economia, Manuel Castro Almeida, reagiu em comunicado.",
+      "data": "2026-12-22",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo destaca \"marco decisivo\" após último pagamento do PRR",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103816/prr-portugal-fica-com-imagem-de-pais-que-sabe-executar-ministro",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Comissão Europeia anuncia que Portugal recebeu a última tranche do PRR",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3103669/comissao-europeia-anuncia-que-portugal-recebeu-100-da-dotacao-do-prr",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Câmara de Lisboa pede serviços mínimos para a greve na recolha de lixo; Moedas diz-se \"muito preocupado\"",
+      "resumo": "A autarquia prevê constrangimentos entre 25 de dezembro e 3 de janeiro, devido à greve dos trabalhadores da higiene urbana de 28 a 31 de dezembro. Os sindicatos protestam contra a falta de resposta ao caderno reivindicativo e a entrada de empresas privadas no setor. Carlos Moedas disse que não está em causa o direito à greve, mas lamentou a época escolhida.",
+      "data": "2026-12-22",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Câmara de Lisboa prepara operação para fazer face às greves na higiene urbana",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/22/camara-de-lisboa-prepara-operacao-para-fazer-face-as-greves-na-higiene-urbana/",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Lisboa. Câmara avisa que haverá \"constrangimentos significativos\" na recolha de lixo entre Natal e Ano Novo e critica greve",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/lisboa-cmara-avisa-que-haver-constrangimentos-significativos-na-recolha-de-lixo-entre-natal-e-ano-novo-e-critica-greve",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Moedas diz estar \"muito preocupado\" com falta de recolha de lixo no Natal",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3103678/moedas-diz-estar-muito-preocupado-com-falta-de-recolha-de-lixo-no-natal",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Governo dos Açores reage à auditoria do Tribunal de Contas à SATA, que aponta \"falência técnica\"",
+      "resumo": "O Tribunal de Contas divulgou a 22 de dezembro a auditoria ao grupo público açoriano entre 2020 e 2024: capitais próprios negativos de 300 milhões de euros e auxílio público de 453,25 milhões já totalmente usado. José Manuel Bolieiro, presidente do Governo Regional (PSD/CDS-PP/PPM), admitiu a necessidade de \"aperfeiçoar procedimentos\". Destacou que há interessados na privatização da Azores Airlines.",
+      "data": "2026-12-22",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Propostas pela Azores Airlines revelam \"resposta do mercado\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3104035/bolieiro-diz-que-propostas-pela-azores-airlines-revelam-resposta-do-mercado",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Tribunal de Contas: Grupo SATA tem passivo de 656,5 milhões em 2024",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3103702/tribunal-de-contas-grupo-sata-tem-passivo-de-656-5-milhoes-em-2024",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Tribunal de Contas critica Bruxelas por empréstimo da SATA com juro de 38%",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/22/tribunal-de-contas-critica-bruxelas-por-emprestimo-da-sata-com-juro-de-38/",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Diretor de comunicação da Câmara de Braga pede desculpa a Seguro; autarca não esclarece se o mantém",
+      "resumo": "Desenvolvimento do caso noticiado a 22 de dezembro. Pedro Guilherme pediu desculpa ao Presidente da República pelos insultos que escreveu no Facebook. O presidente da Câmara, João Rodrigues (eleito pela coligação PSD/CDS-PP/PPM), disse que as declarações foram feitas a título pessoal e não respondeu à Lusa sobre um eventual afastamento, exigido pelo PS.",
+      "data": "2026-12-22",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Diretor de comunicação da Câmara de Braga pede desculpa a Seguro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103977/diretor-municipal-de-comunicacao-de-braga-pede-desculpa-ao-presidente-da-republica",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "\"Tózero\"? PS/Braga exige demissão de diretor de comunicação de câmara",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103914/psbraga-exige-afastamento-imediato-do-diretor-de-comunicacao-da-camara-atualizada",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Nós estamos a fazer um grande investimento que começou logo em 2024, desde logo com recursos humanos.",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas na Base Aérea do Montijo, antes de embarcar numa missão da Força Aérea. Resposta a uma pergunta sobre os meios de combate ao narcotráfico.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103673/montenegro-agradece-eficiencia-das-forcas-armadas-e-destaca-o-seu-papel-em-missoes-civis-c-audio",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se que o investimento em pessoal começou em 2024: o suplemento de condição militar subiu de 100 para 300 euros com efeitos a julho desse ano, e depois para 350 e 400 euros, num pacote então estimado em cerca de 120 milhões. Segundo o ministro da Defesa, havia 24.517 militares em abril de 2026, contra perto de 23 mil em 2024. Continuam abaixo dos cerca de 31 mil fixados como objetivo. \"Grande\" é uma apreciação e não foi avaliada.",
+      "evidencias": [
+        {
+          "titulo": "Aumento histórico nas Forças Armadas começa a ser pago aos militares em outubro",
+          "entidade": "Governo de Portugal (XXIV Governo)",
+          "url": "https://portugal.gov.pt/gc24/comunicacao/comunicados/aumento-historico-nas-forcas-armadas-comeca-a-ser-pago-aos-militares-em-outubro-com-retroativos-a-1-de-julho",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo anuncia mais 120 milhões de euros para a Defesa (que inclui aumento dos salários de militares)",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2024/07/26/governo-anuncia-mais-120-milhoes-de-euros-para-a-defesa-que-inclui-aumento-dos-salarios-de-militares/",
+          "data": "2024-07-26",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Governo vai permitir que Forças Armadas subam efetivos até 25%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/06/18/governo-vai-permitir-que-forcas-armadas-subam-efetivos-ate-25/",
+          "data": "2026-06-18",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O número de vulnerabilidades encontradas em sistemas informáticos de entidades públicas e privadas \"aumentou em praticamente 1.000% neste período mais recente\".",
+      "literal": false,
+      "autor": "António Leitão Amaro",
+      "cargo": "Ministro da Presidência",
+      "data": "2026-12-22",
+      "contexto": "Declarações à margem do lançamento da moeda dos 40 anos da adesão às Comunidades Europeias, sobre o gabinete de crise da cibersegurança.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103962/leitao-amaro-gabinete-de-crise-reage-a-eventos-que-possam-crescer",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "seguranca",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foram encontrados dados públicos que confirmem ou desmintam os 1.000%, e o ministro não indicou, na notícia consultada, a fonte nem o período comparado. O Centro Nacional de Cibersegurança divulgou mais de 2.200 notificações de vulnerabilidades em 2026, sem comparação com 2025. Os incidentes, que são outro indicador, subiram cerca de 50%.",
+      "evidencias": [
+        {
+          "titulo": "Portugal sofreu 5.797 ciberataques em 2026, mais 50% do que em 2025",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/18/portugal-sofreu-5-797-ciberataques-em-2026-mais-50-do-que-em-2025-ia-facilita-ataques-e-encurta-margem-de-resposta/",
+          "data": "2026-12-18",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "\"Agravamento significativo\". Gabinete de crise para a cibersegurança ativado em modo de alerta",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/agravamento-significativo-gabinete-de-crise-para-a-ciberseguranca-ativado-em-modo-de-alerta_n1787325",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Em janeiro, Portugal não vai \"apenas entrar no Conselho de Segurança das Nações Unidas, mas vai presidir ao órgão\".",
+      "literal": false,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-22",
+      "contexto": "Mensagem em vídeo no encontro anual do Conselho da Diáspora Portuguesa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103636/mne-destaca-papel-preciosodo-conselho-da-diaspora-portuguesa-na-afirmacao-do-pais",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "europa",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. Portugal foi eleito em junho de 2026 membro não permanente do Conselho de Segurança da ONU para 2027-2028, com 134 votos, e assume a presidência mensal logo em janeiro. A presidência é rotativa e dura um mês.",
+      "evidencias": [
+        {
+          "titulo": "ONU. Portugal vai definir na próxima semana agenda da Presidência do Conselho de Segurança",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/09/17/onu-portugal-vai-definir-na-proxima-semana-agenda-da-presidencia-do-conselho-de-seguranca/",
+          "data": "2026-09-17",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Portugal quer paz no Conselho de Segurança da ONU",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/06/05/montenegro-quer-levar-paz-e-desenvolvimento-ao-conselho-de-seguranca-e-diz-que-onu-precisa-de-novo-impulso/",
+          "data": "2026-06-05",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Recordo que 2026 foi o ano em que mais investimos, na última década, no reforço e na qualidade do serviço público de higiene urbana, na contratação de trabalhadores, na renovação de equipamentos e na melhoria das condições de trabalho",
+      "literal": true,
+      "autor": "Carlos Moedas",
+      "cargo": "Presidente da Câmara Municipal de Lisboa",
+      "data": "2026-12-22",
+      "contexto": "Nota da autarquia sobre a greve dos trabalhadores da higiene urbana.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/camara-de-lisboa-prepara-operacao-para-fazer-face-as-greves-na-higiene-urbana/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi encontrada uma série pública comparável do investimento municipal em higiene urbana nos últimos dez anos, nem a execução final de 2026. A nota da Câmara, tal como citada na imprensa, não apresenta valores.",
+      "evidencias": [
+        {
+          "titulo": "Lisboa. Câmara avisa que haverá \"constrangimentos significativos\" na recolha de lixo entre Natal e Ano Novo e critica greve",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/lisboa-cmara-avisa-que-haver-constrangimentos-significativos-na-recolha-de-lixo-entre-natal-e-ano-novo-e-critica-greve",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "São candidaturas com propostas vinculativas e elas são mais do que uma. Já é uma vantagem. Porque, afinal de contas, há interesse.",
+      "literal": true,
+      "autor": "José Manuel Bolieiro",
+      "cargo": "Presidente do Governo Regional dos Açores",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas em Ponta Delgada sobre a privatização da Azores Airlines.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3104035/bolieiro-diz-que-propostas-pela-azores-airlines-revelam-resposta-do-mercado",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se: a SATA anunciou quatro propostas vinculativas, de cinco candidatos convidados. As propostas ainda vão ser avaliadas, pelo que isso não garante a venda. No mesmo dia, o Tribunal de Contas apontou ao grupo capitais próprios negativos de 300 milhões de euros em 2024.",
+      "evidencias": [
+        {
+          "titulo": "Dona da Efacec entre as quatro candidatas à privatização da Azores Airlines",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/21/dona-da-efacec-entre-as-quatro-candidatas-a-privatizacao-da-azores-airlines/",
+          "data": "2026-12-21",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Propostas pela Azores Airlines revelam \"resposta do mercado\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3104035/bolieiro-diz-que-propostas-pela-azores-airlines-revelam-resposta-do-mercado",
+          "data": "2026-12-22",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Tribunal de Contas: Grupo SATA tem passivo de 656,5 milhões em 2024",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3103702/tribunal-de-contas-grupo-sata-tem-passivo-de-656-5-milhoes-em-2024",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Governo Regional dos Açores tem \"cumprido várias recomendações\" do Tribunal de Contas.",
+      "literal": false,
+      "autor": "José Manuel Bolieiro",
+      "cargo": "Presidente do Governo Regional dos Açores",
+      "data": "2026-12-22",
+      "contexto": "Reação à auditoria do Tribunal de Contas ao Grupo SATA.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3104035/bolieiro-diz-que-propostas-pela-azores-airlines-revelam-resposta-do-mercado",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Bolieiro não especificou, na notícia consultada, que recomendações foram cumpridas, e o relatório do tribunal não pôde ser aberto nesta execução. O PS/Açores sustenta que ficou por cumprir uma recomendação de 2023, a de aprovar orientações estratégicas para a empresa.",
+      "evidencias": [
+        {
+          "titulo": "PS diz que o plano de reestruturação do Grupo SATA \"falhou\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Tribunal de Contas critica Bruxelas por empréstimo da SATA com juro de 38%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/22/tribunal-de-contas-critica-bruxelas-por-emprestimo-da-sata-com-juro-de-38/",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Independentemente da sua decisão, independentemente do conteúdo da sua pronúncia, o Presidente da República tem sido efetivamente um pilar da estabilidade política, social e económica do país",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas na Base Aérea do Montijo, antes de embarcar numa missão da Força Aérea.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103602/oe2027-montenegro-aguarda-serenamente-ponderacao-do-pr-e-reitera-elogios-a-seguro-c-audio",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Teremos de compreender o que é que aconteceu e assumir as responsabilidades se alguma conduta for suscetível, precisamente, dessa censura",
+      "literal": true,
+      "autor": "Luís Montenegro",
+      "cargo": "Primeiro-ministro e presidente do PSD",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas na Base Aérea do Montijo, antes de embarcar numa missão da Força Aérea. Sobre a detenção do repórter da CMTV.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/montenegro-defende-esclarecimento-cabal-e-eventuais-responsabilidades-por-detencao-de-jornalista/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "promessa",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não é verificável nesta data.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f9",
+      "texto": "Portugal sai do PRR com a imagem de um país que sabe executar, cumprir prazos e responder aos desafios do desenvolvimento económico e social",
+      "literal": true,
+      "autor": "Manuel Castro Almeida",
+      "cargo": "Ministro da Economia e da Coesão Territorial",
+      "data": "2026-12-22",
+      "contexto": "Comunicado sobre o último pagamento do PRR.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103816/prr-portugal-fica-com-imagem-de-pais-que-sabe-executar-ministro",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f10",
+      "texto": "O Interior precisa sim de ser tratado segundo o princípio da igualdade",
+      "literal": true,
+      "autor": "José Manuel Fernandes",
+      "cargo": "Ministro da Agricultura e do Mar",
+      "data": "2026-12-22",
+      "contexto": "Encerramento, na Covilhã, da conferência dos 35 anos da associação Rude; o ministro discordou da ideia de discriminação positiva do Interior.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/ministro-da-agricultura-defende-que-so-com-coesao-o-pais-pode-ser-competitivo/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "RTP",
+      "ECO",
+      "Diário de Notícias",
+      "CNN Portugal",
+      "portugal.gov.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 22 de dezembro às cerca de 07:00 de 23 de dezembro (hora de Lisboa). A decisão do Presidente da República sobre o Orçamento, esperada até 23 de dezembro, não era conhecida à hora da recolha. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. JN, Público e TSF devolveram erro 403; RTP Açores, Executive Digest, SAPO, INE, Tribunal de Contas e Diário da República não foram acessíveis neste ambiente. parlamento.pt devolveu erro 403. www.portugal.gov.pt não foi acessível, exceto uma página do arquivo do XXIV Governo em portugal.gov.pt. O feed de psd.pt não devolveu publicações.",
+      "Não registada como afirmação a frase atribuída ao ministro da Agricultura de que o Fundo Ambiental tem \"12 mil ME por ano\": é cerca de dez vezes o orçamento conhecido do fundo e pode ser um lapso oral ou de transcrição da Lusa. Também não foi registado o saldo florestal de 2.700 milhões de euros, por não ter sido possível abrir os dados de 2025 do INE.",
+      "As declarações da ministra da Justiça, Rita Alarcão Júdice, não foram tratadas como afirmações do PSD, por as pesquisas anteriores indicarem que é independente.",
+      "Não registados, por limite ou menor relevância: condecoração ucraniana a Paulo Rangel; publicação de José Pedro Aguiar-Branco sobre mil dias de mandato; posição de Pedro Duarte sobre o trânsito na Ponte Luiz I e o acordo com as operadoras de TVDE; investimento na base aérea de Beja; presença de Montenegro no funeral de Judite Sousa."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 10,
+    "por_veredicto": {
+      "verdadeiro": 3,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 3,
+      "sem_veredicto": 4
+    }
+  }
+}

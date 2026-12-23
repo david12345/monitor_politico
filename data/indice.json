@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-22T06:55:35+00:00",
+  "atualizado_em": "2026-12-23T06:53:51+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-23",
+        "ficheiro": "data/relatorios/chega/2026-12-23.json",
+        "resumo": "André Ventura regressou à atividade política depois da cirurgia e reuniu o \"Governo sombra\" do Chega para preparar uma reforma da Justiça, que quer apresentar em janeiro. Recusou antecipar uma posição sobre a decisão do Presidente quanto ao Orçamento, chamou \"absolutamente grave\" à detenção de um repórter da CMTV e pediu esclarecimentos sobre o ciberataque à Caixa. Das três afirmações factuais, uma é verdadeira, uma é enganadora (sobre o pedido para ter dinheiro em casa) e uma não pôde ser verificada.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-22",
         "ficheiro": "data/relatorios/chega/2026-12-22.json",
@@ -501,6 +517,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-23",
+        "ficheiro": "data/relatorios/ps/2026-12-23.json",
+        "resumo": "O PS/Braga exigiu o afastamento do diretor de comunicação da Câmara, que insultou o Presidente da República, e o líder parlamentar, Eurico Brilhante Dias, lembrou que a ofensa à honra do Presidente é crime. Nos Açores, o PS disse que o plano de reestruturação da SATA \"falhou\", com base numa auditoria do Tribunal de Contas. Das cinco afirmações factuais, duas são verdadeiras, duas maioritariamente verdadeiras e uma não pôde ser verificada; não foram encontradas declarações novas de José Luís Carneiro.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 2
+        }
+      },
+      {
         "data": "2026-12-22",
         "ficheiro": "data/relatorios/ps/2026-12-22.json",
         "resumo": "O PS pediu a audição parlamentar dos ministros da Justiça e da Administração Interna e dos responsáveis da PSP e da PJ sobre a detenção de um repórter da CMTV. José Luís Carneiro escreveu à Presidente interina da Venezuela a pedir a libertação dos luso-venezuelanos ainda detidos. O ex-presidente da Câmara de Espinho Miguel Reis, do PS, foi condenado a três anos de prisão com pena suspensa por corrupção, e o partido manteve o primeiro lugar na tracking poll, em empate técnico.",
@@ -982,6 +1014,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-23",
+        "ficheiro": "data/relatorios/psd/2026-12-23.json",
+        "resumo": "Luís Montenegro disse que aguarda \"serenamente\" a decisão do Presidente sobre o Orçamento, pediu um \"esclarecimento cabal\" sobre a detenção do repórter da CMTV e acompanhou uma missão da Força Aérea. O Governo ativou o gabinete de crise da cibersegurança em modo de alerta e Portugal recebeu os últimos 4,7 mil milhões de euros do PRR. Das seis afirmações factuais, três são verdadeiras e três não puderam ser verificadas.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 10,
+        "por_veredicto": {
+          "verdadeiro": 3,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 3,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-22",
         "ficheiro": "data/relatorios/psd/2026-12-22.json",

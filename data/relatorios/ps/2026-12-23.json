@@ -1,0 +1,349 @@
+{
+  "partido": "ps",
+  "data": "2026-12-23",
+  "gerado_em": "2026-12-23T06:53:51+00:00",
+  "janela": {
+    "de": "2026-12-22",
+    "ate": "2026-12-23"
+  },
+  "resumo": "O PS/Braga exigiu o afastamento do diretor de comunicação da Câmara, que insultou o Presidente da República, e o líder parlamentar, Eurico Brilhante Dias, lembrou que a ofensa à honra do Presidente é crime. Nos Açores, o PS disse que o plano de reestruturação da SATA \"falhou\", com base numa auditoria do Tribunal de Contas. Das cinco afirmações factuais, duas são verdadeiras, duas maioritariamente verdadeiras e uma não pôde ser verificada; não foram encontradas declarações novas de José Luís Carneiro.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "PS/Braga exige afastamento do diretor de comunicação da Câmara por insultos ao Presidente da República",
+      "resumo": "A concelhia e os vereadores do PS pediram a 22 de dezembro a cessação imediata de funções de Pedro Guilherme, um processo disciplinar e um pedido público de desculpas do presidente da Câmara, João Rodrigues (PSD). O diretor municipal pediu depois desculpa a António José Seguro. O autarca disse que as declarações foram pessoais e não vinculam o município.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "\"Tózero\"? PS/Braga exige demissão de diretor de comunicação de câmara",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103914/psbraga-exige-afastamento-imediato-do-diretor-de-comunicacao-da-camara-atualizada",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Diretor de comunicação da Câmara de Braga pede desculpa a Seguro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103977/diretor-municipal-de-comunicacao-de-braga-pede-desculpa-ao-presidente-da-republica",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "PS/Açores diz que o plano de reestruturação da SATA \"falhou\" após auditoria do Tribunal de Contas",
+      "resumo": "O deputado regional Carlos Silva reagiu à auditoria divulgada a 22 de dezembro, segundo a qual o grupo tinha capitais próprios negativos de 300 milhões de euros em 2024. Acusou o Governo Regional (PSD/CDS-PP/PPM) de não definir orientações estratégicas. O presidente do executivo açoriano, José Manuel Bolieiro, admitiu \"aperfeiçoar procedimentos\" e disse que tem cumprido várias recomendações do tribunal.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "PS diz que o plano de reestruturação do Grupo SATA \"falhou\"",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Tribunal de Contas: Grupo SATA tem passivo de 656,5 milhões em 2024",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3103702/tribunal-de-contas-grupo-sata-tem-passivo-de-656-5-milhoes-em-2024",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Propostas pela Azores Airlines revelam \"resposta do mercado\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3104035/bolieiro-diz-que-propostas-pela-azores-airlines-revelam-resposta-do-mercado",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Brilhante Dias invoca o Código Penal a propósito dos insultos a Seguro",
+      "resumo": "O líder parlamentar do PS publicou nas redes sociais o artigo 328.º do Código Penal, sobre a ofensa à honra do Presidente da República, com a legenda \"Ao cuidado do Senhor Procurador\". A publicação surgiu no dia em que se soube do comentário do diretor de comunicação da Câmara de Braga. O Notícias ao Minuto procurava saber junto da Procuradoria-Geral da República se foi apresentada queixa.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "\"Quem injuriar ou difamar o Presidente é punido com pena de prisão\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3104053/quem-injuriar-ou-difamar-o-presidente-e-punido-com-pena-de-prisao",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Vereador Manuel Pizarro questiona executivo do Porto sobre o trânsito na Ponte Luiz I",
+      "resumo": "Na reunião da Câmara do Porto de 22 de dezembro, o vereador do PS levantou questões sobre a circulação automóvel na ponte, cuja reabertura é defendida pelo presidente da Câmara de Gaia. Em resposta, Pedro Duarte disse que reabrir sem restrições seria \"muito contraditório\". O teor das perguntas de Pizarro não é descrito na notícia consultada.",
+      "data": "2026-12-22",
+      "categoria": "outro",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "Pedro Duarte diz que trânsito na Ponte Luiz I seria \"muito contraditório\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103762/pedro-duarte-diz-que-transito-na-ponte-luiz-i-seria-muito-contraditorio",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "A SATA Air Açores, \"apesar das injeções de capital, terminou 2024 com prejuízos de 11,6 milhões e capitais próprios negativos de 26 milhões\".",
+      "literal": false,
+      "autor": "Carlos Silva",
+      "cargo": "Deputado do PS na Assembleia Legislativa dos Açores",
+      "data": "2026-12-22",
+      "contexto": "Nota de imprensa sobre a auditoria do Tribunal de Contas ao Grupo SATA, relativa a 2020-2024.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O prejuízo de 11,6 milhões de euros em 2024 é o que a própria SATA divulgou em junho de 2025, e o Tribunal de Contas confirma a injeção de 318,25 milhões de capital no grupo. O valor de 26 milhões negativos de capitais próprios não pôde ser confirmado, porque o relatório não foi acessível nesta execução.",
+      "evidencias": [
+        {
+          "titulo": "Azores Airlines e Sata Air Açores mais do que duplicam prejuízo para 83 milhões em 2024",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2025/06/08/azores-airlines-e-sata-air-acores-mais-do-que-duplicam-prejuizo-para-83-milhoes-em-2024/",
+          "data": "2025-06-08",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Tribunal de Contas: Grupo SATA tem passivo de 656,5 milhões em 2024",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3103702/tribunal-de-contas-grupo-sata-tem-passivo-de-656-5-milhoes-em-2024",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A auditoria do Tribunal de Contas ao Grupo SATA indica que o plano de reestruturação \"falhou, as metas não estão a ser cumpridas\".",
+      "literal": false,
+      "autor": "Carlos Silva",
+      "cargo": "Deputado do PS na Assembleia Legislativa dos Açores",
+      "data": "2026-12-22",
+      "contexto": "Nota de imprensa sobre a auditoria do Tribunal de Contas ao Grupo SATA, relativa a 2020-2024.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "No essencial confirma-se: a imprensa que cita a auditoria diz que o grupo falhou a meta de resultados operacionais positivos a partir de 2023, com um prejuízo operacional de 64,5 milhões de euros em 2024, e que o tribunal fala em \"falência técnica\". Mas nem tudo ficou aquém: as receitas superaram as estimativas do plano. \"Falhou\" é a síntese do PS; não se confirmou que o tribunal use essa palavra.",
+      "evidencias": [
+        {
+          "titulo": "Tribunal de Contas critica Bruxelas por empréstimo da SATA com juro de 38%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/22/tribunal-de-contas-critica-bruxelas-por-emprestimo-da-sata-com-juro-de-38/",
+          "data": "2026-12-22",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Tribunal de Contas: Grupo SATA tem passivo de 656,5 milhões em 2024",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3103702/tribunal-de-contas-grupo-sata-tem-passivo-de-656-5-milhoes-em-2024",
+          "data": "2026-12-22",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Governo Regional dos Açores não aprovou orientações estratégicas para a SATA, uma obrigação legal cujo cumprimento o Tribunal de Contas já tinha recomendado em 2023 e volta a recomendar.",
+      "literal": false,
+      "autor": "Carlos Silva",
+      "cargo": "Deputado do PS na Assembleia Legislativa dos Açores",
+      "data": "2026-12-22",
+      "contexto": "Nota de imprensa sobre a auditoria do Tribunal de Contas ao Grupo SATA, relativa a 2020-2024.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "nao_verificavel",
+      "explicacao": "A imprensa consultada só reproduz este ponto como declaração do PS, e o relatório do Tribunal de Contas não pôde ser aberto nesta execução. O presidente do Governo Regional disse que tem cumprido várias recomendações do tribunal, sem as especificar.",
+      "evidencias": [
+        {
+          "titulo": "Propostas pela Azores Airlines revelam \"resposta do mercado\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3104035/bolieiro-diz-que-propostas-pela-azores-airlines-revelam-resposta-do-mercado",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Tribunal de Contas critica Bruxelas por empréstimo da SATA com juro de 38%",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/22/tribunal-de-contas-critica-bruxelas-por-emprestimo-da-sata-com-juro-de-38/",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "A ofensa à honra do Presidente da República é punida pelo artigo 328.º do Código Penal.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-22",
+      "contexto": "Publicação nas redes sociais, citada pelo Notícias ao Minuto, no dia da polémica com o diretor de comunicação da Câmara de Braga.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104053/quem-injuriar-ou-difamar-o-presidente-e-punido-com-pena-de-prisao",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. O artigo pune quem injuriar ou difamar o Presidente com prisão até três anos ou multa; se for por escrito ou outro meio público, a pena é de seis meses a três anos de prisão ou multa não inferior a 60 dias. O procedimento cessa se o Presidente declarar que dele desiste. Se este caso concreto constitui crime, só um tribunal pode decidir.",
+      "evidencias": [
+        {
+          "titulo": "\"Quem injuriar ou difamar o Presidente é punido com pena de prisão\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3104053/quem-injuriar-ou-difamar-o-presidente-e-punido-com-pena-de-prisao",
+          "data": "2026-12-22",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Isabel Moreira sugere crime de Ventura ao acusar Marcelo de traição",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/isabel-moreira-sugere-crime-de-ventura-ao-acusar-marcelo-de-traicao",
+          "data": "2024-05-08",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O diretor de Comunicação da Câmara de Braga classificou o Presidente da República de \"político sem obra nem CV\" e \"burro que nem uma porta\", num comentário a uma publicação do próprio presidente da Câmara.",
+      "literal": false,
+      "autor": "PS/Braga",
+      "cargo": "Secretariado da concelhia e vereadores do PS na Câmara de Braga",
+      "data": "2026-12-22",
+      "contexto": "Comunicado sobre os insultos ao Presidente da República.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103914/psbraga-exige-afastamento-imediato-do-diretor-de-comunicacao-da-camara-atualizada",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. O comentário foi reproduzido pela imprensa, com imagem, e o próprio Pedro Guilherme pediu desculpa por ele. Foi escrito em reação a uma publicação de João Rodrigues, que se queixava de não ter sido convidado para a visita de Seguro a Priscos.",
+      "evidencias": [
+        {
+          "titulo": "Diretor de comunicação da Câmara de Braga insulta Seguro: \"Tózero\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3103657/diretor-de-comunicacao-da-camara-de-braga-insulta-seguro-tozero",
+          "data": "2026-12-22",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Diretor de comunicação da Câmara de Braga pede desculpa a Seguro",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103977/diretor-municipal-de-comunicacao-de-braga-pede-desculpa-ao-presidente-da-republica",
+          "data": "2026-12-22",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "alta",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "João Rodrigues escolheu Pedro Guilherme e escolheu, hoje, desculpá-lo. Enquanto o mantiver em funções, responderá politicamente pelo que ele escreveu.",
+      "literal": true,
+      "autor": "PS/Braga",
+      "cargo": "Secretariado da concelhia e vereadores do PS na Câmara de Braga",
+      "data": "2026-12-22",
+      "contexto": "Comunicado sobre os insultos ao Presidente da República.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103914/psbraga-exige-afastamento-imediato-do-diretor-de-comunicacao-da-camara-atualizada",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Perderam-se anos e oportunidades. O setor recuperou da pandemia e, mesmo assim, o Governo Regional não aproveitou esse período para tornar a empresa viável",
+      "literal": true,
+      "autor": "Carlos Silva",
+      "cargo": "Deputado do PS na Assembleia Legislativa dos Açores",
+      "data": "2026-12-22",
+      "contexto": "Nota de imprensa sobre a auditoria do Tribunal de Contas ao Grupo SATA, relativa a 2020-2024.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "economia",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Observador",
+      "ECO",
+      "RTP",
+      "Diário de Notícias",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 22 de dezembro às cerca de 07:00 de 23 de dezembro (hora de Lisboa). A decisão do Presidente da República sobre o Orçamento, esperada até 23 de dezembro, não era conhecida à hora da recolha. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. JN, Público e TSF devolveram erro 403; RTP Açores, Executive Digest, SAPO, INE, Tribunal de Contas e Diário da República não foram acessíveis neste ambiente. parlamento.pt devolveu erro 403. psparlamento.pt e psacores.pt não foram acessíveis; ps.pt não tem publicações novas desde 21 de dezembro.",
+      "O relatório do Tribunal de Contas sobre a SATA só foi lido através da imprensa.",
+      "O texto do artigo 328.º do Código Penal foi lido na imprensa, por o Diário da República e a Procuradoria-Geral Distrital de Lisboa não terem sido acessíveis.",
+      "Não registadas: críticas do ex-ministro Fernando Medina ao governador do Banco de Portugal, por serem comentário radiofónico feito a 21 de dezembro; debate no Observador com Pedro Delgado Alves sobre cibersegurança, só em áudio."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 2,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 2
+    }
+  }
+}

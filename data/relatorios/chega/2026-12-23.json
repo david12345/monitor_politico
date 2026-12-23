@@ -1,0 +1,323 @@
+{
+  "partido": "chega",
+  "data": "2026-12-23",
+  "gerado_em": "2026-12-23T06:53:51+00:00",
+  "janela": {
+    "de": "2026-12-22",
+    "ate": "2026-12-23"
+  },
+  "resumo": "André Ventura regressou à atividade política depois da cirurgia e reuniu o \"Governo sombra\" do Chega para preparar uma reforma da Justiça, que quer apresentar em janeiro. Recusou antecipar uma posição sobre a decisão do Presidente quanto ao Orçamento, chamou \"absolutamente grave\" à detenção de um repórter da CMTV e pediu esclarecimentos sobre o ciberataque à Caixa. Das três afirmações factuais, uma é verdadeira, uma é enganadora (sobre o pedido para ter dinheiro em casa) e uma não pôde ser verificada.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura regressa após a cirurgia, reúne o \"Governo sombra\" e anuncia uma reforma da Justiça para janeiro",
+      "resumo": "André Ventura voltou a aparecer em público a 22 de dezembro, no Parlamento, quatro dias depois de ser operado de urgência. Reuniu o \"Governo sombra\" do Chega para preparar as linhas de uma reforma da Justiça, que o partido quer apresentar no início de janeiro. Segundo Ventura, abrangerá corrupção, violência doméstica e cibersegurança.",
+      "data": "2026-12-22",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura alerta para vulnerabilidade da banca após incidente na CGD e anuncia plano para a Justiça em janeiro",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/ventura-alerta-para-vulnerabilidade-da-banca-aps-incidente-na-cgd-e-anuncia-plano-para-a-justia-em-janeiro",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Ventura quer que Parlamento esclareça ataque à Caixa Geral de Depósitos",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/ventura-quer-que-parlamento-esclareca-ataque-a-caixa-geral-de-depositos_n1787317",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Ventura considera detenção de jornalista da CMTV \"absolutamente grave\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103907/ventura-considera-detencao-de-jornalista-da-cmtv-absolutamente-grave",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Ventura recusa condicionar a decisão do Presidente sobre o Orçamento e remete posição para depois",
+      "resumo": "O presidente do Chega disse a 22 de dezembro que \"agora é o tempo\" de o Presidente da República decidir sobre o Orçamento do Estado para 2027. Questionado sobre um eventual pedido de fiscalização sucessiva da constitucionalidade, não respondeu diretamente. Prometeu pronunciar-se depois da decisão.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura diz que \"agora é o tempo\" de António Seguro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/23/ventura-diz-que-agora-e-o-tempo-de-seguro-e-nao-quer-condiciona-lo/",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "OE2027. Ventura diz que \"agora é o tempo\" de Seguro e não quer condicioná-lo",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-ventura-diz-que-agora-o-tempo-de-seguro-e-no-quer-condicion-lo",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Ventura considera \"absolutamente grave\" a detenção do repórter da CMTV e critica a ministra da Justiça",
+      "resumo": "Desenvolvimento do caso noticiado a 21 de dezembro, agora com a primeira posição pública de Ventura. O presidente do Chega disse não conhecer todos os factos, pediu explicações à entidade que fez a detenção e disse que a ministra da Justiça devia evitar pronunciar-se sem informação completa. A PJ está a avaliar o caso internamente.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura considera detenção de jornalista da CMTV \"absolutamente grave\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3103907/ventura-considera-detencao-de-jornalista-da-cmtv-absolutamente-grave",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ventura diz que o ciberataque à Caixa \"não está ainda explicado em toda a sua extensão\"",
+      "resumo": "Desenvolvimento do pedido de audições anunciado a 21 de dezembro. Ventura disse que o caso mostra que todo o sistema bancário pode estar vulnerável e defendeu que o Parlamento ouça responsáveis da Caixa Geral de Depósitos. Ressalvou que não considera ter havido ocultação de informação.",
+      "data": "2026-12-22",
+      "categoria": "declaracao",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Ventura quer que Parlamento esclareça ataque à Caixa Geral de Depósitos",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/ventura-quer-que-parlamento-esclareca-ataque-a-caixa-geral-de-depositos_n1787317",
+          "data_publicacao": "2026-12-22"
+        },
+        {
+          "titulo": "Ventura alerta para vulnerabilidade da banca após incidente na CGD e anuncia plano para a Justiça em janeiro",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/ventura-alerta-para-vulnerabilidade-da-banca-aps-incidente-na-cgd-e-anuncia-plano-para-a-justia-em-janeiro",
+          "data_publicacao": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Nós ouvimos a bastonária da Ordem dos Contabilistas Certificados dizer que tem dúvidas sobre o regime jurídico que se aplica no dia 1 de janeiro.",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/23/ventura-diz-que-agora-e-o-tempo-de-seguro-e-nao-quer-condiciona-lo/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. A 16 de dezembro, a bastonária Paula Franco disse que o Orçamento para 2027 tem várias normas que a Ordem não sabe explicar aos associados nem como se aplicarão a 1 de janeiro. As dúvidas que referiu são sobre normas concretas, como o IRS das rendas moderadas, e não sobre todo o regime em vigor.",
+      "evidencias": [
+        {
+          "titulo": "Paula Franco: \"Não sabemos como aplicar as normas do OE2027, a partir de 1 de janeiro\"",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/eventos-icpt/paula-franco-no-sabemos-como-aplicar-as-normas-do-oe2027-a-partir-de-1-de-janeiro",
+          "data": "2026-12-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "OE2027. Ventura diz que \"agora é o tempo\" de Seguro e não quer condicioná-lo",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-ventura-diz-que-agora-o-tempo-de-seguro-e-no-quer-condicion-lo",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Os governadores dos bancos centrais estão a pedir às pessoas que \"fiquem com o dinheiro em casa e guardem o dinheiro em casa\", o que põe em causa a estabilidade do sistema financeiro.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/23/ventura-diz-que-agora-e-o-tempo-de-seguro-e-nao-quer-condiciona-lo/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "enganador",
+      "explicacao": "O governador do Banco de Portugal recomendou, a 21 de dezembro, ter em casa uma \"pequena reserva\" de dinheiro, suficiente para dois ou três dias, e mais do que um meio de pagamento; segundo o DN, a presidente do BCE fizera recomendação semelhante. Há, portanto, um apelo real, mas a afirmação omite que se trata de uma quantia pequena para emergências, e não de guardar o dinheiro em casa em vez de no banco. O efeito sobre a estabilidade financeira é uma opinião e não foi avaliado.",
+      "evidencias": [
+        {
+          "titulo": "Governador do Banco de Portugal toma nota do ataque à CGD e recomenda às pessoas que tenham dinheiro em casa",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/economia/ataque-cgd-governador-do-banco-de-portugal-recomenda-s-pessoas-que-tenham-dinheiro-em-casa",
+          "data": "2026-12-21",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Ter dinheiro em casa? Medina critica governador do BdP: \"Incendiário\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3103541/ter-dinheiro-em-casa-medina-critica-governador-do-bdp-incendiario",
+          "data": "2026-12-22",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "A ministra da Justiça pronunciou-se sobre a detenção do repórter da CMTV dizendo coisas que não correspondem à verdade.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103907/ventura-considera-detencao-de-jornalista-da-cmtv-absolutamente-grave",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "factual",
+      "tema": "justica",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Na notícia consultada, Ventura não especifica que declarações da ministra considera falsas, pelo que não é possível confirmar ou refutar. Sabe-se que Rita Alarcão Júdice mostrou desconhecer que o repórter não tinha sido ouvido em tribunal e que o Sindicato dos Jornalistas contesta a sua leitura da lei sobre a apreensão da câmara.",
+      "evidencias": [
+        {
+          "titulo": "Ministra da Justiça diz que falou com diretor da PJ mas não sabia que jornalista da CMTV não foi ouvido em tribunal",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/ministra-da-justica-diz-que-falou-com-diretor-da-pj-mas-nao-sabia-que-jornalista-da-cmtv-nao-foi-ouvido-em-tribunal",
+          "data": "2026-12-21",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Apreensão de câmara a jornalista coloca questões sobre violação do sigilo",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104054/apreensao-de-camara-a-jornalista-detido-levanta-duvidas-sobre-violacao-do-sigilo-sindicato",
+          "data": "2026-12-22",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Acho que a detenção de um jornalista por força de um trabalho de cobertura, que penso que era o que estava em causa, é uma coisa absolutamente grave e excecional, que não deve ter lugar na nossa democracia",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3103907/ventura-considera-detencao-de-jornalista-da-cmtv-absolutamente-grave",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Agora é o tempo de o Presidente da República decidir, o que não quer dizer que os partidos, mesmo o Chega, não possam depois criticar ou analisar essa decisão, ou saudar essa decisão",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/23/ventura-diz-que-agora-e-o-tempo-de-seguro-e-nao-quer-condiciona-lo/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Chega vai apresentar em janeiro uma grande reforma da Justiça",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/pais/ventura-quer-que-parlamento-esclareca-ataque-a-caixa-geral-de-depositos_n1787317",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "promessa",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não é verificável nesta data.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "O que aconteceu na Caixa Geral de Depósitos mostra que todo o sistema bancário pode estar sob grande vulnerabilidade.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-22",
+      "contexto": "Declarações aos jornalistas no Parlamento, antes da reunião do \"Governo sombra\" do Chega.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/pais/ventura-quer-que-parlamento-esclareca-ataque-a-caixa-geral-de-depositos_n1787317",
+        "data_publicacao": "2026-12-22"
+      },
+      "tipo": "opiniao",
+      "tema": "seguranca",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Diário de Notícias",
+      "RTP",
+      "Notícias ao Minuto",
+      "Correio da Manhã"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 22 de dezembro às cerca de 07:00 de 23 de dezembro (hora de Lisboa). A decisão do Presidente da República sobre o Orçamento, esperada até 23 de dezembro, não era conhecida à hora da recolha. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. JN, Público e TSF devolveram erro 403; RTP Açores, Executive Digest, SAPO, INE, Tribunal de Contas e Diário da República não foram acessíveis neste ambiente. parlamento.pt devolveu erro 403. chega.pt não respondeu.",
+      "Não registado: a nomeação da chefe de gabinete de Bruno Nunes, por ser deputado não inscrito, expulso do Chega.",
+      "Todas as afirmações são de André Ventura: não foram encontradas declarações de outros dirigentes na janela."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 4
+    }
+  }
+}
