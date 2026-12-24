@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T06:53:51+00:00",
+  "atualizado_em": "2026-12-24T06:53:22+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-24",
+        "ficheiro": "data/relatorios/chega/2026-12-24.json",
+        "resumo": "O Presidente da República promulgou o Orçamento para 2027 e vai pedir ao Tribunal Constitucional que avalie três normas, uma delas do Chega (touradas na RTP). André Ventura disse que o Presidente falhou por não deixar claro que o Governo tem de cumprir a lei. Nos Açores, o partido vai pedir uma auditoria à Capital Portuguesa da Cultura.",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 3,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-23",
         "ficheiro": "data/relatorios/chega/2026-12-23.json",
@@ -517,6 +533,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-24",
+        "ficheiro": "data/relatorios/ps/2026-12-24.json",
+        "resumo": "O PS saudou a promulgação do Orçamento para 2027 e disse estar \"totalmente sintonizado\" com o Presidente. Duas das três normas que vão ao Tribunal Constitucional são propostas do PS: o IVA zero em alimentos e a isenção de mais-valias na venda de casas. Em Braga, saiu o diretor de comunicação da Câmara, como o PS local tinha exigido.",
+        "n_acontecimentos": 3,
+        "n_afirmacoes": 6,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 4
+        }
+      },
+      {
         "data": "2026-12-23",
         "ficheiro": "data/relatorios/ps/2026-12-23.json",
         "resumo": "O PS/Braga exigiu o afastamento do diretor de comunicação da Câmara, que insultou o Presidente da República, e o líder parlamentar, Eurico Brilhante Dias, lembrou que a ofensa à honra do Presidente é crime. Nos Açores, o PS disse que o plano de reestruturação da SATA \"falhou\", com base numa auditoria do Tribunal de Contas. Das cinco afirmações factuais, duas são verdadeiras, duas maioritariamente verdadeiras e uma não pôde ser verificada; não foram encontradas declarações novas de José Luís Carneiro.",
@@ -1014,6 +1046,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-24",
+        "ficheiro": "data/relatorios/psd/2026-12-24.json",
+        "resumo": "O PSD saudou a promulgação do Orçamento para 2027 e sublinhou que as três normas que vão ao Tribunal Constitucional foram introduzidas pela oposição. Em Braga, o diretor de comunicação da Câmara saiu depois dos insultos ao Presidente, e o Ministério Público abriu um inquérito. Foi também conhecida a acusação contra um manifestante por apelar a um ataque à casa de Luís Montenegro.",
+        "n_acontecimentos": 7,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 2,
+          "enganador": 0,
+          "maioritariamente_falso": 1,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-23",
         "ficheiro": "data/relatorios/psd/2026-12-23.json",

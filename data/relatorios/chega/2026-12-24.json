@@ -1,0 +1,352 @@
+{
+  "partido": "chega",
+  "data": "2026-12-24",
+  "gerado_em": "2026-12-24T06:53:22+00:00",
+  "janela": {
+    "de": "2026-12-23",
+    "ate": "2026-12-24"
+  },
+  "resumo": "O Presidente da República promulgou o Orçamento para 2027 e vai pedir ao Tribunal Constitucional que avalie três normas, uma delas do Chega (touradas na RTP). André Ventura disse que o Presidente falhou por não deixar claro que o Governo tem de cumprir a lei. Nos Açores, o partido vai pedir uma auditoria à Capital Portuguesa da Cultura.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura critica a decisão do Presidente de promulgar o Orçamento e pedir só a fiscalização sucessiva",
+      "resumo": "O Presidente da República promulgou o Orçamento do Estado para 2027 a 23 de dezembro e anunciou que vai pedir ao Tribunal Constitucional a fiscalização sucessiva de três normas. André Ventura disse que a opção pode aumentar a incerteza jurídica e que o Presidente devia ter deixado claro que o Governo tem de cumprir a lei. Acrescentou que o Chega respeita a decisão e aguardará a do Tribunal Constitucional.",
+      "data": "2026-12-23",
+      "categoria": "declaracao",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "OE2027. Ventura aponta \"grande falha\" à decisão de António José Seguro",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/economia/3104507/oe2027-chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "PSD afasta fragilização do Governo e Chega acusa Seguro de deixar país na incerteza. PS pede que Executivo \"trabalhe mais\"",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "\"Incerteza\" e \"ordem\": partidos reagem a envio do OE ao TC",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/23/be-antecipa-guerra-constitucional-e-chega-critica-opcao-de-seguro-as-reacoes-dos-partidos-a-promulgacao-do-oe2027-com-pedido-ao-tc/",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Norma do Chega sobre touradas na RTP vai ao Tribunal Constitucional; ERC manifesta \"sérias reservas\"",
+      "resumo": "Uma das três normas que o Presidente vai enviar ao Tribunal Constitucional resulta de uma proposta do Chega: obriga a RTP a transmitir espetáculos tauromáquicos em 2027. Segundo o ECO, foi aprovada com os votos do PSD e do CDS-PP e a abstenção do PS. No mesmo dia foi divulgada uma deliberação da ERC que considera que a norma interfere com a independência editorial da RTP, embora reconheça que a empresa mantém a escolha dos espetáculos, canais e horários.",
+      "data": "2026-12-23",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Do IVA zero às touradas na RTP. Quais são as normas do Orçamento que Seguro vai enviar para o Constitucional?",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/do-iva-zero-as-touradas-na-rtp-quais-sao-as-normas-do-orcamento-que-seguro-vai-enviar-para-o-constitucional/",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "ERC diz que imposição de touradas na RTP condiciona independência",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104344/erc-diz-que-imposicao-de-touradas-na-rtp-condiciona-independencia",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Chega/Açores vai pedir ao Tribunal de Contas uma auditoria à Capital Portuguesa da Cultura 2026",
+      "resumo": "O líder do Chega/Açores e vereador em Ponta Delgada, José Pacheco, anunciou o pedido em comunicado. Quer saber como foi gasto o dinheiro do projeto e critica a falta de um legado cultural visível. A comissária, Katia Guerreiro, tinha feito na véspera um balanço positivo, com mais de 150 mil espetadores.",
+      "data": "2026-12-23",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Chega/Açores quer \"auditoria profunda\" à Capital Portuguesa da Cultura 2026",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104526/chegaacores-quer-auditoria-profunda-a-capital-portuguesa-da-cultura-2026",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O Orçamento entra em vigor a 1 de janeiro e não há prazo para o Tribunal Constitucional se pronunciar, o que poderá acontecer meses depois.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3104507/oe2027-chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. A fiscalização sucessiva não suspende as normas, que entram em vigor a 1 de janeiro, e o Tribunal não tem prazo fixo para decidir. O Presidente pediu \"máxima celeridade\" e a lei permite encurtar prazos do processo por razões ponderosas, mas isso não fixa uma data para a decisão.",
+      "evidencias": [
+        {
+          "titulo": "Seguro leva três normas do Orçamento ao Constitucional. O que acontece agora?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/seguro-leva-tres-normas-do-orcamento-ao-constitucional-o-que-acontece-agora/",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Fiscalização de normas no TC? \"Nenhuma é da responsabilidade do Governo\"",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3104480/fiscalizacao-de-normas-no-tc-nenhuma-e-da-responsabilidade-do-governo",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O despacho do Presidente não nos diz os fundamentos deste pedido",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027. Referia-se ao pedido de fiscalização das três normas.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se. A nota do Presidente identifica as três normas e explica porque não pediu a fiscalização preventiva, mas não diz que princípios constitucionais podem estar em causa. O ECO também regista que Belém não detalhou, para já, os fundamentos jurídicos. O pedido formal ao Tribunal ainda não era conhecido.",
+      "evidencias": [
+        {
+          "titulo": "Seguro promulga OE2027, mas vai pedir fiscalização sucessiva de 3 normas",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3104300/oe2027",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Do IVA zero às touradas na RTP. Quais são as normas do Orçamento que Seguro vai enviar para o Constitucional?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/do-iva-zero-as-touradas-na-rtp-quais-sao-as-normas-do-orcamento-que-seguro-vai-enviar-para-o-constitucional/",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Presidente não diz nem deixa claramente a mensagem de que o Governo deve cumprir a lei",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Nas passagens da nota citadas pela imprensa não há um apelo direto ao Governo para aplicar as normas aprovadas, e a Lusa nota que o Presidente nunca se refere diretamente às divergências entre Governo e Parlamento. A nota termina, porém, com uma referência genérica ao \"cumprimento da lei\", dizendo que a Constituição permite resolver divergências sem o bloquear.",
+      "evidencias": [
+        {
+          "titulo": "OE: Seguro elogia Constituição por resolver divergências constitucionais",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104488/oe2027-pr-elogia-constituicao-por-resolver-divergencias-constitucionais-no-orcamento",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Seguro promulga OE2027, mas vai pedir fiscalização sucessiva de 3 normas",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3104300/oe2027",
+          "data": "2026-12-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Chega tentou de todas as formas resolver no Parlamento o problema do IVA zero no cabaz alimentar, da atualização das pensões e da não subida das propinas, mas isso não foi possível por força da ação de outros partidos.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3104507/oe2027-chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "enganador",
+      "explicacao": "O Parlamento aprovou normas sobre o IVA zero, com os votos do Chega e do PS, e sobre a conversão do bónus das pensões em aumento permanente; o que impede a sua aplicação é sobretudo a recusa do Governo. É certo que o Chega apresentou uma lista de alimentos e que o PS recusou entrar num \"campeonato de listas\". A frase admite outra leitura, a de resolver o impasse sobre a aplicação, e por isso a confiança é baixa.",
+      "evidencias": [
+        {
+          "titulo": "Parlamento confirma IVA zero e fim de benefícios para rendas moderadas contra partidos do Governo",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/parlamento-confirma-iva-zero-e-fim-de-beneficios-para-rendas-moderadas-contra-partidos-do-governo_n1780512",
+          "data": "2026-11-20",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "OE2027: Chega defende que rejeitar IVA Zero é \"traição ao país\", PS recusa \"campeonato de listas\"",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-chega-defende-que-rejeitar-iva-zero-traio-ao-pas-ps-recusa-campeonato-de-listas",
+          "data": "2026-12-03",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A Câmara Municipal de Ponta Delgada destinou três milhões de euros à Capital Portuguesa da Cultura 2026.",
+      "literal": false,
+      "autor": "José Pacheco",
+      "cargo": "Líder do Chega/Açores e vereador na Câmara Municipal de Ponta Delgada",
+      "data": "2026-12-23",
+      "contexto": "Comunicado sobre o pedido de auditoria ao Tribunal de Contas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3104526/chegaacores-quer-auditoria-profunda-a-capital-portuguesa-da-cultura-2026",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "verdadeiro",
+      "explicacao": "O valor coincide com o indicado pela comissária do projeto na apresentação do programa: três milhões do município e 1,3 milhões do Governo da República. É o valor previsto; a despesa final não foi encontrada em fonte pública.",
+      "evidencias": [
+        {
+          "titulo": "Ponta Delgada apresenta Capital da Cultura 2026 com foco no \"lugar do amanhã\"",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/cultura/ponta-delgada-apresenta-capital-da-cultura-2026-com-foco-no-lugar-do-amanha_n1713304",
+          "data": null,
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Chega/Açores quer \"auditoria profunda\" à Capital Portuguesa da Cultura 2026",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104526/chegaacores-quer-auditoria-profunda-a-capital-portuguesa-da-cultura-2026",
+          "data": "2026-12-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Esta mensagem não foi passada, provavelmente por comodismo político de António José Seguro",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3104507/oe2027-chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Às vezes, quando se é Presidente da República, tem de se decidir, não se pode ficar a meio da ponte",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "A verba astronómica destinada à PDL26 foi simplesmente gasta, quando deveria ter sido criteriosamente gerida",
+      "literal": true,
+      "autor": "José Pacheco",
+      "cargo": "Líder do Chega/Açores e vereador na Câmara Municipal de Ponta Delgada",
+      "data": "2026-12-23",
+      "contexto": "Comunicado sobre o pedido de auditoria ao Tribunal de Contas.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3104526/chegaacores-quer-auditoria-profunda-a-capital-portuguesa-da-cultura-2026",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "ECO",
+      "Observador",
+      "RTP",
+      "Correio da Manhã",
+      "Diário de Notícias"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã, Diário de Notícias e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 23 de dezembro às cerca de 07:00 de 24 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. Público e JN devolveram erro 403. presidencia.pt, Jornal Económico, Jornal de Negócios, Sábado, Folha Nacional e imprensa regional dos Açores não foram acessíveis neste ambiente; o Diário da República não devolveu texto. A nota do Presidente da República foi lida através da imprensa que a transcreve. parlamento.pt não foi consultado.",
+      "O artigo da Folha Nacional, jornal do Chega, sobre a reação de Ventura não foi acessível; as declarações foram lidas na Lusa, no ECO e no Observador."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 3,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}

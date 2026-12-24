@@ -1,0 +1,422 @@
+{
+  "partido": "psd",
+  "data": "2026-12-24",
+  "gerado_em": "2026-12-24T06:53:22+00:00",
+  "janela": {
+    "de": "2026-12-23",
+    "ate": "2026-12-24"
+  },
+  "resumo": "O PSD saudou a promulgação do Orçamento para 2027 e sublinhou que as três normas que vão ao Tribunal Constitucional foram introduzidas pela oposição. Em Braga, o diretor de comunicação da Câmara saiu depois dos insultos ao Presidente, e o Ministério Público abriu um inquérito. Foi também conhecida a acusação contra um manifestante por apelar a um ataque à casa de Luís Montenegro.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "PSD saúda a promulgação do Orçamento e atribui à oposição as três normas que vão ao Tribunal Constitucional",
+      "resumo": "O Presidente da República promulgou o Orçamento do Estado para 2027 a 23 de dezembro e anunciou que vai pedir ao Tribunal Constitucional a fiscalização sucessiva de três normas. Alexandre Poço disse que a decisão dá um sinal de estabilidade e que nenhuma das três normas constava da proposta do Governo. Negou que o Governo fique fragilizado.",
+      "data": "2026-12-23",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "Fiscalização de normas no TC? \"Nenhuma é da responsabilidade do Governo\"",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3104480/fiscalizacao-de-normas-no-tc-nenhuma-e-da-responsabilidade-do-governo",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "PSD celebra promulgação do OE2027 e diz que normas enviadas ao TC \"foram introduzidas pelos partidos de oposição\"",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/orcamento-do-estado/ow2027/psd-celebra-promulgacao-do-oe2027-e-diz-que-normas-enviadas-ao-tc-foram-introduzidas-pelos-partidos-de-oposicao/20261223/6b2bfabc0cf22114c912c24f",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "PSD afasta fragilização do Governo e Chega acusa Seguro de deixar país na incerteza. PS pede que Executivo \"trabalhe mais\"",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Rangel vê na promulgação o \"retomar da normalidade\" e responsabiliza PS e Chega pelo pedido ao Tribunal",
+      "resumo": "Em entrevista à CNN Portugal, a 23 de dezembro, o ministro dos Negócios Estrangeiros disse que a promulgação é um sinal de estabilidade para o país e para a comunidade internacional. Atribuiu ao PS e ao Chega a responsabilidade pelo pedido de fiscalização e considerou que a fiscalização preventiva não seria benéfica para o país.",
+      "data": "2026-12-23",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "2h. OE promulgado. Rangel fala em sinal de estabilidade",
+          "meio": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2507/",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Diretor de comunicação da Câmara de Braga deixa funções; Ministério Público abre inquérito aos insultos a Seguro",
+      "resumo": "Desenvolvimento do caso noticiado a 22 de dezembro. O diretor pediu a exoneração a 23 de dezembro, após uma conversa com o presidente da Câmara, João Rodrigues (PSD/CDS-PP/PPM), que a aceitou e lhe agradeceu o trabalho. O Ministério Público confirmou um inquérito, que corre em Braga.",
+      "data": "2026-12-23",
+      "categoria": "justica",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Diretor de comunicação da Câmara de Braga deixa funções após insultos a Seguro",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/diretor-de-comunicacao-da-camara-de-braga-deixa-funcoes-apos-insultos-a-seguro_n1787445",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "Diretor de Comunicação da CM de Braga exonerado após polémica com Seguro",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3104306/diretor-de-comunicacao-da-cm-de-braga-exonerado-apos-polemica-com-seguro",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "Ministério Público abre inquérito a insultos dirigidos a Seguro",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3104412/ministerio-publico-abre-inquerito-a-insultos-dirigidos-a-seguro",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Ministério Público acusa manifestante por apelar a um ataque à casa de Luís Montenegro",
+      "resumo": "O despacho é de 21 de dezembro e foi divulgado a 23. O arguido é acusado de ameaça agravada e instigação pública a um crime, por declarações numa manifestação pela habitação no Porto, a 15 de outubro. A acusação ainda não foi julgada.",
+      "data": "2026-12-23",
+      "categoria": "justica",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "MP deduz acusação contra jovem que \"instigou\" ataque a casa de Montenegro",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3104451/mp-deduz-acusacao-contra-jovem-que-instigou-ataque-a-casa-de-montenegro",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "titulo": "Ministra do Ambiente assina 23 protocolos de 37 milhões de euros para a recolha de biorresíduos",
+      "resumo": "Maria da Graça Carvalho assinou a 23 de dezembro, em Lisboa, os acordos entre o Fundo Ambiental e 23 comunidades intermunicipais e áreas metropolitanas. O dinheiro destina-se a apoiar os municípios na recolha seletiva e reciclagem. A nova comunidade da Península de Setúbal ficou de fora.",
+      "data": "2026-12-23",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Governo assina protocolos de 37 milhões para reciclagem de biorresíduos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104366/governo-assina-protocolos-de-37-milhoes-para-reciclagem-de-biorresiduos",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "Ministra assina 23 protocolos para biorresíduos",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/23/governo-assina-protocolos-para-apoiar-municipios-na-reciclagem-de-biorresiduos/",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "titulo": "Sindicatos vão a tribunal contra os serviços mínimos na greve do lixo em Lisboa",
+      "resumo": "Desenvolvimento do pedido de serviços mínimos da Câmara presidida por Carlos Moedas. Um colégio arbitral decretou serviços mínimos para a greve de 28 a 31 de dezembro. O STML e o STAL anunciaram uma providência cautelar e acusam o executivo de limitar o direito à greve.",
+      "data": "2026-12-23",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Higiene urbana: Haverá providência cautelar contra serviços mínimos",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/pais/3104543/sindicatos-preparam-providencia-cautelar-contra-servicos-minimos-na-greve-da-higiene-urbana-em-lisboa",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "titulo": "Correio da Manhã noticia pagamento de 1,5 milhões de euros a empresa do vice-presidente da Câmara de Lisboa",
+      "resumo": "O jornal, citando contas da Sábado, diz que Gonçalo Reis pagou menos 605 mil euros em impostos por serviços prestados em 2024 a uma concessionária terem sido faturados pela sua empresa e não por si. Os factos são anteriores à entrada na autarquia, em novembro de 2025. Gonçalo Reis rejeitou qualquer conflito de interesses e disse ter comunicado o seu passado empresarial à Entidade para a Transparência.",
+      "data": "2026-12-23",
+      "categoria": "media",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Vice-presidente da Câmara de Lisboa poupa 605 mil euros em impostos com pagamento a empresa",
+          "meio": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/vice-presidente-da-camara-de-lisboa-poupa-605-mil-euros-em-impostos-com-pagamento-a-empresa",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Nenhuma das normas que entendeu o Presidente da República suscitar a respetiva constitucionalidade junto do Tribunal Constitucional é da responsabilidade do Governo",
+      "literal": true,
+      "autor": "Alexandre Poço",
+      "cargo": "Vice-presidente do PSD e do grupo parlamentar",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104480/fiscalizacao-de-normas-no-tc-nenhuma-e-da-responsabilidade-do-governo",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "As três normas foram acrescentadas no Parlamento: duas são propostas do PS e uma do Chega. Falta um dado: a norma que obriga a RTP a transmitir touradas foi aprovada com os votos favoráveis do PSD e do CDS-PP, segundo o ECO. Não é do Governo, mas teve o apoio dos partidos que o sustentam.",
+      "evidencias": [
+        {
+          "titulo": "Do IVA zero às touradas na RTP. Quais são as normas do Orçamento que Seguro vai enviar para o Constitucional?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/do-iva-zero-as-touradas-na-rtp-quais-sao-as-normas-do-orcamento-que-seguro-vai-enviar-para-o-constitucional/",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "OE2027. PS saúda promulgação: \"Cabe ao Governo queixar-se menos\"",
+          "entidade": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Este é o terceiro OE que não prevê um aumento de impostos, por responsabilidade do Governo",
+      "literal": true,
+      "autor": "Alexandre Poço",
+      "cargo": "Vice-presidente do PSD e do grupo parlamentar",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104480/fiscalizacao-de-normas-no-tc-nenhuma-e-da-responsabilidade-do-governo",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A proposta para 2027 não subia taxas e previa que o peso dos impostos no PIB descesse de 24,1% para 23,8%, embora a carga total, com contribuições, se mantivesse em 35%. No caso de 2025, o Governo subiu depois, por portaria, a taxa do imposto sobre os combustíveis, compensando a descida da taxa de carbono e sem efeito no preço final. Não foi feita uma verificação completa dos três orçamentos.",
+      "evidencias": [
+        {
+          "titulo": "Governo anuncia carga fiscal de 35% no OE2027",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3063810/governo-anuncia-carga-fiscal-de-35-no-oe2027",
+          "data": "2026-10-08",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Análise especial ao OE2027: O que vai mudar para as famílias?",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3091169/analise-especial-ao-oe2027-o-que-vai-mudar-para-as-familias",
+          "data": "2026-11-30",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Menos três cêntimos na taxa de carbono e mais três cêntimos no imposto para ficar tudo igual no preço dos combustíveis",
+          "entidade": "Observador",
+          "url": "https://observador.pt/2024/12/27/menos-tres-centimos-na-taxa-de-carbono-e-mais-tres-centimos-no-imposto-para-ficar-tudo-igual-no-preco-dos-combustiveis/",
+          "data": "2024-12-27",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O Orçamento que entra agora em vigor é o que o Governo apresentou.",
+      "literal": false,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-23",
+      "contexto": "Entrevista à CNN Portugal, a 23 de dezembro, sobre a promulgação. Paráfrase de uma transcrição automática do Observador.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2507/",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "maioritariamente_falso",
+      "explicacao": "O Orçamento promulgado parte da proposta do Governo, mas inclui 273 iniciativas da oposição aprovadas na especialidade. O próprio Ministério das Finanças reviu o saldo previsto de um excedente de 0,1% para um défice de 0,2% do PIB. As três normas enviadas ao Tribunal Constitucional também entram em vigor a 1 de janeiro.",
+      "evidencias": [
+        {
+          "titulo": "Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/",
+          "data": "2026-11-24",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Seguro leva três normas do Orçamento ao Constitucional. O que acontece agora?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/seguro-leva-tres-normas-do-orcamento-ao-constitucional-o-que-acontece-agora/",
+          "data": "2026-12-23",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Os 37 milhões de euros do programa Bio+Circular representam \"um aumento de 10 milhões em relação às verbas que foram destinadas em 2025 para o mesmo fim\".",
+      "literal": true,
+      "autor": "Maria da Graça Carvalho",
+      "cargo": "Ministra do Ambiente e Energia",
+      "data": "2026-12-23",
+      "contexto": "Cerimónia de assinatura dos protocolos do programa Bio+Circular, em Lisboa.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3104366/governo-assina-protocolos-de-37-milhoes-para-reciclagem-de-biorresiduos",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Não foi possível abrir o despacho com a verba de 2025. Há indícios a favor: em 2024 o apoio foi de 27 milhões de euros e, para 2026, o Governo anunciou 38 milhões para biorresíduos e outros dois tipos de resíduos. Esses números são compatíveis com a afirmação, mas não a confirmam para 2025.",
+      "evidencias": [
+        {
+          "titulo": "Governo investe 27 milhões de euros para recolha seletiva de biorresíduos",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/gc24/comunicacao/comunicados/governo-investe-27-milhoes-de-euros-para-recolha-seletiva-de-biorresiduos",
+          "data": "2024-10-28",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios",
+          "entidade": "Governo de Portugal",
+          "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/fundo-ambiental-reforca-apoios-para-recuperacao-dos-territorios-tratamento-de-residuos-e-compensacoes-a-municipios-por-centros-eletroprodutores",
+          "data": null,
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Temos um bom orçamento e temos um orçamento que garante estabilidade ao país",
+      "literal": true,
+      "autor": "Alexandre Poço",
+      "cargo": "Vice-presidente do PSD e do grupo parlamentar",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104480/fiscalizacao-de-normas-no-tc-nenhuma-e-da-responsabilidade-do-governo",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O Governo não fica de todo fragilizado",
+      "literal": true,
+      "autor": "Alexandre Poço",
+      "cargo": "Vice-presidente do PSD e do grupo parlamentar",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027. Resposta sobre o efeito da decisão presidencial.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "A promulgação do Orçamento é o retomar da normalidade e um grande sinal de estabilidade financeira, económica e política para o país e para a comunidade internacional.",
+      "literal": false,
+      "autor": "Paulo Rangel",
+      "cargo": "Ministro dos Negócios Estrangeiros",
+      "data": "2026-12-23",
+      "contexto": "Entrevista à CNN Portugal, a 23 de dezembro. Paráfrase de uma transcrição automática do Observador.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2507/",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "Estamos perante um sistema altamente complexo, muito oneroso para todos, para as empresas, para as pessoas, para o Estado",
+      "literal": true,
+      "autor": "Maria da Graça Carvalho",
+      "cargo": "Ministra do Ambiente e Energia",
+      "data": "2026-12-23",
+      "contexto": "Sobre a gestão de resíduos, na assinatura dos protocolos do programa Bio+Circular.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/pais/3104366/governo-assina-protocolos-de-37-milhoes-para-reciclagem-de-biorresiduos",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "ECO",
+      "Observador",
+      "RTP",
+      "Correio da Manhã",
+      "portugal.gov.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã, Diário de Notícias e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 23 de dezembro às cerca de 07:00 de 24 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. Público e JN devolveram erro 403. presidencia.pt, Jornal Económico, Jornal de Negócios, Sábado, Folha Nacional e imprensa regional dos Açores não foram acessíveis neste ambiente; o Diário da República não devolveu texto. A nota do Presidente da República foi lida através da imprensa que a transcreve. parlamento.pt não foi consultado.",
+      "As declarações da ministra da Saúde, Ana Paula Martins, sobre urgências e médicos tarefeiros ficaram de fora por a sua filiação no PSD não estar confirmada, tal como a reforma do acolhimento familiar de idosos, do ministério de uma ministra independente.",
+      "A entrevista de Paulo Rangel à CNN Portugal só foi lida em transcrições automáticas do Observador, que podem conter erros. A reportagem da Sábado sobre Gonçalo Reis só foi lida através do Correio da Manhã. O feed de psd.pt não devolveu publicações."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 7,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 2,
+      "enganador": 0,
+      "maioritariamente_falso": 1,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 4
+    }
+  }
+}

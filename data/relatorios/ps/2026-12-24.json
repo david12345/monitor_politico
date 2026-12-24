@@ -1,0 +1,278 @@
+{
+  "partido": "ps",
+  "data": "2026-12-24",
+  "gerado_em": "2026-12-24T06:53:22+00:00",
+  "janela": {
+    "de": "2026-12-23",
+    "ate": "2026-12-24"
+  },
+  "resumo": "O PS saudou a promulgação do Orçamento para 2027 e disse estar \"totalmente sintonizado\" com o Presidente. Duas das três normas que vão ao Tribunal Constitucional são propostas do PS: o IVA zero em alimentos e a isenção de mais-valias na venda de casas. Em Braga, saiu o diretor de comunicação da Câmara, como o PS local tinha exigido.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "PS saúda a promulgação do Orçamento e diz que cabe ao Governo \"queixar-se menos e trabalhar mais\"",
+      "resumo": "O Presidente da República promulgou o Orçamento do Estado para 2027 a 23 de dezembro e anunciou que vai pedir ao Tribunal Constitucional a fiscalização sucessiva de três normas. António Mendonça Mendes disse que a decisão corresponde ao entendimento do PS e que o Governo não deve afrontar o Parlamento. Não respondeu se o partido ainda pondera pedir a fiscalização de outras normas.",
+      "data": "2026-12-23",
+      "categoria": "parlamento",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "titulo": "OE2027. PS saúda promulgação: \"Cabe ao Governo queixar-se menos\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "PS está \"totalmente sintonizado com o Presidente\" e exalta decisão de Seguro de promulgar Orçamento do Estado",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/orcamento-do-estado/ps-esta-totalmente-sintonizado-com-o-presidente-e-exalta-decisao-de-seguro-de-promulgar-orcamento-do-estado/20261223/6b2c05ba0cf22114c912c277",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "PSD afasta fragilização do Governo e Chega acusa Seguro de deixar país na incerteza. PS pede que Executivo \"trabalhe mais\"",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Duas normas propostas pelo PS vão ser avaliadas pelo Tribunal Constitucional",
+      "resumo": "São o IVA de 0% num cabaz de alimentos, ligado ao fim do IRS de 10% nas rendas moderadas, e as condições da isenção de mais-valias na venda de casas. Nas mais-valias, o pedido incide sobre a perda do benefício e sobre quem paga o imposto, e não sobre a isenção em si. O PS disse que respeitará a decisão.",
+      "data": "2026-12-23",
+      "categoria": "parlamento",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Do IVA zero às touradas na RTP. Quais são as normas do Orçamento que Seguro vai enviar para o Constitucional?",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/do-iva-zero-as-touradas-na-rtp-quais-sao-as-normas-do-orcamento-que-seguro-vai-enviar-para-o-constitucional/",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "OE2027. PS saúda promulgação: \"Cabe ao Governo queixar-se menos\"",
+          "meio": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Diretor de comunicação da Câmara de Braga sai de funções, como o PS local tinha exigido",
+      "resumo": "Desenvolvimento do caso noticiado a 22 de dezembro. O diretor pediu a exoneração a 23 de dezembro e o presidente da Câmara aceitou-a, um dia depois de o PS/Braga ter pedido o seu afastamento imediato por insultos ao Presidente da República. O Ministério Público abriu um inquérito.",
+      "data": "2026-12-23",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Diretor de comunicação da Câmara de Braga deixa funções após insultos a Seguro",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/diretor-de-comunicacao-da-camara-de-braga-deixa-funcoes-apos-insultos-a-seguro_n1787445",
+          "data_publicacao": "2026-12-23"
+        },
+        {
+          "titulo": "Ministério Público abre inquérito a insultos dirigidos a Seguro",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3104412/ministerio-publico-abre-inquerito-a-insultos-dirigidos-a-seguro",
+          "data_publicacao": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "No dia 1 de janeiro, todas as normas do Orçamento de Estado estão em vigor",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "orcamento",
+      "veredicto": "verdadeiro",
+      "explicacao": "Confirma-se no plano jurídico: a fiscalização sucessiva não suspende as três normas, que produzem efeitos enquanto o Tribunal Constitucional não decidir. Estar em vigor não garante a aplicação: o Governo tem dito que não aplicará o IVA zero, por o considerar uma recomendação, e falta definir a lista de alimentos.",
+      "evidencias": [
+        {
+          "titulo": "Seguro leva três normas do Orçamento ao Constitucional. O que acontece agora?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/seguro-leva-tres-normas-do-orcamento-ao-constitucional-o-que-acontece-agora/",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Do IVA zero às touradas na RTP. Quais são as normas do Orçamento que Seguro vai enviar para o Constitucional?",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/23/do-iva-zero-as-touradas-na-rtp-quais-sao-as-normas-do-orcamento-que-seguro-vai-enviar-para-o-constitucional/",
+          "data": "2026-12-23",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "Tem sido sempre o PS a assegurar a estabilidade política em Portugal, quer viabilizando os Orçamentos do Estado, quer inviabilizando moções de censura ao Governo",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "enganador",
+      "explicacao": "O PS viabilizou o Orçamento para 2027 ao abster-se e não viabilizou a moção de censura de setembro de 2026, em que também se absteve. Mas o \"sempre\" omite que, em março de 2025, o PS votou, com outros partidos, contra a moção de confiança, o que ditou a queda do anterior Governo de Luís Montenegro. Foi o Governo que apresentou essa moção.",
+      "evidencias": [
+        {
+          "titulo": "Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/",
+          "data": "2026-11-24",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Moção de censura ao Governo chumbada com a abstenção do PS",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2026/09/08/mocao-de-censura-ao-governo-chumbada-com-a-abstencao-do-ps/",
+          "data": "2026-09-08",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Parlamento chumba moção de confiança e dita queda do Governo",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/03/11/parlamento-chumba-mocao-de-confianca-e-dita-queda-do-governo/",
+          "data": "2025-03-11",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Estamos totalmente sintonizados com o senhor Presidente da República na necessidade de estabilidade política do país",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo não deve, por isso, afrontar a Assembleia da República",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Se há dúvidas sobre constitucionalidade, elas devem ser decididas pelo Tribunal Constitucional",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/politica/3104512/oe2027-ps-sauda-que-pr-tenha-colocadoordem-sobre-funcionamento-das-instituicoes-atualizada",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "justica",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "Cabe ao Governo queixar-se menos e trabalhar mais",
+      "literal": true,
+      "autor": "António Mendonça Mendes",
+      "cargo": "Vice-presidente do grupo parlamentar do PS",
+      "data": "2026-12-23",
+      "contexto": "Declarações aos jornalistas na Assembleia da República, depois da promulgação do Orçamento para 2027.",
+      "origem": {
+        "meio": "ECO",
+        "url": "https://eco.sapo.pt/2026/12/23/psd-diz-que-governo-nao-fica-fragilizado-com-fiscalizacao-de-normas-do-oe2027/",
+        "data_publicacao": "2026-12-23"
+      },
+      "tipo": "opiniao",
+      "tema": "orcamento",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "CNN Portugal",
+      "ECO",
+      "Observador",
+      "RTP",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram) não consultadas diretamente: exigem sessão iniciada; publicações só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã, Diário de Notícias e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 23 de dezembro às cerca de 07:00 de 24 de dezembro (hora de Lisboa). Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. Público e JN devolveram erro 403. presidencia.pt, Jornal Económico, Jornal de Negócios, Sábado, Folha Nacional e imprensa regional dos Açores não foram acessíveis neste ambiente; o Diário da República não devolveu texto. A nota do Presidente da República foi lida através da imprensa que a transcreve. parlamento.pt não foi consultado.",
+      "Todas as afirmações são de António Mendonça Mendes: não foram encontradas declarações de outros dirigentes do PS na janela, incluindo o secretário-geral. O feed de ps.pt não tem publicações novas desde 21 de dezembro."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 3,
+    "n_afirmacoes": 6,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 4
+    }
+  }
+}
