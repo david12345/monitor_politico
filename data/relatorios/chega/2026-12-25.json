@@ -1,0 +1,169 @@
+{
+  "partido": "chega",
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-25T06:52:26+00:00",
+  "janela": {
+    "de": "2026-12-24",
+    "ate": "2026-12-25"
+  },
+  "resumo": "André Ventura divulgou uma mensagem de Natal centrada na defesa da \"matriz cultural\" portuguesa e disse que quem vem para o país deve respeitar a sua cultura. O deputado Bruno Nunes, expulso do Chega, criticou a forma como o partido está a reapreciar a sua expulsão. Não se encontraram outras notícias relevantes sobre o partido na véspera de Natal.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ventura divulga mensagem de Natal sobre a \"matriz cultural\" portuguesa",
+      "resumo": "A 24 de dezembro, o presidente do Chega publicou nas redes sociais uma mensagem em que define o Natal como a base da cultura do país e um momento de \"carinho entre os povos\". Disse que quem vem para Portugal deve respeitar a cultura e os valores portugueses. Rejeitou ainda \"ideologias do tempo\" que, segundo ele, tentam \"invadir, condicionar e destruir\" o país.",
+      "data": "2026-12-24",
+      "categoria": "declaracao",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Ventura pede respeito pela \"matriz cultural\" portuguesa em mensagem de Natal",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/24/ventura-pede-respeito-pela-matriz-cultural-portuguesa-em-mensagem-de-natal",
+          "data_publicacao": "2026-12-24"
+        },
+        {
+          "titulo": "Ventura pede respeito pela \"matriz cultural\" em mensagem de Natal",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3104826/ventura-pede-respeito-pela-matriz-cultural-em-mensagem-de-natal",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Bruno Nunes critica o Conselho de Jurisdição do Chega pela reapreciação da sua expulsão",
+      "resumo": "Desenvolvimento do processo de expulsão do deputado, agora não inscrito. Bruno Nunes disse, num vídeo de 24 de dezembro, ter recebido uma notificação sobre a reapreciação, com dez dias para contestar. Critica que sejam invocadas entrevistas dadas já depois da expulsão. Segundo o Observador, a decisão sobre a reapreciação é de 23 de dezembro, posterior ao anúncio do recurso para o Tribunal Constitucional. Os artigos consultados não incluem resposta do Chega.",
+      "data": "2026-12-24",
+      "categoria": "interno",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Bruno Nunes volta a atacar Conselho de Jurisdição do Chega",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/24/bruno-nunes-volta-a-atacar-chega-deputado-critica-conselho-de-jurisdicao-nacional-por-processo-de-reapreciacao-da-sua-expulsao-do-partido/",
+          "data_publicacao": "2026-12-24"
+        },
+        {
+          "titulo": "Bruno Nunes critica novamente Conselho de Jurisdição do Chega por reapreciação à expulsão do partido",
+          "meio": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/bruno-nunes-critica-novamente-conselho-de-jurisdio-do-chega-por-reapreciao-expulso-do-partido",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Muitas pessoas dizem \"que não devemos ofender as outras culturas, as outras religiões, os outros povos que vêm para Portugal e que devemos ter contenção nestas luzes, nestes símbolos, nesta estrela\".",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais, com uma estrela de Natal na mão.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/24/ventura-pede-respeito-pela-matriz-cultural-portuguesa-em-mensagem-de-natal",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "nao_verificavel",
+      "explicacao": "Ventura não identifica quem o diz, nem quantas pessoas são. Não foi encontrada nenhuma sondagem ou estudo que meça esta posição em Portugal. O tema tem sido discutido na imprensa e em artigos de opinião, mas isso não permite confirmar que sejam \"muitas pessoas\".",
+      "evidencias": [],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "É não termos medo de dizer que quem vem para cá deve respeitar a nossa cultura, os nossos valores",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/24/ventura-pede-respeito-pela-matriz-cultural-portuguesa-em-mensagem-de-natal",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "imigracao",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Acreditar e celebrar o Natal é acreditar que esta estrela nos guia e que nós a seguiremos enquanto povo, sem medo, quer do confronto, quer da resistência que temos que ter para defender a nossa própria matriz cultural",
+      "literal": true,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104826/ventura-pede-respeito-pela-matriz-cultural-em-mensagem-de-natal",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Há \"ideologias do tempo\" que estão a tentar \"invadir, condicionar e destruir\" o país.",
+      "literal": false,
+      "autor": "André Ventura",
+      "cargo": "Presidente do Chega",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais. Paráfrase a partir das expressões citadas pela imprensa.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/24/ventura-pede-respeito-pela-matriz-cultural-portuguesa-em-mensagem-de-natal",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "Notícias ao Minuto",
+      "Diário de Notícias",
+      "CNN Portugal"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, YouTube) não consultadas diretamente: as mensagens de Natal e os vídeos só entram citados pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal e Correio da Manhã, mais pesquisas na web. A janela vai das 00:00 de 24 de dezembro às cerca de 07:00 de 25 de dezembro (hora de Lisboa). A véspera de Natal teve pouca atividade partidária. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Renascença, Público e TSF devolveram erro 403; o feed do Diário de Notícias não devolveu artigos. Jornal de Negócios, Sol, SAPO e Executive Digest não são acessíveis neste ambiente. parlamento.pt e poligrafo.iol.pt não foram consultados.",
+      "As declarações de Bruno Nunes não foram registadas como afirmações do Chega, por o deputado ter sido expulso do partido."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 4,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 1,
+      "sem_veredicto": 3
+    }
+  }
+}

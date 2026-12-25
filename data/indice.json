@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-24T06:53:22+00:00",
+  "atualizado_em": "2026-12-25T06:52:26+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-25",
+        "ficheiro": "data/relatorios/chega/2026-12-25.json",
+        "resumo": "André Ventura divulgou uma mensagem de Natal centrada na defesa da \"matriz cultural\" portuguesa e disse que quem vem para o país deve respeitar a sua cultura. O deputado Bruno Nunes, expulso do Chega, criticou a forma como o partido está a reapreciar a sua expulsão. Não se encontraram outras notícias relevantes sobre o partido na véspera de Natal.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 4,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 1,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-24",
         "ficheiro": "data/relatorios/chega/2026-12-24.json",
@@ -533,6 +549,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-25",
+        "ficheiro": "data/relatorios/ps/2026-12-25.json",
+        "resumo": "Na mensagem de Natal, José Luís Carneiro acusou o Governo de \"frieza\" e prometeu continuar a lutar pelo IVA zero no cabaz alimentar. Em Évora, a Câmara presidida pelo socialista Carlos Zorrinho aprovou por unanimidade um parecer desfavorável a uma grande central solar.",
+        "n_acontecimentos": 2,
+        "n_afirmacoes": 7,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 1,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 5
+        }
+      },
+      {
         "data": "2026-12-24",
         "ficheiro": "data/relatorios/ps/2026-12-24.json",
         "resumo": "O PS saudou a promulgação do Orçamento para 2027 e disse estar \"totalmente sintonizado\" com o Presidente. Duas das três normas que vão ao Tribunal Constitucional são propostas do PS: o IVA zero em alimentos e a isenção de mais-valias na venda de casas. Em Braga, saiu o diretor de comunicação da Câmara, como o PS local tinha exigido.",
@@ -1046,6 +1078,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-25",
+        "ficheiro": "data/relatorios/psd/2026-12-25.json",
+        "resumo": "A ministra da Saúde visitou o Hospital Amadora-Sintra na véspera de Natal e admitiu constrangimentos nas urgências semelhantes aos do ano passado. O Governo anunciou a autorização para recrutar 550 oficiais de justiça. Em Lisboa, a Câmara divulgou os serviços mínimos para a greve do lixo e manteve o plano de contingência.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 5,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 1,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
       {
         "data": "2026-12-24",
         "ficheiro": "data/relatorios/psd/2026-12-24.json",

@@ -1,0 +1,271 @@
+{
+  "partido": "ps",
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-25T06:52:26+00:00",
+  "janela": {
+    "de": "2026-12-24",
+    "ate": "2026-12-25"
+  },
+  "resumo": "Na mensagem de Natal, José Luís Carneiro acusou o Governo de \"frieza\" e prometeu continuar a lutar pelo IVA zero no cabaz alimentar. Em Évora, a Câmara presidida pelo socialista Carlos Zorrinho aprovou por unanimidade um parecer desfavorável a uma grande central solar.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Carneiro acusa o Governo de \"frieza\" na mensagem de Natal e insiste no IVA zero",
+      "resumo": "A 24 de dezembro, o secretário-geral do PS disse nas redes sociais que a atuação do Governo tornou \"este Natal mais difícil\". Apontou problemas na saúde, no ensino e na resposta às tempestades. Prometeu continuar a defender o IVA zero nos alimentos essenciais, uma das três normas do Orçamento que o Presidente enviou para o Tribunal Constitucional.",
+      "data": "2026-12-24",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "PS: Carneiro acusa Governo de \"frieza\" e promete seguir luta por IVA Zero",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3104801/ps-carneiro-acusa-governo-de-frieza-e-promete-seguir-luta-por-iva-zero",
+          "data_publicacao": "2026-12-24"
+        },
+        {
+          "titulo": "Líder do PS critica \"frieza do Governo\" e promete lutar por IVA Zero",
+          "meio": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/pol%C3%ADtica/lder-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Câmara de Évora, de gestão PS, dá parecer desfavorável à central solar Sol de Évora",
+      "resumo": "O parecer foi aprovado por unanimidade na reunião de 23 de dezembro e divulgado a 24 pelo presidente da Câmara, Carlos Zorrinho. Aponta riscos para as árvores, a água e o património arqueológico. O projeto, de cerca de 475 milhões de euros, está em consulta pública até 18 de janeiro, e a decisão ambiental cabe à Agência Portuguesa do Ambiente.",
+      "data": "2026-12-24",
+      "categoria": "outro",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "titulo": "Câmara de Évora chumba projeto de central Sol de Évora",
+          "meio": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/24/camara-de-evora-da-parecer-desfavoravel-a-projeto-de-central-solar-fotovoltaica-sol-de-evora/",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Perante as tempestades, como a Kristin, que fustigaram o país, vimos um Estado ausente, que prometeu muito e que cumpriu quase nada, deixando autarquias, famílias e empresas entregues à sua própria sorte",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104801/ps-carneiro-acusa-governo-de-frieza-e-promete-seguir-luta-por-iva-zero",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "factual",
+      "tema": "outro",
+      "veredicto": "maioritariamente_falso",
+      "explicacao": "Houve atrasos reconhecidos pelo próprio Governo: em março só estavam decididos cerca de 10% dos pedidos de apoio para casas. Mas \"quase nada\" não corresponde aos dados: a UTAO, unidade técnica que apoia o Parlamento, contou 555,6 milhões de euros em apoios até julho. No mesmo mês, a Estrutura de Missão indicou 83,5 milhões já pagos para habitações. O pacote anunciado era de 2,5 mil milhões, em grande parte linhas de crédito, e não foram encontrados dados de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Apoios à tempestade Kristin somam 555,6 milhões de euros nas contas do Estado",
+          "entidade": "ECO, com dados da UTAO",
+          "url": "https://eco.sapo.pt/2026/09/16/apoios-a-tempestade-kristin-somam-5556-milhoes-de-euros-nas-contas-do-estado/",
+          "data": "2026-09-16",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Mais de 200 mil casas afetadas pela Kristin. \"Precisamos de mais braços. Milagres ninguém faz\"",
+          "entidade": "ECO, com dados da Estrutura de Missão",
+          "url": "https://eco.sapo.pt/2026/07/28/mais-de-200-mil-casas-afetadas-pela-kristin-precisamos-de-mais-bracos-milagres-ninguem-faz/",
+          "data": "2026-07-28",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Mau tempo: Governo reconhece atrasos e diz que quer concluir até 30 de junho os processos de apoio às habitações",
+          "entidade": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/sociedade/mau-tempo-governo-quer-concluir-at-30-de-junho-os-processos-de-apoio-s-habitaes",
+          "data": "2026-03-28",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Uma a uma. As medidas do Governo para responder à tempestade Kristin",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/pol%C3%ADtica/uma-a-uma-as-medidas-do-governo-para-responder-tempestade-kristin",
+          "data": "2026-02-01",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "O PS transformou \"a indignação em ação política direta\" na Assembleia da República, de que é exemplo a queda do pacote laboral.",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/lder-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A proposta do Governo foi chumbada na generalidade a 19 de junho de 2026, e o PS esteve entre os partidos que se opuseram. Falta um dado: a queda não dependeu só do PS. Foi decisivo o voto contra do Chega, que até ao último momento negociou com o PSD.",
+      "evidencias": [
+        {
+          "titulo": "Chega vota contra proposta do Governo do pacote laboral e reforma é chumbada",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/chega-vota-contra-proposta-do-governo-do-pacote-laboral-e-reforma-e-chumbada_e1748042",
+          "data": "2026-06-19",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "AO MINUTO: Reforma laboral cai pelas mãos da Esquerda (e Ventura)",
+          "entidade": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3007891/ao-minuto-parlamento-ja-vota-revisao-do-pacote-laboral",
+          "data": "2026-06-19",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "A frieza deste Governo tornou este Natal mais difícil, mas não deixaremos que apague a nossa esperança",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104801/ps-carneiro-acusa-governo-de-frieza-e-promete-seguir-luta-por-iva-zero",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Pela justiça no dia a dia, lutamos e lutaremos pelo IVA Zero nos bens alimentares essenciais e outras medidas de efeito equivalente",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal, um dia depois de o Presidente enviar a norma do IVA zero para o Tribunal Constitucional.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104801/ps-carneiro-acusa-governo-de-frieza-e-promete-seguir-luta-por-iva-zero",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "promessa",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "O cabaz de Natal não pode ser um luxo. Comer com dignidade é um direito, não um privilégio",
+      "literal": true,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal divulgada nas redes sociais.",
+      "origem": {
+        "meio": "Diário de Notícias (Lusa)",
+        "url": "https://www.dn.pt/pol%C3%ADtica/lder-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "impostos",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "O país tem um \"sistema de ensino em falência no momento mais decisivo para os nossos jovens e famílias\".",
+      "literal": false,
+      "autor": "José Luís Carneiro",
+      "cargo": "Secretário-geral do PS",
+      "data": "2026-12-24",
+      "contexto": "Mensagem de Natal; referência à polémica com os exames nacionais.",
+      "origem": {
+        "meio": "Notícias ao Minuto",
+        "url": "https://www.noticiasaominuto.com/politica/3104801/ps-carneiro-acusa-governo-de-frieza-e-promete-seguir-luta-por-iva-zero",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "educacao",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "a Câmara de Évora não é contra as energias renováveis, nem contra a exploração da energia solar",
+      "literal": true,
+      "autor": "Carlos Zorrinho",
+      "cargo": "Presidente da Câmara Municipal de Évora",
+      "data": "2026-12-24",
+      "contexto": "Declarações à Lusa sobre o parecer desfavorável à central solar Sol de Évora.",
+      "origem": {
+        "meio": "Observador (Lusa)",
+        "url": "https://observador.pt/2026/12/24/camara-de-evora-da-parecer-desfavoravel-a-projeto-de-central-solar-fotovoltaica-sol-de-evora/",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Notícias ao Minuto",
+      "Diário de Notícias",
+      "Observador",
+      "ECO",
+      "RTP"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, YouTube) não consultadas diretamente: as mensagens de Natal e os vídeos só entram citados pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal e Correio da Manhã, mais pesquisas na web. A janela vai das 00:00 de 24 de dezembro às cerca de 07:00 de 25 de dezembro (hora de Lisboa). A véspera de Natal teve pouca atividade partidária. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Renascença, Público e TSF devolveram erro 403; o feed do Diário de Notícias não devolveu artigos. Jornal de Negócios, Sol, SAPO e Executive Digest não são acessíveis neste ambiente. parlamento.pt e poligrafo.iol.pt não foram consultados.",
+      "O feed de ps.pt não tinha publicações novas na janela e psparlamento.pt não é acessível neste ambiente. A mensagem de José Luís Carneiro foi lida através da imprensa que a cita. O relatório da UTAO foi lido através do ECO."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 2,
+    "n_afirmacoes": 7,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 1,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 5
+    }
+  }
+}

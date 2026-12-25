@@ -1,0 +1,263 @@
+{
+  "partido": "psd",
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-25T06:52:26+00:00",
+  "janela": {
+    "de": "2026-12-24",
+    "ate": "2026-12-25"
+  },
+  "resumo": "A ministra da Saúde visitou o Hospital Amadora-Sintra na véspera de Natal e admitiu constrangimentos nas urgências semelhantes aos do ano passado. O Governo anunciou a autorização para recrutar 550 oficiais de justiça. Em Lisboa, a Câmara divulgou os serviços mínimos para a greve do lixo e manteve o plano de contingência.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "Ministra da Saúde visita o Amadora-Sintra e admite constrangimentos nas urgências iguais aos do Natal passado",
+      "resumo": "A 24 de dezembro, Ana Paula Martins disse que os constrangimentos em ginecologia-obstetrícia e pediatria serão os mesmos de 2025, embora com menos utentes. Reconheceu que o hospital precisa de \"um olhar diferente\" em 2027 e de mais profissionais. Segundo a RTP, o tempo de espera na urgência ultrapassara as 10 horas nessa manhã.",
+      "data": "2026-12-24",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "Ministra da Saúde admite \"pressão enorme\" no Amadora-Sintra",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/24/ana-paula-martins-admite-pressao-enorme-no-amadora-sintra-que-vai-exigir-um-olhar-diferente-em-2027/",
+          "data_publicacao": "2026-12-24"
+        },
+        {
+          "titulo": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
+          "meio": "RTP",
+          "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
+          "data_publicacao": "2026-12-24"
+        },
+        {
+          "titulo": "Ministra da Saúde prevê constrangimentos nas urgências este Natal iguais aos do ano passado",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/saude/ministra-saude/ministra-da-saude-preve-constrangimentos-nas-urgencias-este-natal-iguais-aos-do-ano-passado/20261224/6b2d58fa0cf29f111c0f80c7",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "titulo": "Governo anuncia autorização para recrutar 550 oficiais de justiça",
+      "resumo": "O Ministério da Justiça anunciou a 24 de dezembro o recrutamento, aberto a candidatos sem vínculo público. A autorização foi dada na véspera pelo ministro das Finanças, Joaquim Miranda Sarmento (PSD). Foi também regulamentado o ingresso e o acesso na carreira. Os concursos ainda estão em preparação.",
+      "data": "2026-12-24",
+      "categoria": "justica",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Governo autoriza recrutamento de 550 oficiais de justiça",
+          "meio": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/24/governo-autoriza-recrutamento-de-550-oficiais-de-justica/",
+          "data_publicacao": "2026-12-24"
+        },
+        {
+          "titulo": "Governo anunciou autorização para recrutamento de 550 oficiais de justiça",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3104811/governo-autorizou-o-recrutamento-de-550-oficiais-de-justica",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "titulo": "Câmara de Lisboa divulga serviços mínimos para a greve do lixo e mantém plano de contingência",
+      "resumo": "Desenvolvimento da greve já noticiada. A autarquia presidida por Carlos Moedas indicou que o colégio arbitral fixou 98,6% dos efetivos que tinha pedido para 28 a 31 de dezembro. Mantém a distribuição de 55 grandes contentores pelas freguesias. As paralisações começam na noite de 25 para 26 de dezembro.",
+      "data": "2026-12-24",
+      "categoria": "outro",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "titulo": "Atenção! Greves afetam recolha de lixo em Lisboa entre Natal e Ano Novo",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3104687/greves-afetam-recolha-de-lixo-em-lisboa-entre-natal-e-ano-novo",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "titulo": "Montenegro será o primeiro convidado de um novo programa da SIC",
+      "resumo": "O primeiro-ministro vai participar na estreia de \"A Assembleia\", a 3 de janeiro, segundo uma nota do grupo Impresa. O programa, apresentado por João Manzarra, põe pessoas com autismo de várias idades a fazer perguntas ao convidado.",
+      "data": "2026-12-24",
+      "categoria": "media",
+      "relevancia": 1,
+      "fontes": [
+        {
+          "titulo": "\"A Assembleia\". Montenegro é 1.º convidado de programa de Manzarra na SIC",
+          "meio": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/fama/3104773/a-assembleia-montenegro-e-1-convidado-de-programa-de-manzarra-na-sic",
+          "data_publicacao": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "Os constrangimentos nas urgências de ginecologia-obstetrícia e pediatria nesta época natalícia serão os mesmos do ano passado.",
+      "literal": false,
+      "autor": "Ana Paula Martins",
+      "cargo": "Ministra da Saúde",
+      "data": "2026-12-24",
+      "contexto": "Declarações aos jornalistas após visita ao Hospital Amadora-Sintra.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/saude/ministra-saude/ministra-da-saude-preve-constrangimentos-nas-urgencias-este-natal-iguais-aos-do-ano-passado/20261224/6b2d58fa0cf29f111c0f80c7",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o DN, com dados do portal do SNS, estavam previstas cinco urgências fechadas a 24 de dezembro e quatro a 25. Em 2025 tinham sido quatro na véspera e cinco no dia de Natal. Os totais são equivalentes, embora mudem os hospitais, e a contagem varia ligeiramente com a hora da consulta.",
+      "evidencias": [
+        {
+          "titulo": "Dez serviços de urgência do SNS encerrados ou condicionados no Natal",
+          "entidade": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/dez-servios-de-urgncia-do-sns-encerrados-ou-condicionados-no-natal",
+          "data": "2026-12-24",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Natal com três dias de constrangimentos nas urgências de Ginecologia e Obstetrícia",
+          "entidade": "CNN Portugal (Lusa)",
+          "url": "https://cnnportugal.iol.pt/constrangimentos/urgencias/natal-com-tres-dias-de-constrangimentos-nas-urgencias-de-ginecologia-e-obstetricia/20251223/694ab2c3d34e3caad84cbcf4",
+          "data": "2025-12-23",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "um hospital que foi dimensionado para um terço daquilo que é hoje a resposta que tem de dar",
+      "literal": true,
+      "autor": "Ana Paula Martins",
+      "cargo": "Ministra da Saúde",
+      "data": "2026-12-24",
+      "contexto": "Sobre o Hospital Amadora-Sintra, em declarações aos jornalistas durante a visita.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/24/ana-paula-martins-admite-pressao-enorme-no-amadora-sintra-que-vai-exigir-um-olhar-diferente-em-2027/",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "factual",
+      "tema": "saude",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O hospital está de facto subdimensionado: foi construído para cerca de 300 mil pessoas. Mas as fontes consultadas indicam que serve hoje cerca de 600 mil, o dobro, e não o triplo. A ministra falou em \"resposta\" e não em população, sem indicar a medida usada.",
+      "evidencias": [
+        {
+          "titulo": "Presidente do hospital Amadora-Sintra: \"Há pessoas que chegam ao aeroporto e vêm para aqui\"",
+          "entidade": "Observador",
+          "url": "https://observador.pt/especiais/presidente-do-amadora-sintra-ha-pessoas-que-chegam-ao-aeroporto-e-vem-para-aqui/",
+          "data": "2026-09-13",
+          "sentido": "contexto"
+        },
+        {
+          "titulo": "36 horas nas urgências do Amadora-Sintra",
+          "entidade": "Observador",
+          "url": "https://observador.pt/programas/a-hist-ria-do-dia/36-horas-nas-urgencias-do-amadora-sintra/",
+          "data": "2026-09-07",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "Todas as especialidades são importantes, mas a medicina interna é determinante",
+      "literal": true,
+      "autor": "Ana Paula Martins",
+      "cargo": "Ministra da Saúde",
+      "data": "2026-12-24",
+      "contexto": "Defesa de um sistema mais atrativo de incentivos para a medicina interna.",
+      "origem": {
+        "meio": "RTP",
+        "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "Isso responsabiliza-me, enquanto ministra da Saúde, e a todo o Governo. Nós não fugimos dos problemas",
+      "literal": true,
+      "autor": "Ana Paula Martins",
+      "cargo": "Ministra da Saúde",
+      "data": "2026-12-24",
+      "contexto": "Sobre as reclamações que ouviu na obstetrícia e na urgência de adultos do Amadora-Sintra.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/24/ana-paula-martins-admite-pressao-enorme-no-amadora-sintra-que-vai-exigir-um-olhar-diferente-em-2027/",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "A única coisa que eu consigo garantir é que estarei presente aqui as vezes que forem precisas",
+      "literal": true,
+      "autor": "Ana Paula Martins",
+      "cargo": "Ministra da Saúde",
+      "data": "2026-12-24",
+      "contexto": "No final da visita ao Hospital Amadora-Sintra.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/24/ana-paula-martins-admite-pressao-enorme-no-amadora-sintra-que-vai-exigir-um-olhar-diferente-em-2027/",
+        "data_publicacao": "2026-12-24"
+      },
+      "tipo": "promessa",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Compromisso futuro; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "RTP",
+      "CNN Portugal",
+      "Correio da Manhã",
+      "ECO",
+      "Notícias ao Minuto",
+      "Diário de Notícias"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, YouTube) não consultadas diretamente: as mensagens de Natal e os vídeos só entram citados pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal e Correio da Manhã, mais pesquisas na web. A janela vai das 00:00 de 24 de dezembro às cerca de 07:00 de 25 de dezembro (hora de Lisboa). A véspera de Natal teve pouca atividade partidária. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Renascença, Público e TSF devolveram erro 403; o feed do Diário de Notícias não devolveu artigos. Jornal de Negócios, Sol, SAPO e Executive Digest não são acessíveis neste ambiente. parlamento.pt e poligrafo.iol.pt não foram consultados.",
+      "A pesquisa indexou um artigo da Renascença, de 24 de dezembro, sobre a mensagem de Natal de Luís Montenegro. O artigo não pôde ser aberto (erro 403) e não foi encontrada outra cobertura legível, pelo que a mensagem ficou de fora deste relatório.",
+      "A ministra da Saúde, Ana Paula Martins, passa a contar para o PSD: o Diário de Notícias de 20 de junho de 2026, sobre o 43.º Congresso, identifica-a como \"militante do PSD\". No relatório de 24 de dezembro tinha ficado de fora por falta dessa confirmação.",
+      "As declarações da ministra da Justiça, Rita Alarcão Júdice, e do ministro da Administração Interna, Luís Neves, não foram registadas como afirmações do PSD por a sua filiação não estar confirmada."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 4,
+    "n_afirmacoes": 5,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 1,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}
