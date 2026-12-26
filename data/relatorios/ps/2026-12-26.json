@@ -1,0 +1,324 @@
+{
+  "partido": "ps",
+  "data": "2026-12-26",
+  "gerado_em": "2026-12-26T06:53:14+00:00",
+  "janela": {
+    "de": "2026-12-25",
+    "ate": "2026-12-26"
+  },
+  "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, criticou a mensagem de Natal do primeiro-ministro, a que chamou um \"autoelogio deslocado da vida concreta dos portugueses\". Apontou a subida dos preços da habitação, dos alimentos e dos combustíveis e o aumento do risco de pobreza.",
+  "acontecimentos": [
+    {
+      "id": "a1",
+      "titulo": "PS diz que a mensagem de Natal de Montenegro foi um \"autoelogio deslocado da vida concreta dos portugueses\"",
+      "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, reagiu na noite de 25 de dezembro, na sede nacional do partido. Falou num \"discurso de autoajuda\" e apontou a subida dos preços dos alimentos, da habitação e dos combustíveis e o aumento do risco de pobreza. Disse que esperava medidas novas de apoio ao custo de vida para 2027. PSD e CDS-PP elogiaram a mesma mensagem.",
+      "data": "2026-12-25",
+      "categoria": "declaracao",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "titulo": "PS acusa Montenegro de discurso de autoajuda \"deslocado da vida concreta dos portugueses\"",
+          "meio": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/ps/psd/ps-acusa-montenegro-de-discurso-de-autoajuda-deslocado-da-vida-concreta-dos-portugueses/20261225/6b2eed430cf2c0fc744bb07d",
+          "data_publicacao": "2026-12-25"
+        },
+        {
+          "titulo": "\"Discurso pequenino\" e desconhecedor da realidade. Partidos de esquerda criticam mensagem de Natal de Montenegro",
+          "meio": "Observador",
+          "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/",
+          "data_publicacao": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "texto": "O preço da habitação aumentou 15,4% no 3.º trimestre de 2026.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "factual",
+      "tema": "habitacao",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "Segundo o INE, os preços da habitação subiram 15,2% no 3.º trimestre de 2026 face ao mesmo trimestre de 2025, e não 15,4%. A diferença é pequena. A subida abrandou pelo terceiro trimestre consecutivo: tinha sido 1,3 pontos percentuais maior no trimestre anterior.",
+      "evidencias": [
+        {
+          "titulo": "Preços da habitação desaceleram entre julho e setembro pelo 3.º trimestre consecutivo",
+          "entidade": "CNN Portugal, com dados do INE",
+          "url": "https://cnnportugal.iol.pt/precos-habitacao/habitacao-existente/agencia-lusa-precos-da-habitacao-desaceleram-entre-julho-e-setembro-pelo-3-trimestre-consecutivo/20261223/6b2bb2270cf294b9345eef01",
+          "data": "2026-12-23",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Montenegro deseja feliz Natal à população e promete \"seguir em frente com confiança e com a alma portuguesa\"",
+          "entidade": "CNN Portugal, com dados do INE",
+          "url": "https://cnnportugal.iol.pt/politica/governo/montenegro-deseja-feliz-natal-a-populacao-e-promete-seguir-em-frente-com-confianca-e-com-a-alma-portuguesa/20261225/6b2d5f620cf294b9345ef1d5",
+          "data": "2026-12-25",
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f2",
+      "texto": "A taxa de risco de pobreza dos trabalhadores e das crianças aumentou em 2025.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "verdadeiro",
+      "explicacao": "Segundo o INE, entre 2024 e 2025 a taxa de risco de pobreza subiu de 8,6% para 11,0% entre quem tem emprego e de 17,6% para 21,1% entre os menores de 18 anos. No total da população passou de 15,4% para 16,6%. Entre as pessoas com 65 ou mais anos desceu, de 17,8% para 16,7%.",
+      "evidencias": [
+        {
+          "titulo": "Quase 2 milhões de portugueses em risco de pobreza. Subiu sobretudo nos trabalhadores e famílias com crianças",
+          "entidade": "ECO, com dados do INE",
+          "url": "https://eco.sapo.pt/2026/12/10/quase-2-milhoes-de-portugueses-em-risco-de-pobreza-subiu-sobretudo-nos-trabalhadores-e-familias-com-criancas/",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Risco de pobreza sobe para 16,6% e agrava-se entre trabalhadores e famílias",
+          "entidade": "Observador, com dados do INE",
+          "url": "https://observador.pt/2026/12/10/risco-de-pobreza-sobe-para-166-e-agrava-se-entre-trabalhadores-e-familias/",
+          "data": "2026-12-10",
+          "sentido": "apoia"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f3",
+      "texto": "O cabaz alimentar aumentou 11%.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa. Paráfrase a partir do resumo do Observador, que não identifica o cabaz nem o período.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "factual",
+      "tema": "economia",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "O número corresponde ao cabaz de Natal de 16 produtos da DECO PROteste, que a 3 de dezembro custava mais 11% do que no início do ano. Na medição mais recente encontrada, de 16 de dezembro, essa subida já era de 7,3%. O cabaz de 63 produtos essenciais subiu menos: 5,4% desde o início do ano. A subida dos preços confirma-se, mas os 11% estão desatualizados e não se aplicam ao cabaz de bens essenciais. O PS já tinha usado este número, verificado a 5 e 6 de dezembro.",
+      "evidencias": [
+        {
+          "titulo": "Cabaz alimentar desce 2,56 euros numa semana mas cabaz de Natal atinge preço recorde",
+          "entidade": "Observador, com dados da DECO PROteste",
+          "url": "https://observador.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/",
+          "data": "2026-12-03",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Cabaz de Natal cai pela 2.ª semana e cabaz alimentar desce para 254,78€",
+          "entidade": "Notícias ao Minuto, com dados da DECO PROteste",
+          "url": "https://www.noticiasaominuto.com/economia/3100735/cabaz-de-natal-cai-pela-2-semana-e-cabaz-alimentar-desce-para-254-78-euros",
+          "data": "2026-12-16",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "baixa",
+      "ver_tambem": null
+    },
+    {
+      "id": "f4",
+      "texto": "O Governo está a ganhar dinheiro com o aumento dos combustíveis",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "Observador",
+        "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "enganador",
+      "explicacao": "A subida dos preços aumenta a receita do IVA, mas desde março o Governo devolve um valor equivalente através de um desconto no imposto sobre os combustíveis (ISP). O ECO calculou, até julho, 141,9 milhões de euros de IVA extra e 139,2 milhões devolvidos, um saldo de 2,8 milhões. O Conselho das Finanças Públicas considera nulo o impacto nas contas públicas. O desconto só começa depois de uma subida de 10 cêntimos por litro, e outras alterações nos impostos sobre combustíveis dão receita adicional. A Lusa registou uma frase diferente, de que o Governo \"ganha dinheiro com os impostos dos combustíveis\", mais genérica.",
+      "evidencias": [
+        {
+          "titulo": "Estado devolveu em ISP quase tudo o que ganhou em IVA com subida dos combustíveis desde a guerra no Irão",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/especiais/estado-devolveu-em-isp-quase-tudo-o-que-ganhou-em-iva-com-subida-dos-combustiveis-desde-a-guerra-no-irao/",
+          "data": "2026-07-28",
+          "sentido": "contraria"
+        },
+        {
+          "titulo": "Desconto fiscal aprovado este ano nos combustíveis custará 295 milhões, mas é compensado, estima o Conselho de Finanças Públicas",
+          "entidade": "Observador, com dados do Conselho das Finanças Públicas",
+          "url": "https://observador.pt/2026/10/02/desconto-fiscal-aprovado-este-ano-nos-combustiveis-custara-295-milhoes-mas-e-compensado-estima-o-conselho-de-financas-publicas/",
+          "data": "2026-10-02",
+          "sentido": "contraria"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f5",
+      "texto": "Nas descidas de IRS, \"a mais substantiva ainda é uma herança dos governos do PS\".",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/ps/psd/ps-acusa-montenegro-de-discurso-de-autoajuda-deslocado-da-vida-concreta-dos-portugueses/20261225/6b2eed430cf2c0fc744bb07d",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "factual",
+      "tema": "impostos",
+      "veredicto": "maioritariamente_verdadeiro",
+      "explicacao": "A descida do Orçamento de 2024, do último Governo PS, foi estimada em 1.327 milhões de euros e depois revista para 1.191 milhões. As descidas posteriores com estimativa encontrada são menores: 500 milhões a meio de 2025, 111 milhões em janeiro de 2026 e cerca de 400 milhões em novembro de 2026. Somadas, porém, as reduções feitas com os governos de Montenegro chegam a 2.400 milhões, segundo o ministro das Finanças. Não se encontrou uma comparação oficial feita com o mesmo método.",
+      "evidencias": [
+        {
+          "titulo": "Governo corrige corte de IRS do PS no Orçamento deste ano",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2024/04/18/governo-corrige-corte-de-irs-do-ps-no-orcamento-deste-ano/",
+          "data": "2024-04-18",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Nova baixa do IRS acordada com o Chega para 2026 vai custar 111 milhões",
+          "entidade": "ECO",
+          "url": "https://eco.sapo.pt/2025/07/16/nova-baixa-do-irs-acordada-com-o-chega-para-2026-vai-custar-111-milhoes/",
+          "data": "2025-07-16",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Nova descida do IRS em 2026 é a quinta desde que Montenegro é primeiro-ministro",
+          "entidade": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/politica/detalhe/nova-descida-do-irs-em-2026-e-a-quinta-desde-que-montenegro-e-primeiro-ministro",
+          "data": "2026-09-08",
+          "sentido": "apoia"
+        },
+        {
+          "titulo": "Orçamento do Estado 2027. Governo garante nova redução de IRS com atualização de escalões",
+          "entidade": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/orcamento-do-estado-2027-governo-garante-nova-reducao-de-irs-com-atualizacao-de-escaloes_n1770108",
+          "data": null,
+          "sentido": "contexto"
+        }
+      ],
+      "confianca": "media",
+      "ver_tambem": null
+    },
+    {
+      "id": "f6",
+      "texto": "É uma mensagem sem futuro, procurou ser um autoelogio, mas um autoelogio deslocado da vida concreta dos portugueses que vivem pior.",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/ps/psd/ps-acusa-montenegro-de-discurso-de-autoajuda-deslocado-da-vida-concreta-dos-portugueses/20261225/6b2eed430cf2c0fc744bb07d",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f7",
+      "texto": "Em muitos dos serviços públicos a degradação tem-se vindo a acentuar, como na saúde e na educação.",
+      "literal": false,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/ps/psd/ps-acusa-montenegro-de-discurso-de-autoajuda-deslocado-da-vida-concreta-dos-portugueses/20261225/6b2eed430cf2c0fc744bb07d",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "opiniao",
+      "tema": "saude",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    },
+    {
+      "id": "f8",
+      "texto": "O PS não tem grandes expectativas quanto a este governo. Não esperava, de facto, uma mensagem muito diferente.",
+      "literal": true,
+      "autor": "Eurico Brilhante Dias",
+      "cargo": "Líder parlamentar do PS",
+      "data": "2026-12-25",
+      "contexto": "Reação à mensagem de Natal do primeiro-ministro, na sede nacional do PS, em Lisboa.",
+      "origem": {
+        "meio": "CNN Portugal",
+        "url": "https://cnnportugal.iol.pt/ps/psd/ps-acusa-montenegro-de-discurso-de-autoajuda-deslocado-da-vida-concreta-dos-portugueses/20261225/6b2eed430cf2c0fc744bb07d",
+        "data_publicacao": "2026-12-25"
+      },
+      "tipo": "opiniao",
+      "tema": "outro",
+      "veredicto": null,
+      "explicacao": "Juízo de valor ou posição política; não se verifica como facto.",
+      "evidencias": [],
+      "confianca": null,
+      "ver_tambem": null
+    }
+  ],
+  "cobertura": {
+    "fontes_consultadas": [
+      "CNN Portugal",
+      "Observador",
+      "Notícias ao Minuto",
+      "ECO",
+      "RTP",
+      "Correio da Manhã",
+      "ps.pt"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, YouTube) não consultadas diretamente: só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 25 de dezembro às cerca de 07:00 de 26 de dezembro (hora de Lisboa). O dia de Natal teve pouca atividade partidária. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Jornal de Negócios, Diário de Notícias da Madeira, ZAP, Folha Nacional, idealista e DECO PROteste não são acessíveis neste ambiente. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. parlamento.pt e ine.pt não foram consultados: os dados do INE foram lidos na imprensa que os cita.",
+      "Todas as afirmações são de Eurico Brilhante Dias: não foram encontradas declarações de outros dirigentes do PS na janela. Três delas são paráfrases do Observador, que resume os números sem transcrever as frases.",
+      "ps.pt não tinha publicações novas na janela. O parecer da Câmara de Évora sobre a central solar voltou a ser noticiado, sem novidades face ao relatório de 25 de dezembro."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 1,
+    "n_afirmacoes": 8,
+    "por_veredicto": {
+      "verdadeiro": 1,
+      "maioritariamente_verdadeiro": 3,
+      "enganador": 1,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 3
+    }
+  }
+}

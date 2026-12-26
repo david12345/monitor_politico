@@ -1,0 +1,42 @@
+{
+  "partido": "chega",
+  "data": "2026-12-26",
+  "gerado_em": "2026-12-26T06:53:14+00:00",
+  "janela": {
+    "de": "2026-12-25",
+    "ate": "2026-12-26"
+  },
+  "resumo": "Não se encontraram notícias novas relevantes sobre o Chega no dia de Natal. Até ao noticiário das 6h de 26 de dezembro da Rádio Observador, o partido ainda não tinha reagido à mensagem de Natal do primeiro-ministro.",
+  "acontecimentos": [],
+  "afirmacoes": [],
+  "cobertura": {
+    "fontes_consultadas": [
+      "Observador",
+      "CNN Portugal",
+      "Notícias ao Minuto",
+      "RTP",
+      "Correio da Manhã",
+      "ECO"
+    ],
+    "limitacoes": [
+      "Redes sociais (X, Facebook, Instagram, YouTube) não consultadas diretamente: só entram citadas pela imprensa.",
+      "A recolha partiu dos feeds RSS do Notícias ao Minuto, RTP, Observador, ECO, CNN Portugal, Correio da Manhã e ps.pt, mais pesquisas na web. A janela vai das 00:00 de 25 de dezembro às cerca de 07:00 de 26 de dezembro (hora de Lisboa). O dia de Natal teve pouca atividade partidária. Não foi encontrado nenhum fact-check publicado na janela sobre o partido.",
+      "Jornal de Negócios, Diário de Notícias da Madeira, ZAP, Folha Nacional, idealista e DECO PROteste não são acessíveis neste ambiente. poligrafo.iol.pt e rr.pt não foram tentados por bloqueio conhecido. parlamento.pt e ine.pt não foram consultados: os dados do INE foram lidos na imprensa que os cita.",
+      "chega.pt não respondeu. As páginas do Chega no Observador e na CNN Portugal foram consultadas e não tinham notícias novas do partido na janela; a mensagem de Natal de André Ventura já consta do relatório de 25 de dezembro.",
+      "As reações de André Ventura às mensagens de Natal que a pesquisa devolve são de 2024 e 2025 e não foram usadas."
+    ]
+  },
+  "estatisticas": {
+    "n_acontecimentos": 0,
+    "n_afirmacoes": 0,
+    "por_veredicto": {
+      "verdadeiro": 0,
+      "maioritariamente_verdadeiro": 0,
+      "enganador": 0,
+      "maioritariamente_falso": 0,
+      "falso": 0,
+      "nao_verificavel": 0,
+      "sem_veredicto": 0
+    }
+  }
+}

@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-25T06:52:26+00:00",
+  "atualizado_em": "2026-12-26T06:53:14+00:00",
   "partidos": {
     "chega": [
+      {
+        "data": "2026-12-26",
+        "ficheiro": "data/relatorios/chega/2026-12-26.json",
+        "resumo": "Não se encontraram notícias novas relevantes sobre o Chega no dia de Natal. Até ao noticiário das 6h de 26 de dezembro da Rádio Observador, o partido ainda não tinha reagido à mensagem de Natal do primeiro-ministro.",
+        "n_acontecimentos": 0,
+        "n_afirmacoes": 0,
+        "por_veredicto": {
+          "verdadeiro": 0,
+          "maioritariamente_verdadeiro": 0,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 0
+        }
+      },
       {
         "data": "2026-12-25",
         "ficheiro": "data/relatorios/chega/2026-12-25.json",
@@ -549,6 +565,22 @@
     ],
     "ps": [
       {
+        "data": "2026-12-26",
+        "ficheiro": "data/relatorios/ps/2026-12-26.json",
+        "resumo": "O líder parlamentar do PS, Eurico Brilhante Dias, criticou a mensagem de Natal do primeiro-ministro, a que chamou um \"autoelogio deslocado da vida concreta dos portugueses\". Apontou a subida dos preços da habitação, dos alimentos e dos combustíveis e o aumento do risco de pobreza.",
+        "n_acontecimentos": 1,
+        "n_afirmacoes": 8,
+        "por_veredicto": {
+          "verdadeiro": 1,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 1,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 3
+        }
+      },
+      {
         "data": "2026-12-25",
         "ficheiro": "data/relatorios/ps/2026-12-25.json",
         "resumo": "Na mensagem de Natal, José Luís Carneiro acusou o Governo de \"frieza\" e prometeu continuar a lutar pelo IVA zero no cabaz alimentar. Em Évora, a Câmara presidida pelo socialista Carlos Zorrinho aprovou por unanimidade um parecer desfavorável a uma grande central solar.",
@@ -1078,6 +1110,22 @@
       }
     ],
     "psd": [
+      {
+        "data": "2026-12-26",
+        "ficheiro": "data/relatorios/psd/2026-12-26.json",
+        "resumo": "Na mensagem de Natal, Luís Montenegro reconheceu as dificuldades com o custo de vida e disse que o Governo não adotará medidas \"populistas\" que ponham em risco as contas públicas. O PSD elogiou a mensagem e a oposição de esquerda criticou-a. Foram ainda conhecidas passagens do acórdão que condenou o ex-deputado Pinto Moreira.",
+        "n_acontecimentos": 4,
+        "n_afirmacoes": 9,
+        "por_veredicto": {
+          "verdadeiro": 2,
+          "maioritariamente_verdadeiro": 3,
+          "enganador": 0,
+          "maioritariamente_falso": 0,
+          "falso": 0,
+          "nao_verificavel": 0,
+          "sem_veredicto": 4
+        }
+      },
       {
         "data": "2026-12-25",
         "ficheiro": "data/relatorios/psd/2026-12-25.json",
